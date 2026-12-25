@@ -7,7 +7,7 @@
 3. 本ZIPアーカイブ（Lean 4.19.0 ソースコード・台帳・検証ログ一式）
 
 ## PDF
-- `Ethica-Formal-Audit-Overview-ja.pdf`：概説論文（研究概要・方法論・全259主命題の定量結果・局所的不足の類型分析・共通モデル検証と第五部補遺）、全13頁。SHA-256: `8dd3efa44b9c0fcdb32774234ee831ed4bd74eb6df57b53e876c85ac7814a2e7`
+- `Ethica-Formal-Audit-Overview-ja.pdf`：概説論文（研究概要・方法論・全259主命題の定量結果・局所的不足の類型分析・共通モデル検証と第五部補遺）、全13頁。SHA-256: `57cc18ab3d76432205b4ea5ac9c7571dcc6df7e9ab9349bd4b34664e42a7980a`
 - `Ethica-JA-Complete-with-Part-V-Supplement-MITNC-1.0.pdf`：完全版統合資料（技術論文およびLean宣言型一覧、日本語訳・論証監査全五部、第五部補遺）、全703頁。SHA-256: `3ed5c805f6e3f50b53dfcfdc136a6c65ff662a4cc9482d2dc5e8993aa21ec78d`
 
 統合PDFの通し頁：技術論文・Lean宣言型一覧 p.1〜178、第一部 p.179〜305、第二部 p.306〜413、第三部 p.414〜502、第四部 p.503〜635、第五部 p.636〜701、補遺（命題32〜42）p.702〜703。本文中の各部の下欄頁番号は部ごとに1から始まります。統合PDFには利用条件（`LICENSE`：MITNC-1.0）も添付しています。
