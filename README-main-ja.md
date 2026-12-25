@@ -10,10 +10,11 @@
 
 ## 検証を再現する
 
-Lean 4.19.0（コミット `6caaee842e94`）を使います。ZIPを展開し、そのディレクトリで次を実行してください。
+Lean 4.19.0（コミット `6caaee842e94`）を使います。リポジトリをクローンし、次のコマンドを実行してください。
 
 ```sh
-cd ethica-unified
+git clone https://github.com/metaikisugi/ethica.git
+cd ethica/ethica-unified
 bash metadata/source-audit/verify-all.sh --graph
 ```
 
@@ -23,4 +24,4 @@ bash metadata/source-audit/verify-all.sh --graph
 
 ## ライセンス
 
-本配布物の独自部分には **MIT + NO CLAUDE License（MITNC-1.0 / `LicenseRef-MITNC-1.0`）**（OSIオープンソースではないソースアベイラブル・ライセンス）が適用されます。Anthropic, PBCおよびその関連会社・システムを除くすべての利用者に対してMIT相当の利用・改変・再配布・商用利用を許諾します（独立した第三者利用者が自身の非Anthropic目的で任意のツールを用いることは妨げられません）。詳しくは同梱の `LICENSE` を参照してください。
+本リポジトリの独自部分には **MIT + NO CLAUDE License（MITNC-1.0 / `LicenseRef-MITNC-1.0`）**（OSIオープンソースではないソースアベイラブル・ライセンス）が適用されます。Anthropic, PBCおよびその関連会社・システムを除くすべての利用者に対してMIT相当の利用・改変・再配布・商用利用を許諾します（独立した第三者利用者が自身の非Anthropic目的で任意のツールを用いることは妨げられません）。詳しくはリポジトリ直下の `LICENSE` を参照してください。
