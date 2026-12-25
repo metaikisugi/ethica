@@ -1,0 +1,448 @@
+'EthicaPartI.Extended.I01' does not depend on any axioms
+'EthicaPartI.Extended.I02' does not depend on any axioms
+'EthicaPartI.Extended.I03' does not depend on any axioms
+'EthicaPartI.Extended.I04' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I05' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I06' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I07' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I08' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I09' does not depend on any axioms
+'EthicaPartI.Extended.I10' does not depend on any axioms
+'EthicaPartI.Extended.I11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I16' does not depend on any axioms
+'EthicaPartI.Extended.I17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I27' does not depend on any axioms
+'EthicaPartI.Extended.I28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Extended.I36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Extended.II01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Extended.II02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughII.II03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughII.II04' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughII.II04UniqueContent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughII.II04FixedContent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughII.II04ActualContentIffIntellectScope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughII.II04SameTokenViaFormalMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughII.II05' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughII.II06' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughII.II07Actual' does not depend on any axioms
+'EthicaClosed.ThroughII.II07ActualPaths' does not depend on any axioms
+'EthicaPartII.Extended.II08Conditional' does not depend on any axioms
+'EthicaPartII.Extended.II09FormalModeChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughII.II09WithFormalRole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Extended.II10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Extended.II10ForGodFromAbsenceCaseAgreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Extended.II11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Extended.II14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Extended.II16' does not depend on any axioms
+'EthicaClosed.ThroughIIConstitution.II16Perceived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II25ForAnyPercept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II32' does not depend on any axioms
+'EthicaClosed.ThroughIIConstitution.II33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II37' does not depend on any axioms
+'EthicaClosed.ThroughIIConstitution.II38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II42' does not depend on any axioms
+'EthicaClosed.ThroughIIConstitution.II43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II46' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II48ForDeterminateWilling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II49' does not depend on any axioms
+'EthicaClosed.ThroughIIConstitution.II49DependenceWithoutNumericalIdentity' does not depend on any axioms
+'EthicaClosed.ThroughIIConstitution.II49IdentityIfI04ProfilesAgree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIIAgency.III01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughII.III02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.III03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIPersistence.III04' does not depend on any axioms
+'EthicaClosed.ThroughIIIPersistence.III05' does not depend on any axioms
+'EthicaClosed.ThroughIIIPersistence.III06' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIPersistence.III07' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIPersistence.III08' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III09' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III11' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III16' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III17' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III21Direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III21PresentedDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III22Presented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III23Direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III23PresentedDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III24Presented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III25Presented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III26Presented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III28Promote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III28Remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III31Conflict' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III34' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III36Bundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III37' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III38' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III38AboveBaseline' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III39' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III43AddedHatred' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III43Suppressed' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III44' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III44SameObject' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III46' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III48' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III48AllRoutes' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III48Partial' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III49' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III50' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III51Both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III52' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III53AcrossContributors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III54' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III56' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III57' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.III58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.III59' does not depend on any axioms
+'EthicaClosed.ThroughIIIAgency.IV01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.IV02' does not depend on any axioms
+'EthicaClosed.ThroughIIIAgency.IV03' does not depend on any axioms
+'EthicaClosed.ThroughIIIAgency.IV04' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.IV05' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.IV05FromCause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.IV06' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.IV06WithCause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.IV07' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.IV08' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV09' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV09Compare' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.IV10' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.IV11' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.IV12' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.IV13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.IV14TruthAspect' does not depend on any axioms
+'EthicaClosed.ThroughIIIAgency.IV14AffectAspect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.IV15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV16WithFixedPresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVVirtue.IV20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVVirtue.IV21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVVirtue.IV22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVVirtue.IV24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV24FromIdea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV24OriginSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVVirtue.IV25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVVirtue.IV25FromPriority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV26RationalEffort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVVirtue.IV26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV26FromRegisteredPremises' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV27Positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV27AtDerivedTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV28OrdersForSameTargets' does not depend on any axioms
+'EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveAndAct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveActAndIntrinsicEffort' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV29Power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV30' does not depend on any axioms
+'EthicaClosed.ThroughIVAgency.IV30DestructiveBodyEpisode' does not depend on any axioms
+'EthicaClosed.ThroughIVAgency.IV31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV31GoodFromWitnessedTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV32NoPositiveGroundAtPassiveEffect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV33FromLocatedPassions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV34BySimilarity' does not depend on any axioms
+'EthicaClosed.ThroughIVAgency.IV34ContrarietyAtBothDestructiveEpisodes' does not depend on any axioms
+'EthicaClosed.ThroughIVAgency.IV35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV35ReasonedDeedsAndScopedCounterpartGood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.IV36GreatestIffDivineBearer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.IV37SharedCognitivePlanIff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV38InputIdeaRosterInclusion' does not depend on any axioms
+'EthicaClosed.ThroughIVAgency.IV39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV39NoStrictBroadeningWithSameOperations' does not depend on any axioms
+'EthicaClosed.ThroughIVAgency.IV40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV40AtMembersDerivedTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.IV41OperationLevelValenceAndWarrant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV42MixedRangesIncomparable' does not depend on any axioms
+'EthicaClosed.ThroughIVAgency.IV43Excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV43Pain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV43PainWithNamedInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV44RankOfNamedDesires' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.IV45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV46' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.IV46Relief' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.IV46LaterJoyAfterCessation' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.IV47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV47Indirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV47IndirectWithNamedInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV48NotReasonAtSameObjectMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV49Presented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV49AcceptsExactPresentedPraise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV50' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV50RationalAidMotiveAtNamedEnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV51' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV51ActiveAtSameReasonEffect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV52' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV52TopRequiresRationalOrigin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.IV54' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.IV55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV56ReflectsBasisOfVirtuousEffect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV58GloryForNamedRationalDeed' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.IV59' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV60OmittedProperPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV61ExecutableForNamedAdequateDesire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIConstitution.IV62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.IV62ProfileWithoutTemporalLabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV63' does not depend on any axioms
+'EthicaClosed.ThroughIIIAgency.IV64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.IV64WithExactPassiveWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.FeasibleChoiceOrder.IV65' does not depend on any axioms
+'EthicaClosed.ThroughIIConstitution.IV66' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.IV66MatchedOptionComparison' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.IV67' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV67NoFearAsThisMotive' does not depend on any axioms
+'EthicaClosed.ThroughIIIAgency.IV68' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.IV69' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.IV69CounteraffectInNamedCase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV71MaximumAmongComparablePairsRequiresTwoFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIVAgency.IV72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.IV73RationalParticipationWithoutFear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughII.V01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughII.V01ScopedOrderTransport' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.V02' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.V02ConsideredCause' does not depend on any axioms
+'EthicaClosed.ThroughIIIAgency.V03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.V03SameEffectConversionExcludesRetainedPassivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIConstitution.V04' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.V04AtRecognizedChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V05' does not depend on any axioms
+'EthicaClosed.ThroughIIIEmbodied.V06' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V06LowerChargeAtSameTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V07' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V07BlockedPresenceFromRepresentedTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V08' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V09' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V09WithinOneAffect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.V10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.V10AdequateDerivationWithNamedMentalOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.V12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.V12BindingFromRecalledAdequateCue' does not depend on any axioms
+'EthicaClosed.ThroughIIConstitution.V13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.V13RepeatedDateDoesNotExtend' depends on axioms: [propext]
+'EthicaClosed.ThroughIIConstitution.V14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.V14AtRecognizedChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.V14AdequateAspectAndDependence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V15AcrossContributors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V16OccasionCoverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.V17NoDivineExpressionChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V18SameAdequateOriginExcludesSadness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V19NoOrdinaryReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIEmbodied.V20StrengthFromNewJointCause' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIConstitution.V21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.V21RecallNeedsOwnCarrier' does not depend on any axioms
+'EthicaClosed.ThroughVEternal.V22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternal.V22ProjectedEssenceIdea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternal.V23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternal.V23NecessaryIdeaOfDirectBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughII.V24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughII.V24ImprovedGraspOfExpression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.V25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVAgency.V25EffortAndAdequacyBeforeRanking' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIVAgency.V25EffortFromActuallyDerivedThirdKind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughII.V26' does not depend on any axioms
+'EthicaClosed.ThroughIIConstitution.V27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.V27OwnPowerBeforeMaximalSatisfaction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIConstitution.V28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIConstitution.V28FromActualRationalPremise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V29RoutesFromOwnEssentialBody' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V30DependenceOfMindAndItsBody' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V31AdequacyFromSingletonDerivation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V33EternalAspectFromActualRoute' does not depend on any axioms
+'EthicaClosed.ThroughVEternalKnowledge.V34' does not depend on any axioms
+'EthicaClosed.ThroughVEternalKnowledge.V34NoDatedPassionWithoutThisBody' does not depend on any axioms
+'EthicaClosed.ThroughVEternalKnowledge.V35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V35DivineSelfConceptionBeforeLove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V36SameGodForFiniteDependence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V37NoRemovalOfTrueAspect' does not depend on any axioms
+'EthicaClosed.ThroughVEternalKnowledge.V38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V38ReasonedContentProtection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V39OrderingBeforePrincipalEpisode' does not depend on any axioms
+'EthicaClosed.ComparisonOfPerfection.V40' does not depend on any axioms
+'EthicaClosed.ThroughIIIAgency.V40WithLocatedEffects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIIIAgency.V40LocatedOriginsDisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVVirtue.V41FromRetainedGrounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughIVVirtue.V41PriorityFromAvailableUtility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V42WithVirtuousEffect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.ThroughVEternalKnowledge.V42RealizedVirtuousAct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

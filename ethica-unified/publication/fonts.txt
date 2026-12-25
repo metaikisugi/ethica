@@ -1,0 +1,8 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+QQABKZ+NotoSansCJKjp-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes      4  0
+IFPHQU+NotoSerifCJKjp-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes      6  0
+SRHNTG+NotoSerifCJKjp-Bold-Identity-H CID Type 0C       Identity-H       yes yes yes      8  0
+GQZLMM+LatinModernMath-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes     91  0
+SAHVAZ+MSAM10                        Type 1C           Builtin          yes yes yes    117  0
+MGSPJT+DejaVuSansMono                CID TrueType      Identity-H       yes yes yes    215  0

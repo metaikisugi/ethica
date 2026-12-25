@@ -1,0 +1,434 @@
+番号	部	Leanフィールド	同時搭載の状態	照合先	意味
+SB-II-1	II	SubstantialInherenceLaws.selfLocusIsSubstance	同一記録から射影を型検査	EthicaPartI.SubstantialInherenceLaws.selfLocusIsSubstance (jointE body self).rootII.inherence	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-II-1b	II	SubstantialInherenceLaws.otherLocusIsSubstance	同一記録から射影を型検査	EthicaPartI.SubstantialInherenceLaws.otherLocusIsSubstance (jointE body self).rootII.inherence	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-II-2	II	FormalExplanationLaws.mediated	同一記録から射影を型検査	EthicaClosed.FormalExplanationLaws.mediated (jointE body self).rootII.explanation	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-II-3	II	FormalExplanationLaws.realize	同一記録から射影を型検査	EthicaClosed.FormalExplanationLaws.realize (jointE body self).rootII.explanation	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-II-4	II	ExistenceIdeaCoverage.representsActual	同一記録から射影を型検査	EthicaClosed.ExistenceIdeaCoverage.representsActual (jointE body self).rootII.representation	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-III-1	III	ScopedAgencyLaws.realizeFormalEffect	同一記録から射影を型検査	EthicaClosed.ScopedAgencyLaws.realizeFormalEffect (jointIV body self).agency	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-III-2	III	ScopedAgencyLaws.sufficientScope	同一記録から射影を型検査	EthicaClosed.ScopedAgencyLaws.sufficientScope (jointIV body self).agency	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-III-2b	III	ScopedAgencyLaws.insufficientScope	同一記録から射影を型検査	EthicaClosed.ScopedAgencyLaws.insufficientScope (jointIV body self).agency	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-III-02a	III	AttrDeterminationBridges.b02AttributesDistinct	同一記録から射影を型検査	EthicaPartIII.AttrDeterminationBridges.b02AttributesDistinct (show EthicaPartIII.AttrDeterminationBridges (jointE body self).rootII.N from dualGuardedAttribution body)	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-III-02b	III	AttrDeterminationBridges.b02CrossEffectWouldUseBodyAttribute	同一記録から射影を型検査	EthicaPartIII.AttrDeterminationBridges.b02CrossEffectWouldUseBodyAttribute (show EthicaPartIII.AttrDeterminationBridges (jointE body self).rootII.N from dualGuardedAttribution body)	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-III-02c	III	AttrDeterminationBridges.b02ReverseEffectWouldUseThoughtAttribute	同一記録から射影を型検査	EthicaPartIII.AttrDeterminationBridges.b02ReverseEffectWouldUseThoughtAttribute (show EthicaPartIII.AttrDeterminationBridges (jointE body self).rootII.N from dualGuardedAttribution body)	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-III-3	III	ScopedAgencyLaws.adequateRealization	同一記録から射影を型検査	EthicaClosed.ScopedAgencyLaws.adequateRealization (jointIV body self).agency	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-III-4	III	ScopedAgencyLaws.partialRealization	同一記録から射影を型検査	EthicaClosed.ScopedAgencyLaws.partialRealization (jointIV body self).agency	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-III-5	III	ScopedProximateOriginLaws.locatesOrigin	この台では未検査		未検査は不成立を意味しない。
+SB-III-6	III	ScopedAgencyLaws.perceptIsActual	同一記録から射影を型検査	EthicaClosed.ScopedAgencyLaws.perceptIsActual (jointIV body self).agency	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-IV-1	IV	PracticalBridges.b22cLivingDesireSuppliesUtilityBasis	同一記録から射影を型検査	EthicaPartIV.PracticalBridges.b22cLivingDesireSuppliesUtilityBasis (jointE body self).toThroughIVVirtue.practicalLaws	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-IV-2	IV	PracticalBridges.b23PartialEffectNotThroughOwnLaws	同一記録から射影を型検査	EthicaPartIV.PracticalBridges.b23PartialEffectNotThroughOwnLaws (jointE body self).toThroughIVVirtue.practicalLaws	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-IV-3	IV	PracticalBridges.b23AdequateAgencySatisfiesOwnLaws	同一記録から射影を型検査	EthicaPartIV.PracticalBridges.b23AdequateAgencySatisfiesOwnLaws (jointE body self).toThroughIVVirtue.practicalLaws	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-IV-4	IV	PracticalBridges.b24RationalOriginSufficesForThisEffect	同一記録から射影を型検査	EthicaPartIV.PracticalBridges.b24RationalOriginSufficesForThisEffect (jointE body self).toThroughIVVirtue.practicalLaws	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-V-1	V	ThroughVEternal.eternalEssenceInPower	同一記録から射影を型検査	EthicaClosed.ThroughVEternal.eternalEssenceInPower (jointE body self)	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-V-2	V	IntuitiveCausalLaws.seedUnderAttribute	旧文脈では同時搭載不可	dualGuardedLegacyII47ContextImpossible	旧構造体が索引に取る第二部命題47の文脈を、この台では作れない。個々の条項の矛盾ではない。別経路は条件付き。
+SB-V-3	V	IntuitiveCausalLaws.formalContribution	旧文脈では同時搭載不可	dualGuardedLegacyII47ContextImpossible	旧構造体が索引に取る第二部命題47の文脈を、この台では作れない。個々の条項の矛盾ではない。別経路は条件付き。
+SB-V-4	V	IntuitiveCausalLaws.finiteMindSufficesUnderThisAspect	旧文脈では同時搭載不可	dualGuardedLegacyII47ContextImpossible	旧構造体が索引に取る第二部命題47の文脈を、この台では作れない。個々の条項の矛盾ではない。別経路は条件付き。
+SB-V-5	V	IntuitiveJoyLaws.fulfilment	この台では未検査		未検査は不成立を意味しない。
+SB-V-6	V	IntuitiveJoyLaws.graspsEternalCause	この台では未検査		未検査は不成立を意味しない。
+SB-V-7	V	LoveAspectLaws.derivationHasEternalGround	この台では未検査		未検査は不成立を意味しない。
+SB-V-8	V	LoveAspectLaws.loveInheritsEternalGround	この台では未検査		未検査は不成立を意味しない。
+SB-V-9	V	TemporalPassionScope.classifiesPassion	この台では未検査		未検査は不成立を意味しない。
+SB-V-10	V	TemporalPassionScope.presentImage	この台では未検査		未検査は不成立を意味しない。
+SB-V-11	V	LoveAspectLaws.divineSelfConception	この台では未検査		未検査は不成立を意味しない。
+SB-V-12	V	LoveAspectLaws.fulfilmentOfDivineSelfConception	この台では未検査		未検査は不成立を意味しない。
+SB-V-13	V	LoveAspectLaws.restrictedSelfConception	この台では未検査		未検査は不成立を意味しない。
+SB-V-14	V	IrremovabilityReading.oppositionWouldFalsify	この台では未検査		未検査は不成立を意味しない。
+SB-V-15	V	IrremovabilityReading.removalOpposes	この台では未検査		未検査は不成立を意味しない。
+SB-V-16	V	Freedom.b42AdequateActivityEnablesRestraint	この台では未検査		未検査は不成立を意味しない。
+SB-V-17	V	Freedom.b42ActiveFulfillmentNotReceivedAsReward	この台では未検査		未検査は不成立を意味しない。
+SB-II-5	II	ObjectOccurrenceBridges.b09cComprehensiveIdeaCoversFormallyOperatingOccurrence	同一記録から射影を型検査	EthicaPartII.ObjectOccurrenceBridges.b09cComprehensiveIdeaCoversFormallyOperatingOccurrence (jointE body self).occurrence	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-II-6	II	ObjectOccurrenceBridges.b09cCausalEdgeAndFormalPredecessorAlign	同一記録から射影を型検査	EthicaPartII.ObjectOccurrenceBridges.b09cCausalEdgeAndFormalPredecessorAlign (jointE body self).occurrence	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-II-7	II	MindPartBridges.b12SameObjectPredecessorFixesMindQualification	同一記録から射影を型検査	EthicaPartII.MindPartBridges.b12SameObjectPredecessorFixesMindQualification (jointE body self).mindPart	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-II-8	II	MindBodyBridges.b13DistinctObjectHasPerceptuallyDisallowedEffect	同一記録から射影を型検査	EthicaPartII.MindBodyBridges.b13DistinctObjectHasPerceptuallyDisallowedEffect (jointE body self).mindBody	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-II-9	II	IdeaCompositionBridges.b15ContainmentAndConstitutiveOrderAreMereological	この台では未検査		未検査は不成立を意味しない。
+SB-V-38a	V	RationalPreservationLaws.sameNecessaryContentUnderEternity	この台では未検査		未検査は不成立を意味しない。
+SB-V-38b	V	RationalPreservationLaws.atemporalContentNotRemoved	この台では未検査		未検査は不成立を意味しない。
+SB-V-38c	V	RetainedContentComparison.protectedGrowthReducesBadPassivity	この台では未検査		未検査は不成立を意味しない。
+SB-V-38d	V	RetainedContentComparison.diminishedPassivityReducesFear	この台では未検査		未検査は不成立を意味しない。
+SB-V-39a	V	PrincipalLoveGrounds.locatesIntuitiveDerivation	この台では未検査		未検査は不成立を意味しない。
+SB-II-16a	II	ExternalDiversity.distinctContributors	この台では未検査		未検査は不成立を意味しない。
+SB-II-26a	II	DatedPresentationLaws.externalContentTouchesPrimaryIdea	この台では未検査		未検査は不成立を意味しない。
+SB-II-26b	II	DatedPresentationLaws.identifiesBodilyHistoryForSameIdea	この台では未検査		未検査は不成立を意味しない。
+SB-II-26c	II	DatedPresentationLaws.presentationMakesActualClaim	この台では未検査		未検査は不成立を意味しない。
+SB-II-29a	II	OrdinaryOrderScope.encounterOccurs	この台では未検査		未検査は不成立を意味しない。
+SB-III-14a	III	AffectiveRecall.b14RecallOfCueReinstatesAffect	この台では未検査		未検査は不成立を意味しない。
+SB-III-15a	III	AffectAttribution.b15Accidental	この台では未検査		未検査は不成立を意味しない。
+SB-III-15b	III	AffectAttribution.b15IdeaAccompanies	この台では未検査		未検査は不成立を意味しない。
+SB-III-16a	III	AffectAttribution.b16FeatureActivation	この台では未検査		未検査は不成立を意味しない。
+SB-III-17a	III	AffectAttribution.b17DirectCauseAppearsAsSuch	この台では未検査		未検査は不成立を意味しない。
+SB-III-18a	III	TemporalImageCore.b18IsolatedAspectTracksSameOccurrence	この台では未検査		未検査は不成立を意味しない。
+SB-III-19a	III	PresentedFateLaws.b19LovedImageSupportsThinking	この台では未検査		未検査は不成立を意味しない。
+SB-III-19b	III	PresentedFateLaws.b19PreservingImageSupportsTendency	この台では未検査		未検査は不成立を意味しない。
+SB-III-19c	III	PresentedFateLaws.b19DestructiveImageOpposesTendency	この台では未検査		未検査は不成立を意味しない。
+SB-III-19d	III	PresentedFateLaws.b19AidClassifiesAsJoy	この台では未検査		未検査は不成立を意味しない。
+SB-III-19e	III	PresentedFateLaws.b19ImpedimentClassifiesAsSadness	この台では未検査		未検査は不成立を意味しない。
+SB-III-20a	III	PresentedFateLaws.b20HatedImageRestrictsThinking	この台では未検査		未検査は不成立を意味しない。
+SB-III-20b	III	PresentedFateLaws.b20DestructiveImageSupportsExclusion	この台では未検査		未検査は不成立を意味しない。
+SB-III-21a	III	PresentedSocialImageTransfer.b21JoyOfOtherFiguresAsPreservation	この台では未検査		未検査は不成立を意味しない。
+SB-III-21b	III	PresentedSocialImageTransfer.b21SadnessOfOtherFiguresAsDestruction	この台では未検査		未検査は不成立を意味しない。
+SB-III-22a	III	PresentedSocialImageTransfer.b22CauseAppearsWithOwnAffect	この台では未検査		未検査は不成立を意味しない。
+SB-III-23a	III	PresentedOpposingExclusion.b23PreservedImageHindersExclusion	この台では未検査		未検査は不成立を意味しない。
+SB-III-25a	III	PredicatedPresentationEffort.favorable	この台では未検査		未検査は不成立を意味しない。
+SB-III-25b	III	PredicatedPresentationEffort.harmful	この台では未検査		未検査は不成立を意味しない。
+SB-III-25c	III	PredicatedPresentationEffort.seeksAsAffirmativeEffort	この台では未検査		未検査は不成立を意味しない。
+SB-III-25d	III	PredicatedPresentationEffort.avoidsAsNegativeEffort	この台では未検査		未検査は不成立を意味しない。
+SB-III-27a	III	ImitationConditions.b27SimilarityPreservesRepresentedKind	この台では未検査		未検査は不成立を意味しない。
+SB-III-27b	III	ImitationConditions.b27ResponseIsExperiencedByNeutralObserver	この台では未検査		未検査は不成立を意味しない。
+SB-III-27c1	III	ImitationConditions.b27c1CauseCarriesToImitatedAffect	この台では未検査		未検査は不成立を意味しない。
+SB-III-27c3a	III	CompassionateEffort.b27c3SameCauseHindersObserver	この台では未検査		未検査は不成立を意味しない。
+SB-III-27c3b	III	CompassionateEffort.b27c3ExcludingDistressSourceMeansSeekingRelief	この台では未検査		未検査は不成立を意味しない。
+SB-III-28a	III	PracticalIntent.b28PresentationEffortAimsAtProduction	この台では未検査		未検査は不成立を意味しない。
+SB-III-28b	III	PracticalIntent.b28OutcomeOfRemovalTargetsSameObject	この台では未検査		未検査は不成立を意味しない。
+SB-III-29a	III	SocialConduct.b29ReviewAttributesResponseToReviewedAct	この台では未検査		未検査は不成立を意味しない。
+SB-III-29b	III	SocialConduct.b29CarrierTransfersAssessment	この台では未検査		未検査は不成立を意味しない。
+SB-III-29c	III	SocialConduct.b29CarrierAimIsPracticalAimForAct	この台では未検査		未検査は不成立を意味しない。
+SB-III-29d	III	SocialConduct.b29DisapprovalMovesToWithholding	この台では未検査		未検査は不成立を意味しない。
+SB-III-30a	III	SelfAssessment.b30MediatedAwarenessAndAttribution	この台では未検査		未検査は不成立を意味しない。
+SB-III-31a	III	ReciprocalImages.b31JoyKeepsItsObject	この台では未検査		未検査は不成立を意味しない。
+SB-III-31b	III	ReciprocalImages.b31SadnessKeepsItsObject	この台では未検査		未検査は不成立を意味しない。
+SB-III-31d	III	ReciprocalImages.b31DesireKeepsItsObject	この台では未検査		未検査は不成立を意味しない。
+SB-III-31e	III	ReciprocalImages.b31ImitationSuppliesSupport	この台では未検査		未検査は不成立を意味しない。
+SB-III-31c	III	DesiredAgreement.b31cOutcomeAimConcernsAgreement	この台では未検査		未検査は不成立を意味しない。
+SB-III-32a	III	ExclusiveHolding.b32ExclusiveEnjoymentIsImaginedAsObstacle	この台では未検査		未検査は不成立を意味しない。
+SB-III-32b	III	ExclusiveHolding.b32AimConcernsHolding	この台では未検査		未検査は不成立を意味しない。
+SB-III-33a	III	ReciprocalAim.b33ImageEffortGivesPriority	この台では未検査		未検査は不成立を意味しない。
+SB-III-33b	III	ReciprocalAim.b33PromotedJoyIncludesSelfAsCause	この台では未検査		未検査は不成立を意味しない。
+SB-III-34a	III	EsteemComparison.b34ReceivedLoveSupportsAim	この台では未検査		未検査は不成立を意味しない。
+SB-III-34b	III	EsteemComparison.b34MoreLoveGivesGreaterAid	この台では未検査		未検査は不成立を意味しない。
+SB-III-34c	III	EsteemComparison.b34AidProducesAttributedJoy	この台では未検査		未検査は不成立を意味しない。
+SB-III-34d	III	EsteemComparison.b34GreaterAidYieldsGreaterJoy	この台では未検査		未検査は不成立を意味しない。
+SB-III-35a	III	RivalBond.b35BondFrustrationWithAttribution	この台では未検査		未検査は不成立を意味しない。
+SB-III-38a	III	ReversalComparison.priorEffortStrict	この台では未検査		未検査は不成立を意味しない。
+SB-III-38b	III	ReversalComparison.thwartingStrict	この台では未検査		未検査は不成立を意味しない。
+SB-III-38c	III	ReversalComparison.combinesSameCauseStrictly	この台では未検査		未検査は不成立を意味しない。
+SB-III-40a	III	DirectReciprocity.b40MatchesResponseToRemainingCause	この台では未検査		未検査は不成立を意味しない。
+SB-III-42a	III	ExpectedGratitude.b42GratitudeExpectedAsFavoredImage	この台では未検査		未検査は不成立を意味しない。
+SB-III-42b	III	ExpectedGratitude.b42UngratefulJudgmentExcludesExpectedImage	この台では未検査		未検査は不成立を意味しない。
+SB-III-43a	III	OppositionOfAffects.b43GreaterCounterEffortEndsPriorInfluence	この台では未検査		未検査は不成立を意味しない。
+SB-III-45a	III	CrossPerspective.b45RespondedHatredBecomesObservedSadness	この台では未検査		未検査は不成立を意味しない。
+SB-III-45b	III	CrossPerspective.b45ObservedHostilitySuppliesSameCause	この台では未検査		未検査は不成立を意味しない。
+SB-III-46a	III	UniversalLabeling.b46LabelIsCue	この台では未検査		未検査は不成立を意味しない。
+SB-III-48a	III	AttributionOrder.b48LowerChargeLowersTargetAffect	この台では未検査		未検査は不成立を意味しない。
+SB-III-49a	III	ImaginedCausation.b49OtherCausesDiminishCharge	この台では未検査		未検査は不成立を意味しない。
+SB-III-51a	III	StateSensitiveAffect.b51ContrastRecognizedInAffect	この台では未検査		未検査は不成立を意味しない。
+SB-III-52a	III	AttentionComparison.b52RecallCanDisplaceAttention	この台では未検査		未検査は不成立を意味しない。
+SB-III-52b	III	AttentionComparison.b52SwitchShortensComparedWithSingularImage	この台では未検査		未検査は不成立を意味しない。
+SB-III-53a	III	ContemplationOfPower.b53RecognitionOfPowerIsAffirming	この台では未検査		未検査は不成立を意味しない。
+SB-III-53b	III	ContemplationOfPower.b53ClarityPreservesOrderOfJoy	この台では未検査		未検査は不成立を意味しない。
+SB-III-54a	III	SelectiveEffort.b54ProfileAffirmsOwnPower	この台では未検査		未検査は不成立を意味しない。
+SB-III-55a	III	SelectiveEffort.b55ImpotenceOccursAsThwartedEffort	この台では未検査		未検査は不成立を意味しない。
+SB-III-55b	III	SelectiveEffort.b55ThwartingOfAffirmativeEffortIsSadness	この台では未検査		未検査は不成立を意味しない。
+SB-III-56a	III	SpeciesCorrespondence.b56AttributionRetainsObjectKind	この台では未検査		未検査は不成立を意味しない。
+SB-III-56b	III	SpeciesCorrespondence.b56NoExtraAffectKindInScope	この台では未検査		未検査は不成立を意味しない。
+SB-III-57a	III	IndividualContrast.b57SameConditionPreservesMark	この台では未検査		未検査は不成立を意味しない。
+SB-III-57b	III	IndividualContrast.b57ResponseRecoversEssenceMark	この台では未検査		未検査は不成立を意味しない。
+SB-III-58a	III	ActiveAffecting.b58AdequateReflectionAttendsOwnPower	この台では未検査		未検査は不成立を意味しない。
+SB-III-58b	III	ActiveAffecting.b58JoyBelongsToAdequateEffect	この台では未検査		未検査は不成立を意味しない。
+SB-III-58c	III	ActiveAffecting.b58DesireBelongsToAdequateEffort	この台では未検査		未検査は不成立を意味しない。
+SB-III-59a	III	SadnessInScope.b59ThisSadnessIsPassive	この台では未検査		未検査は不成立を意味しない。
+SB-IV-01a	IV	PositiveContentLaws.divineScopeForPositiveContent	この台では未検査		未検査は不成立を意味しない。
+SB-IV-01b	IV	PositiveContentLaws.erasureWouldBeInternalDestruction	この台では未検査		未検査は不成立を意味しない。
+SB-IV-02a	IV	DependenceAtEffect.partialNaturalCause	この台では未検査		未検査は不成立を意味しない。
+SB-IV-04a	IV	FinitePassivityLaws.preservationAsDivineExpression	この台では未検査		未検査は不成立を意味しない。
+SB-IV-04b	IV	FinitePassivityLaws.soleScopeExcludesDestruction	この台では未検査		未検査は不成立を意味しない。
+SB-IV-04c	IV	FinitePassivityLaws.indestructiblePursuitSecuresPermanence	この台では未検査		未検査は不成立を意味しない。
+SB-IV-04d	IV	FinitePassivityLaws.twoSourcesOfPermanentSecurity	この台では未検査		未検査は不成立を意味しない。
+SB-IV-04e	IV	FinitePassivityLaws.finiteSecurityExcludesExternalDestroyer	この台では未検査		未検査は不成立を意味しない。
+SB-IV-04f	IV	FinitePassivityLaws.infiniteSecurityNeedsHumanView	この台では未検査		未検査は不成立を意味しない。
+SB-IV-04g	IV	FinitePassivityLaws.humanViewOfWholeOrderMakesImmediate	この台では未検査		未検査は不成立を意味しない。
+SB-IV-05a	IV	PassionStrengthLaws.externalEpisodeHasBodilyContribution	この台では未検査		未検査は不成立を意味しない。
+SB-IV-05b	IV	PassionStrengthLaws.episodeUsesSameBodilyInteraction	この台では未検査		未検査は不成立を意味しない。
+SB-IV-05c	IV	PassionStrengthLaws.ownEssenceInsufficientForPower	この台では未検査		未検査は不成立を意味しない。
+SB-IV-05d	IV	PassionStrengthLaws.twoNaturesDetermineComparisons	この台では未検査		未検査は不成立を意味しない。
+SB-IV-06a	IV	PassionStrengthLaws.strongerCauseCanOccurInEpisode	この台では未検査		未検査は不成立を意味しない。
+SB-IV-06b	IV	PassionStrengthLaws.strongerCauseTransfersToPassion	この台では未検査		未検査は不成立を意味しない。
+SB-IV-06c	IV	PassionStrengthLaws.greatPersistenceCanHoldPassion	この台では未検査		未検査は不成立を意味しない。
+SB-IV-07a	IV	CounterPassionLaws.interventionHasBodilyEvent	この台では未検査		未検査は不成立を意味しない。
+SB-IV-07b	IV	CounterPassionLaws.checkingCountsAsOpposition	この台では未検査		未検査は不成立を意味しない。
+SB-IV-07c	IV	CounterPassionLaws.destructionOppositionAtEpisode	この台では未検査		未検査は不成立を意味しない。
+SB-IV-07d	IV	CounterPassionLaws.representedStatePreservesComparison	この台では未検査		未検査は不成立を意味しない。
+SB-IV-08a	IV	ConsciousEvaluationLaws.preservationAndCapacity	この台では未検査		未検査は不成立を意味しない。
+SB-IV-08b	IV	ConsciousEvaluationLaws.demonstratedAttribution	この台では未検査		未検査は不成立を意味しない。
+SB-IV-08c	IV	ConsciousEvaluationLaws.sameOccurrenceValence	この台では未検査		未検査は不成立を意味しない。
+SB-IV-08d	IV	ConsciousEvaluationLaws.reflectiveUptakeAcrossSameOccurrence	この台では未検査		未検査は不成立を意味しない。
+SB-IV-09a	IV	ComparativeImageLaws.lessExclusionStrengthensSameImage	この台では未検査		未検査は不成立を意味しない。
+SB-IV-09b	IV	ComparativeImageLaws.imageStrengthTransfersToAffect	この台では未検査		未検査は不成立を意味しない。
+SB-IV-09d	IV	ComparativeImageLaws.presentComparedToExclusion	この台では未検査		未検査は不成立を意味しない。
+SB-IV-09ca	IV	ComparativeImageLaws.timeSideSuppliesExclusion	この台では未検査		未検査は不成立を意味しない。
+SB-IV-10a	IV	ComparativeImageLaws.nearOnSameSideLessExcluding	この台では未検査		未検査は不成立を意味しない。
+SB-IV-11a	IV	ModalComparisonLaws.necessaryViewAffirmsNow	この台では未検査		未検査は不成立を意味しない。
+SB-IV-11b	IV	ModalComparisonLaws.nonnecessaryViewExcludesInComparison	この台では未検査		未検査は不成立を意味しない。
+SB-IV-12a	IV	ModalComparisonLaws.futureSupportWithUndecidedCauses	この台では未検査		未検査は不成立を意味しない。
+SB-IV-12b	IV	ModalComparisonLaws.noSupportWithUndecidedEssence	この台では未検査		未検査は不成立を意味しない。
+SB-IV-12d	IV	ModalComparisonLaws.supportLessExcludingWithSharedAbsence	この台では未検査		未検査は不成立を意味しない。
+SB-IV-12ca	IV	ModalComparisonLaws.strictAffectComparisonComposes	この台では未検査		未検査は不成立を意味しない。
+SB-IV-13a	IV	RememberedComparisonLaws.rememberedPastSupportsExistence	この台では未検査		未検査は不成立を意味しない。
+SB-IV-14a	IV	EvaluativeRestraintLaws.truthAttenuationWouldEraseContent	この台では未検査		未検査は不成立を意味しない。
+SB-IV-14b	IV	EvaluativeRestraintLaws.evaluationIntervenesInSameEpisode	この台では未検査		未検査は不成立を意味しない。
+SB-IV-14c	IV	EvaluativeRestraintLaws.exactInterventionMatchesEvaluation	この台では未検査		未検査は不成立を意味しない。
+SB-IV-15a	IV	CompetingDesireLaws.evaluationYieldsDesireOfAdequateOrigin	この台では未検査		未検査は不成立を意味しない。
+SB-IV-15b	IV	CompetingDesireLaws.activeDesireExplainedByOwnPower	この台では未検査		未検査は不成立を意味しない。
+SB-IV-15c	IV	CompetingDesireLaws.strongerPassionCanYieldAnOpposedDesire	この台では未検査		未検査は不成立を意味しない。
+SB-IV-15d	IV	CompetingDesireLaws.opposedStrongerActuallyChecksInThisCase	この台では未検査		未検査は不成立を意味しない。
+SB-IV-16a	IV	CircumstantialResistanceLaws.presentCompetitorInScopedComparison	この台では未検査		未検査は不成立を意味しない。
+SB-IV-16b	IV	CircumstantialResistanceLaws.desireComparisonPreservesAffectDifference	この台では未検査		未検査は不成立を意味しない。
+SB-IV-16c	IV	CircumstantialResistanceLaws.sameCompetitorChecksWeakerMoreReadily	この台では未検査		未検査は不成立を意味しない。
+SB-IV-18a	IV	DesireByValenceLaws.sharedDesireBasisExpressesEssence	この台では未検査		未検査は不成立を意味しない。
+SB-IV-18b	IV	DesireByValenceLaws.joyfulContributionStrictlySupports	この台では未検査		未検査は不成立を意味しない。
+SB-IV-18c	IV	DesireByValenceLaws.sadnessLimitsTheComparedDesire	この台では未検査		未検査は不成立を意味しない。
+SB-IV-18d	IV	DesireByValenceLaws.weakThenStrictComparison	この台では未検査		未検査は不成立を意味しない。
+SB-IV-19a	IV	JudgmentTendencyLaws.positiveJudgmentHasFeltEffectAndCause	この台では未検査		未検査は不成立を意味しない。
+SB-IV-19b	IV	JudgmentTendencyLaws.negativeJudgmentHasFeltEffectAndCause	この台では未検査		未検査は不成立を意味しない。
+SB-IV-19c	IV	JudgmentTendencyLaws.pursuitExpressesOwnNature	この台では未検査		未検査は不成立を意味しない。
+SB-IV-19d	IV	JudgmentTendencyLaws.avoidanceExpressesOwnNature	この台では未検査		未検査は不成立を意味しない。
+SB-IV-20a	IV	PracticalBridges.b20VirtueOrderPreservesCapacityOrder	同一記録から射影を型検査	EthicaPartIV.PracticalBridges.b20VirtueOrderPreservesCapacityOrder (jointE body self).toThroughIVVirtue.practicalLaws	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-IV-20b	IV	PracticalBridges.b20NeglectShowsImpotence	同一記録から射影を型検査	EthicaPartIV.PracticalBridges.b20NeglectShowsImpotence (jointE body self).toThroughIVVirtue.practicalLaws	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-IV-21a	IV	PracticalBridges.b21DesiringWellExpressesActualEssence	同一記録から射影を型検査	EthicaPartIV.PracticalBridges.b21DesiringWellExpressesActualEssence (jointE body self).toThroughIVVirtue.practicalLaws	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-IV-21b	IV	PracticalBridges.b21SameEndInPersistentEffort	同一記録から射影を型検査	EthicaPartIV.PracticalBridges.b21SameEndInPersistentEffort (jointE body self).toThroughIVVirtue.practicalLaws	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-IV-22a	IV	PracticalBridges.b22VirtueUsesThisEssence	同一記録から射影を型検査	EthicaPartIV.PracticalBridges.b22VirtueUsesThisEssence (jointE body self).toThroughIVVirtue.practicalLaws	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-IV-22b	IV	PracticalBridges.b22PriorityWouldTransferToSameEssence	同一記録から射影を型検査	EthicaPartIV.PracticalBridges.b22PriorityWouldTransferToSameEssence (jointE body self).toThroughIVVirtue.practicalLaws	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-IV-22d	IV	PracticalBridges.b22EssenceCannotPrecedeItself	同一記録から射影を型検査	EthicaPartIV.PracticalBridges.b22EssenceCannotPrecedeItself (jointE body self).toThroughIVVirtue.practicalLaws	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-IV-25a	IV	Understanding.b25ForeignEndWouldNotIssueFromSameEssence	この台では未検査		未検査は不成立を意味しない。
+SB-IV-26a	IV	RationalEffortLaws.directsTheSameEffort	この台では未検査		未検査は不成立を意味しない。
+SB-IV-26b	IV	Understanding.b26AdequateDerivationIsUnderstanding	この台では未検査		未検査は不成立を意味しない。
+SB-IV-26c	IV	Understanding.b26RationalUsefulnessBelongsToSomePreservativeEffort	この台では未検査		未検査は不成立を意味しない。
+SB-IV-26d	IV	Understanding.b26InThisScopeNotContributingWouldMakeItAnUltimateEnd	この台では未検査		未検査は不成立を意味しない。
+SB-IV-27a	IV	CertainUtilityLaws.goodHasActualRationalEvaluation	この台では未検査		未検査は不成立を意味しない。
+SB-IV-27b	IV	CertainUtilityLaws.evaluatedGoodAsRationalUtility	この台では未検査		未検査は不成立を意味しない。
+SB-IV-27c	IV	Understanding.b27ObstructionInheritedOnlyForSpecifiedBenefit	この台では未検査		未検査は不成立を意味しない。
+SB-IV-28a	IV	HighestCognitionLaws.divineKnowledgeHere	同一記録で当の条項を反証	dualGuardedIV28DivineKnowledgeFieldFalse	この記録では神の存在を表す十全な観念はあるが、当人にとっての実践的な善には属さない。善の対象を表す関係の選び方にかかわらず、この条項には反例がある。
+SB-IV-28b	IV	HighestCognitionLaws.goodInTheComparisonHasActualTarget	旧文脈では同時搭載不可	dualGuardedIV28HighestCognitionContextImpossible	神を直接対象とする観念を実践的な善とする一条が成立しないため、この記録に構造体全体を載せられない。当項目が単独で矛盾するという判定ではない。
+SB-IV-28c	IV	HighestCognitionLaws.virtueInTheComparisonHasActualTarget	旧文脈では同時搭載不可	dualGuardedIV28HighestCognitionContextImpossible	神を直接対象とする観念を実践的な善とする一条が成立しないため、この記録に構造体全体を載せられない。当項目が単独で矛盾するという判定ではない。
+SB-IV-28d	IV	HighestCognitionLaws.divineEffectHasSameTarget	旧文脈では同時搭載不可	dualGuardedIV28HighestCognitionContextImpossible	神を直接対象とする観念を実践的な善とする一条が成立しないため、この記録に構造体全体を載せられない。当項目が単独で矛盾するという判定ではない。
+SB-IV-28e	IV	HighestCognitionLaws.dependencyBoundsUnderstanding	旧文脈では同時搭載不可	dualGuardedIV28HighestCognitionContextImpossible	神を直接対象とする観念を実践的な善とする一条が成立しないため、この記録に構造体全体を載せられない。当項目が単独で矛盾するという判定ではない。
+SB-IV-28f	IV	HighestCognitionLaws.comparisonOfGoodsUsesTheirObjects	旧文脈では同時搭載不可	dualGuardedIV28HighestCognitionContextImpossible	神を直接対象とする観念を実践的な善とする一条が成立しないため、この記録に構造体全体を載せられない。当項目が単独で矛盾するという判定ではない。
+SB-IV-28g	IV	HighestCognitionLaws.comparisonOfVirtuesUsesTheirObjects	旧文脈では同時搭載不可	dualGuardedIV28HighestCognitionContextImpossible	神を直接対象とする観念を実践的な善とする一条が成立しないため、この記録に構造体全体を載せられない。当項目が単独で矛盾するという判定ではない。
+SB-IV-29a	IV	SharedUsefulnessLaws.changesOnFiniteChain	旧文脈では同時搭載不可	dualGuardedSharedUsefulnessIndexedContextImpossible	この補完の型は旧来の一致の構造体を前提とする。この記録ではその構造体が成立しないため載せられないが、各条項を単独で反証したわけではない。
+SB-IV-29b	IV	Agreement.b29PowerChangeUsesSameFormalAttribute	旧文脈では同時搭載不可	dualGuardedLegacyAgreementImpossible	本体が身体上の善を精神の形式的存在原因に移す。この台では延長と思惟の分離と衝突する。各条項の独立な矛盾ではない。
+SB-IV-29c	IV	Agreement.b29OneAttributeGivesARelevantCommonRespect	旧文脈では同時搭載不可	dualGuardedLegacyAgreementImpossible	本体が身体上の善を精神の形式的存在原因に移す。この台では延長と思惟の分離と衝突する。各条項の独立な矛盾ではない。
+SB-IV-29d	IV	Agreement.b29EvaluationRequiresAnActualPowerChange	旧文脈では同時搭載不可	dualGuardedLegacyAgreementImpossible	本体が身体上の善を精神の形式的存在原因に移す。この台では延長と思惟の分離と衝突する。各条項の独立な矛盾ではない。
+SB-IV-30a	IV	SharedUsefulnessLaws.sharedHarmWouldDestroyItsBearerFromWithin	旧文脈では同時搭載不可	dualGuardedSharedUsefulnessIndexedContextImpossible	この補完の型は旧来の一致の構造体を前提とする。この記録ではその構造体が成立しないため載せられないが、各条項を単独で反証したわけではない。
+SB-IV-30b	IV	Agreement.b30HarmAtRespectMakesTheTwoPowersContrary	旧文脈では同時搭載不可	dualGuardedLegacyAgreementImpossible	本体が身体上の善を精神の形式的存在原因に移す。この台では延長と思惟の分離と衝突する。各条項の独立な矛盾ではない。
+SB-IV-31a	IV	Agreement.b31AgreementSharesTheSameRespect	旧文脈では同時搭載不可	dualGuardedLegacyAgreementImpossible	本体が身体上の善を精神の形式的存在原因に移す。この台では延長と思惟の分離と衝突する。各条項の独立な矛盾ではない。
+SB-IV-31b	IV	Agreement.b31OwnConatusHasRelevantPositiveWork	旧文脈では同時搭載不可	dualGuardedLegacyAgreementImpossible	本体が身体上の善を精神の形式的存在原因に移す。この台では延長と思惟の分離と衝突する。各条項の独立な矛盾ではない。
+SB-IV-31d	IV	Agreement.b31AgreementTransportsConservationAtSameRespect	旧文脈では同時搭載不可	dualGuardedLegacyAgreementImpossible	本体が身体上の善を精神の形式的存在原因に移す。この台では延長と思惟の分離と衝突する。各条項の独立な矛盾ではない。
+SB-IV-31e	IV	Agreement.b31NotGoodAndNotBadExcludesConservation	旧文脈では同時搭載不可	dualGuardedLegacyAgreementImpossible	本体が身体上の善を精神の形式的存在原因に移す。この台では延長と思惟の分離と衝突する。各条項の独立な矛盾ではない。
+SB-IV-31ca	IV	SharedUsefulnessLaws.sameRespectGoodIsEffective	旧文脈では同時搭載不可	dualGuardedSharedUsefulnessIndexedContextImpossible	この補完の型は旧来の一致の構造体を前提とする。この記録ではその構造体が成立しないため載せられないが、各条項を単独で反証したわけではない。
+SB-IV-31cb	IV	SharedUsefulnessLaws.sharedDisagreementInThisRespectIsOpposition	旧文脈では同時搭載不可	dualGuardedSharedUsefulnessIndexedContextImpossible	この補完の型は旧来の一致の構造体を前提とする。この記録ではその構造体が成立しないため載せられないが、各条項を単独で反証したわけではない。
+SB-IV-31cc	IV	Agreement.b31cOppositeNotGoodAtSameRespect	旧文脈では同時搭載不可	dualGuardedLegacyAgreementImpossible	本体が身体上の善を精神の形式的存在原因に移す。この台では延長と思惟の分離と衝突する。各条項の独立な矛盾ではない。
+SB-IV-31cd	IV	Agreement.b31cRankComparisonPreservesNoMoreThanAgreement	旧文脈では同時搭載不可	dualGuardedLegacyAgreementImpossible	本体が身体上の善を精神の形式的存在原因に移す。この台では延長と思惟の分離と衝突する。各条項の独立な矛盾ではない。
+SB-IV-31ce	IV	Agreement.b31cStrictAgreementChangesUsefulness	旧文脈では同時搭載不可	dualGuardedLegacyAgreementImpossible	本体が身体上の善を精神の形式的存在原因に移す。この台では延長と思惟の分離と衝突する。各条項の独立な矛盾ではない。
+SB-IV-32a	IV	PassiveAgreementLaws.positiveGroundOfAgreedEffect	旧文脈では同時搭載不可	dualGuardedPassiveAgreementIndexedContextImpossible	旧来の一致の構造体を型の前提に取るため、この記録で構造体を組めない。作用ごとの限定した別経路は成立する。
+SB-IV-32b	IV	PassiveAgreementLaws.thisPositiveGroundIsActive	旧文脈では同時搭載不可	dualGuardedPassiveAgreementIndexedContextImpossible	旧来の一致の構造体を型の前提に取るため、この記録で構造体を組めない。作用ごとの限定した別経路は成立する。
+SB-IV-33a	IV	PassiveVariationLaws.crossResponsesGiveDifferentRespects	この台では未検査		未検査は不成立を意味しない。
+SB-IV-33b	IV	PassiveVariationLaws.changingResponseGivesVariation	この台では未検査		未検査は不成立を意味しない。
+SB-IV-34a	IV	SimilarityOppositionLaws.associatedSadnessCanBeThisHarm	この台では未検査		未検査は不成立を意味しない。
+SB-IV-34b	IV	SocialAgreement.b34SharedLoveDifferentFromPossession	この台では未検査		未検査は不成立を意味しない。
+SB-IV-34c	IV	SocialAgreement.b34PossessionAndLossFixTheOpposingRespect	この台では未検査		未検査は不成立を意味しない。
+SB-IV-35a	IV	RationalAgreementLaws.reasonInThisOperation	この台では未検査		未検査は不成立を意味しない。
+SB-IV-35b	IV	RationalAgreementLaws.rationalProductIsGoodForCounterpart	この台では未検査		未検査は不成立を意味しない。
+SB-IV-35c	IV	RationalAgreementLaws.agreementWithProductTransfersToItsProducer	この台では未検査		未検査は不成立を意味しない。
+SB-IV-35c1	IV	RationalComparisonLaws.rationalCounterpartBoundsComparableAgreement	この台では未検査		未検査は不成立を意味しない。
+SB-IV-35c2	IV	RationalComparisonLaws.greaterVirtueImprovesAgreementUnderMatchedReason	この台では未検査		未検査は不成立を意味しない。
+SB-IV-36a	IV	CommonHighestGoodLaws.sharedDivineFeatureAdmitsNonRivalAccess	この台では未検査		未検査は不成立を意味しない。
+SB-IV-36b	IV	CommonHighestGoodLaws.nonRivalAccessToThisHighestGoodGivesEqualEligibility	この台では未検査		未検査は不成立を意味しない。
+SB-IV-37a	IV	RationalConcernLaws.rationalUnderstandingLocatesTheShareableEnd	この台では未検査		未検査は不成立を意味しない。
+SB-IV-37b	IV	RationalConcernLaws.desireOfSameEndExtendsToOther	この台では未検査		未検査は不成立を意味しない。
+SB-IV-37c	IV	RationalConcernLaws.divineUnderstandingStrengthensImpactInThisDesire	この台では未検査		未検査は不成立を意味しない。
+SB-IV-37d	IV	RationalConcernLaws.sameImpactStrengthensSameDesire	この台では未検査		未検査は不成立を意味しない。
+SB-IV-37aa	IV	SharedGoodConcernLaws.sharedTargetTurnsLoveAgreementIntoConcern	この台では未検査		未検査は不成立を意味しない。
+SB-IV-38a	IV	BodilyAptitudeLaws.eligibleInputUsesSameBody	この台では未検査		未検査は不成立を意味しない。
+SB-IV-38b	IV	BodilyAptitudeLaws.eligibleOutputUsesSameBody	この台では未検査		未検査は不成立を意味しない。
+SB-IV-38c	IV	BodilyAptitudeLaws.realGainInPerceptibleUseIsRationallyUseful	この台では未検査		未検査は不成立を意味しない。
+SB-IV-38d	IV	BodilyAptitudeLaws.rationalRecognitionOfThisGainCountsAsGood	この台では未検査		未検査は不成立を意味しない。
+SB-IV-38e	IV	BodilyAptitudeLaws.realLossOfPerceptibleUseIsBad	この台では未検査		未検査は不成立を意味しない。
+SB-IV-39a	IV	OrganizationalContinuityLaws.retainedFormKeepsBroaderAptitude	この台では未検査		未検査は不成立を意味しない。
+SB-IV-39b	IV	OrganizationalContinuityLaws.changedRatioEndsFormerIndividual	この台では未検査		未検査は不成立を意味しない。
+SB-IV-39c	IV	OrganizationalContinuityLaws.lossOfFormerFormDisablesSomeOperations	この台では未検査		未検査は不成立を意味しない。
+SB-IV-40a	IV	CivicUsefulnessLaws.memberConcordEnablesAReasonedEffort	この台では未検査		未検査は不成立を意味しない。
+SB-IV-40b	IV	CivicUsefulnessLaws.realizedContributionCompletesGoodJudgment	この台では未検査		未検査は不成立を意味しない。
+SB-IV-40c	IV	CivicUsefulnessLaws.discordObstructsAParticularKnownGood	この台では未検査		未検査は不成立を意味しない。
+SB-IV-41a	IV	DirectValenceLaws.joyHasSupportivePower	この台では未検査		未検査は不成立を意味しない。
+SB-IV-41b	IV	DirectValenceLaws.directJoyRetainsAndAddsPerceptibleOperations	この台では未検査		未検査は不成立を意味しない。
+SB-IV-41c	IV	DirectValenceLaws.sadnessHasInhibitoryPower	この台では未検査		未検査は不成立を意味しない。
+SB-IV-41d	IV	DirectValenceLaws.directSadnessLosesPerceptibleOperations	この台では未検査		未検査は不成立を意味しない。
+SB-IV-42a	IV	WholeBodyValenceLaws.wholeBodyJoyKeepsForm	この台では未検査		未検査は不成立を意味しない。
+SB-IV-42b	IV	WholeBodyValenceLaws.melancholyPresentsBodilySadness	この台では未検査		未検査は不成立を意味しない。
+SB-IV-43a	IV	LocalPleasureLaws.persistingLocalPleasureDisplacesOperations	この台では未検査		未検査は不成立を意味しない。
+SB-IV-43b	IV	LocalPleasureLaws.sameSuppressionByPainCanRetainCapacity	この台では未検査		未検査は不成立を意味しない。
+SB-IV-43c	IV	LocalPleasureLaws.retainedCapacityMakesThisPainIndirectlyUseful	この台では未検査		未検査は不成立を意味しない。
+SB-IV-44a	IV	ExcessiveLoveDesireLaws.pleasureHasJoyWithThisExternalAttribution	この台では未検査		未検査は不成立を意味しない。
+SB-IV-44b	IV	ExcessiveLoveDesireLaws.harmfulDominanceIdentifiesCompetingDesires	この台では未検査		未検査は不成立を意味しない。
+SB-IV-44c	IV	ExcessiveLoveDesireLaws.sameSourceDesireTakesTheResultingEffort	この台では未検査		未検査は不成立を意味しない。
+SB-IV-44d	IV	ExcessiveLoveDesireLaws.strictAffectImpact	この台では未検査		未検査は不成立を意味しない。
+SB-IV-44e	IV	ExcessiveLoveDesireLaws.strictImpactEffort	この台では未検査		未検査は不成立を意味しない。
+SB-IV-44f	IV	ExcessiveLoveDesireLaws.strongerDesireFromThisExcessHindersAlternatives	この台では未検査		未検査は不成立を意味しない。
+SB-IV-45a	IV	HostileAimLaws.tendencyAimsAtObstructionOfSameHuman	この台では未検査		未検査は不成立を意味しない。
+SB-IV-45b	IV	HostileAimLaws.intendedObstructionWouldBeBadForTarget	この台では未検査		未検査は不成立を意味しない。
+SB-IV-45c	IV	HostileAimLaws.hostileAimIsNotGoodAsHatred	この台では未検査		未検査は不成立を意味しない。
+SB-IV-45c1	IV	HostileAimLaws.relatedAffectPreservesSameAim	この台では未検査		未検査は不成立を意味しない。
+SB-IV-45c2a	IV	HostileAimLaws.fromHatredTargetsTheSameObstruction	この台では未検査		未検査は不成立を意味しない。
+SB-IV-45c2b	IV	HostileAimLaws.badAimFromHatredIsDishonorable	この台では未検査		未検査は不成立を意味しない。
+SB-IV-45c2c	IV	HostileAimLaws.civilProhibitionMakesTheSameAimUnjust	この台では未検査		未検査は不成立を意味しない。
+SB-IV-46a	IV	GenerousReplyLaws.distinguishesBadAspectAndAvoidsRetaliation	この台では未検査		未検査は不成立を意味しない。
+SB-IV-46b	IV	GenerousReplyLaws.availableGenerosityOffersRationalResponse	この台では未検査		未検査は不成立を意味しない。
+SB-IV-46c	IV	GenerousReliefLaws.endingInfluenceExcludesAlignedSadness	この台では未検査		未検査は不成立を意味しない。
+SB-IV-47a	IV	UncertainValenceLaws.fearHasSadnessInItsOwnEpisode	この台では未検査		未検査は不成立を意味しない。
+SB-IV-47b	IV	UncertainValenceLaws.directFearHarmPrecludesGoodInItself	この台では未検査		未検査は不成立を意味しない。
+SB-IV-47c	IV	UncertainValenceLaws.sameFearPrecludesHopeAsPureGood	この台では未検査		未検査は不成立を意味しない。
+SB-IV-47d	IV	ScopedUncertainty.hopeHasFearOfSameUncertainEvent	この台では未検査		未検査は不成立を意味しない。
+SB-IV-48a	IV	BiasedEsteemLaws.wrongMeasureAgainstSameObject	この台では未検査		未検査は不成立を意味しない。
+SB-IV-48b	IV	BiasedEsteemLaws.excessOrDefectBlocksKnownBenefit	この台では未検査		未検査は不成立を意味しない。
+SB-IV-49a	IV	PresentedInwardPraise.samePraiseBringsJoy	この台では未検査		未検査は不成立を意味しない。
+SB-IV-49b	IV	PresentedInwardPraise.affirmativeEffortAdmitsSamePraise	この台では未検査		未検査は不成立を意味しない。
+SB-IV-49c	IV	PresentedInwardPraise.acceptedOverpraiseUnderSelfLoveInflatesEstimate	この台では未検査		未検査は不成立を意味しない。
+SB-IV-50a	IV	AidWithoutPityLaws.pityHasOwnSadnessEpisode	この台では未検査		未検査は不成立を意味しない。
+SB-IV-50b	IV	AidWithoutPityLaws.aidMotiveDoesNotRequirePityForThisEnd	この台では未検査		未検査は不成立を意味しない。
+SB-IV-50c	IV	AidWithoutPityLaws.avoidsSadMotiveWhenAidHasRationalGround	この台では未検査		未検査は不成立を意味しない。
+SB-IV-51aa	IV	FavorFromSharedAimLaws.observedBeneficenceSupportsSameEffort	この台では未検査		未検査は不成立を意味しない。
+SB-IV-51ab	IV	FavorFromSharedAimLaws.supportDoesBringJoyAttributedToThisBenefactor	この台では未検査		未検査は不成立を意味しない。
+SB-IV-52a	IV	SatisfactionComparison.linksThisContemplationToItsIdea	この台では未検査		未検査は不成立を意味しない。
+SB-IV-52b	IV	SatisfactionRanking.comparison	この台では未検査		未検査は不成立を意味しない。
+SB-IV-52c	IV	SatisfactionRanking.equalClarityNotAbove	この台では未検査		未検査は不成立を意味しない。
+SB-IV-52d	IV	SatisfactionRanking.strictForNonRational	この台では未検査		未検査は不成立を意味しない。
+SB-IV-52e	IV	SatisfactionRanking.strictlyLowerIsNotAbove	この台では未検査		未検査は不成立を意味しない。
+SB-IV-52f	IV	SatisfactionRanking.strictlyLowerCannotBound	この台では未検査		未検査は不成立を意味しない。
+SB-IV-54a	IV	EarlierDesireBridge.earlierDisorderedDesireForThisDeed	この台では未検査		未検査は不成立を意味しない。
+SB-IV-55a	IV	EstimateIgnoranceTransfer.distortionOrderToIgnorance	この台では未検査		未検査は不成立を意味しない。
+SB-IV-55b	IV	EstimateIgnoranceTransfer.otherCandidatesDoNotExceed	この台では未検査		未検査は不成立を意味しない。
+SB-IV-56a	IV	ReflectivePracticalLimits.greatestIgnoranceExcludesKnowledgeOfBasis	この台では未検査		未検査は不成立を意味しない。
+SB-IV-56b	IV	ReflectivePracticalLimits.rationalActHasTrueSelfRepresentation	この台では未検査		未検査は不成立を意味しない。
+SB-IV-56c	IV	ReflectivePracticalLimits.reflectionKnowsBasisOfSameAct	この台では未検査		未検査は不成立を意味しない。
+SB-IV-56d	IV	ReflectivePracticalLimits.absenceOfVirtuousActsBoundsIncapacity	この台では未検査		未検査は不成立を意味しない。
+SB-IV-56ca	IV	AffectExposure.liabilityFollowsSameIncapacityOrder	この台では未検査		未検査は不成立を意味しない。
+SB-IV-57a	IV	CompanyResponse.flatteringCompanyBringsAttributedJoy	この台では未検査		未検査は不成立を意味しない。
+SB-IV-57b	IV	CompanyResponse.resistedCorrectionBringsAttributedSadness	この台では未検査		未検査は不成立を意味しない。
+SB-IV-57c	IV	CompanyResponse.rejectsThisSadCompany	この台では未検査		未検査は不成立を意味しない。
+SB-IV-58a	IV	HonourableFriendshipWish.thisHonourableWishCanBeImaginedPraised	この台では未検査		未検査は不成立を意味しない。
+SB-IV-58b	IV	PraiseResponse.imaginesPraiseBringsDeedJoy	この台では未検査		未検査は不成立を意味しない。
+SB-IV-59a	IV	PassionAlternatives.lossNeedNotBeCausalMeans	この台では未検査		未検査は不成立を意味しない。
+SB-IV-59b	IV	PassionAlternatives.narrowingIsDispensableInThisOperation	この台では未検査		未検査は不成立を意味しない。
+SB-IV-59c	IV	PassionAlternatives.adequateUnderstandingRetainsUsefulOperation	この台では未検査		未検査は不成立を意味しない。
+SB-IV-59d	IV	PassionAlternatives.rationalEffortCanRetainDesiredOperation	この台では未検査		未検査は不成立を意味しない。
+SB-IV-59e	IV	ReasonReplacement.independentIdeaOfSameOperation	この台では未検査		未検査は不成立を意味しない。
+SB-IV-59aa	IV	RevaluationOfSameOperation.goodJudgmentForAlternativeContext	この台では未検査		未検査は不成立を意味しない。
+SB-IV-59ab	IV	RevaluationOfSameOperation.pursuitOfThisGoodEndFitsOperation	この台では未検査		未検査は不成立を意味しない。
+SB-IV-60a	IV	PartPreservationLaws.strengthenedPartKeepsItsState	この台では未検査		未検査は不成立を意味しない。
+SB-IV-60b	IV	PartPreservationLaws.weakenedPartFixesDesireOnThisState	この台では未検査		未検査は不成立を意味しない。
+SB-IV-60c	IV	PartPreservationLaws.localPreservationLeavesOtherUtilityOut	この台では未検査		未検査は不成立を意味しない。
+SB-IV-61a	IV	OwnPowerDesireLaws.sameAdequateDesireUsesEffectsOfOwnEssence	この台では未検査		未検査は不成立を意味しない。
+SB-IV-61b	IV	OwnPowerDesireLaws.sameConatusEffectEnablesThisOperation	この台では未検査		未検査は不成立を意味しない。
+SB-IV-63ca	IV	DirectPursuitConsequences.recognizesTheGoodAsEnd	この台では未検査		未検査は不成立を意味しない。
+SB-IV-63cb	IV	DirectPursuitConsequences.rationalDesireIsDirectedAtThisGood	この台では未検査		未検査は不成立を意味しない。
+SB-IV-63cc	IV	DirectPursuitConsequences.consequentAvoidanceIsNotDirectMotive	この台では未検査		未検査は不成立を意味しない。
+SB-IV-64a	IV	BadAwarenessLink.sameAwarenessCarriesInhibitorySource	この台では未検査		未検査は不成立を意味しない。
+SB-IV-65a	IV	FeasibleChoiceOrder.comparisonMakesThisOptionRelativelyGood	この台では未検査		未検査は不成立を意味しない。
+SB-IV-65b	IV	FeasibleChoiceOrder.rationallySeeksTheRelativeGood	この台では未検査		未検査は不成立を意味しない。
+SB-IV-65ca	IV	FeasibleChoiceOrder.MixedAlternative.completeBundleOutranksRival	この台では未検査		未検査は不成立を意味しない。
+SB-IV-66a	IV	ComparisonAcrossTime.matchedOptionTransfersFirstPosition	この台では未検査		未検査は不成立を意味しない。
+SB-IV-66b	IV	ComparisonAcrossTime.matchedOptionTransfersSecondPosition	この台では未検査		未検査は不成立を意味しない。
+SB-IV-66ca	IV	FeasibleChoiceOrder.PresentFutureBundle.yieldingBundleBetterThanAlternative	この台では未検査		未検査は不成立を意味しない。
+SB-IV-66cb	IV	FeasibleChoiceOrder.PresentFutureBundle.escapingFutureHarmBetterThanTemptingBundle	この台では未検査		未検査は不成立を意味しない。
+SB-IV-67a	IV	FreeLifeFocus.underReasonOnlyThisGuidanceWouldBeRational	この台では未検査		未検査は不成立を意味しない。
+SB-IV-67b	IV	FreeLifeFocus.directLifePreservationDeterminesPracticalFocus	この台では未検査		未検査は不成立を意味しない。
+SB-IV-68a	IV	FreedomFromBirth.underThisHypothesisAllPerceivedIdeasAreAdequate	この台では未検査		未検査は不成立を意味しない。
+SB-IV-68b	IV	FreedomFromBirth.badConceptHasThisConsciousOccurrence	この台では未検査		未検査は不成立を意味しない。
+SB-IV-68c	IV	FreedomFromBirth.goodConceptInThisSensePresupposesBad	この台では未検査		未検査は不成立を意味しない。
+SB-IV-68sa	IV	AbsoluteBirthFreedom.freedomExcludesAnyExtrinsicChange	この台では未検査		未検査は不成立を意味しない。
+SB-IV-69a	IV	DangerComparison.equalLevelGivesSameThreshold	この台では未検査		未検査は不成立を意味しない。
+SB-IV-69ca	IV	FortitudeInDanger.sameAvailableStrengthSupportsTwoRationalOptions	この台では未検査		未検査は不成立を意味しない。
+SB-IV-70a	IV	FriendlyAidJudgment.courteousRefusalPreservesIndependentConcern	この台では未検査		未検査は不成立を意味しない。
+SB-IV-70sa	IV	NecessaryAidLaws.necessaryAidCanBeAcceptedWithoutServility	この台では未検査		未検査は不成立を意味しない。
+SB-IV-71a	IV	ReciprocalGratitudeLaws.mutualConcernAndUsefulnessFormsFriendship	この台では未検査		未検査は不成立を意味しない。
+SB-IV-71b	IV	ReciprocalGratitudeLaws.friendshipIsReciprocal	この台では未検査		未検査は不成立を意味しない。
+SB-IV-71c	IV	ReciprocalGratitudeLaws.sameConcernIsGratitudeTowardsBenefactor	この台では未検査		未検査は不成立を意味しない。
+SB-IV-71d	IV	ReciprocalGratitudeLaws.mutualGratitudeUnderReasonBoundsComparablePairs	この台では未検査		未検査は不成立を意味しない。
+SB-IV-71e	IV	ReciprocalGratitudeLaws.oneUnfreePrecludesThisMaximum	この台では未検査		未検査は不成立を意味しない。
+SB-IV-72a	IV	FidelityScope.virtueInThisDeceitWouldRecommendItUniversally	この台では未検査		未検査は不成立を意味しない。
+SB-IV-72b	IV	FidelityScope.universalDeceitMakesSpecificCompactMerelyVerbal	この台では未検査		未検査は不成立を意味しない。
+SB-IV-72c	IV	FidelityScope.verbalOnlyIsOppositionAtThisOperation	この台では未検査		未検査は不成立を意味しない。
+SB-IV-72d	IV	FidelityScope.sharedNondeceptiveActCountsAsFaith	この台では未検査		未検査は不成立を意味しない。
+SB-IV-73a	IV	CivilReasonLaws.rationalObedienceWouldNotBeFoundedInFear	この台では未検査		未検査は不成立を意味しない。
+SB-IV-73b	IV	CivilReasonLaws.commonConcernAndGenuineCompactYieldRationalParticipation	この台では未検査		未検査は不成立を意味しない。
+SB-IV-73c	IV	CivilReasonLaws.cooperativeOrderPreservesExistingRationalOptions	この台では未検査		未検査は不成立を意味しない。
+SB-IV-73d	IV	CivilReasonLaws.cooperativeOrderProvidesAnAdditionalRationalOption	この台では未検査		未検査は不成立を意味しない。
+SB-V-01a	V	LocalAffectParallelism.scopedBodyChainIsTaggedCausalOrder	同一記録から射影を型検査	EthicaClosed.ThroughII.LocalAffectParallelism.scopedBodyChainIsTaggedCausalOrder (show (jointE body self).rootII.LocalAffectParallelism from dualGuardedAffectOrder body)	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-V-01b	V	LocalAffectParallelism.scopedThoughtChainIsThisIdeaOrder	同一記録から射影を型検査	EthicaClosed.ThroughII.LocalAffectParallelism.scopedThoughtChainIsThisIdeaOrder (show (jointE body self).rootII.LocalAffectParallelism from dualGuardedAffectOrder body)	同じ二人の記録。原文による導出や、全命題での必要性を示す検査ではない。
+SB-V-02a	V	AttributionDetachment.derivativeVacillationNeedsDirectedJoyOrSadness	この台では未検査		未検査は不成立を意味しない。
+SB-V-03a	V	AdequateAffectUnderstanding.convertsOperativeExplanation	この台では未検査		未検査は不成立を意味しない。
+SB-V-03ca	V	ComparativeAffectUnderstanding.greaterKnowledgeYieldsGreaterGovernment	この台では未検査		未検査は不成立を意味しない。
+SB-V-03cb	V	ComparativeAffectUnderstanding.greaterGovernmentYieldsLessPassivity	この台では未検査		未検査は不成立を意味しない。
+SB-V-04a	V	CommonAspectOfModification.exposesUniversalAspect	この台では未検査		未検査は不成立を意味しない。
+SB-V-04ca	V	ReflectingOnAnAffect.sameChangeCarriesTheAspect	この台では未検査		未検査は不成立を意味しない。
+SB-V-05a	V	ComparedCausalImages.simpleWithoutKnownCauseIsImaginedFree	この台では未検査		未検査は不成立を意味しない。
+SB-V-05b	V	ComparedCausalImages.necessaryViewGivesDeterminedAttribution	この台では未検査		未検査は不成立を意味しない。
+SB-V-05c	V	ComparedCausalImages.sameEpisodeComparisonTransfersToImage	この台では未検査		未検査は不成立を意味しない。
+SB-V-05d	V	ComparedCausalImages.possibleViewIsNonnecessary	この台では未検査		未検査は不成立を意味しない。
+SB-V-05e	V	ComparedCausalImages.contingentViewIsNonnecessary	この台では未検査		未検査は不成立を意味しない。
+SB-V-06a	V	TracingCausalNecessity.tracesTheCauseOfTheSameTarget	この台では未検査		未検査は不成立を意味しない。
+SB-V-06b	V	TracingCausalNecessity.sameReattributionReducesPassiveDependence	この台では未検査		未検査は不成立を意味しない。
+SB-V-07a	V	UnreinforcedOpposition.rationalAffectTakesUpCommonConcept	この台では未検査		未検査は不成立を意味しない。
+SB-V-07b	V	UnreinforcedOpposition.absentTargetPermitsRestraint	この台では未検査		未検査は不成立を意味しない。
+SB-V-07c	V	UnreinforcedOpposition.rationalAspectStaysStableInThisContest	この台では未検査		未検査は不成立を意味しない。
+SB-V-08a	V	ConcurrentAffectCauses.strictEffectiveAddition	この台では未検査		未検査は不成立を意味しない。
+SB-V-08b	V	ConcurrentAffectCauses.increaseReachesThisAffect	この台では未検査		未検査は不成立を意味しない。
+SB-V-09a	V	DistributedAffectiveAttention.broadAttentionIsLessRestrictive	この台では未検査		未検査は不成立を意味しない。
+SB-V-09b	V	DistributedAffectiveAttention.lesserRestrictionIsLessHarmInThisRespect	この台では未検査		未検査は不成立を意味しない。
+SB-V-09c	V	DistributedAffectiveAttention.lesserRestrictionLessensPassiveDependence	この台では未検査		未検査は不成立を意味しない。
+SB-V-09d	V	DistributedAffectiveAttention.narrowsEachComparableAttribution	この台では未検査		未検査は不成立を意味しない。
+SB-V-09e	V	DistributedAffectiveAttention.matchedNarrowAttributionPreservesComparison	この台では未検査		未検査は不成立を意味しない。
+SB-V-10a	V	RationalOrderingOfAffections.freeToUseReasonWithoutThisObstacle	この台では未検査		未検査は不成立を意味しない。
+SB-V-10b	V	RationalOrderingOfAffections.realizingThisDerivationGivesMentalOrder	この台では未検査		未検査は不成立を意味しない。
+SB-V-11a	V	AffectiveEngagement.observedRecurrenceAndPowerIncreaseEngagement	この台では未検査		未検査は不成立を意味しない。
+SB-V-12a	V	BindingOpportunities.adequateCueCanCoincideWithTarget	この台では未検査		未検査は不成立を意味しない。
+SB-V-12b	V	BindingOpportunities.jointAttentionRealizesBodilyAssociation	この台では未検査		未検査は不成立を意味しない。
+SB-V-14a	V	ReferringAffectionsToGod.conceptLinksThisAffectionToGod	この台では未検査		未検査は不成立を意味しない。
+SB-V-15a	V	DivineAttributionOfSelfUnderstanding.godIsTheConceivedCauseOfThisJoy	この台では未検査		未検査は不成立を意味しない。
+SB-V-15b	V	DivineAttributionOfSelfUnderstanding.strongerJoyWithSameCauseMakesStrongerLove	この台では未検査		未検査は不成立を意味しない。
+SB-V-16a	V	OccupationWithinWindow.eachRivalOccasionHasRelevantSelfJoy	この台では未検査		未検査は不成立を意味しない。
+SB-V-16b	V	OccupationWithinWindow.recognizedJoySustainsThisSameLove	この台では未検査		未検査は不成立を意味しない。
+SB-V-16c	V	OccupationWithinWindow.contributionNoSmallerAtMatchedOccasions	この台では未検査		未検査は不成立を意味しない。
+SB-V-16d	V	OccupationWithinWindow.occupationOrderRespectsBothComparisons	この台では未検査		未検査は不成立を意味しない。
+SB-V-17a	V	DivinePassivityScope.passionNeedsInadequacyInThisDivineScope	この台では未検査		未検査は不成立を意味しない。
+SB-V-17b	V	DivinePassivityScope.truthIsAdequacyInCompleteDivineScope	この台では未検査		未検査は不成立を意味しない。
+SB-V-17c	V	DivinePassivityScope.transitionRequiresChangeInDivineExpression	この台では未検査		未検査は不成立を意味しない。
+SB-V-18a	V	AdequateDivineContemplation.sameEffectFollowsFromThisDivineIdea	この台では未検査		未検査は不成立を意味しない。
+SB-V-18b	V	AdequateDivineContemplation.sameSadEpisodeFitsActiveAffectClassification	この台では未検査		未検査は不成立を意味しない。
+SB-V-19a	V	RationalReciprocation.thisRationalEndRequiresPossibleOrdinaryReturn	この台では未検査		未検査は不成立を意味しない。
+SB-V-20a	V	SharedSupportOfDivineLove.envyOpposesTheOthersEnjoyment	この台では未検査		未検査は不成立を意味しない。
+SB-V-20b	V	SharedSupportOfDivineLove.jealousyRequiresRivalryHere	この台では未検査		未検査は不成立を意味しない。
+SB-V-20c	V	SharedSupportOfDivineLove.freshImageSupportAddsToThisSameLove	この台では未検査		未検査は不成立を意味しない。
+SB-V-21a	V	BodilyDurationOfImagination.imaginationUsesPresentBodilyCarrier	この台では未検査		未検査は不成立を意味しない。
+SB-V-21b	V	BodilyDurationOfImagination.recollectionUsesPresentBodilyCarrier	この台では未検査		未検査は不成立を意味しない。
+SB-V-21c	V	BodilyDurationOfImagination.presentCarrierRequiresOwnBodyDuration	この台では未検査		未検査は不成立を意味しない。
+SB-V-24a	V	IncreasingSingularUnderstanding.improvementReachesDeterminateExpression	この台では未検査		未検査は不成立を意味しない。
+SB-V-24b	V	IncreasingSingularUnderstanding.greaterUnderstandingOfSameExpressionRevealsGod	この台では未検査		未検査は不成立を意味しない。
+SB-V-25a	V	HighestIntuitiveEffort.highestVirtueCanProceedThroughDivineAttribute	この台では未検査		未検査は不成立を意味しない。
+SB-V-25b	V	HighestIntuitiveEffort.rankOfVirtuousEffectTransfersToSameEffort	この台では未検査		未検査は不成立を意味しない。
+SB-V-26a	V	AptitudeForIntuition.largerAptitudeIsMoreDeterminationInSameRespect	この台では未検査		未検査は不成立を意味しない。
+SB-V-26b	V	AptitudeForIntuition.determinationForSameOperationOrdersDesire	この台では未検査		未検査は不成立を意味しない。
+SB-V-27a	V	IntuitiveSatisfaction.thirdKindAtUpperBoundRealizesPerfection	この台では未検査		未検査は不成立を意味しない。
+SB-V-27b	V	IntuitiveSatisfaction.realizedPerfectionGivesGreatestJoy	この台では未検査		未検査は不成立を意味しない。
+SB-V-27c	V	IntuitiveSatisfaction.certifiedReflectionShowsOwnPower	この台では未検査		未検査は不成立を意味しない。
+SB-V-27d	V	IntuitiveSatisfaction.greatestJoyWithSelfReflectionIsGreatestSatisfaction	この台では未検査		未検査は不成立を意味しない。
+SB-V-28a	V	DesireForIntuitiveDerivation.productiveIntuitiveDesireNeedsAdequateSource	この台では未検査		未検査は不成立を意味しない。
+SB-V-28b	V	DesireForIntuitiveDerivation.carriedThroughThisSecondKindPremise	この台では未検査		未検査は不成立を意味しない。
+SB-V-28c	V	DesireForIntuitiveDerivation.realizesDesireForThisKnowledge	この台では未検査		未検査は不成立を意味しない。
+SB-V-32ca	V	IntuitiveJoyLaws.notPresentImageAlone	この台では未検査		未検査は不成立を意味しない。
+SB-V-40a	V	ComparedMentalEffects.locates	この台では未検査		未検査は不成立を意味しない。
+SB-V-40b	V	PerfectionFromLocatedIdeas.adequacyComparison	この台では未検査		未検査は不成立を意味しない。
+SB-V-40c	V	PerfectionFromLocatedIdeas.lessInadequate	この台では未検査		未検査は不成立を意味しない。
+SB-V-40ca	V	ComparedPartsOfMind.imaginedHasInadequateOrigin	この台では未検査		未検査は不成立を意味しない。
+SB-V-40cb	V	ComparedPartsOfMind.intellectualHasAdequateEffect	この台では未検査		未検査は不成立を意味しない。
+SB-V-40cc	V	ComparedPartsOfMind.lowerActiveByProfile	この台では未検査		未検査は不成立を意味しない。
+SB-V-41a	V	PracticalEvidenceContext.prioritizesFromRetainedGround	この台では未検査		未検査は不成立を意味しない。
+SB-V-42a	V	IntuitiveActRealization.locatesRealizedAct	この台では未検査		未検査は不成立を意味しない。
+SB-V-42c	V	Freedom.b42BlessednessIsThisIntellectualLove	この台では未検査		未検査は不成立を意味しない。
+SB-V-42d	V	Freedom.b42IntuitiveLoveIsActive	この台では未検査		未検査は不成立を意味しない。
+SB-V-42e	V	Freedom.b42AdequateActivityIsVirtue	この台では未検査		未検査は不成立を意味しない。
+SB-V-42xa	V	ComparativeIntuitiveJoy.joyTracksKnowledgeOfThisAspect	この台では未検査		未検査は不成立を意味しない。
+SB-IV-37ad	IV	SharedConcernRank.locatesTheOtherDirectedDesire	この台では未検査		未検査は不成立を意味しない。
+SB-IV-37ai	IV	SharedConcernRank.enjoymentIncreasesImpact	この台では未検査		未検査は不成立を意味しない。
+SB-IV-37ae	IV	SharedConcernRank.impactIncreasesEffort	この台では未検査		未検査は不成立を意味しない。
+SB-IV-37ar	IV	SharedConcernRank.sameDesireReadsThatEffort	この台では未検査		未検査は不成立を意味しない。
+SB-IV-22cp1	IV	FoundationConceptionOrder.asymmetric	この台では未検査		未検査は不成立を意味しない。
+SB-IV-22cp2	IV	FoundationConceptionOrder.strictCoverage	この台では未検査		未検査は不成立を意味しない。

@@ -1,0 +1,260 @@
+命題	CNR行	原文明示引用（収録分）	原文局所判定（既存）	共通モデルで別掲する検査の種類	Lean宣言（共通モデル）
+I.1	131	I.D3 I.D5	条件明記の上で局所導出	同一拡張モデルに全称定理を適用	compositePartI01
+I.2	140–141	I.D3	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI02
+I.3	149–151	I.A5 I.A4	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI03
+I.4	160–165	I.A1 I.D3 I.D5 I.D4	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI04
+I.5	173–181	I.4 I.1 I.D3 I.A6	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI05
+I.6	188–192	I.5 I.2 I.3	条件明記の上で局所導出	同一拡張モデルに全称定理を適用	compositePartI06
+I.7	212–215	I.6c I.D1	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI07 / compositeI07II10DistinctExistenceCoordinates
+I.8	222–228	I.5 I.7 I.D2	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI08
+I.9	313	I.D4	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI09
+I.10	322–324	I.D4 I.D3	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI10
+I.11	356–358	I.A7 I.7	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI11
+I.12	441–454	I.8 I.6 I.5 I.2 I.D4 I.10 I.7	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI12
+I.13	461–465	I.5 I.11	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI13
+I.14	483–491	I.D6 I.11 I.5	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI14
+I.15	510–516	I.14 I.D3 I.D5 I.A1	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI15
+I.16	645–654	I.D6	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI16
+I.17	675–681	I.16 I.15	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI17
+I.18	776–780	I.15 I.16c1 I.14 I.D3	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI18
+I.19	787–796	I.D6 I.11 I.7 I.D8 I.D4	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI19
+I.20	810–816	I.19 I.D8 I.D4	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI20
+I.21	835–868	I.11 I.D2 I.20c2	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI21
+I.22	877–878	I.21	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI22
+I.23	887–898	I.D5 I.15 I.D8 I.D6 I.19 I.21 I.22	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI23
+I.24	905–907	I.D1	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI24 / compositeI24IIA1ProductionAndIntrinsicAbsence
+I.25	925–928	I.A4 I.15	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI25 / compositeI24cI25SameObjectDistinctTargets
+I.26	949–956	I.25 I.16	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI26
+I.27	963	I.A3	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI27 / compositeI27ActualDeterminerIsOperative
+I.28	977–995	I.26 I.24c I.21 I.A1 I.D3 I.D5 I.25c I.22	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI28
+I.29	1021–1033	I.15 I.11 I.16 I.21 I.27 I.24c I.26	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI29
+I.30	1056–1063	I.A6 I.14c1 I.15	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI30
+I.31	1072–1080	I.D5 I.15 I.D6 I.29s	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI31
+I.32	1095–1106	I.28 I.23 I.D7	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI32
+I.33	1133–1141	I.16 I.29 I.11 I.14c1	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI33 / compositeI33EqualOrderAtActualPair
+I.34	1253–1256	I.11 I.16 I.16c1	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI34
+I.35	1263–1265	I.34	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI35
+I.36	1272–1276	I.25c I.34 I.16	局所不足を確認	同一拡張モデルに全称定理を適用	compositePartI36
+II.1	1590–1596	I.25c I.D5 I.D6	局所不足を確認	実例	compositeActualII01II02DistinctAttributes
+II.2	1612–1615	II.1	局所不足を確認	実例	compositeActualII01II02DistinctAttributes
+II.3	1623–1628	II.1 I.16 I.35 I.15	局所不足を確認	実例と限界	featureJointII03 / compositeI18AndIntellectScopeDoNotForceII03Candidate / compositeII03II04ActualModeInComprehensiveContent
+II.4	1661–1664	I.30 I.14c1	局所不足を確認	実例と限界	compositeActualII04UniqueComprehensiveIdea / compositeII04FixedContentAllowsTwoActualCandidates / compositeII04IdentityBridgeFailsDespiteContentLaws
+II.5	1674–1687	II.3	局所不足を確認	実例と限界	compositeActualII05II06FormalAndBodilyCauses / compositeII05TwoCandidatesSameThoughtRole
+II.6	1694–1707	I.10 I.A4	局所不足を確認	実例	compositeActualII05II06FormalAndBodilyCauses
+II.7	1710–1717	I.A4	局所不足を確認	実例と限界	compositeActualII07AlignedExistenceTargets / compositeII07CoherentPathNotFormalPredecessorPath
+II.8	1758–1774	II.7 II.7s	局所不足を確認	実例	featureJointII08ActualBody
+II.9	1795–1811	II.8c II.8s II.6 I.28 II.7	局所不足を確認	実例と限界	compositeActualII09SameIdeaHasThoughtCauseAndFormalChain / compositeActualII09II12SameCausalAndPerceptualAnchor / compositeII09FormalPredecessorNotII07Edge / compositeII09AlignedStepProjectsToActualBodyEdge
+II.10	1828–1837	I.7 II.D2 II.A1	局所不足を確認	部分経路と限界	compositeActualII10II11SubstanceAndPrimaryIdeaDistinct / compositeI07II10DistinctExistenceCoordinates / compositeII10SeparateIntrinsicCaseTest
+II.11	1891–1906	II.10c II.A2 II.A3 II.8c I.21 I.22 II.A1	局所不足を確認	実例と限界	compositeActualII10II11SubstanceAndPrimaryIdeaDistinct / compositeII11II13BodyNecessityDoesNotSetHumanIntrinsicExistence
+II.12	1925–1941	II.9c II.11 II.11c	条件明記の上で局所導出	実例	compositeActualII09II12SameCausalAndPerceptualAnchor
+II.13	1950–1966	II.9c II.11c II.A4 II.11 I.36 II.12 II.A5	局所不足を確認	実例	featureJointII13ActualDistinctIdea / compositeII11II13BodyNecessityDoesNotSetHumanIntrinsicExistence / compositeII13DirectUniquenessViaFixedPrimary
+II.14	2196–2206	II.Post3 II.Post6 II.12	局所不足を確認	実例と限界	compositeActualDualOperationCoverageII14 / compositeII14DoesNotIndividuateTwoPercepts
+II.15	2210–2219	II.13 II.Post1 II.8c II.7	局所不足を確認	実例	compositeActualBodyIdeaII15 / compositeII15OrderedDistinctIdeasBeforePartRelation
+II.16	2222–2234	II.PhysA1AfterL3 I.A4	条件明記の上で局所導出	実例と限界	compositeTwoDistinctExternalContributorsSamePercept / compositeUnrestrictedII16cDiversityExceedsActualScope / compositeII16c1TwoActualContributorsWithoutGlobalDiversity / compositeII16c1ActualOperationsDoNotIndexDistinctPercepts / compositeII16c2OwnCoordinateIdentifiedNotDirectlyKnown
+II.17	2248–2262	II.12 II.16 II.16c1	局所不足を確認	実例	compositeActualDelayedTraceAndAssociation
+II.18	2323–2335	II.17c	局所不足を確認	実例と限界	compositeActualDelayedTraceAndAssociation / compositeII18PresentationAloneDoesNotIdentifyRecallStage / compositeII18SameLaterPerceptDoesNotReverseRecall
+II.19	2369–2390	II.13 II.9 II.Post4 II.7 II.11c II.12 II.16 II.17	局所不足を確認	実例	compositeActualPresenceMediated
+II.20	2393–2407	II.1 II.3 II.11 II.9 II.7	条件明記の上で局所導出	実例	compositeActualII20ReflectsPrimaryFormalMode / compositeII20SameAttributeButDistinctFiniteCauses / compositeII20RepresentedModeIsNotImmediateReflectiveCause
+II.21	2411–2420	II.12 II.13	局所不足を確認	実例	compositeActualII21DistinctReflection / compositeII21TagActualUnionNeedsNoTransferFromFirst
+II.22	2438–2451	II.20 II.12 II.11c II.21	局所不足を確認	実例	compositeActualII22ProperReflection
+II.23	2454–2472	II.20 II.19 II.11c II.16 II.13 II.22	局所不足を確認	実例	compositeActualII23MediatedSelf / compositeII23BothActualOperationsHaveReflectedSelfWitness / compositeII23NoOperationDecoderFromPerceptAndReflection
+II.24	2475–2499	II.PhysIndividualDef II.Post1 II.PhysL4 II.PhysA1AfterL3 II.3 II.9 II.7 II.13 II.11c	局所不足を確認	実例	compositeActualII24II25Histories
+II.25	2502–2516	II.16 II.9 II.7	局所不足を確認	実例	compositeActualII24II25Histories
+II.26	2520–2531	II.7 II.13 II.16 II.16c1	局所不足を確認	実例と限界	compositeII26DatedSpliceRequiresExtraExistenceEdge / compositeDatedOperationStillDoesNotGiveCompleteExternalExplanation
+II.27	2547–2557	II.16 II.25	局所不足を確認	実例	compositeActualII27II28LimitedExplanation
+II.28	2560–2578	II.16 II.Post3 II.24 II.25	候補: 一部機械検証	実例	compositeActualII27II28LimitedExplanation
+II.29	2589–2598	II.27 II.13 I.A6	局所不足を確認	実例	compositeActualII29ReflectionDoesNotSupplyMissingBasis
+II.30	2625–2642	II.A1 I.21 I.28 II.9c II.11c	局所不足を確認	実例	compositeActualII30II31DurationLimits
+II.31	2645–2657	I.28 II.30	局所不足を確認	実例	compositeActualII30II31DurationLimits
+II.32	2667–2672	II.7c I.A6	局所不足を確認	実例	compositeActualII32ToII36TruthAndError
+II.33	2676–2683	II.32 I.15	条件明記の上で局所導出	実例	compositeActualII32ToII36TruthAndError
+II.34	2688–2696	II.11c II.32	条件明記の上で局所導出	実例	compositeActualII32ToII36TruthAndError
+II.35	2700–2711	II.33	候補: 一部機械検証	実例	compositeActualII32ToII36TruthAndError
+II.36	2737–2748	I.15 II.32 II.7c II.24 II.28 II.6c	条件明記の上で局所導出	実例	compositeActualII32ToII36TruthAndError
+II.37	2751–2761	II.D2	局所不足を確認	限界	compositeII37BodySeparabilityIsAbsent
+II.38	2764–2780	II.7c II.16 II.25 II.27 II.12 II.13 II.11c	局所不足を確認	実例	compositeActualII38IndependentCommonFeatureAccess
+II.39	2790–2810	II.7c II.16 II.13 II.11c	局所不足を確認	実例	compositeActualII39II40CommonNotion
+II.40	2818–2828	II.11c	局所不足を確認	実例	compositeActualII39II40CommonNotion
+II.41	2919–2930	II.40s2 II.35 II.34	条件明記の上で局所導出	実例	compositeActualII41II42DistinctRoutes
+II.42	2933–2941	II.40s2	候補: 一部機械検証	実例	compositeActualII41II42DistinctRoutes
+II.43	2945–2963	II.11c II.20 II.34	局所不足を確認	範囲を限定した実例	compositeActualII43ScopedRationalReflection
+II.44	3006–3013	II.41 I.A6 I.29	局所不足を確認	限界	compositeII44ActualReasonedIdeaHasEssenceTarget
+II.45	3076–3088	II.8c I.15 II.6 I.A4 I.D6	局所不足を確認	実例	compositeActualII45ToII47DivineAspect
+II.46	3103–3112	II.45 II.38	局所不足を確認	実例	compositeActualII45ToII47DivineAspect
+II.47	3115–3124	II.22 II.23 II.19 II.16c1 II.17 II.45 II.46	条件明記の上で局所導出	実例	compositeActualII45ToII47DivineAspect
+II.48	3156–3166	II.11 I.17c2 I.28	条件明記の上で局所導出	部分経路	compositeII48ConstitutiveOperationChain / compositeII48WithoutII49Bridges
+II.49	3195–3217	II.48 II.A3 II.D2	局所不足を確認	実例と限界	compositeII49ScholiumThreeContexts / compositeII49UnrestrictedVolitionBridgeImpossible / compositeII49ScopedConceptIndividuation / compositeII49D2AgreementDoesNotSupplyI04Agreement
+III.1	3527–3557	II.40s II.11c I.36 III.D1 II.9 III.D2	局所不足を確認	実例と限界	compositeActualIII01III03ScopedOrigins / compositeIII01DirectAgencyBridgeImpossible
+III.2	3565–3583	II.6 II.D1 II.11	局所不足を確認	実例	compositeActualIII02NoCrossDetermination
+III.3	3696–3713	II.11 II.13 II.15 II.38c II.29c III.1	局所不足を確認	実例と限界	compositeActualIII01III03ScopedOrigins / compositeIII01DirectAgencyBridgeImpossible
+III.4	3724–3733	明示引用なし	局所不足を確認	実例	compositeActualIII04ToIII08PersistentBodyAndTerminatedStimulus
+III.5	3735–3745	III.4	局所不足を確認	実例	compositeActualIII04ToIII08PersistentBodyAndTerminatedStimulus
+III.6	3747–3761	I.25c I.34 III.4 III.5	局所不足を確認	実例	compositeActualIII04ToIII08PersistentBodyAndTerminatedStimulus
+III.7	3762–3775	I.36 I.29 III.6	局所不足を確認	実例	compositeActualIII04ToIII08PersistentBodyAndTerminatedStimulus
+III.8	3778–3791	III.4	局所不足を確認	実例	compositeActualIII04ToIII08PersistentBodyAndTerminatedStimulus
+III.9	3792–3805	III.3 III.7 III.8 II.23	局所不足を確認	実例	compositeActualIII09EffortAcrossIdeaKinds
+III.10	3820–3835	III.5 II.9c II.11 II.13 III.7	局所不足を確認	限界	compositeIII10UnrestrictedCooccurrenceImpossible
+III.11	3836–3845	II.7 II.14	局所不足を確認	実例と限界	compositeActualIII11OperationDirection / compositeIII11OccurrenceIsNotOwnBodyExistenceCause
+III.12	3886–3905	II.17 II.7 II.17s III.Post1 III.11 III.6 III.9	局所不足を確認	範囲を限定した実例	compositeActualIII12AttractionToAbsentImage
+III.13	3906–3921	III.12 II.17 III.9	局所不足を確認	限界	compositeIII13NoActualBlockingCounterimage
+III.14	3937–3949	II.18 II.16c2 III.D3	局所不足を確認	実例	compositeActualIII14III15RecalledJoy
+III.15	3951–3966	III.Post1 III.14 III.11s	局所不足を確認	実例と限界	compositeActualIII14III15RecalledJoy / compositeIII15MereCooccurrenceDoesNotTransfer
+III.16	3993–4008	III.14 III.15 III.15c	局所不足を確認	実例	compositeActualIII16SharedFeatureIsNotCause
+III.17	4009–4021	III.13s III.16	候補: 一部機械検証	範囲を限定した実例	compositeActualIII17SameObjectOpposedOrientations
+III.18	4041–4057	II.17 II.17c II.44s II.16c2	条件明記の上で局所導出	実例と限界	compositeActualIII18ImageStableAcrossDatesDespiteDoubt / compositeIII18OldIsolationDisallowsActualDate / dualGuardedIII18TwoExactEpisodes
+III.19	4084–4100	III.12 III.13s II.17 III.11s	候補: 一部機械検証	実例と限界	compositeActualIII19III20OneImageTwoResponseTokens / compositeActualIII19PreservationOnly / compositeIII19LovedAbsentImageStillSupportsEffort / compositeIII19III20OrientationNotBodilyExercise / compositeOldImageEffortIdentityImpossible / compositeIII19III20NoSameDestructionAffect
+III.20	4102–4114	III.13 III.13s III.11s	候補: 一部機械検証	実例と限界	compositeActualIII19III20OneImageTwoResponseTokens / compositeIII19III20OrientationNotBodilyExercise / compositeOldImageEffortIdentityImpossible / compositeIII19III20NoSameDestructionAffect
+III.21	4116–4135	III.19 III.11s	局所不足を確認	範囲を限定した実例	compositeActualIII21III23SocialDirectionInOneImage
+III.22	4137–4151	III.21 III.13s	条件明記の上で局所導出	実例と限界	compositeActualIII22III24SameAttributedThirdParty
+III.23	4165–4191	III.11s III.20 III.13	局所不足を確認	範囲を限定した実例	compositeActualIII21III23SocialDirectionInOneImage
+III.24	4193–4202	III.22	条件明記の上で局所導出	実例と限界	compositeActualIII22III24SameAttributedThirdParty
+III.25	4211–4226	III.21 III.12 II.17 II.17c III.13	条件明記の上で局所導出	実例と限界	compositeActualIII25III26ResponseAndContentSeparate / compositeIII25III26ResponseTokensNotPresentedExternalBodies
+III.26	4227–4250	III.23 III.25 III.21	条件明記の上で局所導出	実例と限界	compositeActualIII25III26ResponseAndContentSeparate / compositeIII25III26ResponseTokensNotPresentedExternalBodies
+III.27	4251–4278	II.17s II.16 III.23	局所不足を確認	範囲を限定した実例	compositeActualIII27EarlierNeutralityWithCurrentJoy
+III.28	4323–4343	III.12 II.17 II.7c II.11c III.9s III.13s III.20 III.13	局所不足を確認	部分経路と限界	compositeActualIII28AimNotLaterExistence / compositeIV19AppraisedHarmAndAvoidanceAreSeparate
+III.29	4344–4356	III.27 III.13s III.28	条件明記の上で局所導出	部分経路と限界	compositeActualIII29AimForReviewedActNotAction
+III.30	4367–4381	III.27 II.19 II.23	局所不足を確認	部分経路と限界	compositeActualIII30PriorDeedKeepsSelfAttributionScoped
+III.31	4400–4417	III.27 III.17s	局所不足を確認	部分経路と限界	compositeActualIII31SocialReasonNoNewCase
+III.32	4438–4448	III.27 III.27c1 III.28	局所不足を確認	部分経路と限界	compositeActualIII32EarlierRivalBookingNotSameWindow
+III.33	4467–4479	III.12 III.29 III.13s	局所不足を確認	部分経路と限界	compositeActualIII33SamePromotionWithoutOrWithReciprocalAim
+III.34	4480–4496	III.33 III.13s III.11 III.11s III.30 III.30s	局所不足を確認	限界	compositeIII34ReciprocalAimDoesNotProvideStrictJoyPair
+III.35	4497–4517	III.34 III.30s III.28 III.31 III.11s III.13s III.15c III.23	局所不足を確認	限界	compositeIII35JointPresenceNoSecondHatred
+III.36	4537–4549	III.15 III.28	局所不足を確認	部分経路と限界	compositeActualIII36RecursWithPracticalAimNotRestoration
+III.37	4568–4589	III.11s III.7 III.5 III.AffD3 III.9s	局所不足を確認	部分経路と限界	compositeIII37SameGriefAnchorEitherStrictOrSaturated
+III.38	4590–4613	III.13s III.28 III.21 III.37 III.33 III.13c III.23 III.11s	局所不足を確認	部分経路と限界	compositeIII38SameCauseAllowsDifferentCombinationLaws
+III.39	4614–4631	III.13s III.28 III.37	候補: 一部機械検証	部分経路と限界	compositeIII39RankedWithholdingNotActualAction
+III.40	4657–4670	III.27 III.13s	局所不足を確認	部分経路と限界	compositeIII40CannotInferOtherAsRemainingCause
+III.41	4709–4718	III.40 III.40s	局所不足を確認	実例と限界	compositeActualIII41FavorAscribedToItsDepictedSubject
+III.42	4744–4758	III.33 III.34 III.30s III.12 III.19	局所不足を確認	実例と限界	compositeActualIII42ExpectedResponseNotRecipientOrGift
+III.43	4759–4775	III.40 III.30 III.29 III.41 III.37 III.26	局所不足を確認	限界	compositeIII43TwoDistinctSadnessTokensUnavailable
+III.44	4776–4789	III.38 III.13s III.37	局所不足を確認	限界	compositeIII44NoOrderedHateToLoveTransition
+III.45	4806–4818	III.40 III.13s III.21	局所不足を確認	部分経路と限界	compositeIII45CopiedSadnessDoesNotIdentifyRival
+III.46	4820–4829	III.16	局所不足を確認	部分経路と限界	compositeActualIII46LabelTransfersAttributionNotCause
+III.47	4831–4839	III.27	局所不足を確認	部分経路と限界	compositeIII47TwoDirectionsDistinctNotProofOfImitation
+III.48	4867–4880	III.13s	条件明記の上で局所導出	部分経路と限界	compositeActualIII48ReallocationKeepsSameJoy
+III.49	4882–4896	I.D7 III.13s III.48	局所不足を確認	補完を明示した比較実例	compositeActualIII49TwoDescriptionsOneJoy
+III.50	4904–4911	III.15 III.18s2	局所不足を確認	共通事例からの未決定性	compositeActualIII50SameCueNotNecessarilyHope
+III.51	4933–4947	II.Post3 II.PhysA1AfterL3	条件明記の上で局所導出	共通モデルの個体域の限界	compositeIII51CarrierHasNoDistinctHumanPair
+III.52	4981–5001	II.18 II.18s	局所不足を確認	注意時間の条件を欠く共通事例	compositeActualIII52RecallAllowsEqualAttention
+III.53	5039–5051	II.19 II.23 III.11s	局所不足を確認	自己認識と比較不能の実例	compositeIII53SelfKnowledgeNoStrictJoyTokenPair
+III.54	5061–5071	III.7	局所不足を確認	保存の働きと像の区別	compositeIII54OwnEffortNotAnImaginedObject
+III.55	5073–5085	III.54 III.11s	局所不足を確認	悲しみの別経路	compositeIII55RepresentedDisappointmentNotOwnAct
+III.56	5147–5184	III.11s III.1 III.3 II.40s II.17 II.17s III.9s	局所不足を確認	同じ反応の帰属範囲	compositeIII56TwoTargetsShareAResponse
+III.57	5211–5239	II.PhysA1AfterL3 III.AffD1 III.AffD2 III.AffD3 III.9s III.11 III.11s	候補: 一部機械検証	個体域と分類の限界	compositeIII57OpposedFeelingsNeedNotHaveDistinctBearers
+III.58	5259–5276	III.53 II.43 II.40s2 III.1 III.9 III.9s	候補: 一部機械検証	能動と感情分類の限界	compositeIII58AdequateActNotExistingJoyOrDesire
+III.59	5277–5291	III.AffD1 III.AffD2 III.AffD3 III.11 III.11s III.1 III.58	局所不足を確認	既存の受動と悲しみの区別	compositeIII59CannotIdentifySadnessAndPassiveWitness
+IV.1	5990–6003	II.35 II.33 II.32 III.4	局所不足を確認	実例	compositeActualIV01TrueIdeaPreservesPositiveContent
+IV.2	6034–6045	III.D2 III.D1	条件明記の上で局所導出	実例	compositeActualIV04FiniteMindIsExposed
+IV.3	6047–6057	IV.A1	条件明記の上で局所導出	実例	compositeActualIV04FiniteMindIsExposed
+IV.4	6059–6093	I.24c III.7 I.34 III.4 III.6 IV.3 I.16 I.21	候補: 一部機械検証	実例	compositeActualIV04FiniteMindIsExposed
+IV.5	6101–6113	III.D1 III.D2 III.7 II.16	候補: 一部機械検証	部分経路	compositeActualIV05TwoNaturesNotOwnCauseAlone
+IV.6	6115–6125	IV.5 IV.3	局所不足を確認	限界	compositeIV06NotEveryStrongerCauseIsBodilyContributor
+IV.7	6127–6147	III.GenAffD IV.5 II.6 III.5 IV.A1 II.12	局所不足を確認	部分経路と限界	compositeActualIV07ScopedCountermeasure / compositeIII17OppositionDoesNotGiveIV07Restraint / compositeIV07IndependentOrders / compositeIV07SameIdeaNoStrictComparison
+IV.8	6158–6177	IV.D1 IV.D2 III.7 III.11s II.22 II.21 II.21s III.GenAffD	候補: 一部機械検証	実例と限界	compositeActualIV08ConsciousGoodDoesNotEndPassivity / compositeIV08IdeaOnlyValenceCannotSeparateOperations / compositeActualIV08ScopedObstruction
+IV.9	6178–6210	II.17s II.16c2 III.GenAffD II.17	局所不足を確認	実例と限界	compositeActualIV09IV10ViewpointComparisons / compositeIV09ImageAndAffectOrdersIndependent
+IV.10	6212–6232	IV.9	局所不足を確認	実例	compositeActualIV09IV10ViewpointComparisons
+IV.11	6234–6246	I.33s1 IV.9	局所不足を確認	範囲を限定した実例	compositeActualIV11IV12FourViewpoints / compositeActualIV12cSameEpisodeAcrossFourViews / compositeActualAbsenceDoesNotGiveMetaphysicalContingency
+IV.12	6248–6278	IV.D3 IV.D4 III.18	局所不足を確認	範囲を限定した実例	compositeActualIV11IV12FourViewpoints / compositeActualIV12cSameEpisodeAcrossFourViews / compositeActualAbsenceDoesNotGiveMetaphysicalContingency / compositeTarget108IV12cFromAssociatedFuture
+IV.13	6280–6298	IV.D3 II.18 II.18s II.17c IV.9	局所不足を確認	範囲を限定した実例	compositeActualIV13RecalledPastAndContingency / compositeTarget108IV13UsesSameComparison
+IV.14	6299–6312	III.GenAffD IV.1 IV.8 IV.7	候補: 一部機械検証	部分経路と限界	compositeIV14SameTruthAndEvaluationNeedNotRestrain
+IV.15	6315–6337	IV.8 III.AffD1 III.37 III.3 III.D2 III.7 IV.5 IV.3 IV.7	局所不足を確認	部分経路と限界	compositeIV15TrueAdequateEvaluationDoesNotIdentifyDesire / compositeIV15EvaluationBridgeCannotAgreeWithActualDesire / compositeIV15RegisteredAvoidanceKeepsActualAgency / compositeIV15IV19SameAimDoesNotFixActSpecificConsciousDesire / compositeIV15OneStrongRivalNeedsSourceOppositionAndIntervention
+IV.16	6338–6352	IV.9c IV.15	候補: 一部機械検証	部分経路と限界	compositeIV16IV17CurrentImageNotYetConsciousEvaluation / compositeIV16PresentDesireSettingForCompared108 / compositeIV16IV17AppraisedTarget108ButNoEvaluationDesire / compositeIV16IV17LowerThresholdSameRival
+IV.17	6353–6362	IV.16 IV.12c	候補: 一部機械検証	部分経路と限界	compositeIV16IV17AppraisedTarget108ButNoEvaluationDesire / compositeIV17SameImageRankingDoesNotGiveTwoActualDesires / compositeIV16IV17LowerThresholdSameRival
+IV.18	6378–6393	III.AffD1 III.7 III.11s	候補: 一部機械検証	部分経路と限界	compositeIV18RecalledJoyDoesNotSupplyEfficientSource / compositeIV18NoJoyWithRegisteredEfficientSource / compositeIV18AlternativeJoyAndSadnessShareBasis
+IV.19	6447–6460	IV.8 III.28 III.9s III.AffD1	局所不足を確認	評価の読みと同じ対象への努力	compositeActualIV19FavorableAppraisalAndSameAim / compositeIV19AppraisedHarmAndAvoidanceAreSeparate / compositeIV15IV19SameAimDoesNotFixActSpecificConsciousDesire
+IV.20	6461–6475	IV.D8 III.7 III.4 III.6	候補: 一部機械検証	範囲を限定した実例	compositeActualIV20IV21OneCapacityOrderAndDesire / dualGuardedIV20ToIV22cBothActualActors
+IV.21	6493–6505	III.AffD1 III.7	候補: 一部機械検証	範囲を限定した実例	compositeActualIV20IV21OneCapacityOrderAndDesire / dualGuardedIV20ToIV22cBothActualActors
+IV.22	6506–6517	III.7 IV.D8	条件明記の上で局所導出	系の実例	compositeActualIV22cReasonedActionHasUtilityBasis / dualGuardedIV20ToIV22cBothActualActors
+IV.23	6525–6541	III.1 III.D1 III.D2 IV.D8	条件明記の上で局所導出	範囲を限定した実例	compositeActualIV23IV24DistinctPracticalOrigins / dualGuardedIV24PracticalProxyDoesNotSupplyIdeaOrigin
+IV.24	6542–6555	IV.D8 III.3 IV.22c	候補: 一部機械検証	範囲を限定した実例	compositeActualIV23IV24DistinctPracticalOrigins / dualGuardedIV24PracticalProxyDoesNotSupplyIdeaOrigin
+IV.25	6557–6569	III.7 III.6 IV.22c	局所不足を確認	実例と限界	compositeActualIV25IV26ExternalMeansAndSameReasonedEffort / dualGuardedIV26SharesActualPremiseNotEveryVirtuousEffect
+IV.26	6570–6592	III.7 III.6 III.9s II.40s2 II.40 IV.22c IV.25 IV.D1	局所不足を確認	実例と限界	compositeActualIV25IV26ExternalMeansAndSameReasonedEffort / dualGuardedIV26SharesActualPremiseNotEveryVirtuousEffect
+IV.27	6593–6608	IV.26 II.41 II.43 II.43s II.40s	局所不足を確認	実例と限界	compositeActualIV27KnownObstructionDoesNotEraseAllUnderstanding / compositeIV27KeepsDerivedIdeaAndExactTarget
+IV.28	6609–6625	I.D6 I.15 IV.26 IV.27 IV.D1 III.1 III.3 IV.23	局所不足を確認	認識に限る経路と実践的な善の限界	compositeIV28DependenceWithoutGoodOfGodTaggedIdea / dualGuardedIV28DependenceAndAccessDoNotFixOrdering / dualGuardedIV28DivineKnowledgeFieldFalse / dualGuardedIV28HighestCognitionContextImpossible / dualGuardedIV28ScopedGreatestIdeaTwoVirtuousEffects / dualGuardedIV28BothGoodReadingsFailButIntrinsicEffortHolds
+IV.29	6626–6647	II.10c I.28 II.6 IV.8 III.11s	条件明記の上で局所導出	実例と限界	compositeIV29HumanLevelAgreementInterfaceObstructed / compositeIV29BodilyEffectSharedWithoutAgreement / dualGuardedSharedUsefulnessIndexedContextImpossible / dualGuardedIV29BodyOperationSourceNeedNotBePredecessor
+IV.30	6648–6665	IV.8 III.11s III.4 III.5	局所不足を確認	部分経路と限界	compositeIV30CommonFeatureWithoutInternalHarm / dualGuardedIV30ObstructionAndDestructionHaveDifferentBearers
+IV.31	6666–6679	IV.30 IV.A3 III.6	保留：引用公理の異読	本文異読保留のままの範囲検査	compositeIV31FormalCommonalityDoesNotCertifyGood / dualGuardedIV31SameOperationDoesNotTransferSourceGood / dualGuardedIV31cGoodSelectsButDoesNotReplaceOperation
+IV.32	6692–6703	III.7 III.3s	条件明記の上で局所導出	部分経路と限界	compositeActualIV32SamePersonPassiveNotSameGround / dualGuardedIV32PassiveEffectDoesNotEraseCommonReason / dualGuardedPassiveAgreementIndexedContextImpossible
+IV.33	6715–6731	III.D1 III.D2 III.7 III.56 III.51	条件明記の上で局所導出	受動の実例と作用の帰属の限界	compositeIV33PassiveAndSharedFeatureWithoutSecondHuman / dualGuardedIV33TwoPassionsWithoutTwoLinkedOrigins / dualGuardedIV33NoSecondLocatedPassiveEpisode
+IV.34	6732–6750	III.16 III.32 III.32s III.55s III.AffD7 III.40 III.40s III.39 IV.30 III.59	候補: 一部機械検証	連想・共通の刺激と相互の破壊的作用の区別	compositeIV34OppositionInOneOrientationEpisode / dualGuardedIV34SharedStimulusAndPassionsWithoutPairedDestruction
+IV.35	6772–6794	IV.33 IV.34 III.3 III.D2 IV.19 II.41 IV.31c	局所不足を確認	両人の理性的な行為と所産が相手の善である条件	compositeIV35ActualReasonNotHumanAgreement / dualGuardedIV35SharedReasonAndActualProductWithoutCounterpartGood
+IV.36	6834–6846	IV.24 IV.26 IV.28 II.47 II.47s	候補: 一部機械検証	同じ最高対象・二つの最上位観念・異なる認識範囲	compositeIV36CommonNotionOfBodyNotJointHighestGood / dualGuardedIV36ExactSharedGreatestTokens
+IV.37	6861–6882	IV.35c1 IV.19 IV.24 IV.26 III.AffD1 II.11 II.47 I.15	局所不足を確認	共有の最高対象と特定の相手への意図の区別	compositeIV37OwnLivingDesireIsNotSecondBeneficiary / dualGuardedIV37SameGreatestIdeasDifferentPlans
+IV.38	6996–7012	II.14 IV.26 IV.27	局所不足を確認	作用の比較範囲の増加と観念・評価の区別	compositeIV38TwoBodilyInputsSameIdea / compositeIV38StrictInputGainWithoutNewIdeaOrCertifiedBenefit
+IV.39	7014–7037	II.Post4 II.BodyDefBeforeL4 II.Post3 II.Post6 IV.38 IV.PrefEnd	候補: 一部機械検証	構成部分の交換・形相の保存・作用の不増大	compositeIV39ComponentReplacementKeepsItsForm / compositeIV39ReplacementWithRetainedFormWithoutStrictGain
+IV.40	7060–7071	IV.35 IV.26 IV.27	局所不足を確認	成員の特定の善・外的手段・障害の区別	compositeIV40ExternalMeansIsNotCertifiedCivicBenefit / compositeIV40ScopedMemberBenefitAndObstruction
+IV.41	7073–7083	III.11 III.11s IV.38	局所不足を確認	実際の悲しみ・作用因・評価の根拠の区別	compositeIV41ValenceScopesKeepOwnBodyAndOccurrence / compositeIV41ActualSadnessDoesNotFixPracticalEvaluation
+IV.42	7085–7101	III.11s III.11 IV.39 IV.38	候補: 一部機械検証	厳密な拡大・逆方向・非比較可能の区別	compositeIV42ActualOperationsPermitNonreversibleRoster / compositeIV42MixedActualOperationRostersAreIncomparable
+IV.43	7102–7123	III.11s IV.6 IV.38 IV.41 IV.5 IV.3 IV.43.first	局所不足を確認	悲しみ・受動の抑止・作用の回復の区別	compositeIV43SadnessAndRestraintAreNotIdentified / compositeIV43LowerPressureWithoutNamedInputRecovery
+IV.44	7124–7138	III.AffD6 III.11s IV.43 III.37 IV.6	局所不足を確認	情動の複数性と競合する第二の欲望の区別	compositeIV44DesireWithLoveNotAComparison / compositeIV44OpposedOrientationsWithoutCompetingDesire
+IV.45	7159–7167	III.39 IV.37	候補: 一部機械検証	非人間対象・仮定した意図・実際の作用の区別	compositeIV45HatedBodilyCauseNotHumanTarget / dualGuardedIV45StipulatedAimDoesNotSupplyDirectOperation
+IV.46	7213–7229	IV.45c1 IV.19 IV.37 III.43 III.44 III.59s	局所不足を確認	応答の意図・同時の喜び・後の解消の区別	compositeIV46PositiveOrientationCoexistsWithSameSadness / compositeIV46StipulatedReplyDoesNotSupplyAlignedRelief
+IV.47	7240–7251	III.AffD13 III.AffD12e III.AffD13e IV.41 IV.43	候補: 一部機械検証	未確定の未来像と同じ対象に向く悲しみの区別	compositeIV47FutureImageDoesNotFixDoubtOrGriefTarget / compositeIV47UnresolvedJoyWithoutSameTargetSadness
+IV.48	7263–7270	III.AffD21 III.AffD22 IV.26 IV.27	局所不足を確認	過大評価の記録・同じ観念の不一致・理解の妨げの区別	compositeIV48BiasedEsteemAndUnderstandingAtDistinctTargets / compositeIV48PraiseProxyNotSameObjectMismatch
+IV.49	7272–7283	III.41s III.AffD30 III.25 III.AffD28	候補: 一部機械検証	同じ称賛への喜び・受容と評価の尺度の区別	compositeActualIV49SelfPredicationOfSamePraise / compositeIV49SameJoyAndAcceptanceAtEitherThreshold
+IV.50	7286–7299	III.AffD18 IV.41 III.27c3 IV.37 IV.27	候補: 一部機械検証	贈与・相手を指定した理性的関心・実際の利益の区別	compositeIV50AttestedGiftDoesNotIdentifyPity / dualGuardedIV50NamedConcernDoesNotEntailNewAccess
+IV.51	7320–7330	III.AffD19 III.59 III.3	局所不足を確認	好意の成立条件と同じ喜びが理性に由来する条件の区別	compositeIV51BorrowedFavorHasNoRealizedIdeaOrigin / compositeIV51ExactFavorDoesNotIdentifyReasonOrigin
+IV.52	7348–7364	III.AffD25 III.3 II.40 II.43 III.D2	局所不足を確認	自己認識・喜びの由来・最高位の判定の区別	compositeIV52ReflectedUnderstandingNotRankedSelfSatisfaction / compositeIV52SoleJoyIsNotAnIdeaEffect
+IV.53	7375–7393	III.AffD26 III.7 III.55 IV.26	条件明記の上で局所導出	理解と悲しみの別経路	compositeIV53UnderstandingAndSadnessAreNotTheSameEffect / compositeIV53IV54ExactActsAndSadnessStayDistinct
+IV.54	7395–7405	IV.53 III.AffD27	局所不足を確認	前後の作用の同定の限界	compositeIV54EarlierAimAndLaterGriefNotOneDeed / compositeIV53IV54ExactActsAndSadnessStayDistinct
+IV.55	7420–7426	III.AffD28 III.AffD29	局所不足を確認	自己評価と自己認識の併存	compositeIV55SelfEstimateDoesNotEraseSelfRecognition / compositeIV55IV56EvaluationThresholdDoesNotEraseVirtue
+IV.56	7428–7446	IV.22c IV.24 II.43 IV.D8 IV.55	局所不足を確認	自己評価と能動の併存	compositeIV56ExcessiveSelfEstimateCoexistsWithVirtue / compositeIV55IV56EvaluationThresholdDoesNotEraseVirtue
+IV.57	7458–7469	III.AffD28 III.AffD6 III.13s	局所不足を確認	称賛者と評価内容の区別	compositeIV57PraiseSourceAndContentNeedNotShareValence / compositeIV57IV58PraiseContentDoesNotNameReasonedDeed
+IV.58	7513–7520	III.AffD30 IV.37s1	局所不足を確認	称賛の喜びと能動の区別	compositeIV58PraiseResponseIsNotSameRationalEffect / compositeIV57IV58PraiseContentDoesNotNameReasonedDeed
+IV.59	7553–7581	III.3 III.D2 IV.41 IV.43 III.3s III.AffD4e III.AffD1	局所不足を確認	同一主体の別々の作用	compositeIV59SameSubjectDifferentActAndPassion / compositeIV59SharedRepresentationDoesNotIdentifyOperation
+IV.60	7607–7625	IV.6 III.6 III.7 III.12	局所不足を確認	身体部分の作用と全体の善	compositeIV60PartOperationAndWholeBodilyGood / compositeIV60LocalScopeCanOmitSecondProperPart
+IV.61	7635–7650	III.AffD1 III.3 III.D2	候補: 一部機械検証	能動の働きと欲望対象の区別	compositeIV61ReasonedEffortNotWitnessedAppetitiveTarget
+IV.62	7652–7668	II.44c2 II.43 II.43s II.41 II.D4	局所不足を確認	本質の認識と時点比較の区別	compositeIV62ReasonAboutEssenceNotDatedExistenceProfile / compositeIV62EqualGenuineMarksDoNotIdentifyIdeas
+IV.63	7689–7700	III.3 III.59 III.AffD13	条件明記の上で局所導出	同じ選択と別の動機の比較	compositeIV63SameSelectionAllowsDifferentGrounds / compositeIV63IV64BadAwarenessDoesNotEraseOtherAgency
+IV.64	7730–7741	IV.8 III.AffD3 III.6 III.7 III.D2 III.3 II.29	候補: 一部機械検証	害と観念の十全性の範囲	compositeIV64ActualObstructionAndDifferentIdeaScopes / compositeIV63IV64BadAwarenessDoesNotEraseOtherAgency
+IV.65	7747–7758	IV.Pref IV.63c	候補: 一部機械検証	実行可能な二案の比較例	compositeIV65OrderedOptionsBothPerceived / compositeIV65IV66SameOptionsDoNotFixDateOrder
+IV.66	7767–7779	IV.62 IV.65	条件明記の上で局所導出	時点比較の条件と動機の区別	compositeIV66DatePreservedOrderDoesNotFixMotive / compositeIV65IV66SameOptionsDoNotFixDateOrder
+IV.67	7798–7810	IV.63 IV.63c IV.24	候補: 一部機械検証	生活の欲求と恐れの事例の区別	compositeIV67LifeAndReasonedEffortNotFearEpisode / compositeIV67IV68RationalDeedWithFiniteExposure
+IV.68	7811–7822	IV.64c	局所不足を確認	完全自由の前件の不成立	compositeIV68AdequateAndInadequateNotBornFreeAntecedent / compositeIV67IV68RationalDeedWithFiniteExposure
+IV.69	7844–7857	IV.7 IV.5 IV.3 III.59s III.AffD40 III.AffD41	局所不足を確認	抑止作用の連結条件	compositeIV69RestraintComparisonDependsOnActualCoupling / compositeIV69EqualForceKeepsSameSignsAcrossCoupling
+IV.70	7871–7886	III.39s III.42 IV.37	候補: 一部機械検証	贈与動機と期待の併存	compositeIV70LoveGiftDoesNotPrecludeExpectingThanks / compositeIV70ExpectedThanksDoesNotIdentifyHumanRecipient
+IV.71	7898–7908	IV.35 IV.35c1 IV.37 III.AffD34	局所不足を確認	相互性に必要な個体域	compositeIV71GiftAndReasonNotTwoHumanReciprocity / compositeIV71IV72TwoRationalActsDoNotRecordReciprocalGift
+IV.72	7921–7933	IV.24 IV.31c	局所不足を確認	真の観念と社会的誠実さの区別	compositeIV72TruePremiseIsNotSharedFaithfulness / compositeIV71IV72TwoRationalActsDoNotRecordReciprocalGift
+IV.73	7944–7958	IV.63 IV.66s IV.37 IV.37s2	局所不足を確認	外的手段と選択肢増加の区別	compositeIV73ExternalMeansDoesNotAddASecondAdmissibleCase / compositeIV73WiderOperationRosterIsNotNewAdmissibleCase
+V.1	8433–8446	II.7 II.6c II.7c II.18 III.2	条件明記の上で局所導出	限界	compositeV01NotAnOrderOfTwoContemplatedOperations / dualGuardedV01FormalEdgeButNotTwoContemplatedIdeas
+V.2	8448–8459	III.AffD6 III.AffD7	局所不足を確認	範囲を限定した実例	compositeActualV02DetachedAttentionKeepsJoy / compositeV02FixedAttributionAndJoyUnderAttentionSwitch
+V.3	8461–8472	III.AffDGeneral II.21 II.21s III.3	局所不足を確認	実例と限界	compositeActualV03RegulationWithDistinctEffects / compositeV03NoAdequateOriginOfOldPassiveEffect / compositeV03V04SharedAspectDoesNotReplacePassiveOrigin
+V.4	8479–8489	II.38 II.12 II.PhysL2	局所不足を確認	範囲を限定した実例	compositeActualV04SharedAspectOfBothOperations / compositeV03V04SharedAspectDoesNotReplacePassiveOrigin
+V.5	8533–8549	III.49 IV.11 II.35s	局所不足を確認	範囲を限定した実例	compositeActualV05SameJoyFourCausalReadings / compositeV05V06ComparedJoyDoesNotCertifyCompleteCausalKnowledge
+V.6	8550–8561	I.29 I.28 V.5 III.48	局所不足を確認	限界	compositeActualV06ChainDoesNotCompleteThePercept / compositeV05V06ComparedJoyDoesNotCertifyCompleteCausalKnowledge
+V.7	8577–8601	II.17 IV.6 IV.9 II.40s2 II.38 V.A1	局所不足を確認	限界	compositeActualV07AbsenceIsNotBlockedPresence / compositeV07V08AbsentOperativeContributorNeedNotCauseJoy
+V.8	8602–8611	III.7 IV.5	局所不足を確認	部分経路	compositeActualV08JointContributorsOfOneOperation / compositeV08V09AdditionAndRedistributionDiffer / compositeV07V08AbsentOperativeContributorNeedNotCauseJoy
+V.9	8617–8638	IV.26 IV.27 III.7 II.11 III.48	局所不足を確認	範囲を限定した実例	compositeActualV09SameJoyUnderRedistributedAttention / compositeV08V09AdditionAndRedistributionDiffer / compositeV07V08AbsentOperativeContributorNeedNotCauseJoy
+V.10	8639–8655	IV.30 IV.27 IV.26 II.40s2 II.47s V.1	局所不足を確認	十全な導出と身体作用の区別	compositeV10ReasonedDerivationDoesNotSeparateBodilyPercepts / compositeV09V10WiderAttentionDoesNotAddJoyCause
+V.11	8717–8728	V.8	局所不足を確認	想起回数の限界	compositeV11RecalledJoyAndAtMostOneRecallTime / compositeV11V12ActualRecallAndAdequacyRemainDistinct
+V.12	8730–8741	II.40s2 V.11 II.18	局所不足を確認	想起と十全な観念の別経路	compositeV12AdequateConclusionNotOperationImage / compositeV11V12ActualRecallAndAdequacyRemainDistinct
+V.13	8743–8749	II.18	局所不足を確認	範囲を限定した実例	compositeActualV13OneRecallNotTwo / compositeActualV13NoDuplicateDate
+V.14	8751–8761	V.4 I.15	局所不足を確認	部分経路	compositeActualV14AdequateAspectAndImmanentDependence
+V.15	8763–8773	III.53 V.14 III.AffD6	局所不足を確認	実例と限界	compositeV15TwoComparabilityObstructions / compositeV15JoyAndRecognitionWithoutDivineDirectedEpisode
+V.16	8775–8783	V.14 V.15 V.11	局所不足を確認	配分と神への愛の比較の限界	compositeV16MoreAttributionIsNotDominanceOfDivineLove
+V.17	8785–8796	II.32 II.D4 III.AffDGeneral I.20c2 III.AffD2 III.AffD3	局所不足を確認	実例と限界	compositeV17TruthOfPerceptNotAdequacy / compositeActualV17ImpassiveWithoutGlobalTruthBridge / compositeV17CausalScopeAndDifferentTruthBearers
+V.18	8804–8813	II.46 II.47 III.3 III.59 III.AffD7	候補: 一部機械検証	部分経路と限界	compositeActualV18AdequateConceptionDoesNotReclassifySadness / compositeV17V18DivineSubjectAndFiniteSadnessStayDistinct
+V.19	8827–8836	V.17c III.19 III.28	局所不足を確認	部分経路	compositeActualV19OrdinaryReciprocationExcluded / compositeV19V20OrdinaryLoveAndV36IntellectualRelationDistinct
+V.20	8838–8853	IV.28 IV.36 IV.37 III.AffD23 V.18 III.35s III.31	局所不足を確認	限界	compositeV20OrdinaryExistingLoveNotGiven / compositeV19V20OrdinaryLoveAndV36IntellectualRelationDistinct
+V.21	8917–8929	II.8c II.26 II.17s II.18s	条件明記の上で局所導出	実例	compositeActualV21RecallRequiresEnduringBody / compositeV21V22EnduringBodyAndEssenceHaveDifferentScopes
+V.22	8931–8942	I.25 I.A4 I.16 II.3	候補: 一部機械検証	実例	compositeActualV22V23SameBodyEssence / compositeV21V22EnduringBodyAndEssenceHaveDifferentScopes
+V.23	8944–8959	V.22 II.13 II.8c	局所不足を確認	実例	compositeActualV22V23SameBodyEssence / compositeV21V22EnduringBodyAndEssenceHaveDifferentScopes
+V.24	8979–8986	I.25c	局所不足を確認	部分経路と限界	compositeActualV24AttributeOfTargetAndOfSeedAreNotIdentical / compositeV23V24SameEssentialSeedNotTargetsExpression
+V.25	8988–9001	II.40s2 V.24 IV.28 IV.D8 III.7	局所不足を確認	部分経路	compositeActualV25IntuitiveActKeepsOwnEffort / compositeV25V26SameEndEffortAndConstructiveReadiness / dualGuardedV25ThirdKindEffortDoesNotIdentifyRankedIdeaAndSeed
+V.26	9004–9014	III.AffD1	局所不足を確認	範囲を限定した実例	compositeActualV26EpistemicStagesShareOneIntuitiveEnd / compositeV25V26SameEndEffortAndConstructiveReadiness
+V.27	9016–9029	IV.28 V.25 V.24 III.AffD2 II.43 III.AffD25	局所不足を確認	部分経路	compositeActualV27ThirdKindAndItsOwnAdequateReflection / compositeV27V28SameIntuitiveConclusionReflected
+V.28	9030–9046	II.40s2 III.AffD1	局所不足を確認	範囲を限定した実例	compositeActualV28OneRationalSeedAndOneIntuitiveConclusion / compositeV27V28SameIntuitiveConclusionReflected
+V.29	9047–9068	V.21 II.26 I.D8 I.D8e II.44c2 V.23 II.13	局所不足を確認	部分経路	compositeActualV29ToV31SameAdequateSeed / compositeV29V30WithDistinctSelfAndOwnBodyIdeas
+V.30	9079–9091	I.D8	局所不足を確認	部分経路	compositeActualV29ToV31SameAdequateSeed / compositeV29V30WithDistinctSelfAndOwnBodyIdeas
+V.31	9093–9108	V.29 V.21 V.23 V.30 II.46 II.40 II.40s2 III.D1	候補: 一部機械検証	部分経路	compositeActualV29ToV31SameAdequateSeed / compositeV31V32AdequateIntuitionAndDatedJoyStayDistinct
+V.32	9121–9132	V.27 III.AffD25 V.30	局所不足を確認	知的な充足と時間的な喜びの区別	compositeV32IntellectualFulfillmentNotARecordedTemporalJoy / compositeV31V32AdequateIntuitionAndDatedJoyStayDistinct
+V.33	9142–9151	V.31 I.A3	局所不足を確認	永遠の相を付した実例	compositeV33IntellectualLoveWithEternalAspectAtEssenceTag / compositeV33V34EternalLoveAndDatedSadnessNotSameClassification
+V.34	9162–9175	II.17s II.16c2 III.AffDGeneral V.21	条件明記の上で局所導出	持続する身体と別の知的な相	compositeV34TemporalRecordBodyEnduresAndIntellectualLove / compositeV33V34EternalLoveAndDatedSadnessNotSameClassification
+V.35	9188–9197	I.D6 II.D6 II.3 I.11 I.D1 V.32c	候補: 一部機械検証	実例	compositeActualV35V36SameDerivationDifferentIdeas / compositeV35V36FixedGodAndDistinctIntellectualIdeas
+V.36	9199–9214	V.32c III.3 V.32 I.25c II.11c V.35	局所不足を確認	実例	compositeActualV35V36SameDerivationDifferentIdeas / compositeV35V36FixedGodAndDistinctIntellectualIdeas
+V.37	9247–9260	V.33 V.29	候補: 一部機械検証	永遠の相と時間内の受動の併存	compositeV37EternalAspectAndTemporalDisturbanceCoexist / compositeV37V38EternalAspectDoesNotFixTemporalRecall
+V.38	9267–9281	II.11 V.23 V.29 V.37 IV.30	局所不足を確認	十全な認識と時間内の想起の併存	compositeV38SameAdequateReasonAndTemporalRecall / compositeV37V38EternalAspectDoesNotFixTemporalRecall
+V.39	9292–9309	IV.38 IV.30 V.10 V.14 V.15 V.16 V.33	局所不足を確認	身体の作用範囲と観念数の区別	compositeV39BodilyRangeDoesNotCountEternalContents / compositeV39V40SameMindBodilyScopeAndDistinctClassifiedEffects
+V.40	9333–9344	II.D6 III.3 III.3s	候補: 一部機械検証	能動と受動の別々の由来	compositeV40LocatedActiveAndPassiveEffects / compositeV39V40SameMindBodilyScopeAndDistinctClassifiedEffects
+V.41	9363–9378	IV.22c IV.24	条件明記の上で局所導出	実践的な根拠を保つ二つの条件	compositeV41SameActWithRetainedPracticalReasons / compositeV41V42SameActKeepsReasonWithoutForcedRestraint
+V.42	9399–9419	V.36 V.36s V.32c III.59 III.3 IV.D8 V.32 V.3c V.38	局所不足を確認	実例と限界	compositeActualV42WithAndWithoutCoupling / compositeV41V42SameActKeepsReasonWithoutForcedRestraint

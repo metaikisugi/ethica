@@ -1,0 +1,322 @@
+formula	part	Lean	source
+II.3	II	ThroughII.II03	Ethica/Closed/PartII.lean
+II.5	II	ThroughII.II05	Ethica/Closed/FormalIdeas.lean
+III.1	III	ThroughIIIAgency.III01	Ethica/Closed/ScopedAgency.lean
+V.22	V	ThroughVEternal.V22 / ThroughVEternal.V22ProjectedEssenceIdea	Ethica/Closed/EternalMind.lean
+V.23	V	ThroughVEternal.V23 / ThroughVEternal.V23NecessaryIdeaOfDirectBody	Ethica/Closed/EternalMind.lean
+V.29	V	ThroughVEternalKnowledge.V29 / ThroughVEternalKnowledge.V29RoutesFromOwnEssentialBody	Ethica/Closed/EternalKnowledge.lean
+V.30	V	ThroughVEternalKnowledge.V30 / ThroughVEternalKnowledge.V30DependenceOfMindAndItsBody	Ethica/Closed/EternalKnowledge.lean
+IV.22c	IV	ThroughIVVirtue.IV22cProfile / IV22cForVirtue / IV22cFirstIntrinsicBasis / IV22cFirstInConception	Ethica/Closed/PracticalConsequences.lean
+IV.23	IV	ThroughIVAgency.IV23	Ethica/Closed/PracticalAgency.lean
+IV.24	IV	ThroughIVVirtue.IV24 / ThroughIVAgency.IV24FromIdea / ThroughIVAgency.IV24OriginSplit	Ethica/Closed/PracticalConsequences.lean; PracticalAgency.lean; ScopedRationalEffort.lean
+V.31	V	ThroughVEternalKnowledge.V31 / ThroughVEternalKnowledge.V31AdequacyFromSingletonDerivation	Ethica/Closed/IntuitiveDerivation.lean
+V.33	V	ThroughVEternalKnowledge.V33 / ThroughVEternalKnowledge.V33EternalAspectFromActualRoute	Ethica/Closed/IntellectualLoveAspects.lean
+V.35	V	ThroughVEternalKnowledge.V35 / ThroughVEternalKnowledge.V35DivineSelfConceptionBeforeLove	Ethica/Closed/IntellectualLoveAspects.lean
+V.37	V	ThroughVEternalKnowledge.V37 / ThroughVEternalKnowledge.V37NoRemovalOfTrueAspect	Ethica/Closed/IntellectualLoveAspects.lean
+V.42	V	ThroughVEternalKnowledge.V42 / ThroughVEternalKnowledge.V42WithVirtuousEffect / ThroughVEternalKnowledge.V42RealizedVirtuousAct	Ethica/Closed/FreedomFromIntuition.lean
+II.7	II	ThroughII.II07Actual / II07ActualPaths	Ethica/Closed/ParallelRepresentation.lean
+III.2	III	ThroughII.III02	Ethica/Closed/ScopedAgency.lean
+III.3	III	ThroughIIIAgency.III03	Ethica/Closed/ScopedAgency.lean
+V.32c	V	ThroughVEternalKnowledge.V32c	Ethica/Closed/IntuitiveDerivation.lean
+V.36	V	ThroughVEternalKnowledge.V36 / ThroughVEternalKnowledge.V36SameGodForFiniteDependence	Ethica/Closed/IntellectualLoveAspects.lean
+V.38	V	ThroughVEternalKnowledge.V38 / ThroughVEternalKnowledge.V38ReasonedContentProtection	Ethica/Closed/PreservedCognition.lean
+V.39	V	ThroughVEternalKnowledge.V39 / ThroughVEternalKnowledge.V39OrderingBeforePrincipalEpisode	Ethica/Closed/BodilyPrincipalLove.lean
+V.40	V	ComparisonOfPerfection.V40 / ThroughIIIAgency.V40WithLocatedEffects / ThroughIIIAgency.V40LocatedOriginsDisjoint	Ethica/Closed/PracticalIndependence.lean
+V.41	V	ThroughIVVirtue.V41FromRetainedGrounds / ThroughIVVirtue.V41PriorityFromAvailableUtility	Ethica/Closed/PracticalIndependence.lean
+II.9c	II	ThroughIIConstitution.II09c	Ethica/Closed/ConstitutivePerception.lean
+II.12	II	ThroughIIConstitution.II12	Ethica/Closed/ConstitutivePerception.lean
+II.13	II	ThroughIIConstitution.II13	Ethica/Closed/ConstitutivePerception.lean
+II.15	II	ThroughIIConstitution.II15	Ethica/Closed/ConstitutivePerception.lean
+II.16c1	II	ThroughIIConstitution.II16c1	Ethica/Closed/AffectionPerception.lean
+II.17	II	ThroughIIConstitution.II17	Ethica/Closed/AffectionPerception.lean
+II.17c	II	ThroughIIConstitution.II17cTrace	Ethica/Closed/AffectionPerception.lean
+II.18	II	ThroughIIConstitution.II18	Ethica/Closed/AffectionPerception.lean
+II.19	II	ThroughIIConstitution.II19	Ethica/Closed/AffectionPerception.lean
+II.20	II	ThroughIIConstitution.II20	Ethica/Closed/ReflexiveThought.lean
+II.21	II	ThroughIIConstitution.II21	Ethica/Closed/ReflexiveThought.lean
+II.22	II	ThroughIIConstitution.II22	Ethica/Closed/ReflectivePerception.lean
+II.23	II	ThroughIIConstitution.II23	Ethica/Closed/ReflectivePerception.lean
+II.24	II	ThroughIIConstitution.II24	Ethica/Closed/ReflectivePerception.lean
+II.25	II	ThroughIIConstitution.II25ForAnyPercept	Ethica/Closed/ReflectivePerception.lean
+II.26	II	ThroughIIConstitution.II26	Ethica/Closed/FiniteEpistemicScope.lean
+II.26c	II	ThroughIIConstitution.II26c	Ethica/Closed/FiniteEpistemicScope.lean
+II.27	II	ThroughIIConstitution.II27	Ethica/Closed/FiniteEpistemicScope.lean
+II.28	II	ThroughIIConstitution.II28	Ethica/Closed/FiniteEpistemicScope.lean
+II.29	II	ThroughIIConstitution.II29	Ethica/Closed/FiniteEpistemicScope.lean
+II.29c	II	ThroughIIConstitution.II29c	Ethica/Closed/FiniteEpistemicScope.lean
+II.30	II	ThroughIIConstitution.II30	Ethica/Closed/DurationKnowledge.lean
+II.31	II	ThroughIIConstitution.II31	Ethica/Closed/DurationKnowledge.lean
+II.31c	II	ThroughIIConstitution.II31c	Ethica/Closed/DurationKnowledge.lean
+II.32	II	ThroughIIConstitution.II32	Ethica/Closed/TruthAndError.lean
+II.33	II	ThroughIIConstitution.II33	Ethica/Closed/TruthAndError.lean
+II.34	II	ThroughIIConstitution.II34	Ethica/Closed/TruthAndError.lean
+II.35	II	ThroughIIConstitution.II35	Ethica/Closed/TruthAndError.lean
+II.36	II	ThroughIIConstitution.II36	Ethica/Closed/TruthAndError.lean
+II.37	II	ThroughIIConstitution.II37	Ethica/Closed/CommonUnderstanding.lean
+II.38	II	ThroughIIConstitution.II38	Ethica/Closed/CommonUnderstanding.lean
+II.38c	II	ThroughIIConstitution.II38c	Ethica/Closed/CommonUnderstanding.lean
+II.39	II	ThroughIIConstitution.II39	Ethica/Closed/CommonUnderstanding.lean
+II.39c	II	ThroughIIConstitution.II39c	Ethica/Closed/CommonUnderstanding.lean
+II.40	II	ThroughIIConstitution.II40	Ethica/Closed/CommonUnderstanding.lean
+II.41	II	ThroughIIConstitution.II41	Ethica/Closed/RationalCertainty.lean
+II.42	II	ThroughIIConstitution.II42	Ethica/Closed/RationalCertainty.lean
+II.43	II	ThroughIIConstitution.II43	Ethica/Closed/RationalCertainty.lean
+II.44	II	ThroughIIConstitution.II44	Ethica/Closed/RationalCertainty.lean
+II.44c1	II	ThroughIIConstitution.II44c1	Ethica/Closed/RationalCertainty.lean
+II.44c2	II	ThroughIIConstitution.II44c2	Ethica/Closed/RationalCertainty.lean
+II.45	II	ThroughIIConstitution.II45	Ethica/Closed/RationalCertainty.lean
+II.46	II	ThroughIIConstitution.II46	Ethica/Closed/DivineKnowledgeAndVolition.lean
+II.47	II	ThroughIIConstitution.II47	Ethica/Closed/DivineKnowledgeAndVolition.lean
+II.48	II	ThroughIIConstitution.II48 / ThroughIIConstitution.II48ForDeterminateWilling	Ethica/Closed/DivineKnowledgeAndVolition.lean
+II.49	II	ThroughIIConstitution.II49 / ThroughIIConstitution.II49DependenceWithoutNumericalIdentity / ThroughIIConstitution.II49IdentityIfI04ProfilesAgree	Ethica/Closed/DivineKnowledgeAndVolition.lean
+II.49c	II	ThroughIIConstitution.II49c	Ethica/Closed/DivineKnowledgeAndVolition.lean
+III.9	III	ThroughIIIEmbodied.III09	Ethica/Closed/EmbodiedEffort.lean
+III.10	III	ThroughIIIEmbodied.III10	Ethica/Closed/EmbodiedEffort.lean
+III.11	III	ThroughIIIEmbodied.III11	Ethica/Closed/EmbodiedEffort.lean
+III.12	III	ThroughIIIEmbodied.III12	Ethica/Closed/EmbodiedEffort.lean
+III.13	III	ThroughIIIEmbodied.III13	Ethica/Closed/EmbodiedEffort.lean
+III.13c	III	ThroughIIIEmbodied.III13c	Ethica/Closed/EmbodiedEffort.lean
+III.14	III	ThroughIIIEmbodied.III14	Ethica/Closed/AssociatedAffects.lean
+III.15	III	ThroughIIIEmbodied.III15	Ethica/Closed/AssociatedAffects.lean
+III.15c	III	ThroughIIIEmbodied.III15c	Ethica/Closed/AssociatedAffects.lean
+III.16	III	ThroughIIIEmbodied.III16	Ethica/Closed/AssociatedAffects.lean
+III.17	III	ThroughIIIEmbodied.III17	Ethica/Closed/AssociatedAffects.lean
+III.18	III	ThroughIIIEmbodied.III18	Ethica/Closed/TemporalImages.lean
+III.19	III	ThroughIIIEmbodied.III19	Ethica/Closed/TemporalImages.lean
+III.20	III	ThroughIIIEmbodied.III20	Ethica/Closed/TemporalImages.lean
+III.21	III	ThroughIIIEmbodied.III21Direction / III21PresentedDirection	Ethica/Closed/TemporalImages.lean
+III.22	III	ThroughIIIEmbodied.III22 / III22Presented	Ethica/Closed/TemporalImages.lean
+III.23	III	ThroughIIIEmbodied.III23Direction / III23PresentedDirection	Ethica/Closed/SocialResponses.lean
+III.24	III	ThroughIIIEmbodied.III24 / III24Presented	Ethica/Closed/SocialResponses.lean
+III.25	III	ThroughIIIEmbodied.III25Presented	Ethica/Closed/SocialResponses.lean
+III.26	III	ThroughIIIEmbodied.III26Presented	Ethica/Closed/SocialResponses.lean
+III.27	III	ThroughIIIEmbodied.III27	Ethica/Closed/ImitatedAffects.lean
+III.27c1	III	ThroughIIIEmbodied.III27c1	Ethica/Closed/ImitatedAffects.lean
+III.27c2	III	ThroughIIIEmbodied.III27c2	Ethica/Closed/ImitatedAffects.lean
+III.27c3	III	ThroughIIIEmbodied.III27c3FromImitation	Ethica/Closed/ImitatedAffects.lean
+III.28	III	ThroughIIIEmbodied.III28Promote / III28Remove	Ethica/Closed/PracticalImages.lean
+III.29	III	ThroughIIIEmbodied.III29	Ethica/Closed/PracticalImages.lean
+III.30	III	ThroughIIIEmbodied.III30	Ethica/Closed/PracticalImages.lean
+III.31	III	ThroughIIIEmbodied.III31 / III31Conflict	Ethica/Closed/ReciprocalImages.lean
+III.31c	III	ThroughIIIEmbodied.III31c	Ethica/Closed/ReciprocalImages.lean
+III.32	III	ThroughIIIEmbodied.III32	Ethica/Closed/ReciprocalImages.lean
+III.33	III	ThroughIIIEmbodied.III33	Ethica/Closed/ReciprocalImages.lean
+III.34	III	ThroughIIIEmbodied.III34	Ethica/Closed/AffectiveComparisons.lean
+III.35	III	ThroughIIIEmbodied.III35	Ethica/Closed/AffectiveComparisons.lean
+III.36	III	ThroughIIIEmbodied.III36Bundle	Ethica/Closed/AffectiveComparisons.lean
+III.36c	III	ThroughIIIEmbodied.III36c	Ethica/Closed/AffectiveComparisons.lean
+III.37	III	ThroughIIIEmbodied.III37	Ethica/Closed/AffectiveComparisons.lean
+III.38	III	ThroughIIIEmbodied.III38 / III38AboveBaseline	Ethica/Closed/AffectiveReversals.lean
+III.39	III	ThroughIIIEmbodied.III39	Ethica/Closed/AffectiveReversals.lean
+III.40	III	ThroughIIIEmbodied.III40	Ethica/Closed/AffectiveReversals.lean
+III.40c1	III	ThroughIIIEmbodied.III40c1	Ethica/Closed/AffectiveReversals.lean
+III.41	III	ThroughIIIEmbodied.III41	Ethica/Closed/AffectiveReversals.lean
+III.41c	III	ThroughIIIEmbodied.III41c	Ethica/Closed/AffectiveReversals.lean
+III.42	III	ThroughIIIEmbodied.III42	Ethica/Closed/GratitudeAndConflict.lean
+III.43	III	ThroughIIIEmbodied.III43AddedHatred / III43Suppressed	Ethica/Closed/GratitudeAndConflict.lean
+III.44	III	ThroughIIIEmbodied.III44 / III44SameObject	Ethica/Closed/TransferredAffects.lean
+III.45	III	ThroughIIIEmbodied.III45	Ethica/Closed/TransferredAffects.lean
+III.46	III	ThroughIIIEmbodied.III46	Ethica/Closed/TransferredAffects.lean
+III.47	III	ThroughIIIEmbodied.III47	Ethica/Closed/TransferredAffects.lean
+III.48	III	ThroughIIIEmbodied.III48 / III48AllRoutes / III48Partial	Ethica/Closed/AttributionAndVariation.lean
+III.49	III	ThroughIIIEmbodied.III49	Ethica/Closed/AttributionAndVariation.lean
+III.50	III	ThroughIIIEmbodied.III50	Ethica/Closed/AttributionAndVariation.lean
+III.51	III	ThroughIIIEmbodied.III51Both	Ethica/Closed/AttributionAndVariation.lean
+III.52	III	ThroughIIIEmbodied.III52	Ethica/Closed/AttributionAndVariation.lean
+III.53	III	ThroughIIIEmbodied.III53 / III53AcrossContributors	Ethica/Closed/SelfContemplation.lean
+III.54	III	ThroughIIIEmbodied.III54	Ethica/Closed/SelfContemplation.lean
+III.55	III	ThroughIIIEmbodied.III55	Ethica/Closed/SelfContemplation.lean
+III.56	III	ThroughIIIEmbodied.III56	Ethica/Closed/ActiveAffectAudit.lean
+III.57	III	ThroughIIIEmbodied.III57	Ethica/Closed/ActiveAffectAudit.lean
+III.58	III	ThroughIIIEmbodied.III58	Ethica/Closed/ActiveAffectAudit.lean
+III.59	III	ThroughIIIEmbodied.III59	Ethica/Closed/ActiveAffectAudit.lean
+III.4	III	ThroughIIIPersistence.III04	Ethica/Closed/Persistence.lean
+III.5	III	ThroughIIIPersistence.III05	Ethica/Closed/Persistence.lean
+III.6	III	ThroughIIIPersistence.III06	Ethica/Closed/Persistence.lean
+III.7	III	ThroughIIIPersistence.III07	Ethica/Closed/Persistence.lean
+III.8	III	ThroughIIIPersistence.III08	Ethica/Closed/Persistence.lean
+IV.1	IV	ThroughIIIAgency.IV01	Ethica/Closed/PassivityFoundations.lean
+IV.2	IV	ThroughIIIAgency.IV02	Ethica/Closed/PassivityFoundations.lean
+IV.3	IV	ThroughIIIAgency.IV03	Ethica/Closed/PassivityFoundations.lean
+IV.4	IV	ThroughIIIAgency.IV04	Ethica/Closed/FinitePassivity.lean
+IV.5	IV	ThroughIIIAgency.IV05 / IV05FromCause	Ethica/Closed/PassionStrength.lean
+IV.6	IV	ThroughIIIAgency.IV06 / IV06WithCause	Ethica/Closed/PassionStrength.lean
+IV.7	IV	ThroughIIIAgency.IV07	Ethica/Closed/CounterPassion.lean
+IV.7c	IV	ThroughIIIAgency.IV07c	Ethica/Closed/CounterPassion.lean
+IV.8	IV	ThroughIIIAgency.IV08	Ethica/Closed/ConsciousEvaluation.lean
+IV.9	IV	ThroughIIIEmbodied.IV09 / IV09Compare	Ethica/Closed/ComparativePresence.lean
+IV.9c	IV	ThroughIIIEmbodied.IV09c	Ethica/Closed/ComparativePresence.lean
+IV.10	IV	ThroughIIIEmbodied.IV10	Ethica/Closed/ComparativePresence.lean
+IV.11	IV	ThroughIIIEmbodied.IV11	Ethica/Closed/ModalComparativePresence.lean
+IV.12	IV	ThroughIIIEmbodied.IV12	Ethica/Closed/ModalComparativePresence.lean
+IV.12c	IV	ThroughIIIEmbodied.IV12c	Ethica/Closed/ModalComparativePresence.lean
+IV.13	IV	ThroughIIIEmbodied.IV13	Ethica/Closed/RememberedComparison.lean
+IV.14	IV	ThroughIIIAgency.IV14TruthAspect / IV14AffectAspect	Ethica/Closed/EvaluativeRestraint.lean
+IV.15	IV	ThroughIIIAgency.IV15	Ethica/Closed/CompetingDesire.lean
+IV.16	IV	ThroughIIIEmbodied.IV16 / IV16WithFixedPresentation	Ethica/Closed/ComparativeDesire.lean
+IV.17	IV	ThroughIIIEmbodied.IV17	Ethica/Closed/ComparativeDesire.lean
+IV.18	IV	ThroughIIIEmbodied.IV18	Ethica/Closed/DesireByValence.lean
+IV.19	IV	ThroughIIIEmbodied.IV19	Ethica/Closed/PracticalJudgments.lean
+IV.20	IV	ThroughIVVirtue.IV20	Ethica/Closed/PracticalVirtue.lean
+IV.21	IV	ThroughIVVirtue.IV21	Ethica/Closed/PracticalVirtue.lean
+IV.22	IV	ThroughIVVirtue.IV22	Ethica/Closed/PracticalVirtue.lean
+IV.25	IV	ThroughIVVirtue.IV25 / IV25FromPriority	Ethica/Closed/PracticalConsequences.lean; ReasonedEnds.lean
+IV.26	IV	ThroughIVAgency.IV26RationalEffort / ThroughIVVirtue.IV26 / ThroughIVAgency.IV26FromRegisteredPremises	Ethica/Closed/ReasonedEnds.lean; PracticalConsequences.lean; ScopedRationalEffort.lean
+IV.27	IV	ThroughIVAgency.IV27 / IV27Positive / ThroughIVAgency.IV27AtDerivedTarget	Ethica/Closed/CertainUtility.lean; ScopedRationalEffort.lean
+IV.28	IV	ThroughIVAgency.IV28 / ThroughIVAgency.IV28OrdersForSameTargets / ThroughIVAgency.IV28ScopedCognitiveAndAct / ThroughIVAgency.IV28ScopedCognitiveActAndIntrinsicEffort	Ethica/Closed/HighestCognition.lean; ScopedRationalEffort.lean
+IV.29	IV	ThroughIVAgency.IV29 / IV29Power	Ethica/Closed/SharedUsefulness.lean
+IV.30	IV	ThroughIVAgency.IV30 / ThroughIVAgency.IV30DestructiveBodyEpisode	Ethica/Closed/SharedUsefulness.lean; OperativeCommonAttribute.lean
+IV.31	IV	ThroughIVAgency.IV31 / ThroughIVAgency.IV31GoodFromWitnessedTransfer	Ethica/Closed/SharedUsefulness.lean; OperativeCommonAttribute.lean
+IV.31c	IV	ThroughIVAgency.IV31c / EthicaPartIV.Extended.IV31cRanks / ThroughIVAgency.IV31cGoodIffSomeCertifiedEpisode	Ethica/Closed/SharedUsefulness.lean; Ethica/PartIV/Agreement.lean; OperativeCommonAttribute.lean
+IV.32	IV	ThroughIVAgency.IV32 / ThroughIVAgency.IV32NoPositiveGroundAtPassiveEffect	Ethica/Closed/PassiveDisagreement.lean
+IV.33	IV	ThroughIIIEmbodied.IV33 / ThroughIVAgency.IV33FromLocatedPassions	Ethica/Closed/PassiveDisagreement.lean
+IV.34	IV	ThroughIIIEmbodied.IV34BySimilarity / ThroughIVAgency.IV34ContrarietyAtBothDestructiveEpisodes	Ethica/Closed/PassionOpposition.lean
+IV.34s	IV	ThroughIIIEmbodied.IV34s	Ethica/Closed/PassionOpposition.lean
+IV.35	IV	ThroughIVAgency.IV35 / ThroughIVAgency.IV35ReasonedDeedsAndScopedCounterpartGood	Ethica/Closed/RationalAgreement.lean
+IV.35c1	IV	ThroughIVAgency.IV35c1	Ethica/Closed/RationalAgreement.lean
+IV.35c2	IV	ThroughIVAgency.IV35c2	Ethica/Closed/RationalAgreement.lean
+IV.36	IV	ThroughIVAgency.IV36 / ThroughIIConstitution.IV36GreatestIffDivineBearer	Ethica/Closed/CommonHighestGood.lean; ScopedCommonGood.lean
+IV.37	IV	ThroughIVAgency.IV37 / ThroughIIConstitution.IV37SharedCognitivePlanIff	Ethica/Closed/RationalConcern.lean
+IV.37a	IV	ThroughIIIEmbodied.IV37AliterRanked	Ethica/Closed/SharedGoodConcern.lean
+IV.38	IV	ThroughIVAgency.IV38 / ThroughIVAgency.IV38InputIdeaRosterInclusion	Ethica/Closed/BodilyAptitude.lean
+IV.39	IV	ThroughIVAgency.IV39 / ThroughIVAgency.IV39NoStrictBroadeningWithSameOperations	Ethica/Closed/OrganizationalContinuity.lean
+IV.39s	IV	ThroughIVAgency.IV39s	Ethica/Closed/OrganizationalContinuity.lean
+IV.40	IV	ThroughIVAgency.IV40 / ThroughIVAgency.IV40AtMembersDerivedTarget	Ethica/Closed/CivicUsefulness.lean
+IV.41	IV	ThroughIIIEmbodied.IV41 / ThroughIIIAgency.IV41OperationLevelValenceAndWarrant	Ethica/Closed/DirectValence.lean
+IV.42	IV	ThroughIIIEmbodied.IV42 / ThroughIVAgency.IV42MixedRangesIncomparable	Ethica/Closed/WholeBodyValence.lean
+IV.43	IV	ThroughIVAgency.IV43Excess / IV43Pain / ThroughIVAgency.IV43PainWithNamedInput	Ethica/Closed/LocalPleasure.lean
+IV.44	IV	ThroughIVAgency.IV44 / ThroughIVAgency.IV44RankOfNamedDesires	Ethica/Closed/ExcessiveLoveDesire.lean
+IV.45	IV	ThroughIIIEmbodied.IV45	Ethica/Closed/HostileAim.lean
+IV.45c1	IV	ThroughIIIEmbodied.IV45c1	Ethica/Closed/HostileAim.lean
+IV.45c2	IV	ThroughIIIEmbodied.IV45c2 / ThroughIIIEmbodied.IV45c2AtNamedObstruction	Ethica/Closed/HostileAim.lean
+IV.46	IV	ThroughIIIEmbodied.IV46 / IV46Relief / ThroughIIIEmbodied.IV46LaterJoyAfterCessation	Ethica/Closed/GenerousReply.lean
+IV.47	IV	ThroughIIIEmbodied.IV47 / ThroughIVAgency.IV47Indirect / ThroughIVAgency.IV47IndirectWithNamedInput	Ethica/Closed/MixedUncertainty.lean
+IV.48	IV	ThroughIVAgency.IV48 / ThroughIVAgency.IV48NotReasonAtSameObjectMismatch	Ethica/Closed/BiasedEsteem.lean
+IV.49	IV	ThroughIIIEmbodied.IV49Presented / ThroughIIIEmbodied.IV49AcceptsExactPresentedPraise	Ethica/Closed/BiasedEsteem.lean
+IV.50	IV	ThroughIIIEmbodied.IV50 / ThroughIIIEmbodied.IV50RationalAidMotiveAtNamedEnd	Ethica/Closed/AidWithoutPity.lean
+IV.50c	IV	ThroughIIIEmbodied.IV50c	Ethica/Closed/AidWithoutPity.lean
+IV.51	IV	ThroughIIIEmbodied.IV51 / ThroughIIIEmbodied.IV51ActiveAtSameReasonEffect	Ethica/Closed/ActiveFavor.lean
+IV.51a	IV	ThroughIIIEmbodied.IV51Aliter	Ethica/Closed/ActiveFavor.lean
+IV.52	IV	ThroughIIIEmbodied.IV52 / ThroughIIIEmbodied.IV52TopRequiresRationalOrigin	Ethica/Closed/RationalSelfSatisfaction.lean
+IV.53	IV	ThroughIIIEmbodied.IV53 / ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect	Ethica/Closed/SelfLimitationAffects.lean
+IV.54	IV	ThroughIIIEmbodied.IV54 / ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect	Ethica/Closed/SelfLimitationAffects.lean
+IV.55	IV	ThroughIIIEmbodied.IV55	Ethica/Closed/DistortedSelfKnowledge.lean
+IV.56	IV	ThroughIIIEmbodied.IV56 / ThroughIIIEmbodied.IV56ReflectsBasisOfVirtuousEffect	Ethica/Closed/DistortedSelfKnowledge.lean
+IV.56c	IV	ThroughIIIEmbodied.IV56c	Ethica/Closed/DistortedSelfKnowledge.lean
+IV.57	IV	ThroughIIIEmbodied.IV57	Ethica/Closed/PraiseAndCompany.lean
+IV.58	IV	ThroughIIIEmbodied.IV58 / ThroughIIIEmbodied.IV58GloryForNamedRationalDeed	Ethica/Closed/PraiseAndCompany.lean
+IV.59	IV	ThroughIIIEmbodied.IV59	Ethica/Closed/ReasonForSameOperation.lean
+IV.59a	IV	ThroughIIIEmbodied.IV59Aliter	Ethica/Closed/ReasonForSameOperation.lean
+IV.60	IV	ThroughIIIEmbodied.IV60 / ThroughIIIEmbodied.IV60OmittedProperPart	Ethica/Closed/ScopeOfDesire.lean
+IV.61	IV	ThroughIIIEmbodied.IV61 / ThroughIIIEmbodied.IV61ExecutableForNamedAdequateDesire	Ethica/Closed/ScopeOfDesire.lean
+IV.62	IV	ThroughIIConstitution.IV62 / ThroughIIConstitution.IV62ProfileWithoutTemporalLabel	Ethica/Closed/RationalTimeAndFear.lean
+IV.63	IV	ThroughIIIEmbodied.IV63 / ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect	Ethica/Closed/RationalTimeAndFear.lean
+IV.63c	IV	ThroughIIIEmbodied.IV63c	Ethica/Closed/RationalTimeAndFear.lean
+IV.64	IV	ThroughIIIAgency.IV64 / ThroughIIIAgency.IV64WithExactPassiveWitness	Ethica/Closed/AwarenessAndChoice.lean
+IV.64c	IV	ThroughIIIAgency.IV64c	Ethica/Closed/AwarenessAndChoice.lean
+IV.65	IV	FeasibleChoiceOrder.IV65	Ethica/Closed/AwarenessAndChoice.lean
+IV.65c	IV	FeasibleChoiceOrder.IV65c	Ethica/Closed/AwarenessAndChoice.lean
+IV.66	IV	ThroughIIConstitution.IV66 / ThroughIIConstitution.IV66MatchedOptionComparison	Ethica/Closed/ChoiceAcrossTime.lean
+IV.66c	IV	FeasibleChoiceOrder.IV66c	Ethica/Closed/ChoiceAcrossTime.lean
+IV.67	IV	ThroughIIIEmbodied.IV67 / ThroughIIIEmbodied.IV67NoFearAsThisMotive	Ethica/Closed/FreeLifeAndAdequacy.lean
+IV.68	IV	ThroughIIIAgency.IV68	Ethica/Closed/FreeLifeAndAdequacy.lean
+IV.68s	IV	ThroughIIIAgency.IV68s	Ethica/Closed/FreeLifeAndAdequacy.lean
+IV.69	IV	ThroughIIIAgency.IV69 / ThroughIIIAgency.IV69CounteraffectInNamedCase	Ethica/Closed/CourageAndGifts.lean
+IV.69c	IV	ThroughIIIAgency.IV69c	Ethica/Closed/CourageAndGifts.lean
+IV.70	IV	ThroughIIIEmbodied.IV70	Ethica/Closed/CourageAndGifts.lean
+IV.70s	IV	ThroughIIIEmbodied.IV70s	Ethica/Closed/CourageAndGifts.lean
+IV.71	IV	ThroughIVAgency.IV71 / ThroughIVAgency.IV71MaximumAmongComparablePairsRequiresTwoFree	Ethica/Closed/FriendshipAndFidelity.lean
+IV.72	IV	ThroughIVAgency.IV72	Ethica/Closed/FriendshipAndFidelity.lean
+IV.73	IV	ThroughIIIEmbodied.IV73 / ThroughIIIEmbodied.IV73RationalParticipationWithoutFear	Ethica/Closed/FreedomWithOthers.lean
+IV.73s	IV	ThroughIIIEmbodied.IV73s	Ethica/Closed/FreedomWithOthers.lean
+V.1	V	ThroughII.V01 / ThroughII.V01ScopedOrderTransport	Ethica/Closed/AffectOrderAndDetachment.lean
+V.2	V	ThroughIIIEmbodied.V02 / V02ConsideredCause	Ethica/Closed/AffectOrderAndDetachment.lean
+V.3	V	ThroughIIIAgency.V03 / ThroughIIIAgency.V03SameEffectConversionExcludesRetainedPassivity	Ethica/Closed/AffectOrderAndDetachment.lean
+V.3c	V	ThroughIIIAgency.V03c	Ethica/Closed/AffectOrderAndDetachment.lean
+V.4	V	ThroughIIConstitution.V04 / V04AtRecognizedChange	Ethica/Closed/AffectOrderAndDetachment.lean
+V.4c	V	ThroughIIConstitution.V04c	Ethica/Closed/AffectOrderAndDetachment.lean
+V.5	V	ThroughIIIEmbodied.V05	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.6	V	ThroughIIIEmbodied.V06 / ThroughIIIEmbodied.V06LowerChargeAtSameTarget	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.7	V	ThroughIIIEmbodied.V07 / ThroughIIIEmbodied.V07BlockedPresenceFromRepresentedTrace	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.8	V	ThroughIIIEmbodied.V08	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.9	V	ThroughIIIEmbodied.V09 / V09WithinOneAffect	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.10	V	ThroughIIConstitution.V10 / ThroughIIConstitution.V10AdequateDerivationWithNamedMentalOrder	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.11	V	ThroughIIIEmbodied.V11	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.12	V	ThroughIIConstitution.V12 / ThroughIIConstitution.V12BindingFromRecalledAdequateCue	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.13	V	ThroughIIConstitution.V13 / ThroughIIConstitution.V13RepeatedDateDoesNotExtend	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.14	V	ThroughIIConstitution.V14 / V14AtRecognizedChange / ThroughIIConstitution.V14AdequateAspectAndDependence	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.15	V	ThroughIIIEmbodied.V15 / V15AcrossContributors	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.16	V	ThroughIIIEmbodied.V16 / ThroughIIIEmbodied.V16OccasionCoverage	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.17	V	ThroughIIIEmbodied.V17 / EthicaClosed.V17NoDivineExpressionChange	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.17c	V	ThroughIIIEmbodied.V17c	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.18	V	ThroughIIIEmbodied.V18 / ThroughIIIEmbodied.V18SameAdequateOriginExcludesSadness	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.18c	V	ThroughIIIEmbodied.V18c	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.19	V	ThroughIIIEmbodied.V19 / ThroughIIIEmbodied.V19NoOrdinaryReturn	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.20	V	ThroughIIIEmbodied.V20 / ThroughIIIEmbodied.V20StrengthFromNewJointCause	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.21	V	ThroughIIConstitution.V21 / ThroughIIConstitution.V21RecallNeedsOwnCarrier	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.24	V	ThroughII.V24 / ThroughII.V24ImprovedGraspOfExpression	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.25	V	ThroughIVAgency.V25 / ThroughIVAgency.V25EffortAndAdequacyBeforeRanking / ThroughIVAgency.V25EffortFromActuallyDerivedThirdKind	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.26	V	ThroughII.V26	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.27	V	ThroughIIConstitution.V27 / ThroughIIConstitution.V27OwnPowerBeforeMaximalSatisfaction	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.28	V	ThroughIIConstitution.V28 / ThroughIIConstitution.V28FromActualRationalPremise	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.32	V	ThroughVEternalKnowledge.V32	Ethica/Closed/IntuitiveDerivation.lean
+II.1	II	EthicaPartII.Extended.II01	Ethica/PartII/II01To03.lean
+II.2	II	EthicaPartII.Extended.II02	Ethica/PartII/II01To03.lean
+II.4	II	ThroughII.II04 / II04UniqueContent / II04FixedContent / ThroughII.II04ActualContentIffIntellectScope / ThroughII.II04SameTokenViaFormalMode	Ethica/Closed/FormalIdeas.lean
+II.6	II	ThroughII.II06	Ethica/Closed/FormalIdeas.lean
+II.8	II	EthicaPartII.Extended.II08Conditional	Ethica/PartII/II08.lean
+II.8c	II	EthicaPartII.Extended.II08cConditional	Ethica/PartII/II08.lean
+II.9	II	EthicaPartII.Extended.II09FormalModeChain / ThroughII.II09WithFormalRole	Ethica/PartII/II09.lean; Ethica/Closed/FormalIdeas.lean
+II.9c	II	EthicaPartII.Extended.II09cConditional	Ethica/PartII/II09cII10.lean
+II.10	II	EthicaPartII.Extended.II10 / EthicaPartII.Extended.II10ForGodFromAbsenceCaseAgreement	Ethica/PartII/II09cII10.lean
+II.10c	II	EthicaPartII.Extended.II10c	Ethica/PartII/II09cII10.lean
+II.11	II	EthicaPartII.Extended.II11	Ethica/PartII/II11II12.lean
+II.11c	II	EthicaPartII.Extended.II11c	Ethica/PartII/II11II12.lean
+II.14	II	EthicaPartII.Extended.II14	Ethica/PartII/II14.lean
+II.16	II	EthicaPartII.Extended.II16 / ThroughIIConstitution.II16Perceived	Ethica/PartII/II16.lean; Ethica/Closed/AffectionPerception.lean
+V.40c	V	ThroughIIIAgency.V40cFromPartEffects	Ethica/Closed/PracticalIndependence.lean
+V.42x	V	ThroughVEternalKnowledge.V42CompareSameStages	Ethica/Closed/FreedomFromIntuition.lean
+V.34	V	ThroughVEternalKnowledge.V34 / ThroughVEternalKnowledge.V34NoDatedPassionWithoutThisBody	Ethica/Closed/IntellectualLoveAspects.lean
+I.7 範囲を限った別経路	I	EthicaPartI.Extended.I07FromObtaining	Ethica/I05I06Proof.lean
+I.24 分類との同値	I	EthicaPartI.Audit.i24EquivalentToProducedClassification	Ethica/I24Proof.lean
+I.25 局所補完の照合	I	EthicaPartI.Audit.i25TwoBridgesAgreeAtSharedPair	Ethica/I24cI25.lean
+I.27 解除の試みと作用因	I	EthicaPartI.Audit.i27EquivalentToSomeCauseAtAttempt / EthicaPartI.Audit.i29OperationInvariantWhenBothCasesAttempt	Ethica/I26I27Audit.lean
+I.29 作用の事例間比較	I	EthicaPure.Audit.i29OperationIffCauseTransport / EthicaPure.Audit.i29AndI33FailEvenWithI26I27OneActualAttempt / EthicaPure.Audit.i29AndI33HoldWhileFixedTargetsCauseChanges	Ethica/Pure/OperativeOrderModelAudit.lean
+I.33 秩序と神の一意性	I	EthicaPartI.Audit.i33B100AtPairIffSameOrder / EthicaPartI.Audit.i33UnderI29IffAllOrdersSame / EthicaPartI.Audit.i33DifferentLabelsWithUniqueGodAndSameEffects	Ethica/I32I33Audit.lean
+I.18 知性の範囲との区別	I	EthicaPartI.Audit.i18CanHoldWithoutB57Coverage	Ethica/I17I18Audit.lean
+II.5 候補の一意性を使わない形式因	II	EthicaClosed.CandidateNeutralIdeaLaws.II05ForActualIdea	Ethica/Closed/CandidateNeutralFormalIdeas.lean
+II.7 同じ中間観念を保つ経路	II	ThroughII.II07LiftAlongTagSection / ThroughII.II07ProjectTypedIdeaPath	Ethica/Closed/CoherentIdeaPaths.lean
+II.9 形式因の列を対象へ戻せる範囲	II	ThroughII.II09ProjectAlignedFormalPath	Ethica/Closed/CoherentIdeaPaths.lean
+II.11 類内有限性と存在の規定	II	ThroughIIConstitution.II11DeterminationIfFiniteKind	Ethica/Closed/ConstitutiveNecessity.lean
+II.13 身体の全事例での存在と内在事例	II	ThroughIIConstitution.II13PrimaryBodyNecessaryYetNotStable	Ethica/Closed/ConstitutiveNecessity.lean
+II.13 一次観念を固定する一意性の別経路	II	EthicaPartII.Vocabulary.II13DirectUniquenessFromUniquePrimary	Ethica/Closed/DirectObjectUniqueness.lean
+II.13c 感じられる身体と一次観念の同じ証人	II	ThroughIIConstitution.II13cSensedConstitutivePair	Ethica/Closed/SensedConstitution.lean
+II.15 部分観念の因果順序と真部分の区別	II	ThroughIIConstitution.II15OrderedPartsBeforeMereology	Ethica/Closed/OrderedBodyParts.lean
+II.16c1 主たる身体に作用する外部物体の列	II	ThroughIIConstitution.II16c1AlongActualContributorFamily	Ethica/Closed/ActualContributorFamily.lean
+II.16c2 同じ知覚に対応する共同作用	II	ThroughIIConstitution.II16ObservedEpisodeWithBothNatures	Ethica/Closed/ObservedEpisodeScope.lean
+II.21 対象と実在だけで定める結合	II	EthicaPartII.II21TagAndActualSufficeForReflectionUnion	Ethica/Closed/UnionScope.lean
+II.23 個別の身体作用についての反省の証人	II	ThroughIIConstitution.II23OwnReflectedAffectionWitness	Ethica/Closed/SelfAwarenessScope.lean
+II.44c2 共通性から永遠の相への第二経路	II	ThroughIIConstitution.II44c2CommonRoute	Ethica/Closed/RationalCertainty.lean
+II.38c 共通観念の存在に絞った別経路	II	ThroughIIConstitution.II38cWithoutReadoutTransfer	Ethica/Closed/CommonNotionScope.lean
+II.29c 孤立条件を除いた依存関係の検査	II	ThroughIIConstitution.II29cWithoutIsolationFlag	Ethica/Closed/OrdinaryOrderIndependence.lean
+II.24 一つの必要原因だけを補う比較	II	EthicaPartII.singleRequiredCoordinateSuffices / EthicaPartII.missingOtherCoordinateSurvives	Ethica/Closed/ExplanatoryAccessRepair.lean
+III.36c 同じ像の喪失を明記した経路	III	ThroughIIIEmbodied.III36cPresented	Ethica/Closed/AffectiveComparisons.lean
+III.45 像のうちで同じ相手を原因とする経路	III	ThroughIIIEmbodied.III45Presented	Ethica/Closed/TransferredAffects.lean
+III.47 先行する中立性と異なる二つの感情	III	ThroughIIIEmbodied.III47AtEarlierNeutrality	Ethica/Closed/TransferredAffects.lean
+III.50 同じ連想記録から希望または恐れを分類	III	ThroughIIIEmbodied.III50FromRecurrence	Ethica/Closed/AttributionAndVariation.lean
+III.59 能動する悲しみの排除と結論の同値	III	ThroughIIIEmbodied.III59IffExcludesActiveSadness	Ethica/Closed/ActiveAffectAudit.lean
+IV.53・54 徳と理性を否定する別経路	IV	ThroughIIIEmbodied.noVirtueOrReasonFromIII59Conclusion	Ethica/Closed/SelfLimitationAffects.lean
+IV.63 恐れが理性的な動機ではないこと	IV	ThroughIIIEmbodied.IV63FearCannotBeRationalOriginFromIII59	Ethica/Closed/RationalTimeAndFear.lean
+IV.67 受動の認定を用いない恐れの排除	IV	ThroughIIIEmbodied.IV67NoFearAsThisMotiveFromIII59	Ethica/Closed/FreeLifeAndAdequacy.lean
+V.18 同一の作用に限る別経路	V	ThroughIIIEmbodied.V18SameAdequateOriginFromIII59 / ThroughIIIEmbodied.V18FromIII59Conclusion	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.8 加算的な比較における増加の必要十分条件	V	ThroughIIIEmbodied.V08AdditiveNewCauseExactlyPositive	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.20 同じ善を享受する他者の像と、愛への支え	V	ThroughIIIEmbodied.V20SameGoodImaginedSupport	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.20 嫉妬について原文が引用する命題18の経路	V	ThroughIIIEmbodied.V20NoJealousyThroughV18	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.20 同じ喜びでは妬みの悲しみは成立しない	V	ThroughIIIEmbodied.V20NoEnvyInThisEnjoyedResponse	Ethica/Closed/CausalUnderstandingOfAffects.lean
+III.31 照合済みの模倣反応から同じ対象への支え	III	ThroughIIIEmbodied.III31OnMatchedImitatedEpisode	Ethica/Closed/ReciprocalImages.lean
+V.20 同じ反応で支えを得る段階と中立性	V	ThroughIIIEmbodied.V20SupportAtMatchedImitatedEpisode	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.19 返礼の実現を要する補完と、返礼を求めないという結論の同値	V	ThroughIIIEmbodied.V19FeasibilityPremiseIffNoAim	Ethica/Closed/CausalUnderstandingOfAffects.lean
+V.19 原文の三つの引用から同じ結果への相反する意図まで	V	EthicaPartV.Extended.V19OpposingAimsFromRepresentedLoss	Ethica/PartV/GodAndDuration.lean
+V.19 第三部命題5から局所的な両立排除を得る条件	V	EthicaPartV.Extended.V19LocalCoherenceThroughIII05	Ethica/PartV/GodAndDuration.lean
+III.53 当の自己観察による喜びと、他の寄与を差し引いた増分	III	EthicaPartIII.AssociatedPower.III53JoyCriterionForAttributedAdvance	Ethica/PartIII/AffectiveAssociation.lean
+III.53 二つの増分と他の寄与の差から強さを比べる	III	EthicaPartIII.AssociatedPower.III53StrictContributionOrderAfterOtherEffects	Ethica/PartIII/AffectiveAssociation.lean

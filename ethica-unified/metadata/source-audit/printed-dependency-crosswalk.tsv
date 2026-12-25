@@ -1,0 +1,1108 @@
+命題	証明区分	原文の引用ID	Lean照合の種類	依存経路の例	CNR行	原文での参照の形	参照の役割（確認分）	Lean照合起点
+II.1	主証明	I.25c	間接の宣言名参照	EthicaPartII.Extended.II01 → _private.Ethica.PartII.II01To03.0.EthicaPartII.Extended.commonModeAttribute → EthicaPartI.Extended.I25c	1590–1596	原文の番号・名称による指示		EthicaPartII.Extended.II01
+II.1	主証明	I.D5	間接の宣言名参照	EthicaPartII.Extended.II01 → _private.Ethica.PartII.II01To03.0.EthicaPartII.Extended.commonModeAttribute → EthicaPartI.Extended.ModeCannotBeSubstance → EthicaPartI.Core.D5	1590–1596	原文の番号・名称による指示		EthicaPartII.Extended.II01
+II.1	主証明	I.D6	宣言名への対応未登録		1590–1596	原文の番号・名称による指示		EthicaPartII.Extended.II01
+II.2	主証明	II.1	登録名の直接・間接参照なし		1614–1615	証明方法の指示		EthicaPartII.Extended.II02
+II.3	主証明	II.1	間接の宣言名参照	EthicaClosed.ThroughII.II03 → EthicaPartII.Extended.II03OnlyInGodWithSharedInherence → EthicaPartII.Extended.II03OnlyInGodRawUnderLocusLaw → EthicaPartII.Extended.II03OnlyInGodAsSubstance → EthicaPartII.Extended.II03 → EthicaPartII.Extended.II01	1623–1628	原文の番号・名称による指示		EthicaClosed.ThroughII.II03
+II.3	主証明	I.16	間接の宣言名参照	EthicaClosed.ThroughII.II03 → EthicaPartII.Extended.II03OnlyInGodWithSharedInherence → EthicaPartII.Extended.II03OnlyInGodRawUnderLocusLaw → EthicaPartII.Extended.II03OnlyInGodAsSubstance → EthicaPartII.Extended.II03 → EthicaPartI.Extended.I16	1623–1628	原文の番号・名称による指示		EthicaClosed.ThroughII.II03
+II.3	主証明	I.35	間接の宣言名参照	EthicaClosed.ThroughII.II03 → EthicaPartII.Extended.II03OnlyInGodWithSharedInherence → EthicaPartII.Extended.II03OnlyInGodRawUnderLocusLaw → EthicaPartII.Extended.II03OnlyInGodAsSubstance → EthicaPartII.Extended.II03 → EthicaPartI.Extended.I35	1623–1628	原文の番号・名称による指示		EthicaClosed.ThroughII.II03
+II.3	主証明	I.15	間接の宣言名参照	EthicaClosed.ThroughII.II03 → EthicaPartII.Extended.II03OnlyInGodWithSharedInherence → EthicaPartII.Extended.II03OnlyInGodRawUnderLocusLaw → EthicaPartII.Extended.II03OnlyInGodAsSubstance → EthicaPartII.Extended.II03 → EthicaPartI.Extended.I15	1623–1628	原文の番号・名称による指示		EthicaClosed.ThroughII.II03
+II.4	主証明	I.30	間接の宣言名参照	EthicaClosed.ThroughII.II04FixedContent → EthicaClosed.ComprehensiveContentLaws.fixedContent → EthicaPartI.Extended.I30	1661–1664	原文の番号・名称による指示		EthicaClosed.ThroughII.II04 / EthicaClosed.ThroughII.II04UniqueContent / EthicaClosed.ThroughII.II04FixedContent / EthicaClosed.ThroughII.II04ActualContentIffIntellectScope / EthicaClosed.ThroughII.II04SameTokenViaFormalMode
+II.4	主証明	I.14c1	間接の宣言名参照	EthicaClosed.ThroughII.II04FixedContent → EthicaClosed.ComprehensiveContentLaws.fixedContent → EthicaPartI.Extended.I14c1	1661–1664	原文の番号・名称による指示		EthicaClosed.ThroughII.II04 / EthicaClosed.ThroughII.II04UniqueContent / EthicaClosed.ThroughII.II04FixedContent / EthicaClosed.ThroughII.II04ActualContentIffIntellectScope / EthicaClosed.ThroughII.II04SameTokenViaFormalMode
+II.5	主証明	II.3	直接の宣言名参照	EthicaClosed.ThroughII.II05Comprehensive → EthicaClosed.ThroughII.II03	1675–1680	原文の番号・名称による指示		EthicaClosed.ThroughII.II05Comprehensive
+II.5	本文中の別証	I.25c	間接の宣言名参照	EthicaClosed.ThroughII.II05 → EthicaPartII.Extended.II05 → EthicaPartII.Extended.II01 → _private.Ethica.PartII.II01To03.0.EthicaPartII.Extended.commonModeAttribute → EthicaPartI.Extended.I25c	1680–1687	原文の番号・名称による指示		EthicaClosed.ThroughII.II05
+II.5	本文中の別証	I.10	間接の宣言名参照	EthicaClosed.ThroughII.II05 → EthicaPartII.Extended.II05 → EthicaPartII.Extended.II06 → EthicaPartI.Extended.I10	1680–1687	原文の番号・名称による指示		EthicaClosed.ThroughII.II05
+II.5	本文中の別証	I.A4	間接の宣言名参照	EthicaClosed.ThroughII.II05 → EthicaPartII.Extended.II05 → EthicaPartII.Extended.II01 → _private.Ethica.PartII.II01To03.0.EthicaPartII.Extended.commonModeAttribute → EthicaPartI.Extended.I11GivenCandidate → EthicaPartI.Extended.I07 → EthicaPartI.Extended.I06cMainRepaired → EthicaPartI.Extended.I06cAliter → EthicaPartI.Core.A4	1680–1687	原文の番号・名称による指示		EthicaClosed.ThroughII.II05
+II.6	主証明	I.10	間接の宣言名参照	EthicaClosed.ThroughII.II06 → EthicaPartII.Extended.II06 → EthicaPartI.Extended.I10	1695–1700	原文の番号・名称による指示		EthicaClosed.ThroughII.II06
+II.6	主証明	I.A4	登録名の直接・間接参照なし		1695–1700	原文の番号・名称による指示		EthicaClosed.ThroughII.II06
+II.7	主証明	I.A4	間接の宣言名参照	EthicaClosed.ThroughII.II07Actual → EthicaPartII.Extended.II07Tagged → EthicaPartI.Core.A4	1716–1717	原文の番号・名称による指示		EthicaClosed.ThroughII.II07Actual / EthicaClosed.ThroughII.II07ActualPaths
+II.8	主証明	II.7	登録名の直接・間接参照なし		1765–1766	原文の番号・名称による指示		EthicaPartII.Extended.II08Conditional
+II.8	主証明	II.7s	宣言名への対応未登録		1765–1766	原文の番号・名称による指示		EthicaPartII.Extended.II08Conditional
+II.9	主証明	II.8c	宣言名への対応未登録		1801–1811	原文の番号・名称による指示		EthicaPartII.Extended.II09FormalModeChain / EthicaClosed.ThroughII.II09WithFormalRole
+II.9	主証明	II.8s	宣言名への対応未登録		1801–1811	原文の番号・名称による指示		EthicaPartII.Extended.II09FormalModeChain / EthicaClosed.ThroughII.II09WithFormalRole
+II.9	主証明	II.6	間接の宣言名参照	EthicaClosed.ThroughII.II09WithFormalRole → EthicaClosed.ThroughII.II05 → EthicaPartII.Extended.II05 → EthicaPartII.Extended.II06	1801–1811	原文の番号・名称による指示		EthicaPartII.Extended.II09FormalModeChain / EthicaClosed.ThroughII.II09WithFormalRole
+II.9	主証明	I.28	登録名の直接・間接参照なし		1801–1811	原文の番号・名称による指示		EthicaPartII.Extended.II09FormalModeChain / EthicaClosed.ThroughII.II09WithFormalRole
+II.9	主証明	II.7	登録名の直接・間接参照なし		1801–1811	原文の番号・名称による指示		EthicaPartII.Extended.II09FormalModeChain / EthicaClosed.ThroughII.II09WithFormalRole
+II.10	主証明	I.7	直接の宣言名参照	EthicaPartII.Extended.II10 → EthicaPartI.Extended.I07	1833–1837	原文の番号・名称による指示		EthicaPartII.Extended.II10 / EthicaPartII.Extended.II10ForGodFromAbsenceCaseAgreement
+II.10	主証明	II.D2	宣言名への対応未登録		1833–1837	原文の番号・名称による指示		EthicaPartII.Extended.II10 / EthicaPartII.Extended.II10ForGodFromAbsenceCaseAgreement
+II.10	主証明	II.A1	宣言名への対応未登録		1833–1837	原文の番号・名称による指示		EthicaPartII.Extended.II10 / EthicaPartII.Extended.II10ForGodFromAbsenceCaseAgreement
+III.24	主証明	III.22	登録名の直接・間接参照なし		4201–4202	証明方法の指示		EthicaClosed.ThroughIIIEmbodied.III24 / EthicaClosed.ThroughIIIEmbodied.III24Presented
+III.1	主証明	II.40s	宣言名への対応未登録		3535–3557	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.III01
+III.1	主証明	II.11c	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.III01 → EthicaPartII.Extended.II11c	3535–3557	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.III01
+III.1	主証明	I.36	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.III01 → EthicaPartI.Extended.I36	3535–3557	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.III01
+III.1	主証明	III.D1	宣言名への対応未登録		3535–3557	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.III01
+III.1	主証明	II.9	宣言名への対応未登録		3535–3557	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.III01
+III.1	主証明	III.D2	宣言名への対応未登録		3535–3557	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.III01
+III.2	主証明	II.6	直接の宣言名参照	EthicaClosed.ThroughII.III02 → EthicaPartII.Extended.II06	3572–3583	原文の番号・名称による指示		EthicaClosed.ThroughII.III02
+III.2	主証明	II.D1	宣言名への対応未登録		3572–3583	原文の番号・名称による指示		EthicaClosed.ThroughII.III02
+III.2	主証明	II.11	登録名の直接・間接参照なし		3572–3583	原文の番号・名称による指示		EthicaClosed.ThroughII.III02
+III.3	主証明	II.11	間接の宣言名参照	EthicaClosed.ThroughIIIAgency.III03 → EthicaClosed.ThroughIIConstitution.II15 → EthicaClosed.ThroughIIConstitution.II13 → EthicaPartII.Extended.II11	3703–3713	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.III03
+III.3	主証明	II.13	間接の宣言名参照	EthicaClosed.ThroughIIIAgency.III03 → EthicaClosed.ThroughIIConstitution.II15 → EthicaClosed.ThroughIIConstitution.II13	3703–3713	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.III03
+III.3	主証明	II.15	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.III03 → EthicaClosed.ThroughIIConstitution.II15	3703–3713	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.III03
+III.3	主証明	II.38c	登録名の直接・間接参照なし		3703–3713	原文の番号・名称による指示	十全な観念があること	EthicaClosed.ThroughIIIAgency.III03
+III.3	主証明	II.29c	登録名の直接・間接参照なし		3703–3713	原文の番号・名称による指示	不十分な観念があること	EthicaClosed.ThroughIIIAgency.III03
+III.3	主証明	III.1	間接の宣言名参照	EthicaClosed.ThroughIIIAgency.III03 → EthicaClosed.ThroughIIIAgency.III03Located → EthicaClosed.ThroughIIIAgency.III03AtEachActualOrigin → EthicaClosed.ThroughIIIAgency.III01	3703–3713	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.III03
+III.4	主証明	明示引用なし	原文に明示引用なし		3729–3733	明示引用なし		EthicaClosed.ThroughIIIPersistence.III04
+III.5	主証明	III.4	間接の宣言名参照	EthicaClosed.ThroughIIIPersistence.III05 → EthicaPartIII.Extended.III05 → EthicaPartIII.Extended.III04	3742–3745	原文の番号・名称による指示		EthicaClosed.ThroughIIIPersistence.III05
+III.6	主証明	I.25c	間接の宣言名参照	EthicaClosed.ThroughIIIPersistence.III06 → EthicaPartIII.Extended.III06 → EthicaPartI.Extended.I25c	3753–3761	原文の番号・名称による指示		EthicaClosed.ThroughIIIPersistence.III06
+III.6	主証明	I.34	間接の宣言名参照	EthicaClosed.ThroughIIIPersistence.III06 → EthicaPartIII.Extended.III06 → EthicaPartI.Extended.I34	3753–3761	原文の番号・名称による指示		EthicaClosed.ThroughIIIPersistence.III06
+III.6	主証明	III.4	間接の宣言名参照	EthicaClosed.ThroughIIIPersistence.III06 → EthicaPartIII.Extended.III06 → EthicaPartIII.Extended.III04	3753–3761	原文の番号・名称による指示		EthicaClosed.ThroughIIIPersistence.III06
+III.6	主証明	III.5	間接の宣言名参照	EthicaClosed.ThroughIIIPersistence.III06 → EthicaPartIII.Extended.III06 → EthicaPartIII.Extended.III05	3753–3761	原文の番号・名称による指示		EthicaClosed.ThroughIIIPersistence.III06
+III.7	主証明	I.36	間接の宣言名参照	EthicaClosed.ThroughIIIPersistence.III07 → EthicaPartIII.Extended.III07 → EthicaPartI.Extended.I36	3768–3775	原文の番号・名称による指示		EthicaClosed.ThroughIIIPersistence.III07
+III.7	主証明	I.29	間接の宣言名参照	EthicaClosed.ThroughIIIPersistence.III07 → EthicaPartIII.Extended.III07 → EthicaPartI.Extended.I29	3768–3775	原文の番号・名称による指示		EthicaClosed.ThroughIIIPersistence.III07
+III.7	主証明	III.6	間接の宣言名参照	EthicaClosed.ThroughIIIPersistence.III07 → EthicaPartIII.Extended.III07 → EthicaPartIII.Extended.III06	3768–3775	原文の番号・名称による指示		EthicaClosed.ThroughIIIPersistence.III07
+III.8	主証明	III.4	間接の宣言名参照	EthicaClosed.ThroughIIIPersistence.III08 → EthicaPartIII.Extended.III08 → EthicaPartIII.Extended.III04	3783–3791	原文の番号・名称による指示		EthicaClosed.ThroughIIIPersistence.III08
+III.9	主証明	III.3	登録名の直接・間接参照なし		3799–3805	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III09
+III.9	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III09 → EthicaClosed.ThroughIIIPersistence.III07	3799–3805	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III09
+III.9	主証明	III.8	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III09 → EthicaClosed.ThroughIIIPersistence.III08	3799–3805	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III09
+III.9	主証明	II.23	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III09 → EthicaClosed.ThroughIIConstitution.II23	3799–3805	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III09
+III.10	主証明	III.5	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III10 → EthicaClosed.ThroughIIIPersistence.III05	3826–3835	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III10
+III.10	主証明	II.9c	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III10 → EthicaClosed.ThroughIIConstitution.II13 → EthicaClosed.ThroughIIConstitution.II09c	3826–3835	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III10
+III.10	主証明	II.11	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III10 → EthicaClosed.ThroughIIConstitution.II13 → EthicaPartII.Extended.II11	3826–3835	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III10
+III.10	主証明	II.13	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III10 → EthicaClosed.ThroughIIConstitution.II13	3826–3835	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III10
+III.10	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III10 → EthicaClosed.ThroughIIIPersistence.III07	3826–3835	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III10
+III.11	主証明	II.7	登録名の直接・間接参照なし		3844–3845	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III11
+III.11	主証明	II.14	登録名の直接・間接参照なし		3844–3845	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III11
+III.12	主証明	II.17	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III12 → EthicaClosed.ThroughIIIEmbodied.comparisonOfSameImage → EthicaClosed.ThroughIIConstitution.II17	3892–3905	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III12
+III.12	主証明	II.7	登録名の直接・間接参照なし		3892–3905	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III12
+III.12	主証明	II.17s	宣言名への対応未登録		3892–3905	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III12
+III.12	主証明	III.Post1	宣言名への対応未登録		3892–3905	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III12
+III.12	主証明	III.11	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III12 → EthicaClosed.ThroughIIIEmbodied.comparisonOfSameImage → EthicaClosed.ThroughIIIEmbodied.III11	3892–3905	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III12
+III.12	主証明	III.6	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III12 → EthicaClosed.ThroughIIIPersistence.III06	3892–3905	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III12
+III.12	主証明	III.9	登録名の直接・間接参照なし		3892–3905	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III12
+III.13	主証明	III.12	登録名の直接・間接参照なし		3913–3921	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III13
+III.13	主証明	II.17	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III13 → EthicaClosed.ThroughIIIEmbodied.comparisonOfSameImage → EthicaClosed.ThroughIIConstitution.II17	3913–3921	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III13
+III.13	主証明	III.9	登録名の直接・間接参照なし		3913–3921	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III13
+IV.1	主証明	II.35	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV01 → EthicaClosed.ThroughIIConstitution.II35	5996–6003	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV01
+IV.1	主証明	II.33	間接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV01 → EthicaClosed.ThroughIIConstitution.II35 → EthicaClosed.ThroughIIConstitution.II33	5996–6003	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV01
+IV.1	主証明	II.32	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV01 → EthicaClosed.ThroughIIConstitution.II32	5996–6003	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV01
+IV.1	主証明	III.4	間接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV01 → EthicaClosed.ThroughIIIAgency.IV01PositiveInTrueScope → EthicaClosed.ThroughIIIPersistence.III04	5996–6003	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV01
+IV.2	主証明	III.D2	宣言名への対応未登録		6041–6045	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV02
+IV.2	主証明	III.D1	宣言名への対応未登録		6041–6045	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV02
+IV.3	主証明	IV.A1	宣言名への対応未登録		6053–6057	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV03
+IV.4	主証明	I.24c	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV04 → EthicaPartI.Extended.I24c	6066–6093	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV04
+IV.4	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV04 → EthicaClosed.ThroughIIIPersistence.III07	6066–6093	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV04
+IV.4	主証明	I.34	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV04 → EthicaPartI.Extended.I34	6066–6093	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV04
+IV.4	主証明	III.4	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV04 → EthicaClosed.ThroughIIIPersistence.III04	6066–6093	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV04
+IV.4	主証明	III.6	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV04 → EthicaClosed.ThroughIIIPersistence.III06	6066–6093	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV04
+IV.4	主証明	IV.3	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV04 → EthicaClosed.ThroughIIIAgency.IV03	6066–6093	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV04
+IV.4	主証明	I.16	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV04 → EthicaPartI.Extended.I16	6066–6093	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV04
+IV.4	主証明	I.21	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV04 → EthicaPartI.Extended.I21	6066–6093	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV04
+IV.5	主証明	III.D1	宣言名への対応未登録		6109–6113	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV05 / EthicaClosed.ThroughIIIAgency.IV05FromCause
+IV.5	主証明	III.D2	宣言名への対応未登録		6109–6113	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV05 / EthicaClosed.ThroughIIIAgency.IV05FromCause
+IV.5	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV05FromCause → EthicaClosed.ThroughIIIPersistence.III07	6109–6113	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV05 / EthicaClosed.ThroughIIIAgency.IV05FromCause
+IV.5	主証明	II.16	間接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV05FromCause → EthicaClosed.ThroughIIConstitution.II16Perceived → EthicaPartII.Extended.II16	6109–6113	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV05 / EthicaClosed.ThroughIIIAgency.IV05FromCause
+IV.6	主証明	IV.5	登録名の直接・間接参照なし		6122–6125	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV06 / EthicaClosed.ThroughIIIAgency.IV06WithCause
+IV.6	主証明	IV.3	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV06WithCause → EthicaClosed.ThroughIIIAgency.IV03	6122–6125	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV06 / EthicaClosed.ThroughIIIAgency.IV06WithCause
+IV.7	主証明	III.GenAffD	宣言名への対応未登録		6133–6147	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV07
+IV.7	主証明	IV.5	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV07 → EthicaClosed.ThroughIIIAgency.IV05	6133–6147	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV07
+IV.7	主証明	II.6	登録名の直接・間接参照なし		6133–6147	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV07
+IV.7	主証明	III.5	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV07 → EthicaClosed.ThroughIIIPersistence.III05	6133–6147	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV07
+IV.7	主証明	IV.A1	宣言名への対応未登録		6133–6147	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV07
+IV.7	主証明	II.12	直接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIIIAgency.IV07 → EthicaClosed.ThroughIIConstitution.II12ForPrimary	6133–6147	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV07
+IV.8	主証明	IV.D1	宣言名への対応未登録		6163–6177	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV08
+IV.8	主証明	IV.D2	宣言名への対応未登録		6163–6177	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV08
+IV.8	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV08 → EthicaClosed.ThroughIIIPersistence.III07	6163–6177	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV08
+IV.8	主証明	III.11s	宣言名への対応未登録		6163–6177	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV08
+IV.8	主証明	II.22	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV08 → EthicaClosed.ThroughIIConstitution.II22	6163–6177	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV08
+IV.8	主証明	II.21	間接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV08 → EthicaClosed.ThroughIIConstitution.II22 → EthicaClosed.ThroughIIConstitution.II21	6163–6177	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV08
+IV.8	主証明	II.21s	宣言名への対応未登録		6163–6177	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV08
+IV.8	主証明	III.GenAffD	宣言名への対応未登録		6163–6177	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV08
+IV.9	主証明	II.17s	宣言名への対応未登録		6184–6193	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV09 / EthicaClosed.ThroughIIIEmbodied.IV09Compare
+IV.9	主証明	II.16c2	宣言名への対応未登録		6184–6193	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV09 / EthicaClosed.ThroughIIIEmbodied.IV09Compare
+IV.9	主証明	III.GenAffD	宣言名への対応未登録		6184–6193	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV09 / EthicaClosed.ThroughIIIEmbodied.IV09Compare
+IV.9	主証明	II.17	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV09 → EthicaClosed.ThroughIIConstitution.II17	6184–6193	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV09 / EthicaClosed.ThroughIIIEmbodied.IV09Compare
+IV.10	主証明	IV.9	登録名の直接・間接参照なし		6220–6225	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV10
+IV.11	主証明	I.33s1	宣言名への対応未登録		6241–6246	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV11
+IV.11	主証明	IV.9	登録名の直接・間接参照なし		6241–6246	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV11
+IV.12	主証明	IV.D3	宣言名への対応未登録		6254–6261	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV12
+IV.12	主証明	IV.D4	宣言名への対応未登録		6254–6261	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV12
+IV.12	主証明	III.18	登録名の直接・間接参照なし		6254–6261	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV12
+IV.13	主証明	IV.D3	宣言名への対応未登録		6287–6298	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV13
+IV.13	主証明	II.18	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV13 → EthicaClosed.ThroughIIConstitution.II18	6287–6298	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV13
+IV.13	主証明	II.18s	宣言名への対応未登録		6287–6298	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV13
+IV.13	主証明	II.17c	宣言名への対応未登録		6287–6298	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV13
+IV.13	主証明	IV.9	登録名の直接・間接参照なし		6287–6298	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV13
+IV.14	主証明	III.GenAffD	宣言名への対応未登録		6305–6312	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV14TruthAspect / EthicaClosed.ThroughIIIAgency.IV14AffectAspect
+IV.14	主証明	IV.1	登録名の直接・間接参照なし		6305–6312	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV14TruthAspect / EthicaClosed.ThroughIIIAgency.IV14AffectAspect
+IV.14	主証明	IV.8	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV14AffectAspect → EthicaClosed.ThroughIIIAgency.IV08	6305–6312	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV14TruthAspect / EthicaClosed.ThroughIIIAgency.IV14AffectAspect
+IV.14	主証明	IV.7	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV14AffectAspect → EthicaClosed.ThroughIIIAgency.IV07	6305–6312	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV14TruthAspect / EthicaClosed.ThroughIIIAgency.IV14AffectAspect
+IV.15	主証明	IV.8	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV15 → EthicaClosed.ThroughIIIAgency.IV08	6321–6337	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV15
+IV.15	主証明	III.AffD1	宣言名への対応未登録		6321–6337	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV15
+IV.15	主証明	III.37	登録名の直接・間接参照なし		6321–6337	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV15
+IV.15	主証明	III.3	登録名の直接・間接参照なし		6321–6337	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV15
+IV.15	主証明	III.D2	宣言名への対応未登録		6321–6337	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV15
+IV.15	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV15 → EthicaClosed.ThroughIIIPersistence.III07	6321–6337	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV15
+IV.15	主証明	IV.5	登録名の直接・間接参照なし		6321–6337	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV15
+IV.15	主証明	IV.3	間接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV15 → EthicaClosed.ThroughIIIAgency.IV06WithCause → EthicaClosed.ThroughIIIAgency.IV03	6321–6337	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV15
+IV.15	主証明	IV.7	登録名の直接・間接参照なし		6321–6337	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV15
+IV.16	主証明	IV.9c	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV16 → EthicaClosed.ThroughIIIEmbodied.IV09c	6345–6352	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV16 / EthicaClosed.ThroughIIIEmbodied.IV16WithFixedPresentation
+IV.16	主証明	IV.15	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV16 → EthicaClosed.ThroughIIIEmbodied.easierFromSameComparison → EthicaClosed.ThroughIIIAgency.IV15	6345–6352	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV16 / EthicaClosed.ThroughIIIEmbodied.IV16WithFixedPresentation
+IV.17	主証明	IV.16	登録名の直接・間接参照なし		6361–6362	証明方法の指示		EthicaClosed.ThroughIIIEmbodied.IV17
+IV.17	主証明	IV.12c	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV17 → EthicaClosed.ThroughIIIEmbodied.IV12c	6361–6362	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV17
+IV.18	主証明	III.AffD1	宣言名への対応未登録		6384–6393	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV18
+IV.18	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV18 → EthicaClosed.ThroughIIIPersistence.III07	6384–6393	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV18
+IV.18	主証明	III.11s	宣言名への対応未登録		6384–6393	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV18
+IV.19	主証明	IV.8	登録名の直接・間接参照なし		6453–6460	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV19
+IV.19	主証明	III.28	宣言名への対応未登録		6453–6460	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV19
+IV.19	主証明	III.9s	宣言名への対応未登録		6453–6460	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV19
+IV.19	主証明	III.AffD1	宣言名への対応未登録		6453–6460	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV19
+IV.20	主証明	IV.D8	宣言名への対応未登録		6469–6475	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV20
+IV.20	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIVVirtue.IV20 → EthicaClosed.ThroughIIIPersistence.III07	6469–6475	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV20
+IV.20	主証明	III.4	間接の宣言名参照	EthicaClosed.ThroughIVVirtue.IV20 → EthicaClosed.ThroughIIIPersistence.III07 → EthicaPartIII.Extended.III07 → EthicaPartIII.Extended.III06 → EthicaPartIII.Extended.III04	6469–6475	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV20
+IV.20	主証明	III.6	間接の宣言名参照	EthicaClosed.ThroughIVVirtue.IV20 → EthicaClosed.ThroughIIIPersistence.III07 → EthicaPartIII.Extended.III07 → EthicaPartIII.Extended.III06	6469–6475	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV20
+IV.21	主証明	III.AffD1	宣言名への対応未登録		6501–6505	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV21
+IV.21	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIVVirtue.IV21 → EthicaClosed.ThroughIIIPersistence.III07	6501–6505	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV21
+IV.22	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIVVirtue.IV22 → EthicaClosed.ThroughIIIPersistence.III07	6513–6517	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV22
+IV.22	主証明	IV.D8	宣言名への対応未登録		6513–6517	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV22
+IV.22c	系の論証	IV.22	直接の宣言名参照	EthicaClosed.ThroughIVVirtue.IV22cForVirtue → EthicaClosed.ThroughIVVirtue.IV22	6520–6523	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV22cForVirtue / EthicaClosed.ThroughIVVirtue.IV22cFirstInConception
+IV.22c	系の論証	IV.21	直接の宣言名参照	EthicaClosed.ThroughIVVirtue.IV22cForVirtue → EthicaClosed.ThroughIVVirtue.IV21	6520–6523	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV22cForVirtue / EthicaClosed.ThroughIVVirtue.IV22cFirstInConception
+IV.23	主証明	III.1	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV23 → EthicaClosed.ThroughIIIAgency.III01	6533–6541	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV23
+IV.23	主証明	III.D1	宣言名への対応未登録		6533–6541	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV23
+IV.23	主証明	III.D2	宣言名への対応未登録		6533–6541	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV23
+IV.23	主証明	IV.D8	宣言名への対応未登録		6533–6541	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV23
+IV.24	主証明	IV.D8	宣言名への対応未登録		6550–6555	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV24 / EthicaClosed.ThroughIVAgency.IV24FromIdea / EthicaClosed.ThroughIVAgency.IV24OriginSplit
+IV.24	主証明	III.3	登録名の直接・間接参照なし		6550–6555	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV24 / EthicaClosed.ThroughIVAgency.IV24FromIdea / EthicaClosed.ThroughIVAgency.IV24OriginSplit
+IV.24	主証明	IV.22c	直接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIVVirtue.IV24 → EthicaClosed.ThroughIVVirtue.IV22cForVirtue	6550–6555	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV24 / EthicaClosed.ThroughIVAgency.IV24FromIdea / EthicaClosed.ThroughIVAgency.IV24OriginSplit
+IV.25	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIVVirtue.IV25 → EthicaClosed.ThroughIIIPersistence.III07	6562–6569	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV25 / EthicaClosed.ThroughIVVirtue.IV25FromPriority
+IV.25	主証明	III.6	直接の宣言名参照	EthicaClosed.ThroughIVVirtue.IV25 → EthicaClosed.ThroughIIIPersistence.III06	6562–6569	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV25 / EthicaClosed.ThroughIVVirtue.IV25FromPriority
+IV.25	主証明	IV.22c	直接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIVVirtue.IV25FromPriority → EthicaClosed.ThroughIVVirtue.IV22cForVirtue	6562–6569	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.IV25 / EthicaClosed.ThroughIVVirtue.IV25FromPriority
+IV.26	主証明	III.7	間接の宣言名参照	EthicaClosed.ThroughIVAgency.IV26RationalEffort → EthicaClosed.ThroughIVVirtue.IV22cForVirtue → EthicaClosed.ThroughIIIPersistence.III07	6577–6592	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV26RationalEffort / EthicaClosed.ThroughIVVirtue.IV26 / EthicaClosed.ThroughIVAgency.IV26FromRegisteredPremises
+IV.26	主証明	III.6	間接の宣言名参照	EthicaClosed.ThroughIVVirtue.IV26 → EthicaClosed.ThroughIVVirtue.IV25 → EthicaClosed.ThroughIIIPersistence.III06	6577–6592	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV26RationalEffort / EthicaClosed.ThroughIVVirtue.IV26 / EthicaClosed.ThroughIVAgency.IV26FromRegisteredPremises
+IV.26	主証明	III.9s	宣言名への対応未登録		6577–6592	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV26RationalEffort / EthicaClosed.ThroughIVVirtue.IV26 / EthicaClosed.ThroughIVAgency.IV26FromRegisteredPremises
+IV.26	主証明	II.40s2	宣言名への対応未登録		6577–6592	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV26RationalEffort / EthicaClosed.ThroughIVVirtue.IV26 / EthicaClosed.ThroughIVAgency.IV26FromRegisteredPremises
+IV.26	主証明	II.40	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV26RationalEffort → EthicaClosed.ThroughIIConstitution.II40	6577–6592	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV26RationalEffort / EthicaClosed.ThroughIVVirtue.IV26 / EthicaClosed.ThroughIVAgency.IV26FromRegisteredPremises
+IV.26	主証明	IV.22c	直接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIVAgency.IV26RationalEffort → EthicaClosed.ThroughIVVirtue.IV22cForVirtue	6577–6592	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV26RationalEffort / EthicaClosed.ThroughIVVirtue.IV26 / EthicaClosed.ThroughIVAgency.IV26FromRegisteredPremises
+IV.26	主証明	IV.25	直接の宣言名参照	EthicaClosed.ThroughIVVirtue.IV26 → EthicaClosed.ThroughIVVirtue.IV25	6577–6592	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV26RationalEffort / EthicaClosed.ThroughIVVirtue.IV26 / EthicaClosed.ThroughIVAgency.IV26FromRegisteredPremises
+IV.26	主証明	IV.D1	宣言名への対応未登録		6577–6592	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV26RationalEffort / EthicaClosed.ThroughIVVirtue.IV26 / EthicaClosed.ThroughIVAgency.IV26FromRegisteredPremises
+III.14	主証明	II.18	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III14 → EthicaClosed.ThroughIIConstitution.II18	3942–3949	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III14
+III.14	主証明	II.16c2	宣言名への対応未登録		3942–3949	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III14
+III.14	主証明	III.D3	宣言名への対応未登録		3942–3949	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III14
+III.15	主証明	III.Post1	宣言名への対応未登録		3956–3966	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III15
+III.15	主証明	III.14	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III15 → EthicaClosed.ThroughIIIEmbodied.III14	3956–3966	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III15
+III.15	主証明	III.11s	宣言名への対応未登録		3956–3966	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III15
+III.15c	系の論証	III.14	現行グラフの照合起点なし		3974–3980	原文の番号・名称による指示		
+III.15c	系の論証	III.11s	現行グラフの照合起点なし		3974–3980	原文の番号・名称による指示		
+III.15c	系の論証	III.12	現行グラフの照合起点なし		3974–3980	原文の番号・名称による指示		
+III.15c	系の論証	III.13c	現行グラフの照合起点なし		3974–3980	原文の番号・名称による指示		
+III.15c	系の論証	III.13s	現行グラフの照合起点なし		3974–3980	原文の番号・名称による指示		
+III.16	主証明	III.14	登録名の直接・間接参照なし		4001–4008	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III16
+III.16	主証明	III.15	登録名の直接・間接参照なし		4001–4008	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III16
+III.16	主証明	III.15c	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III16 → EthicaClosed.ThroughIIIEmbodied.III15c	4001–4008	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III16
+III.17	主証明	III.13s	宣言名への対応未登録		4016–4021	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III17
+III.17	主証明	III.16	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III17 → EthicaClosed.ThroughIIIEmbodied.III16	4016–4021	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III17
+III.18	主証明	II.17	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III18 → EthicaClosed.ThroughIIConstitution.II17	4047–4057	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III18
+III.18	主証明	II.17c	宣言名への対応未登録		4047–4057	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III18
+III.18	主証明	II.44s	宣言名への対応未登録		4047–4057	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III18
+III.18	主証明	II.16c2	宣言名への対応未登録		4047–4057	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III18
+III.19	主証明	III.12	登録名の直接・間接参照なし		4090–4100	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III19
+III.19	主証明	III.13s	宣言名への対応未登録		4090–4100	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III19
+III.19	主証明	II.17	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III19 → EthicaClosed.ThroughIIIEmbodied.III19Presented → EthicaClosed.ThroughIIIEmbodied.lovedPresentedImageEffort → EthicaClosed.ThroughIIConstitution.II17	4090–4100	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III19
+III.19	主証明	III.11s	宣言名への対応未登録		4090–4100	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III19
+III.20	主証明	III.13	登録名の直接・間接参照なし		4107–4114	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III20
+III.20	主証明	III.13s	宣言名への対応未登録		4107–4114	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III20
+III.20	主証明	III.11s	宣言名への対応未登録		4107–4114	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III20
+III.21	主証明	III.19	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III21Direction → EthicaClosed.ThroughIIIEmbodied.III19	4123–4135	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III21Direction / EthicaClosed.ThroughIIIEmbodied.III21PresentedDirection
+III.21	主証明	III.11s	宣言名への対応未登録		4123–4135	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III21Direction / EthicaClosed.ThroughIIIEmbodied.III21PresentedDirection
+III.22	主証明	III.21	登録名の直接・間接参照なし		4145–4151	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III22 / EthicaClosed.ThroughIIIEmbodied.III22Presented
+III.22	主証明	III.13s	宣言名への対応未登録		4145–4151	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III22 / EthicaClosed.ThroughIIIEmbodied.III22Presented
+III.23	主証明	III.11s	宣言名への対応未登録		4174–4184	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III23Direction / EthicaClosed.ThroughIIIEmbodied.III23PresentedDirection
+III.23	主証明	III.20	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III23Direction → EthicaClosed.ThroughIIIEmbodied.III20	4174–4184	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III23Direction / EthicaClosed.ThroughIIIEmbodied.III23PresentedDirection
+III.23	主証明	III.13	登録名の直接・間接参照なし		4174–4184	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III23Direction / EthicaClosed.ThroughIIIEmbodied.III23PresentedDirection
+IV.27	主証明	IV.26	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV27Positive → EthicaClosed.ThroughIVVirtue.IV26	6600–6608	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV27 / EthicaClosed.ThroughIVAgency.IV27Positive / EthicaClosed.ThroughIVAgency.IV27AtDerivedTarget
+IV.27	主証明	II.41	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV27Positive → EthicaClosed.ThroughIIConstitution.II41	6600–6608	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV27 / EthicaClosed.ThroughIVAgency.IV27Positive / EthicaClosed.ThroughIVAgency.IV27AtDerivedTarget
+IV.27	主証明	II.43	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV27Positive → EthicaClosed.ThroughIIConstitution.II43	6600–6608	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV27 / EthicaClosed.ThroughIVAgency.IV27Positive / EthicaClosed.ThroughIVAgency.IV27AtDerivedTarget
+IV.27	主証明	II.43s	宣言名への対応未登録		6600–6608	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV27 / EthicaClosed.ThroughIVAgency.IV27Positive / EthicaClosed.ThroughIVAgency.IV27AtDerivedTarget
+IV.27	主証明	II.40s	宣言名への対応未登録		6600–6608	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV27 / EthicaClosed.ThroughIVAgency.IV27Positive / EthicaClosed.ThroughIVAgency.IV27AtDerivedTarget
+IV.28	主証明	I.D6	宣言名への対応未登録		6615–6625	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV28 / EthicaClosed.ThroughIVAgency.IV28OrdersForSameTargets / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveAndAct / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveActAndIntrinsicEffort
+IV.28	主証明	I.15	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV28 → EthicaPartI.Extended.I15	6615–6625	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV28 / EthicaClosed.ThroughIVAgency.IV28OrdersForSameTargets / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveAndAct / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveActAndIntrinsicEffort
+IV.28	主証明	IV.26	間接の宣言名参照	EthicaClosed.ThroughIVAgency.IV28 → EthicaClosed.ThroughIVAgency.IV27 → EthicaClosed.ThroughIVAgency.IV27Positive → EthicaClosed.ThroughIVVirtue.IV26	6615–6625	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV28 / EthicaClosed.ThroughIVAgency.IV28OrdersForSameTargets / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveAndAct / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveActAndIntrinsicEffort
+IV.28	主証明	IV.27	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV28 → EthicaClosed.ThroughIVAgency.IV27	6615–6625	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV28 / EthicaClosed.ThroughIVAgency.IV28OrdersForSameTargets / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveAndAct / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveActAndIntrinsicEffort
+IV.28	主証明	IV.D1	宣言名への対応未登録		6615–6625	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV28 / EthicaClosed.ThroughIVAgency.IV28OrdersForSameTargets / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveAndAct / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveActAndIntrinsicEffort
+IV.28	主証明	III.1	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV28 → EthicaClosed.ThroughIIIAgency.III01	6615–6625	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV28 / EthicaClosed.ThroughIVAgency.IV28OrdersForSameTargets / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveAndAct / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveActAndIntrinsicEffort
+IV.28	主証明	III.3	登録名の直接・間接参照なし		6615–6625	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV28 / EthicaClosed.ThroughIVAgency.IV28OrdersForSameTargets / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveAndAct / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveActAndIntrinsicEffort
+IV.28	主証明	IV.23	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV28 → EthicaClosed.ThroughIVAgency.IV23	6615–6625	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV28 / EthicaClosed.ThroughIVAgency.IV28OrdersForSameTargets / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveAndAct / EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveActAndIntrinsicEffort
+IV.29	主証明	II.10c	登録名の直接・間接参照なし		6634–6647	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV29 / EthicaClosed.ThroughIVAgency.IV29Power
+IV.29	主証明	I.28	登録名の直接・間接参照なし		6634–6647	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV29 / EthicaClosed.ThroughIVAgency.IV29Power
+IV.29	主証明	II.6	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV29Power → EthicaPartII.Extended.II06	6634–6647	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV29 / EthicaClosed.ThroughIVAgency.IV29Power
+IV.29	主証明	IV.8	登録名の直接・間接参照なし		6634–6647	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV29 / EthicaClosed.ThroughIVAgency.IV29Power
+IV.29	主証明	III.11s	宣言名への対応未登録		6634–6647	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV29 / EthicaClosed.ThroughIVAgency.IV29Power
+IV.30	主証明	IV.8	登録名の直接・間接参照なし		6655–6665	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV30 / EthicaClosed.ThroughIVAgency.IV30DestructiveBodyEpisode
+IV.30	主証明	III.11s	宣言名への対応未登録		6655–6665	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV30 / EthicaClosed.ThroughIVAgency.IV30DestructiveBodyEpisode
+IV.30	主証明	III.4	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV30 → EthicaClosed.ThroughIIIPersistence.III04	6655–6665	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV30 / EthicaClosed.ThroughIVAgency.IV30DestructiveBodyEpisode
+IV.30	主証明	III.5	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV30 → EthicaClosed.ThroughIIIPersistence.III05	6655–6665	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV30 / EthicaClosed.ThroughIVAgency.IV30DestructiveBodyEpisode
+IV.31	主証明	IV.30	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV31 → EthicaClosed.ThroughIVAgency.IV30	6672–6679	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV31 / EthicaClosed.ThroughIVAgency.IV31GoodFromWitnessedTransfer
+IV.31	主証明	IV.A3	宣言名への対応未登録		6672–6679	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV31 / EthicaClosed.ThroughIVAgency.IV31GoodFromWitnessedTransfer
+IV.31	主証明	III.6	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV31 → EthicaClosed.ThroughIIIPersistence.III06	6672–6679	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV31 / EthicaClosed.ThroughIVAgency.IV31GoodFromWitnessedTransfer
+IV.31c	系の論証	IV.29	現行グラフの照合起点なし		6681–6691	原文の番号・名称による指示		
+IV.31c	系の論証	IV.30	現行グラフの照合起点なし		6681–6691	原文の番号・名称による指示		
+IV.32	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV32NoPositiveGroundAtPassiveEffect → EthicaClosed.ThroughIIIPersistence.III07	6699–6703	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV32 / EthicaClosed.ThroughIVAgency.IV32NoPositiveGroundAtPassiveEffect
+IV.32	主証明	III.3s	宣言名への対応未登録		6699–6703	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV32 / EthicaClosed.ThroughIVAgency.IV32NoPositiveGroundAtPassiveEffect
+IV.33	主証明	III.D1	宣言名への対応未登録		6722–6731	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV33 / EthicaClosed.ThroughIVAgency.IV33FromLocatedPassions
+IV.33	主証明	III.D2	宣言名への対応未登録		6722–6731	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV33 / EthicaClosed.ThroughIVAgency.IV33FromLocatedPassions
+IV.33	主証明	III.7	登録名の直接・間接参照なし		6722–6731	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV33 / EthicaClosed.ThroughIVAgency.IV33FromLocatedPassions
+IV.33	主証明	III.56	登録名の直接・間接参照なし		6722–6731	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV33 / EthicaClosed.ThroughIVAgency.IV33FromLocatedPassions
+IV.33	主証明	III.51	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV33 → EthicaClosed.ThroughIIIEmbodied.III51Both → EthicaClosed.ThroughIIIEmbodied.III51	6722–6731	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV33 / EthicaClosed.ThroughIVAgency.IV33FromLocatedPassions
+IV.34	主証明	III.16	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV34BySimilarity → EthicaClosed.ThroughIIIEmbodied.III16	6738–6750	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV34BySimilarity / EthicaClosed.ThroughIVAgency.IV34ContrarietyAtBothDestructiveEpisodes
+IV.34	主証明	III.32	登録名の直接・間接参照なし		6738–6750	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV34BySimilarity / EthicaClosed.ThroughIVAgency.IV34ContrarietyAtBothDestructiveEpisodes
+IV.34	主証明	III.32s	宣言名への対応未登録		6738–6750	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV34BySimilarity / EthicaClosed.ThroughIVAgency.IV34ContrarietyAtBothDestructiveEpisodes
+IV.34	主証明	III.55s	宣言名への対応未登録		6738–6750	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV34BySimilarity / EthicaClosed.ThroughIVAgency.IV34ContrarietyAtBothDestructiveEpisodes
+IV.34	主証明	III.AffD7	宣言名への対応未登録		6738–6750	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV34BySimilarity / EthicaClosed.ThroughIVAgency.IV34ContrarietyAtBothDestructiveEpisodes
+IV.34	主証明	III.40	登録名の直接・間接参照なし		6738–6750	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV34BySimilarity / EthicaClosed.ThroughIVAgency.IV34ContrarietyAtBothDestructiveEpisodes
+IV.34	主証明	III.40s	宣言名への対応未登録		6738–6750	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV34BySimilarity / EthicaClosed.ThroughIVAgency.IV34ContrarietyAtBothDestructiveEpisodes
+IV.34	主証明	III.39	登録名の直接・間接参照なし		6738–6750	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV34BySimilarity / EthicaClosed.ThroughIVAgency.IV34ContrarietyAtBothDestructiveEpisodes
+IV.34	主証明	IV.30	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV34BySimilarity → EthicaClosed.ThroughIVAgency.IV30	6738–6750	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV34BySimilarity / EthicaClosed.ThroughIVAgency.IV34ContrarietyAtBothDestructiveEpisodes
+IV.34	主証明	III.59	登録名の直接・間接参照なし		6738–6750	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV34BySimilarity / EthicaClosed.ThroughIVAgency.IV34ContrarietyAtBothDestructiveEpisodes
+IV.35	主証明	IV.33	登録名の直接・間接参照なし		6778–6794	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV35 / EthicaClosed.ThroughIVAgency.IV35ReasonedDeedsAndScopedCounterpartGood
+IV.35	主証明	IV.34	登録名の直接・間接参照なし		6778–6794	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV35 / EthicaClosed.ThroughIVAgency.IV35ReasonedDeedsAndScopedCounterpartGood
+IV.35	主証明	III.3	登録名の直接・間接参照なし		6778–6794	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV35 / EthicaClosed.ThroughIVAgency.IV35ReasonedDeedsAndScopedCounterpartGood
+IV.35	主証明	III.D2	宣言名への対応未登録		6778–6794	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV35 / EthicaClosed.ThroughIVAgency.IV35ReasonedDeedsAndScopedCounterpartGood
+IV.35	主証明	IV.19	登録名の直接・間接参照なし		6778–6794	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV35 / EthicaClosed.ThroughIVAgency.IV35ReasonedDeedsAndScopedCounterpartGood
+IV.35	主証明	II.41	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV35 → EthicaClosed.ThroughIIConstitution.II41	6778–6794	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV35 / EthicaClosed.ThroughIVAgency.IV35ReasonedDeedsAndScopedCounterpartGood
+IV.35	主証明	IV.31c	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV35 → EthicaClosed.ThroughIVAgency.IV31c	6778–6794	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV35 / EthicaClosed.ThroughIVAgency.IV35ReasonedDeedsAndScopedCounterpartGood
+IV.35c1	系の論証	IV.31c	現行グラフの照合起点なし		6796–6803	原文の番号・名称による指示		
+IV.35c1	系の論証	III.D2	現行グラフの照合起点なし		6796–6803	原文の番号・名称による指示		
+IV.35c1	系の論証	IV.35	現行グラフの照合起点なし		6796–6803	原文の番号・名称による指示		
+IV.35c2	系の論証	IV.20	現行グラフの照合起点なし		6805–6814	原文の番号・名称による指示		
+IV.35c2	系の論証	IV.D8	現行グラフの照合起点なし		6805–6814	原文の番号・名称による指示		
+IV.35c2	系の論証	III.3	現行グラフの照合起点なし		6805–6814	原文の番号・名称による指示		
+IV.35c2	系の論証	IV.35	現行グラフの照合起点なし		6805–6814	原文の番号・名称による指示		
+IV.35c2	系の論証	IV.35c1	現行グラフの照合起点なし		6805–6814	原文の番号・名称による指示		
+IV.36	主証明	IV.24	登録名の直接・間接参照なし		6840–6846	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV36 / EthicaClosed.ThroughIIConstitution.IV36GreatestIffDivineBearer
+IV.36	主証明	IV.26	間接の宣言名参照	EthicaClosed.ThroughIVAgency.IV36 → EthicaClosed.ThroughIVAgency.IV28 → EthicaClosed.ThroughIVAgency.IV27 → EthicaClosed.ThroughIVAgency.IV27Positive → EthicaClosed.ThroughIVVirtue.IV26	6840–6846	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV36 / EthicaClosed.ThroughIIConstitution.IV36GreatestIffDivineBearer
+IV.36	主証明	IV.28	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV36 → EthicaClosed.ThroughIVAgency.IV28	6840–6846	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV36 / EthicaClosed.ThroughIIConstitution.IV36GreatestIffDivineBearer
+IV.36	主証明	II.47	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV36 → EthicaClosed.ThroughIIConstitution.II47	6840–6846	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV36 / EthicaClosed.ThroughIIConstitution.IV36GreatestIffDivineBearer
+IV.36	主証明	II.47s	宣言名への対応未登録		6840–6846	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV36 / EthicaClosed.ThroughIIConstitution.IV36GreatestIffDivineBearer
+IV.37	主証明	IV.35c1	登録名の直接・間接参照なし		6868–6882	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV37 / EthicaClosed.ThroughIIConstitution.IV37SharedCognitivePlanIff
+IV.37	主証明	IV.19	登録名の直接・間接参照なし		6868–6882	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV37 / EthicaClosed.ThroughIIConstitution.IV37SharedCognitivePlanIff
+IV.37	主証明	IV.24	登録名の直接・間接参照なし		6868–6882	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV37 / EthicaClosed.ThroughIIConstitution.IV37SharedCognitivePlanIff
+IV.37	主証明	IV.26	直接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIVAgency.IV37 → EthicaClosed.ThroughIVAgency.IV26RationalEffort	6868–6882	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV37 / EthicaClosed.ThroughIIConstitution.IV37SharedCognitivePlanIff
+IV.37	主証明	III.AffD1	宣言名への対応未登録		6868–6882	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV37 / EthicaClosed.ThroughIIConstitution.IV37SharedCognitivePlanIff
+IV.37	主証明	II.11	間接の宣言名参照	EthicaClosed.ThroughIVAgency.IV37 → EthicaClosed.ThroughIVAgency.IV26RationalEffort → EthicaClosed.ThroughIIConstitution.II40 → EthicaPartII.Extended.II11c → EthicaPartII.Extended.II11	6868–6882	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV37 / EthicaClosed.ThroughIIConstitution.IV37SharedCognitivePlanIff
+IV.37	主証明	II.47	登録名の直接・間接参照なし		6868–6882	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV37 / EthicaClosed.ThroughIIConstitution.IV37SharedCognitivePlanIff
+IV.37	主証明	I.15	間接の宣言名参照	EthicaClosed.ThroughIVAgency.IV37 → EthicaClosed.ThroughIVAgency.IV26RationalEffort → EthicaClosed.ThroughIIConstitution.II40 → EthicaPartII.Extended.II11c → EthicaPartII.Extended.II11 → EthicaPartII.Extended.II10c → EthicaPartI.Extended.I15	6868–6882	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV37 / EthicaClosed.ThroughIIConstitution.IV37SharedCognitivePlanIff
+IV.37	別証	III.31	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV37AliterRanked → EthicaClosed.ThroughIIIEmbodied.IV37Aliter → EthicaClosed.ThroughIIIEmbodied.III31	6885–6891	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV37AliterRanked
+IV.37	別証	III.31c	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV37AliterRanked → EthicaClosed.ThroughIIIEmbodied.IV37Aliter → EthicaClosed.ThroughIIIEmbodied.III31c	6885–6891	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV37AliterRanked
+IV.37	別証	IV.36	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV37AliterRanked → EthicaClosed.ThroughIIIEmbodied.IV37Aliter → EthicaClosed.ThroughIVAgency.IV36	6885–6891	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV37AliterRanked
+IV.37	別証	III.37	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV37AliterRanked → EthicaClosed.ThroughIIIEmbodied.III37	6885–6891	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV37AliterRanked
+IV.38	主証明	II.14	間接の宣言名参照	EthicaClosed.ThroughIVAgency.IV38 → EthicaClosed.ThroughIVAgency.IV38PerceptibleChange → EthicaPartII.Extended.II14	7006–7012	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV38 / EthicaClosed.ThroughIVAgency.IV38InputIdeaRosterInclusion
+IV.38	主証明	IV.26	間接の宣言名参照	EthicaClosed.ThroughIVAgency.IV38 → EthicaClosed.ThroughIVAgency.IV38PerceptibleChange → EthicaClosed.ThroughIVVirtue.IV26	7006–7012	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV38 / EthicaClosed.ThroughIVAgency.IV38InputIdeaRosterInclusion
+IV.38	主証明	IV.27	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV38 → EthicaClosed.ThroughIVAgency.IV27	7006–7012	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV38 / EthicaClosed.ThroughIVAgency.IV38InputIdeaRosterInclusion
+IV.39	主証明	II.Post4	宣言名への対応未登録		7021–7037	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV39 / EthicaClosed.ThroughIVAgency.IV39NoStrictBroadeningWithSameOperations
+IV.39	主証明	II.BodyDefBeforeL4	宣言名への対応未登録		7021–7037	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV39 / EthicaClosed.ThroughIVAgency.IV39NoStrictBroadeningWithSameOperations
+IV.39	主証明	II.Post3	宣言名への対応未登録		7021–7037	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV39 / EthicaClosed.ThroughIVAgency.IV39NoStrictBroadeningWithSameOperations
+IV.39	主証明	II.Post6	宣言名への対応未登録		7021–7037	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV39 / EthicaClosed.ThroughIVAgency.IV39NoStrictBroadeningWithSameOperations
+IV.39	主証明	IV.38	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV39 → EthicaClosed.ThroughIVAgency.IV38	7021–7037	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV39 / EthicaClosed.ThroughIVAgency.IV39NoStrictBroadeningWithSameOperations
+IV.39	主証明	IV.PrefEnd	宣言名への対応未登録		7021–7037	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV39 / EthicaClosed.ThroughIVAgency.IV39NoStrictBroadeningWithSameOperations
+IV.40	主証明	IV.35	登録名の直接・間接参照なし		7068–7071	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV40 / EthicaClosed.ThroughIVAgency.IV40AtMembersDerivedTarget
+IV.40	主証明	IV.26	直接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIVAgency.IV40 → EthicaClosed.ThroughIVAgency.IV26RationalEffort	7068–7071	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV40 / EthicaClosed.ThroughIVAgency.IV40AtMembersDerivedTarget
+IV.40	主証明	IV.27	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV40 → EthicaClosed.ThroughIVAgency.IV27	7068–7071	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV40 / EthicaClosed.ThroughIVAgency.IV40AtMembersDerivedTarget
+IV.41	主証明	III.11	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV41 → EthicaClosed.ThroughIIIEmbodied.III11	7079–7083	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV41 / EthicaClosed.ThroughIIIAgency.IV41OperationLevelValenceAndWarrant
+IV.41	主証明	III.11s	宣言名への対応未登録		7079–7083	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV41 / EthicaClosed.ThroughIIIAgency.IV41OperationLevelValenceAndWarrant
+IV.41	主証明	IV.38	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV41 → EthicaClosed.ThroughIVAgency.IV38	7079–7083	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV41 / EthicaClosed.ThroughIIIAgency.IV41OperationLevelValenceAndWarrant
+IV.42	主証明	III.11s	宣言名への対応未登録		7091–7101	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV42 / EthicaClosed.ThroughIVAgency.IV42MixedRangesIncomparable
+IV.42	主証明	III.11	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV42 → EthicaClosed.ThroughIIIEmbodied.IV41 → EthicaClosed.ThroughIIIEmbodied.III11	7091–7101	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV42 / EthicaClosed.ThroughIVAgency.IV42MixedRangesIncomparable
+IV.42	主証明	IV.39	登録名の直接・間接参照なし		7091–7101	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV42 / EthicaClosed.ThroughIVAgency.IV42MixedRangesIncomparable
+IV.42	主証明	IV.38	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV42 → EthicaClosed.ThroughIIIEmbodied.IV41 → EthicaClosed.ThroughIVAgency.IV38	7091–7101	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV42 / EthicaClosed.ThroughIVAgency.IV42MixedRangesIncomparable
+IV.43	主証明	III.11s	宣言名への対応未登録		7109–7123	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV43Excess / EthicaClosed.ThroughIVAgency.IV43Pain / EthicaClosed.ThroughIVAgency.IV43PainWithNamedInput
+IV.43	主証明	IV.6	登録名の直接・間接参照なし		7109–7123	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV43Excess / EthicaClosed.ThroughIVAgency.IV43Pain / EthicaClosed.ThroughIVAgency.IV43PainWithNamedInput
+IV.43	主証明	IV.38	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV43Excess → EthicaClosed.ThroughIVAgency.IV38	7109–7123	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV43Excess / EthicaClosed.ThroughIVAgency.IV43Pain / EthicaClosed.ThroughIVAgency.IV43PainWithNamedInput
+IV.43	主証明	IV.41	登録名の直接・間接参照なし		7109–7123	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV43Excess / EthicaClosed.ThroughIVAgency.IV43Pain / EthicaClosed.ThroughIVAgency.IV43PainWithNamedInput
+IV.43	主証明	IV.5	間接の宣言名参照	EthicaClosed.ThroughIVAgency.IV43Pain → EthicaClosed.ThroughIIIAgency.IV07 → EthicaClosed.ThroughIIIAgency.IV05	7109–7123	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV43Excess / EthicaClosed.ThroughIVAgency.IV43Pain / EthicaClosed.ThroughIVAgency.IV43PainWithNamedInput
+IV.43	主証明	IV.3	登録名の直接・間接参照なし		7109–7123	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV43Excess / EthicaClosed.ThroughIVAgency.IV43Pain / EthicaClosed.ThroughIVAgency.IV43PainWithNamedInput
+IV.43	主証明	IV.43.first	宣言名への対応未登録		7109–7123	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV43Excess / EthicaClosed.ThroughIVAgency.IV43Pain / EthicaClosed.ThroughIVAgency.IV43PainWithNamedInput
+IV.44	主証明	III.AffD6	宣言名への対応未登録		7129–7138	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV44 / EthicaClosed.ThroughIVAgency.IV44RankOfNamedDesires
+IV.44	主証明	III.11s	宣言名への対応未登録		7129–7138	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV44 / EthicaClosed.ThroughIVAgency.IV44RankOfNamedDesires
+IV.44	主証明	IV.43	登録名の直接・間接参照なし		7129–7138	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV44 / EthicaClosed.ThroughIVAgency.IV44RankOfNamedDesires
+IV.44	主証明	III.37	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV44RankOfNamedDesires → EthicaClosed.ThroughIIIEmbodied.III37	7129–7138	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV44 / EthicaClosed.ThroughIVAgency.IV44RankOfNamedDesires
+IV.44	主証明	IV.6	登録名の直接・間接参照なし		7129–7138	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV44 / EthicaClosed.ThroughIVAgency.IV44RankOfNamedDesires
+IV.45	主証明	III.39	登録名の直接・間接参照なし		7165–7167	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV45
+IV.45	主証明	IV.37	登録名の直接・間接参照なし		7165–7167	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV45
+IV.45c1	系の論証	III.39	現行グラフの照合起点なし		7176–7178	原文の番号・名称による指示		
+IV.45c1	系の論証	IV.37	現行グラフの照合起点なし		7176–7178	原文の番号・名称による指示		
+IV.45c2	系の論証	III.39	現行グラフの照合起点なし		7182–7184	原文の番号・名称による指示		
+IV.45c2	系の論証	IV.37s	現行グラフの照合起点なし		7182–7184	原文の番号・名称による指示		
+IV.46	主証明	IV.45c1	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV46 → EthicaClosed.ThroughIIIEmbodied.IV45c1	7220–7229	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV46 / EthicaClosed.ThroughIIIEmbodied.IV46Relief / EthicaClosed.ThroughIIIEmbodied.IV46LaterJoyAfterCessation
+IV.46	主証明	IV.19	登録名の直接・間接参照なし		7220–7229	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV46 / EthicaClosed.ThroughIIIEmbodied.IV46Relief / EthicaClosed.ThroughIIIEmbodied.IV46LaterJoyAfterCessation
+IV.46	主証明	IV.37	登録名の直接・間接参照なし		7220–7229	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV46 / EthicaClosed.ThroughIIIEmbodied.IV46Relief / EthicaClosed.ThroughIIIEmbodied.IV46LaterJoyAfterCessation
+IV.46	主証明	III.43	登録名の直接・間接参照なし		7220–7229	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV46 / EthicaClosed.ThroughIIIEmbodied.IV46Relief / EthicaClosed.ThroughIIIEmbodied.IV46LaterJoyAfterCessation
+IV.46	主証明	III.44	登録名の直接・間接参照なし		7220–7229	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV46 / EthicaClosed.ThroughIIIEmbodied.IV46Relief / EthicaClosed.ThroughIIIEmbodied.IV46LaterJoyAfterCessation
+IV.46	主証明	III.59s	宣言名への対応未登録		7220–7229	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV46 / EthicaClosed.ThroughIIIEmbodied.IV46Relief / EthicaClosed.ThroughIIIEmbodied.IV46LaterJoyAfterCessation
+IV.47	主証明	III.AffD13	宣言名への対応未登録		7246–7251	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV47 / EthicaClosed.ThroughIVAgency.IV47Indirect / EthicaClosed.ThroughIVAgency.IV47IndirectWithNamedInput
+IV.47	主証明	III.AffD12e	宣言名への対応未登録		7246–7251	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV47 / EthicaClosed.ThroughIVAgency.IV47Indirect / EthicaClosed.ThroughIVAgency.IV47IndirectWithNamedInput
+IV.47	主証明	III.AffD13e	宣言名への対応未登録		7246–7251	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV47 / EthicaClosed.ThroughIVAgency.IV47Indirect / EthicaClosed.ThroughIVAgency.IV47IndirectWithNamedInput
+IV.47	主証明	IV.41	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV47 → EthicaClosed.ThroughIIIEmbodied.IV41	7246–7251	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV47 / EthicaClosed.ThroughIVAgency.IV47Indirect / EthicaClosed.ThroughIVAgency.IV47IndirectWithNamedInput
+IV.47	主証明	IV.43	登録名の直接・間接参照なし		7246–7251	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV47 / EthicaClosed.ThroughIVAgency.IV47Indirect / EthicaClosed.ThroughIVAgency.IV47IndirectWithNamedInput
+IV.48	主証明	III.AffD21	宣言名への対応未登録		7269–7270	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV48 / EthicaClosed.ThroughIVAgency.IV48NotReasonAtSameObjectMismatch
+IV.48	主証明	III.AffD22	宣言名への対応未登録		7269–7270	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV48 / EthicaClosed.ThroughIVAgency.IV48NotReasonAtSameObjectMismatch
+IV.48	主証明	IV.26	間接の宣言名参照	EthicaClosed.ThroughIVAgency.IV48 → EthicaClosed.ThroughIVAgency.IV27 → EthicaClosed.ThroughIVAgency.IV27Positive → EthicaClosed.ThroughIVVirtue.IV26	7269–7270	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV48 / EthicaClosed.ThroughIVAgency.IV48NotReasonAtSameObjectMismatch
+IV.48	主証明	IV.27	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV48 → EthicaClosed.ThroughIVAgency.IV27	7269–7270	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV48 / EthicaClosed.ThroughIVAgency.IV48NotReasonAtSameObjectMismatch
+IV.49	主証明	III.41s	宣言名への対応未登録		7278–7283	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV49Presented / EthicaClosed.ThroughIIIEmbodied.IV49AcceptsExactPresentedPraise
+IV.49	主証明	III.AffD30	宣言名への対応未登録		7278–7283	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV49Presented / EthicaClosed.ThroughIIIEmbodied.IV49AcceptsExactPresentedPraise
+IV.49	主証明	III.25	同じ部分証明を両方の命題が利用（引用命題全体の参照ではない）	EthicaClosed.ThroughIIIEmbodied.IV49AcceptsExactPresentedPraise → EthicaClosed.ThroughIIIEmbodied.affirmsFromPresentedJoy ｜ EthicaClosed.ThroughIIIEmbodied.III25Presented → EthicaClosed.ThroughIIIEmbodied.effortFromPresentedPredication → EthicaClosed.ThroughIIIEmbodied.affirmsFromPresentedJoy	7278–7283	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV49Presented / EthicaClosed.ThroughIIIEmbodied.IV49AcceptsExactPresentedPraise
+IV.49	主証明	III.AffD28	宣言名への対応未登録		7278–7283	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV49Presented / EthicaClosed.ThroughIIIEmbodied.IV49AcceptsExactPresentedPraise
+IV.50	主証明	III.AffD18	宣言名への対応未登録		7292–7299	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV50 / EthicaClosed.ThroughIIIEmbodied.IV50RationalAidMotiveAtNamedEnd
+IV.50	主証明	IV.41	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV50 → EthicaClosed.ThroughIIIEmbodied.IV41	7292–7299	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV50 / EthicaClosed.ThroughIIIEmbodied.IV50RationalAidMotiveAtNamedEnd
+IV.50	主証明	III.27c3	登録名の直接・間接参照なし		7292–7299	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV50 / EthicaClosed.ThroughIIIEmbodied.IV50RationalAidMotiveAtNamedEnd
+IV.50	主証明	IV.37	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV50RationalAidMotiveAtNamedEnd → EthicaClosed.ThroughIVAgency.IV37	7292–7299	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV50 / EthicaClosed.ThroughIIIEmbodied.IV50RationalAidMotiveAtNamedEnd
+IV.50	主証明	IV.27	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV50 → EthicaClosed.ThroughIIIEmbodied.IV41 → EthicaClosed.ThroughIVAgency.IV38 → EthicaClosed.ThroughIVAgency.IV27	7292–7299	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV50 / EthicaClosed.ThroughIIIEmbodied.IV50RationalAidMotiveAtNamedEnd
+IV.51	主証明	III.AffD19	宣言名への対応未登録		7327–7330	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV51 / EthicaClosed.ThroughIIIEmbodied.IV51ActiveAtSameReasonEffect
+IV.51	主証明	III.59	登録名の直接・間接参照なし		7327–7330	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV51 / EthicaClosed.ThroughIIIEmbodied.IV51ActiveAtSameReasonEffect
+IV.51	主証明	III.3	登録名の直接・間接参照なし		7327–7330	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV51 / EthicaClosed.ThroughIIIEmbodied.IV51ActiveAtSameReasonEffect
+IV.51	別証	IV.37	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV51Aliter → EthicaClosed.ThroughIVAgency.IV37	7333–7338	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV51Aliter
+IV.51	別証	III.11s	宣言名への対応未登録		7333–7338	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV51Aliter
+IV.51	別証	III.AffD19	宣言名への対応未登録		7333–7338	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV51Aliter
+IV.52	主証明	III.AffD25	宣言名への対応未登録		7354–7364	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV52 / EthicaClosed.ThroughIIIEmbodied.IV52TopRequiresRationalOrigin
+IV.52	主証明	III.3	登録名の直接・間接参照なし		7354–7364	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV52 / EthicaClosed.ThroughIIIEmbodied.IV52TopRequiresRationalOrigin
+IV.52	主証明	II.40	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV52 → EthicaClosed.ThroughIIConstitution.II40	7354–7364	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV52 / EthicaClosed.ThroughIIIEmbodied.IV52TopRequiresRationalOrigin
+IV.52	主証明	II.43	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV52 → EthicaClosed.ThroughIIConstitution.II43	7354–7364	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV52 / EthicaClosed.ThroughIIIEmbodied.IV52TopRequiresRationalOrigin
+IV.52	主証明	III.D2	宣言名への対応未登録		7354–7364	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV52 / EthicaClosed.ThroughIIIEmbodied.IV52TopRequiresRationalOrigin
+IV.53	主証明	III.AffD26	宣言名への対応未登録		7379–7393	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV53 / EthicaClosed.ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect
+IV.53	主証明	III.7	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV53 → EthicaClosed.ThroughIIIEmbodied.III55 → EthicaClosed.ThroughIIIEmbodied.III54 → EthicaClosed.ThroughIIIPersistence.III07	7379–7393	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV53 / EthicaClosed.ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect
+IV.53	主証明	III.55	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV53 → EthicaClosed.ThroughIIIEmbodied.III55	7379–7393	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV53 / EthicaClosed.ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect
+IV.53	主証明	IV.26	登録名の直接・間接参照なし		7379–7393	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV53 / EthicaClosed.ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect
+IV.54	主証明	IV.53	登録名の直接・間接参照なし		7402–7405	証明方法の指示		EthicaClosed.ThroughIIIEmbodied.IV54 / EthicaClosed.ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect
+IV.54	主証明	III.AffD27	宣言名への対応未登録		7402–7405	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV54 / EthicaClosed.ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect
+IV.55	主証明	III.AffD28	宣言名への対応未登録		7426	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV55
+IV.55	主証明	III.AffD29	宣言名への対応未登録		7426	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV55
+IV.56	主証明	IV.22c	直接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIIIEmbodied.IV56ReflectsBasisOfVirtuousEffect → EthicaClosed.ThroughIVVirtue.IV22cForVirtue	7435–7446	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV56 / EthicaClosed.ThroughIIIEmbodied.IV56ReflectsBasisOfVirtuousEffect
+IV.56	主証明	IV.24	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV56ReflectsBasisOfVirtuousEffect → EthicaClosed.ThroughIVVirtue.IV24	7435–7446	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV56 / EthicaClosed.ThroughIIIEmbodied.IV56ReflectsBasisOfVirtuousEffect
+IV.56	主証明	II.43	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV56ReflectsBasisOfVirtuousEffect → EthicaClosed.ThroughIIConstitution.II43	7435–7446	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV56 / EthicaClosed.ThroughIIIEmbodied.IV56ReflectsBasisOfVirtuousEffect
+IV.56	主証明	IV.D8	宣言名への対応未登録		7435–7446	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV56 / EthicaClosed.ThroughIIIEmbodied.IV56ReflectsBasisOfVirtuousEffect
+IV.56	主証明	IV.55	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV56 → EthicaClosed.ThroughIIIEmbodied.IV55	7435–7446	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV56 / EthicaClosed.ThroughIIIEmbodied.IV56ReflectsBasisOfVirtuousEffect
+IV.56c	系の論証	IV.56	現行グラフの照合起点なし		7449–7450	「ここから」等の帰結		
+IV.57	主証明	III.AffD28	宣言名への対応未登録		7464–7469	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV57
+IV.57	主証明	III.AffD6	宣言名への対応未登録		7464–7469	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV57
+IV.57	主証明	III.13s	宣言名への対応未登録		7464–7469	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV57
+IV.58	主証明	III.AffD30	宣言名への対応未登録		7519–7520	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV58 / EthicaClosed.ThroughIIIEmbodied.IV58GloryForNamedRationalDeed
+IV.58	主証明	IV.37s1	宣言名への対応未登録		7519–7520	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV58 / EthicaClosed.ThroughIIIEmbodied.IV58GloryForNamedRationalDeed
+IV.59	主証明	III.3	登録名の直接・間接参照なし		7559–7581	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV59
+IV.59	主証明	III.D2	宣言名への対応未登録		7559–7581	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV59
+IV.59	主証明	IV.41	登録名の直接・間接参照なし		7559–7581	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV59
+IV.59	主証明	IV.43	登録名の直接・間接参照なし		7559–7581	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV59
+IV.59	主証明	III.3s	宣言名への対応未登録		7559–7581	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV59
+IV.59	主証明	III.AffD4e	宣言名への対応未登録		7559–7581	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV59
+IV.59	主証明	III.AffD1	宣言名への対応未登録		7559–7581	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV59
+IV.59	別証	IV.45c1	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV59Aliter → EthicaClosed.ThroughIIIEmbodied.IV45c1	7584–7590	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV59Aliter
+IV.59	別証	IV.Pref	宣言名への対応未登録		7584–7590	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV59Aliter
+IV.59	別証	IV.19	登録名の直接・間接参照なし		7584–7590	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV59Aliter
+IV.60	主証明	IV.6	登録名の直接・間接参照なし		7615–7625	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV60 / EthicaClosed.ThroughIIIEmbodied.IV60OmittedProperPart
+IV.60	主証明	III.6	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV60OmittedProperPart → EthicaClosed.ThroughIIIPersistence.III06	7615–7625	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV60 / EthicaClosed.ThroughIIIEmbodied.IV60OmittedProperPart
+IV.60	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV60OmittedProperPart → EthicaClosed.ThroughIIIPersistence.III07	7615–7625	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV60 / EthicaClosed.ThroughIIIEmbodied.IV60OmittedProperPart
+IV.60	主証明	III.12	登録名の直接・間接参照なし		7615–7625	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV60 / EthicaClosed.ThroughIIIEmbodied.IV60OmittedProperPart
+IV.61	主証明	III.AffD1	宣言名への対応未登録		7640–7650	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV61 / EthicaClosed.ThroughIIIEmbodied.IV61ExecutableForNamedAdequateDesire
+IV.61	主証明	III.3	登録名の直接・間接参照なし		7640–7650	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV61 / EthicaClosed.ThroughIIIEmbodied.IV61ExecutableForNamedAdequateDesire
+IV.61	主証明	III.D2	宣言名への対応未登録		7640–7650	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV61 / EthicaClosed.ThroughIIIEmbodied.IV61ExecutableForNamedAdequateDesire
+IV.62	主証明	II.44c2	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.IV62ProfileWithoutTemporalLabel → EthicaClosed.ThroughIIConstitution.II44c2	7658–7668	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.IV62 / EthicaClosed.ThroughIIConstitution.IV62ProfileWithoutTemporalLabel
+IV.62	主証明	II.43	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.IV62ProfileWithoutTemporalLabel → EthicaClosed.ThroughIIConstitution.II43	7658–7668	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.IV62 / EthicaClosed.ThroughIIConstitution.IV62ProfileWithoutTemporalLabel
+IV.62	主証明	II.43s	宣言名への対応未登録		7658–7668	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.IV62 / EthicaClosed.ThroughIIConstitution.IV62ProfileWithoutTemporalLabel
+IV.62	主証明	II.41	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.IV62ProfileWithoutTemporalLabel → EthicaClosed.ThroughIIConstitution.II44c2 → EthicaClosed.ThroughIIConstitution.II44 → EthicaClosed.ThroughIIConstitution.II41	7658–7668	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.IV62 / EthicaClosed.ThroughIIConstitution.IV62ProfileWithoutTemporalLabel
+IV.62	主証明	II.D4	宣言名への対応未登録		7658–7668	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.IV62 / EthicaClosed.ThroughIIConstitution.IV62ProfileWithoutTemporalLabel
+IV.63	主証明	III.3	登録名の直接・間接参照なし		7696–7700	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV63 / EthicaClosed.ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect
+IV.63	主証明	III.59	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect → EthicaClosed.ThroughIIIEmbodied.III59	7696–7700	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV63 / EthicaClosed.ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect
+IV.63	主証明	III.AffD13	宣言名への対応未登録		7696–7700	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV63 / EthicaClosed.ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect
+IV.63c	系の論証	III.59	現行グラフの照合起点なし		7715–7720	原文の番号・名称による指示		
+IV.63c	系の論証	IV.61	現行グラフの照合起点なし		7715–7720	原文の番号・名称による指示		
+IV.63c	系の論証	IV.8	現行グラフの照合起点なし		7715–7720	原文の番号・名称による指示		
+IV.64	主証明	IV.8	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV64WithExactPassiveWitness → EthicaClosed.ThroughIIIAgency.IV08	7735–7741	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV64 / EthicaClosed.ThroughIIIAgency.IV64WithExactPassiveWitness
+IV.64	主証明	III.AffD3	宣言名への対応未登録		7735–7741	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV64 / EthicaClosed.ThroughIIIAgency.IV64WithExactPassiveWitness
+IV.64	主証明	III.6	間接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV64WithExactPassiveWitness → EthicaClosed.ThroughIIIAgency.IV08 → EthicaClosed.ThroughIIIPersistence.III07 → EthicaPartIII.Extended.III07 → EthicaPartIII.Extended.III06	7735–7741	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV64 / EthicaClosed.ThroughIIIAgency.IV64WithExactPassiveWitness
+IV.64	主証明	III.7	間接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV64WithExactPassiveWitness → EthicaClosed.ThroughIIIAgency.IV08 → EthicaClosed.ThroughIIIPersistence.III07	7735–7741	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV64 / EthicaClosed.ThroughIIIAgency.IV64WithExactPassiveWitness
+IV.64	主証明	III.D2	宣言名への対応未登録		7735–7741	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV64 / EthicaClosed.ThroughIIIAgency.IV64WithExactPassiveWitness
+IV.64	主証明	III.3	登録名の直接・間接参照なし		7735–7741	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV64 / EthicaClosed.ThroughIIIAgency.IV64WithExactPassiveWitness
+IV.64	主証明	II.29	登録名の直接・間接参照なし		7735–7741	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV64 / EthicaClosed.ThroughIIIAgency.IV64WithExactPassiveWitness
+IV.64c	系の論証	IV.64	現行グラフの照合起点なし		7744–7745	「ここから」等の帰結		
+IV.65	主証明	IV.Pref	宣言名への対応未登録		7753–7758	原文の番号・名称による指示		EthicaClosed.FeasibleChoiceOrder.IV65
+IV.65	主証明	IV.63c	登録名の直接・間接参照なし		7753–7758	原文の番号・名称による指示		EthicaClosed.FeasibleChoiceOrder.IV65
+IV.65c	系の論証	IV.63c	現行グラフの照合起点なし		7761–7765	原文の番号・名称による指示		
+IV.66	主証明	IV.62	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.IV66 → EthicaClosed.ThroughIIConstitution.IV62	7773–7779	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.IV66 / EthicaClosed.ThroughIIConstitution.IV66MatchedOptionComparison
+IV.66	主証明	IV.65	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.IV66MatchedOptionComparison → EthicaClosed.FeasibleChoiceOrder.IV65	7773–7779	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.IV66 / EthicaClosed.ThroughIIConstitution.IV66MatchedOptionComparison
+IV.66c	系の論証	IV.66	現行グラフの照合起点なし		7782–7785	原文の番号・名称による指示		
+IV.66c	系の論証	IV.65c	現行グラフの照合起点なし		7782–7785	証明方法の指示		
+IV.66c	系の論証	IV.65	現行グラフの照合起点なし		7782–7785	証明方法の指示		
+IV.67	主証明	IV.63	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV67NoFearAsThisMotive → EthicaClosed.ThroughIIIEmbodied.IV63	7805–7810	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV67 / EthicaClosed.ThroughIIIEmbodied.IV67NoFearAsThisMotive
+IV.67	主証明	IV.63c	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV67 → EthicaClosed.ThroughIIIEmbodied.IV63c	7805–7810	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV67 / EthicaClosed.ThroughIIIEmbodied.IV67NoFearAsThisMotive
+IV.67	主証明	IV.24	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV67 → EthicaClosed.ThroughIVAgency.IV24FromIdea → EthicaClosed.ThroughIVVirtue.IV24	7805–7810	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV67 / EthicaClosed.ThroughIIIEmbodied.IV67NoFearAsThisMotive
+IV.68	主証明	IV.64c	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV68 → EthicaClosed.ThroughIIIAgency.IV64c	7818–7822	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV68
+IV.69	主証明	IV.7	直接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV69CounteraffectInNamedCase → EthicaClosed.ThroughIIIAgency.IV07	7850–7857	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV69 / EthicaClosed.ThroughIIIAgency.IV69CounteraffectInNamedCase
+IV.69	主証明	IV.5	間接の宣言名参照	EthicaClosed.ThroughIIIAgency.IV69CounteraffectInNamedCase → EthicaClosed.ThroughIIIAgency.IV07 → EthicaClosed.ThroughIIIAgency.IV05	7850–7857	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV69 / EthicaClosed.ThroughIIIAgency.IV69CounteraffectInNamedCase
+IV.69	主証明	IV.3	登録名の直接・間接参照なし		7850–7857	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV69 / EthicaClosed.ThroughIIIAgency.IV69CounteraffectInNamedCase
+IV.69	主証明	III.59s	宣言名への対応未登録		7850–7857	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV69 / EthicaClosed.ThroughIIIAgency.IV69CounteraffectInNamedCase
+IV.69	主証明	III.AffD40	宣言名への対応未登録		7850–7857	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV69 / EthicaClosed.ThroughIIIAgency.IV69CounteraffectInNamedCase
+IV.69	主証明	III.AffD41	宣言名への対応未登録		7850–7857	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.IV69 / EthicaClosed.ThroughIIIAgency.IV69CounteraffectInNamedCase
+IV.69c	系の論証	IV.69	現行グラフの照合起点なし		7860–7862	「ここから」等の帰結		
+IV.70	主証明	III.39s	宣言名への対応未登録		7877–7886	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV70
+IV.70	主証明	III.42	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV70 → EthicaClosed.ThroughIIIEmbodied.III42	7877–7886	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV70
+IV.70	主証明	IV.37	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV70 → EthicaClosed.ThroughIVAgency.IV37	7877–7886	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV70
+IV.71	主証明	IV.35	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV71 → EthicaClosed.ThroughIVAgency.IV35	7904–7908	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV71 / EthicaClosed.ThroughIVAgency.IV71MaximumAmongComparablePairsRequiresTwoFree
+IV.71	主証明	IV.35c1	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV71 → EthicaClosed.ThroughIVAgency.IV35c1	7904–7908	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV71 / EthicaClosed.ThroughIVAgency.IV71MaximumAmongComparablePairsRequiresTwoFree
+IV.71	主証明	IV.37	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV71 → EthicaClosed.ThroughIVAgency.IV37	7904–7908	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV71 / EthicaClosed.ThroughIVAgency.IV71MaximumAmongComparablePairsRequiresTwoFree
+IV.71	主証明	III.AffD34	宣言名への対応未登録		7904–7908	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV71 / EthicaClosed.ThroughIVAgency.IV71MaximumAmongComparablePairsRequiresTwoFree
+IV.72	主証明	IV.24	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV72 → EthicaClosed.ThroughIVVirtue.IV24	7926–7933	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV72
+IV.72	主証明	IV.31c	直接の宣言名参照	EthicaClosed.ThroughIVAgency.IV72 → EthicaClosed.ThroughIVAgency.IV31c	7926–7933	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.IV72
+IV.73	主証明	IV.63	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV73RationalParticipationWithoutFear → EthicaClosed.ThroughIIIEmbodied.IV63	7951–7958	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV73 / EthicaClosed.ThroughIIIEmbodied.IV73RationalParticipationWithoutFear
+IV.73	主証明	IV.66s	宣言名への対応未登録		7951–7958	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV73 / EthicaClosed.ThroughIIIEmbodied.IV73RationalParticipationWithoutFear
+IV.73	主証明	IV.37	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.IV73RationalParticipationWithoutFear → EthicaClosed.ThroughIVAgency.IV37	7951–7958	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV73 / EthicaClosed.ThroughIIIEmbodied.IV73RationalParticipationWithoutFear
+IV.73	主証明	IV.37s2	宣言名への対応未登録		7951–7958	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.IV73 / EthicaClosed.ThroughIIIEmbodied.IV73RationalParticipationWithoutFear
+III.25	主証明	III.21	登録名の直接・間接参照なし		4219–4226	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III25Presented
+III.25	主証明	III.12	登録名の直接・間接参照なし		4219–4226	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III25Presented
+III.25	主証明	II.17	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III25Presented → EthicaClosed.ThroughIIIEmbodied.effortFromPresentedPredication → EthicaClosed.ThroughIIConstitution.II17	4219–4226	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III25Presented
+III.25	主証明	II.17c	宣言名への対応未登録		4219–4226	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III25Presented
+III.25	主証明	III.13	登録名の直接・間接参照なし		4219–4226	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III25Presented
+III.26	主証明	III.23	登録名の直接・間接参照なし		4235–4236	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III26Presented
+III.26	主証明	III.25	同じ部分証明を両方の命題が利用（引用命題全体の参照ではない）	EthicaClosed.ThroughIIIEmbodied.III26Presented → EthicaClosed.ThroughIIIEmbodied.effortFromPresentedPredication ｜ EthicaClosed.ThroughIIIEmbodied.III25Presented → EthicaClosed.ThroughIIIEmbodied.effortFromPresentedPredication	4235–4236	証明方法の指示		EthicaClosed.ThroughIIIEmbodied.III26Presented
+III.26	主証明	III.21	登録名の直接・間接参照なし		4235–4236	証明方法の指示		EthicaClosed.ThroughIIIEmbodied.III26Presented
+III.27	主証明	II.17s	宣言名への対応未登録		4259–4271	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III27
+III.27	主証明	II.16	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III27 → EthicaClosed.ThroughIIConstitution.II16Perceived → EthicaPartII.Extended.II16	4259–4271	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III27
+III.27	主証明	III.23	登録名の直接・間接参照なし		4259–4271	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III27
+III.27c1	系の論証	III.27	現行グラフの照合起点なし		4289–4290	原文の番号・名称による指示		
+III.27c1	系の論証	III.22	現行グラフの照合起点なし		4289–4290	証明方法の指示		
+III.27c1	系の論証	III.21	現行グラフの照合起点なし		4289–4290	証明方法の指示		
+III.27c2	系の論証	III.23	現行グラフの照合起点なし		4298–4299	原文の番号・名称による指示		
+III.27c3	系の論証	III.27	現行グラフの照合起点なし		4307–4313	原文の番号・名称による指示		
+III.27c3	系の論証	III.13	現行グラフの照合起点なし		4307–4313	原文の番号・名称による指示		
+III.27c3	系の論証	III.9s	現行グラフの照合起点なし		4307–4313	原文の番号・名称による指示		
+III.28	主証明	III.12	登録名の直接・間接参照なし		4330–4343	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III28Promote / EthicaClosed.ThroughIIIEmbodied.III28Remove
+III.28	主証明	II.17	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III28Promote → EthicaClosed.ThroughIIIEmbodied.lovedImageEffort → EthicaClosed.ThroughIIIEmbodied.lovedPresentedImageEffort → EthicaClosed.ThroughIIConstitution.II17	4330–4343	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III28Promote / EthicaClosed.ThroughIIIEmbodied.III28Remove
+III.28	主証明	II.7c	宣言名への対応未登録		4330–4343	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III28Promote / EthicaClosed.ThroughIIIEmbodied.III28Remove
+III.28	主証明	II.11c	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III28Promote → EthicaClosed.ThroughIIIEmbodied.lovedImageEffort → EthicaClosed.ThroughIIIEmbodied.lovedPresentedImageEffort → EthicaClosed.ThroughIIConstitution.II17 → EthicaClosed.ThroughIIConstitution.II16Perceived → EthicaClosed.ThroughIIConstitution.II13 → EthicaPartII.Extended.II11c	4330–4343	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III28Promote / EthicaClosed.ThroughIIIEmbodied.III28Remove
+III.28	主証明	III.9s	宣言名への対応未登録		4330–4343	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III28Promote / EthicaClosed.ThroughIIIEmbodied.III28Remove
+III.28	主証明	III.13s	宣言名への対応未登録		4330–4343	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III28Promote / EthicaClosed.ThroughIIIEmbodied.III28Remove
+III.28	主証明	III.20	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III28Remove → EthicaClosed.ThroughIIIEmbodied.III20	4330–4343	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III28Promote / EthicaClosed.ThroughIIIEmbodied.III28Remove
+III.28	主証明	III.13	登録名の直接・間接参照なし		4330–4343	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III28Promote / EthicaClosed.ThroughIIIEmbodied.III28Remove
+III.29	主証明	III.27	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III29 → EthicaClosed.ThroughIIIEmbodied.III27	4351–4356	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III29
+III.29	主証明	III.13s	宣言名への対応未登録		4351–4356	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III29
+III.29	主証明	III.28	宣言名への対応未登録		4351–4356	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III29
+III.30	主証明	III.27	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III30 → EthicaClosed.ThroughIIIEmbodied.III27	4375–4381	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III30
+III.30	主証明	II.19	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III30 → EthicaClosed.ThroughIIConstitution.II23 → EthicaClosed.ThroughIIConstitution.II19	4375–4381	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III30
+III.30	主証明	II.23	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III30 → EthicaClosed.ThroughIIConstitution.II23	4375–4381	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III30
+III.31	主証明	III.27	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III31 → EthicaClosed.ThroughIIIEmbodied.III31Imitation → EthicaClosed.ThroughIIIEmbodied.III27	4409–4417	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III31 / EthicaClosed.ThroughIIIEmbodied.III31Conflict
+III.31	主証明	III.17s	宣言名への対応未登録		4409–4417	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III31 / EthicaClosed.ThroughIIIEmbodied.III31Conflict
+III.31c	系の論証	III.31	現行グラフの照合起点なし		4420–4421	原文の番号・名称による指示		
+III.31c	系の論証	III.28	現行グラフの照合起点なし		4420–4421	原文の番号・名称による指示		
+III.32	主証明	III.27	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III32 → EthicaClosed.ThroughIIIEmbodied.III31Imitation → EthicaClosed.ThroughIIIEmbodied.III27	4443–4448	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III32
+III.32	主証明	III.27c1	登録名の直接・間接参照なし		4443–4448	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III32
+III.32	主証明	III.28	宣言名への対応未登録		4443–4448	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III32
+III.33	主証明	III.12	登録名の直接・間接参照なし		4473–4479	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III33
+III.33	主証明	III.29	登録名の直接・間接参照なし		4473–4479	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III33
+III.33	主証明	III.13s	宣言名への対応未登録		4473–4479	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III33
+III.34	主証明	III.33	登録名の直接・間接参照なし		4486–4496	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III34
+III.34	主証明	III.13s	宣言名への対応未登録		4486–4496	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III34
+III.34	主証明	III.11	登録名の直接・間接参照なし		4486–4496	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III34
+III.34	主証明	III.11s	宣言名への対応未登録		4486–4496	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III34
+III.34	主証明	III.30	登録名の直接・間接参照なし		4486–4496	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III34
+III.34	主証明	III.30s	宣言名への対応未登録		4486–4496	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III34
+III.35	主証明	III.34	登録名の直接・間接参照なし		4504–4517	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III35
+III.35	主証明	III.30s	宣言名への対応未登録		4504–4517	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III35
+III.35	主証明	III.28	宣言名への対応未登録		4504–4517	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III35
+III.35	主証明	III.31	登録名の直接・間接参照なし		4504–4517	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III35
+III.35	主証明	III.11s	宣言名への対応未登録		4504–4517	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III35
+III.35	主証明	III.13s	宣言名への対応未登録		4504–4517	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III35
+III.35	主証明	III.15c	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III35 → EthicaClosed.ThroughIIIEmbodied.III15c	4504–4517	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III35
+III.35	主証明	III.23	直接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIIIEmbodied.III35 → EthicaClosed.ThroughIIIEmbodied.III23Direction	4504–4517	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III35
+III.36	主証明	III.15	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III36Bundle → EthicaClosed.ThroughIIIEmbodied.III36PromoteCircumstance → EthicaClosed.ThroughIIIEmbodied.III36 → EthicaClosed.ThroughIIIEmbodied.III15	4544–4549	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III36Bundle
+III.36	主証明	III.28	宣言名への対応未登録		4544–4549	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III36Bundle
+III.36c	系の論証	III.36	現行グラフの照合起点なし		4557–4561	原文の番号・名称による指示		
+III.36c	系の論証	III.19	現行グラフの照合起点なし		4557–4561	原文の番号・名称による指示		
+III.37	主証明	III.11s	宣言名への対応未登録		4573–4589	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III37
+III.37	主証明	III.7	登録名の直接・間接参照なし		4573–4589	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III37
+III.37	主証明	III.5	登録名の直接・間接参照なし		4573–4589	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III37
+III.37	主証明	III.AffD3	宣言名への対応未登録		4573–4589	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III37
+III.37	主証明	III.9s	宣言名への対応未登録		4573–4589	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III37
+III.38	主証明	III.13s	宣言名への対応未登録		4598–4613	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III38 / EthicaClosed.ThroughIIIEmbodied.III38AboveBaseline
+III.38	主証明	III.28	宣言名への対応未登録		4598–4613	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III38 / EthicaClosed.ThroughIIIEmbodied.III38AboveBaseline
+III.38	主証明	III.21	登録名の直接・間接参照なし		4598–4613	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III38 / EthicaClosed.ThroughIIIEmbodied.III38AboveBaseline
+III.38	主証明	III.37	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III38 → EthicaClosed.ThroughIIIEmbodied.III37	4598–4613	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III38 / EthicaClosed.ThroughIIIEmbodied.III38AboveBaseline
+III.38	主証明	III.33	登録名の直接・間接参照なし		4598–4613	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III38 / EthicaClosed.ThroughIIIEmbodied.III38AboveBaseline
+III.38	主証明	III.13c	登録名の直接・間接参照なし		4598–4613	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III38 / EthicaClosed.ThroughIIIEmbodied.III38AboveBaseline
+III.38	主証明	III.23	登録名の直接・間接参照なし		4598–4613	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III38 / EthicaClosed.ThroughIIIEmbodied.III38AboveBaseline
+III.38	主証明	III.11s	宣言名への対応未登録		4598–4613	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III38 / EthicaClosed.ThroughIIIEmbodied.III38AboveBaseline
+III.39	主証明	III.13s	宣言名への対応未登録		4622–4631	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III39
+III.39	主証明	III.28	宣言名への対応未登録		4622–4631	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III39
+III.39	主証明	III.37	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III39 → EthicaClosed.ThroughIIIEmbodied.III37	4622–4631	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III39
+III.40	主証明	III.27	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III40 → EthicaClosed.ThroughIIIEmbodied.respondingToDirectedStance → EthicaClosed.ThroughIIIEmbodied.III27	4663–4670	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III40
+III.40	主証明	III.13s	宣言名への対応未登録		4663–4670	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III40
+III.40c1	系の論証	III.40	現行グラフの照合起点なし		4684–4688	原文の番号・名称による指示		
+III.40c2	系の論証	III.40	現行グラフの照合起点なし		4698–4703	原文の番号・名称による指示		
+III.40c2	系の論証	III.26	現行グラフの照合起点なし		4698–4703	原文の番号・名称による指示		
+III.40c2	系の論証	III.39	現行グラフの照合起点なし		4698–4703	原文の番号・名称による指示		
+III.41	主証明	III.40	登録名の直接・間接参照なし		4717–4718	証明方法の指示		EthicaClosed.ThroughIIIEmbodied.III41
+III.41	主証明	III.40s	宣言名への対応未登録		4717–4718	証明方法の指示		EthicaClosed.ThroughIIIEmbodied.III41
+III.42	主証明	III.33	登録名の直接・間接参照なし		4750–4758	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III42
+III.42	主証明	III.34	登録名の直接・間接参照なし		4750–4758	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III42
+III.42	主証明	III.30s	宣言名への対応未登録		4750–4758	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III42
+III.42	主証明	III.12	登録名の直接・間接参照なし		4750–4758	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III42
+III.42	主証明	III.19	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III42 → EthicaClosed.ThroughIIIEmbodied.III19	4750–4758	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III42
+III.43	主証明	III.40	登録名の直接・間接参照なし		4764–4775	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III43AddedHatred / EthicaClosed.ThroughIIIEmbodied.III43Suppressed
+III.43	主証明	III.30	登録名の直接・間接参照なし		4764–4775	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III43AddedHatred / EthicaClosed.ThroughIIIEmbodied.III43Suppressed
+III.43	主証明	III.29	登録名の直接・間接参照なし		4764–4775	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III43AddedHatred / EthicaClosed.ThroughIIIEmbodied.III43Suppressed
+III.43	主証明	III.41	登録名の直接・間接参照なし		4764–4775	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III43AddedHatred / EthicaClosed.ThroughIIIEmbodied.III43Suppressed
+III.43	主証明	III.37	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III43Suppressed → EthicaClosed.ThroughIIIEmbodied.III37	4764–4775	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III43AddedHatred / EthicaClosed.ThroughIIIEmbodied.III43Suppressed
+III.43	主証明	III.26	登録名の直接・間接参照なし		4764–4775	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III43AddedHatred / EthicaClosed.ThroughIIIEmbodied.III43Suppressed
+III.44	主証明	III.38	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III44 → EthicaClosed.ThroughIIIEmbodied.III38AboveBaseline → EthicaClosed.ThroughIIIEmbodied.III38	4782–4789	証明方法の指示		EthicaClosed.ThroughIIIEmbodied.III44 / EthicaClosed.ThroughIIIEmbodied.III44SameObject
+III.44	主証明	III.13s	宣言名への対応未登録		4782–4789	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III44 / EthicaClosed.ThroughIIIEmbodied.III44SameObject
+III.44	主証明	III.37	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III44 → EthicaClosed.ThroughIIIEmbodied.III38AboveBaseline → EthicaClosed.ThroughIIIEmbodied.III38 → EthicaClosed.ThroughIIIEmbodied.III37	4782–4789	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III44 / EthicaClosed.ThroughIIIEmbodied.III44SameObject
+III.45	主証明	III.40	登録名の直接・間接参照なし		4812–4818	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III45
+III.45	主証明	III.13s	宣言名への対応未登録		4812–4818	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III45
+III.45	主証明	III.21	登録名の直接・間接参照なし		4812–4818	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III45
+III.46	主証明	III.16	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III46 → EthicaClosed.ThroughIIIEmbodied.III16	4829	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III46
+III.47	主証明	III.27	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III47 → EthicaClosed.ThroughIIIEmbodied.III27	4838–4839	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III47
+III.48	主証明	III.13s	宣言名への対応未登録		4875–4880	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III48 / EthicaClosed.ThroughIIIEmbodied.III48AllRoutes / EthicaClosed.ThroughIIIEmbodied.III48Partial
+III.49	主証明	I.D7	宣言名への対応未登録		4888–4896	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III49
+III.49	主証明	III.13s	宣言名への対応未登録		4888–4896	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III49
+III.49	主証明	III.48	登録名の直接・間接参照なし		4888–4896	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III49
+III.50	主証明	III.15	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III50 → EthicaClosed.ThroughIIIEmbodied.III15	4910–4911	証明方法の指示		EthicaClosed.ThroughIIIEmbodied.III50
+III.50	主証明	III.18s2	宣言名への対応未登録		4910–4911	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III50
+III.51	主証明	II.Post3	宣言名への対応未登録		4940–4947	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III51Both
+III.51	主証明	II.PhysA1AfterL3	宣言名への対応未登録		4940–4947	実例または定義の所在		EthicaClosed.ThroughIIIEmbodied.III51Both
+III.52	主証明	II.18	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III52 → EthicaClosed.ThroughIIConstitution.II18	4990–5001	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III52
+III.52	主証明	II.18s	宣言名への対応未登録		4990–5001	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III52
+III.53	主証明	II.19	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III53AcrossContributors → EthicaClosed.ThroughIIConstitution.II23 → EthicaClosed.ThroughIIConstitution.II19	5046–5051	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III53 / EthicaClosed.ThroughIIIEmbodied.III53AcrossContributors
+III.53	主証明	II.23	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III53AcrossContributors → EthicaClosed.ThroughIIConstitution.II23	5046–5051	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III53 / EthicaClosed.ThroughIIIEmbodied.III53AcrossContributors
+III.53	主証明	III.11s	宣言名への対応未登録		5046–5051	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III53 / EthicaClosed.ThroughIIIEmbodied.III53AcrossContributors
+III.53c	系の論証	III.29s	現行グラフの照合起点なし		5056–5059	原文の番号・名称による指示		
+III.53c	系の論証	III.27	現行グラフの照合起点なし		5056–5059	原文の番号・名称による指示		
+III.54	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III54 → EthicaClosed.ThroughIIIPersistence.III07	5067–5071	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III54
+III.55	主証明	III.54	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III55 → EthicaClosed.ThroughIIIEmbodied.III54	5078–5085	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III55
+III.55	主証明	III.11s	宣言名への対応未登録		5078–5085	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III55
+III.55c	系の論証	III.53c	現行グラフの照合起点なし		5088–5090	証明方法の指示		
+III.56	主証明	III.11s	宣言名への対応未登録		5155–5184	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III56
+III.56	主証明	III.1	登録名の直接・間接参照なし		5155–5184	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III56
+III.56	主証明	III.3	登録名の直接・間接参照なし		5155–5184	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III56
+III.56	主証明	II.40s	宣言名への対応未登録		5155–5184	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III56
+III.56	主証明	II.17	登録名の直接・間接参照なし		5155–5184	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III56
+III.56	主証明	II.17s	宣言名への対応未登録		5155–5184	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III56
+III.56	主証明	III.9s	宣言名への対応未登録		5155–5184	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III56
+III.57	主証明	II.PhysA1AfterL3	宣言名への対応未登録		5218–5239	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III57
+III.57	主証明	III.AffD1	宣言名への対応未登録		5218–5239	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III57
+III.57	主証明	III.AffD2	宣言名への対応未登録		5218–5239	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III57
+III.57	主証明	III.AffD3	宣言名への対応未登録		5218–5239	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III57
+III.57	主証明	III.9s	宣言名への対応未登録		5218–5239	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III57
+III.57	主証明	III.11	登録名の直接・間接参照なし		5218–5239	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III57
+III.57	主証明	III.11s	宣言名への対応未登録		5218–5239	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III57
+III.58	主証明	III.53	登録名の直接・間接参照なし		5266–5276	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III58
+III.58	主証明	II.43	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III58 → EthicaClosed.ThroughIIConstitution.II43	5266–5276	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III58
+III.58	主証明	II.40s2	宣言名への対応未登録		5266–5276	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III58
+III.58	主証明	III.1	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.III58 → EthicaClosed.ThroughIIIAgency.III01	5266–5276	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III58
+III.58	主証明	III.9	登録名の直接・間接参照なし		5266–5276	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III58
+III.58	主証明	III.9s	宣言名への対応未登録		5266–5276	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III58
+III.59	主証明	III.AffD1	宣言名への対応未登録		5283–5291	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III59
+III.59	主証明	III.AffD2	宣言名への対応未登録		5283–5291	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III59
+III.59	主証明	III.AffD3	宣言名への対応未登録		5283–5291	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III59
+III.59	主証明	III.11	登録名の直接・間接参照なし		5283–5291	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III59
+III.59	主証明	III.11s	宣言名への対応未登録		5283–5291	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III59
+III.59	主証明	III.1	登録名の直接・間接参照なし		5283–5291	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III59
+III.59	主証明	III.58	登録名の直接・間接参照なし		5283–5291	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.III59
+V.39	主証明	IV.38	直接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V39OrderingBeforePrincipalEpisode → EthicaPartIV.IV38	9299–9309	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V39 / EthicaClosed.ThroughVEternalKnowledge.V39OrderingBeforePrincipalEpisode
+V.39	主証明	IV.30	登録名の直接・間接参照なし		9299–9309	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V39 / EthicaClosed.ThroughVEternalKnowledge.V39OrderingBeforePrincipalEpisode
+V.39	主証明	V.10	登録名の直接・間接参照なし		9299–9309	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V39 / EthicaClosed.ThroughVEternalKnowledge.V39OrderingBeforePrincipalEpisode
+V.39	主証明	V.14	登録名の直接・間接参照なし		9299–9309	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V39 / EthicaClosed.ThroughVEternalKnowledge.V39OrderingBeforePrincipalEpisode
+V.39	主証明	V.15	登録名の直接・間接参照なし		9299–9309	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V39 / EthicaClosed.ThroughVEternalKnowledge.V39OrderingBeforePrincipalEpisode
+V.39	主証明	V.16	登録名の直接・間接参照なし		9299–9309	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V39 / EthicaClosed.ThroughVEternalKnowledge.V39OrderingBeforePrincipalEpisode
+V.39	主証明	V.33	登録名の直接・間接参照なし		9299–9309	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V39 / EthicaClosed.ThroughVEternalKnowledge.V39OrderingBeforePrincipalEpisode
+V.40	主証明	II.D6	宣言名への対応未登録		9340–9344	原文の番号・名称による指示		EthicaClosed.ComparisonOfPerfection.V40 / EthicaClosed.ThroughIIIAgency.V40WithLocatedEffects / EthicaClosed.ThroughIIIAgency.V40LocatedOriginsDisjoint
+V.40	主証明	III.3	登録名の直接・間接参照なし		9340–9344	原文の番号・名称による指示		EthicaClosed.ComparisonOfPerfection.V40 / EthicaClosed.ThroughIIIAgency.V40WithLocatedEffects / EthicaClosed.ThroughIIIAgency.V40LocatedOriginsDisjoint
+V.40	主証明	III.3s	宣言名への対応未登録		9340–9344	原文の番号・名称による指示		EthicaClosed.ComparisonOfPerfection.V40 / EthicaClosed.ThroughIIIAgency.V40WithLocatedEffects / EthicaClosed.ThroughIIIAgency.V40LocatedOriginsDisjoint
+V.40c	系の論証	V.23	現行グラフの照合起点なし		9347–9353	原文の番号・名称による指示		
+V.40c	系の論証	V.29	現行グラフの照合起点なし		9347–9353	原文の番号・名称による指示		
+V.40c	系の論証	III.3	現行グラフの照合起点なし		9347–9353	原文の番号・名称による指示		
+V.40c	系の論証	V.21	現行グラフの照合起点なし		9347–9353	原文の番号・名称による指示		
+V.40c	系の論証	III.AffDGeneral	現行グラフの照合起点なし		9347–9353	原文の番号・名称による指示		
+V.40c	系の論証	V.40	現行グラフの照合起点なし		9347–9353	原文の番号・名称による指示		
+V.41	主証明	IV.22c	直接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIVVirtue.V41PriorityFromAvailableUtility → EthicaClosed.ThroughIVVirtue.IV22cForVirtue	9370–9378	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.V41FromRetainedGrounds / EthicaClosed.ThroughIVVirtue.V41PriorityFromAvailableUtility
+V.41	主証明	IV.24	直接の宣言名参照	EthicaClosed.ThroughIVVirtue.V41PriorityFromAvailableUtility → EthicaClosed.ThroughIVVirtue.IV24	9370–9378	原文の番号・名称による指示		EthicaClosed.ThroughIVVirtue.V41FromRetainedGrounds / EthicaClosed.ThroughIVVirtue.V41PriorityFromAvailableUtility
+V.42	主証明	V.36	登録名の直接・間接参照なし		9406–9419	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V42 / EthicaClosed.ThroughVEternalKnowledge.V42WithVirtuousEffect / EthicaClosed.ThroughVEternalKnowledge.V42RealizedVirtuousAct
+V.42	主証明	V.36s	宣言名への対応未登録		9406–9419	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V42 / EthicaClosed.ThroughVEternalKnowledge.V42WithVirtuousEffect / EthicaClosed.ThroughVEternalKnowledge.V42RealizedVirtuousAct
+V.42	主証明	V.32c	直接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V42 → EthicaClosed.ThroughVEternalKnowledge.V32c	9406–9419	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V42 / EthicaClosed.ThroughVEternalKnowledge.V42WithVirtuousEffect / EthicaClosed.ThroughVEternalKnowledge.V42RealizedVirtuousAct
+V.42	主証明	III.59	登録名の直接・間接参照なし		9406–9419	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V42 / EthicaClosed.ThroughVEternalKnowledge.V42WithVirtuousEffect / EthicaClosed.ThroughVEternalKnowledge.V42RealizedVirtuousAct
+V.42	主証明	III.3	登録名の直接・間接参照なし		9406–9419	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V42 / EthicaClosed.ThroughVEternalKnowledge.V42WithVirtuousEffect / EthicaClosed.ThroughVEternalKnowledge.V42RealizedVirtuousAct
+V.42	主証明	IV.D8	宣言名への対応未登録		9406–9419	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V42 / EthicaClosed.ThroughVEternalKnowledge.V42WithVirtuousEffect / EthicaClosed.ThroughVEternalKnowledge.V42RealizedVirtuousAct
+V.42	主証明	V.32	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V42 → EthicaClosed.ThroughVEternalKnowledge.V32c → EthicaClosed.ThroughVEternalKnowledge.V32	9406–9419	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V42 / EthicaClosed.ThroughVEternalKnowledge.V42WithVirtuousEffect / EthicaClosed.ThroughVEternalKnowledge.V42RealizedVirtuousAct
+V.42	主証明	V.3c	登録名の直接・間接参照なし		9406–9419	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V42 / EthicaClosed.ThroughVEternalKnowledge.V42WithVirtuousEffect / EthicaClosed.ThroughVEternalKnowledge.V42RealizedVirtuousAct
+V.42	主証明	V.38	登録名の直接・間接参照なし		9406–9419	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V42 / EthicaClosed.ThroughVEternalKnowledge.V42WithVirtuousEffect / EthicaClosed.ThroughVEternalKnowledge.V42RealizedVirtuousAct
+V.1	主証明	II.7	登録名の直接・間接参照なし		8439–8446	原文の番号・名称による指示		EthicaClosed.ThroughII.V01 / EthicaClosed.ThroughII.V01ScopedOrderTransport
+V.1	主証明	II.6c	宣言名への対応未登録		8439–8446	原文の番号・名称による指示		EthicaClosed.ThroughII.V01 / EthicaClosed.ThroughII.V01ScopedOrderTransport
+V.1	主証明	II.7c	宣言名への対応未登録		8439–8446	原文の番号・名称による指示		EthicaClosed.ThroughII.V01 / EthicaClosed.ThroughII.V01ScopedOrderTransport
+V.1	主証明	II.18	登録名の直接・間接参照なし		8439–8446	原文の番号・名称による指示		EthicaClosed.ThroughII.V01 / EthicaClosed.ThroughII.V01ScopedOrderTransport
+V.1	主証明	III.2	直接の宣言名参照	EthicaClosed.ThroughII.V01 → EthicaClosed.ThroughII.III02	8439–8446	原文の番号・名称による指示		EthicaClosed.ThroughII.V01 / EthicaClosed.ThroughII.V01ScopedOrderTransport
+V.2	主証明	III.AffD6	宣言名への対応未登録		8456–8459	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V02 / EthicaClosed.ThroughIIIEmbodied.V02ConsideredCause
+V.2	主証明	III.AffD7	宣言名への対応未登録		8456–8459	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V02 / EthicaClosed.ThroughIIIEmbodied.V02ConsideredCause
+V.3	主証明	III.AffDGeneral	宣言名への対応未登録		8467–8472	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.V03 / EthicaClosed.ThroughIIIAgency.V03SameEffectConversionExcludesRetainedPassivity
+V.3	主証明	II.21	登録名の直接・間接参照なし		8467–8472	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.V03 / EthicaClosed.ThroughIIIAgency.V03SameEffectConversionExcludesRetainedPassivity
+V.3	主証明	II.21s	宣言名への対応未登録		8467–8472	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.V03 / EthicaClosed.ThroughIIIAgency.V03SameEffectConversionExcludesRetainedPassivity
+V.3	主証明	III.3	登録名の直接・間接参照なし		8467–8472	原文の番号・名称による指示		EthicaClosed.ThroughIIIAgency.V03 / EthicaClosed.ThroughIIIAgency.V03SameEffectConversionExcludesRetainedPassivity
+V.3c	系の論証	V.3	現行グラフの照合起点なし		8476–8477	「ここから」等の帰結		
+V.4	主証明	II.38	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.V04 → EthicaClosed.ThroughIIConstitution.II38	8484–8489	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V04 / EthicaClosed.ThroughIIConstitution.V04AtRecognizedChange
+V.4	主証明	II.12	直接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIIConstitution.V04 → EthicaClosed.ThroughIIConstitution.II12ForPrimary	8484–8489	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V04 / EthicaClosed.ThroughIIConstitution.V04AtRecognizedChange
+V.4	主証明	II.PhysL2	宣言名への対応未登録		8484–8489	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V04 / EthicaClosed.ThroughIIConstitution.V04AtRecognizedChange
+V.4c	系の論証	III.AffDGeneral	現行グラフの照合起点なし		8492–8496	原文の番号・名称による指示		
+V.4c	系の論証	V.4	現行グラフの照合起点なし		8492–8496	原文の番号・名称による指示		
+V.5	主証明	III.49	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V05 → EthicaClosed.ThroughIIIEmbodied.III49	8540–8549	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V05
+V.5	主証明	IV.11	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V05 → EthicaClosed.ThroughIIIEmbodied.IV11	8540–8549	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V05
+V.5	主証明	II.35s	宣言名への対応未登録		8540–8549	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V05
+V.6	主証明	I.29	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V06LowerChargeAtSameTarget → EthicaPartI.Extended.I29	8557–8561	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V06 / EthicaClosed.ThroughIIIEmbodied.V06LowerChargeAtSameTarget
+V.6	主証明	I.28	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V06LowerChargeAtSameTarget → EthicaPartI.Extended.I28	8557–8561	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V06 / EthicaClosed.ThroughIIIEmbodied.V06LowerChargeAtSameTarget
+V.6	主証明	V.5	登録名の直接・間接参照なし		8557–8561	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V06 / EthicaClosed.ThroughIIIEmbodied.V06LowerChargeAtSameTarget
+V.6	主証明	III.48	登録名の直接・間接参照なし		8557–8561	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V06 / EthicaClosed.ThroughIIIEmbodied.V06LowerChargeAtSameTarget
+V.7	主証明	II.17	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V07BlockedPresenceFromRepresentedTrace → EthicaClosed.ThroughIIConstitution.II17	8584–8601	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V07 / EthicaClosed.ThroughIIIEmbodied.V07BlockedPresenceFromRepresentedTrace
+V.7	主証明	IV.6	登録名の直接・間接参照なし		8584–8601	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V07 / EthicaClosed.ThroughIIIEmbodied.V07BlockedPresenceFromRepresentedTrace
+V.7	主証明	IV.9	登録名の直接・間接参照なし		8584–8601	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V07 / EthicaClosed.ThroughIIIEmbodied.V07BlockedPresenceFromRepresentedTrace
+V.7	主証明	II.40s2	宣言名への対応未登録		8584–8601	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V07 / EthicaClosed.ThroughIIIEmbodied.V07BlockedPresenceFromRepresentedTrace
+V.7	主証明	II.38	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V07 → EthicaClosed.ThroughIIConstitution.II38	8584–8601	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V07 / EthicaClosed.ThroughIIIEmbodied.V07BlockedPresenceFromRepresentedTrace
+V.7	主証明	V.A1	宣言名への対応未登録		8584–8601	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V07 / EthicaClosed.ThroughIIIEmbodied.V07BlockedPresenceFromRepresentedTrace
+V.8	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V08 → EthicaClosed.ThroughIIIPersistence.III07	8608–8611	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V08
+V.8	主証明	IV.5	登録名の直接・間接参照なし		8608–8611	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V08
+V.8s	備考の別経路	V.A2	宣言名への対応未登録		8615	原文の番号・名称による指示		EthicaPartV.V08ByAxiom
+V.9	主証明	IV.26	登録名の直接・間接参照なし		8625–8638	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V09 / EthicaClosed.ThroughIIIEmbodied.V09WithinOneAffect
+V.9	主証明	IV.27	登録名の直接・間接参照なし		8625–8638	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V09 / EthicaClosed.ThroughIIIEmbodied.V09WithinOneAffect
+V.9	主証明	III.7	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V09 → EthicaClosed.ThroughIIIPersistence.III07	8625–8638	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V09 / EthicaClosed.ThroughIIIEmbodied.V09WithinOneAffect
+V.9	主証明	II.11	登録名の直接・間接参照なし		8625–8638	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V09 / EthicaClosed.ThroughIIIEmbodied.V09WithinOneAffect
+V.9	主証明	III.48	登録名の直接・間接参照なし		8625–8638	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V09 / EthicaClosed.ThroughIIIEmbodied.V09WithinOneAffect
+V.10	主証明	IV.30	登録名の直接・間接参照なし		8646–8655	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V10 / EthicaClosed.ThroughIIConstitution.V10AdequateDerivationWithNamedMentalOrder
+V.10	主証明	IV.27	登録名の直接・間接参照なし		8646–8655	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V10 / EthicaClosed.ThroughIIConstitution.V10AdequateDerivationWithNamedMentalOrder
+V.10	主証明	IV.26	登録名の直接・間接参照なし		8646–8655	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V10 / EthicaClosed.ThroughIIConstitution.V10AdequateDerivationWithNamedMentalOrder
+V.10	主証明	II.40s2	宣言名への対応未登録		8646–8655	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V10 / EthicaClosed.ThroughIIConstitution.V10AdequateDerivationWithNamedMentalOrder
+V.10	主証明	II.47s	宣言名への対応未登録		8646–8655	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V10 / EthicaClosed.ThroughIIConstitution.V10AdequateDerivationWithNamedMentalOrder
+V.10	主証明	V.1	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.V10 → EthicaClosed.ThroughII.V01	8646–8655	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V10 / EthicaClosed.ThroughIIConstitution.V10AdequateDerivationWithNamedMentalOrder
+V.11	主証明	V.8	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V11 → EthicaClosed.ThroughIIIEmbodied.V08	8724–8728	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V11
+V.12	主証明	II.40s2	宣言名への対応未登録		8735–8741	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V12 / EthicaClosed.ThroughIIConstitution.V12BindingFromRecalledAdequateCue
+V.12	主証明	V.11	登録名の直接・間接参照なし		8735–8741	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V12 / EthicaClosed.ThroughIIConstitution.V12BindingFromRecalledAdequateCue
+V.12	主証明	II.18	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.V12 → EthicaClosed.ThroughIIConstitution.recallAtDistinctTime → EthicaClosed.ThroughIIConstitution.II18	8735–8741	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V12 / EthicaClosed.ThroughIIConstitution.V12BindingFromRecalledAdequateCue
+V.13	主証明	II.18	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.V13 → EthicaClosed.ThroughIIConstitution.recallAtDistinctTime → EthicaClosed.ThroughIIConstitution.II18	8748–8749	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V13 / EthicaClosed.ThroughIIConstitution.V13RepeatedDateDoesNotExtend
+V.14	主証明	V.4	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.V14AdequateAspectAndDependence → EthicaClosed.ThroughIIConstitution.V04	8757–8761	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V14 / EthicaClosed.ThroughIIConstitution.V14AtRecognizedChange / EthicaClosed.ThroughIIConstitution.V14AdequateAspectAndDependence
+V.14	主証明	I.15	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.V14AtRecognizedChange → EthicaPartI.Extended.I15	8757–8761	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V14 / EthicaClosed.ThroughIIConstitution.V14AtRecognizedChange / EthicaClosed.ThroughIIConstitution.V14AdequateAspectAndDependence
+V.15	主証明	III.53	登録名の直接・間接参照なし		8768–8773	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V15 / EthicaClosed.ThroughIIIEmbodied.V15AcrossContributors
+V.15	主証明	V.14	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V15AcrossContributors → EthicaClosed.ThroughIIConstitution.V14	8768–8773	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V15 / EthicaClosed.ThroughIIIEmbodied.V15AcrossContributors
+V.15	主証明	III.AffD6	宣言名への対応未登録		8768–8773	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V15 / EthicaClosed.ThroughIIIEmbodied.V15AcrossContributors
+V.16	主証明	V.14	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V16OccasionCoverage → EthicaClosed.ThroughIIConstitution.V14	8780–8783	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V16 / EthicaClosed.ThroughIIIEmbodied.V16OccasionCoverage
+V.16	主証明	V.15	登録名の直接・間接参照なし		8780–8783	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V16 / EthicaClosed.ThroughIIIEmbodied.V16OccasionCoverage
+V.16	主証明	V.11	登録名の直接・間接参照なし		8780–8783	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V16 / EthicaClosed.ThroughIIIEmbodied.V16OccasionCoverage
+V.17	主証明	II.32	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V17 → EthicaClosed.ThroughIIConstitution.II32	8791–8796	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V17 / EthicaClosed.V17NoDivineExpressionChange
+V.17	主証明	II.D4	宣言名への対応未登録		8791–8796	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V17 / EthicaClosed.V17NoDivineExpressionChange
+V.17	主証明	III.AffDGeneral	宣言名への対応未登録		8791–8796	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V17 / EthicaClosed.V17NoDivineExpressionChange
+V.17	主証明	I.20c2	直接の宣言名参照	EthicaClosed.V17NoDivineExpressionChange → EthicaPartI.Extended.I20c2	8791–8796	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V17 / EthicaClosed.V17NoDivineExpressionChange
+V.17	主証明	III.AffD2	宣言名への対応未登録		8791–8796	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V17 / EthicaClosed.V17NoDivineExpressionChange
+V.17	主証明	III.AffD3	宣言名への対応未登録		8791–8796	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V17 / EthicaClosed.V17NoDivineExpressionChange
+V.17c	系の論証	V.17	現行グラフの照合起点なし		8799–8802	原文の番号・名称による指示		
+V.17c	系の論証	III.AffD6	現行グラフの照合起点なし		8799–8802	原文の番号・名称による指示		
+V.17c	系の論証	III.AffD7	現行グラフの照合起点なし		8799–8802	原文の番号・名称による指示		
+V.18	主証明	II.46	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V18 → EthicaClosed.ThroughIIConstitution.II47 → EthicaClosed.ThroughIIConstitution.II46	8809–8813	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V18 / EthicaClosed.ThroughIIIEmbodied.V18SameAdequateOriginExcludesSadness
+V.18	主証明	II.47	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V18 → EthicaClosed.ThroughIIConstitution.II47	8809–8813	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V18 / EthicaClosed.ThroughIIIEmbodied.V18SameAdequateOriginExcludesSadness
+V.18	主証明	III.3	登録名の直接・間接参照なし		8809–8813	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V18 / EthicaClosed.ThroughIIIEmbodied.V18SameAdequateOriginExcludesSadness
+V.18	主証明	III.59	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V18SameAdequateOriginExcludesSadness → EthicaClosed.ThroughIIIEmbodied.III59	8809–8813	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V18 / EthicaClosed.ThroughIIIEmbodied.V18SameAdequateOriginExcludesSadness
+V.18	主証明	III.AffD7	宣言名への対応未登録		8809–8813	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V18 / EthicaClosed.ThroughIIIEmbodied.V18SameAdequateOriginExcludesSadness
+V.18c	系の論証	V.18	現行グラフの照合起点なし		8817	「ここから」等の帰結		
+V.19	主証明	V.17c	直接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V19NoOrdinaryReturn → EthicaClosed.ThroughIIIEmbodied.V17c	8833–8836	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V19 / EthicaClosed.ThroughIIIEmbodied.V19NoOrdinaryReturn
+V.19	主証明	III.19	登録名の直接・間接参照なし		8833–8836	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V19 / EthicaClosed.ThroughIIIEmbodied.V19NoOrdinaryReturn
+V.19	主証明	III.28	宣言名への対応未登録		8833–8836	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V19 / EthicaClosed.ThroughIIIEmbodied.V19NoOrdinaryReturn
+V.20	主証明	IV.28	登録名の直接・間接参照なし		8845–8853	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V20 / EthicaClosed.ThroughIIIEmbodied.V20StrengthFromNewJointCause
+V.20	主証明	IV.36	登録名の直接・間接参照なし		8845–8853	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V20 / EthicaClosed.ThroughIIIEmbodied.V20StrengthFromNewJointCause
+V.20	主証明	IV.37	登録名の直接・間接参照なし		8845–8853	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V20 / EthicaClosed.ThroughIIIEmbodied.V20StrengthFromNewJointCause
+V.20	主証明	III.AffD23	宣言名への対応未登録		8845–8853	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V20 / EthicaClosed.ThroughIIIEmbodied.V20StrengthFromNewJointCause
+V.20	主証明	V.18	登録名の直接・間接参照なし		8845–8853	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V20 / EthicaClosed.ThroughIIIEmbodied.V20StrengthFromNewJointCause
+V.20	主証明	III.35s	宣言名への対応未登録		8845–8853	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V20 / EthicaClosed.ThroughIIIEmbodied.V20StrengthFromNewJointCause
+V.20	主証明	III.31	間接の宣言名参照	EthicaClosed.ThroughIIIEmbodied.V20 → EthicaClosed.ThroughIIIEmbodied.V20SameGoodImaginedSupport → EthicaClosed.ThroughIIIEmbodied.III31	8845–8853	原文の番号・名称による指示		EthicaClosed.ThroughIIIEmbodied.V20 / EthicaClosed.ThroughIIIEmbodied.V20StrengthFromNewJointCause
+V.21	主証明	II.8c	宣言名への対応未登録		8923–8929	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V21 / EthicaClosed.ThroughIIConstitution.V21RecallNeedsOwnCarrier
+V.21	主証明	II.26	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.V21 → EthicaClosed.ThroughIIConstitution.II26	8923–8929	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V21 / EthicaClosed.ThroughIIConstitution.V21RecallNeedsOwnCarrier
+V.21	主証明	II.17s	宣言名への対応未登録		8923–8929	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V21 / EthicaClosed.ThroughIIConstitution.V21RecallNeedsOwnCarrier
+V.21	主証明	II.18s	宣言名への対応未登録		8923–8929	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V21 / EthicaClosed.ThroughIIConstitution.V21RecallNeedsOwnCarrier
+V.22	主証明	I.25	直接の宣言名参照	EthicaClosed.ThroughVEternal.V22ProjectedEssenceIdea → EthicaPartI.Extended.I25	8936–8942	原文の番号・名称による指示		EthicaClosed.ThroughVEternal.V22 / EthicaClosed.ThroughVEternal.V22ProjectedEssenceIdea
+V.22	主証明	I.A4	直接の宣言名参照	EthicaClosed.ThroughVEternal.V22ProjectedEssenceIdea → EthicaPartI.Core.A4	8936–8942	原文の番号・名称による指示		EthicaClosed.ThroughVEternal.V22 / EthicaClosed.ThroughVEternal.V22ProjectedEssenceIdea
+V.22	主証明	I.16	間接の宣言名参照	EthicaClosed.ThroughVEternal.V22 → EthicaPartI.Extended.I35 → EthicaPartI.Extended.I34 → EthicaPartI.Extended.I16	8936–8942	原文の番号・名称による指示		EthicaClosed.ThroughVEternal.V22 / EthicaClosed.ThroughVEternal.V22ProjectedEssenceIdea
+V.22	主証明	II.3	直接の宣言名参照	EthicaClosed.ThroughVEternal.V22ProjectedEssenceIdea → EthicaClosed.ThroughII.II03	8936–8942	原文の番号・名称による指示		EthicaClosed.ThroughVEternal.V22 / EthicaClosed.ThroughVEternal.V22ProjectedEssenceIdea
+V.23	主証明	V.22	直接の宣言名参照	EthicaClosed.ThroughVEternal.V23NecessaryIdeaOfDirectBody → EthicaClosed.ThroughVEternal.V22	8949–8959	原文の番号・名称による指示		EthicaClosed.ThroughVEternal.V23 / EthicaClosed.ThroughVEternal.V23NecessaryIdeaOfDirectBody
+V.23	主証明	II.13	直接の宣言名参照	EthicaClosed.ThroughVEternal.V23NecessaryIdeaOfDirectBody → EthicaClosed.ThroughIIConstitution.II13	8949–8959	原文の番号・名称による指示		EthicaClosed.ThroughVEternal.V23 / EthicaClosed.ThroughVEternal.V23NecessaryIdeaOfDirectBody
+V.23	主証明	II.8c	宣言名への対応未登録		8949–8959	原文の番号・名称による指示		EthicaClosed.ThroughVEternal.V23 / EthicaClosed.ThroughVEternal.V23NecessaryIdeaOfDirectBody
+V.24	主証明	I.25c	直接の宣言名参照	EthicaClosed.ThroughII.V24ImprovedGraspOfExpression → EthicaPartI.Extended.I25c	8986	原文の番号・名称による指示		EthicaClosed.ThroughII.V24 / EthicaClosed.ThroughII.V24ImprovedGraspOfExpression
+V.25	主証明	II.40s2	宣言名への対応未登録		8994–9001	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.V25 / EthicaClosed.ThroughIVAgency.V25EffortAndAdequacyBeforeRanking / EthicaClosed.ThroughIVAgency.V25EffortFromActuallyDerivedThirdKind
+V.25	主証明	V.24	登録名の直接・間接参照なし		8994–9001	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.V25 / EthicaClosed.ThroughIVAgency.V25EffortAndAdequacyBeforeRanking / EthicaClosed.ThroughIVAgency.V25EffortFromActuallyDerivedThirdKind
+V.25	主証明	IV.28	直接の宣言名参照	EthicaClosed.ThroughIVAgency.V25 → EthicaClosed.ThroughIVAgency.IV28	8994–9001	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.V25 / EthicaClosed.ThroughIVAgency.V25EffortAndAdequacyBeforeRanking / EthicaClosed.ThroughIVAgency.V25EffortFromActuallyDerivedThirdKind
+V.25	主証明	IV.D8	宣言名への対応未登録		8994–9001	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.V25 / EthicaClosed.ThroughIVAgency.V25EffortAndAdequacyBeforeRanking / EthicaClosed.ThroughIVAgency.V25EffortFromActuallyDerivedThirdKind
+V.25	主証明	III.7	間接の宣言名参照	EthicaClosed.ThroughIVAgency.V25 → EthicaClosed.ThroughIVVirtue.IV22cForVirtue → EthicaClosed.ThroughIIIPersistence.III07	8994–9001	原文の番号・名称による指示		EthicaClosed.ThroughIVAgency.V25 / EthicaClosed.ThroughIVAgency.V25EffortAndAdequacyBeforeRanking / EthicaClosed.ThroughIVAgency.V25EffortFromActuallyDerivedThirdKind
+V.26	主証明	III.AffD1	宣言名への対応未登録		9010–9014	原文の番号・名称による指示		EthicaClosed.ThroughII.V26
+V.27	主証明	IV.28	登録名の直接・間接参照なし		9021–9029	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V27 / EthicaClosed.ThroughIIConstitution.V27OwnPowerBeforeMaximalSatisfaction
+V.27	主証明	V.25	登録名の直接・間接参照なし		9021–9029	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V27 / EthicaClosed.ThroughIIConstitution.V27OwnPowerBeforeMaximalSatisfaction
+V.27	主証明	V.24	登録名の直接・間接参照なし		9021–9029	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V27 / EthicaClosed.ThroughIIConstitution.V27OwnPowerBeforeMaximalSatisfaction
+V.27	主証明	III.AffD2	宣言名への対応未登録		9021–9029	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V27 / EthicaClosed.ThroughIIConstitution.V27OwnPowerBeforeMaximalSatisfaction
+V.27	主証明	II.43	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.V27OwnPowerBeforeMaximalSatisfaction → EthicaClosed.ThroughIIConstitution.II43	9021–9029	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V27 / EthicaClosed.ThroughIIConstitution.V27OwnPowerBeforeMaximalSatisfaction
+V.27	主証明	III.AffD25	宣言名への対応未登録		9021–9029	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V27 / EthicaClosed.ThroughIIConstitution.V27OwnPowerBeforeMaximalSatisfaction
+V.28	主証明	II.40s2	宣言名への対応未登録		9037–9046	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V28 / EthicaClosed.ThroughIIConstitution.V28FromActualRationalPremise
+V.28	主証明	III.AffD1	宣言名への対応未登録		9037–9046	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.V28 / EthicaClosed.ThroughIIConstitution.V28FromActualRationalPremise
+V.29	主証明	V.21	登録名の直接・間接参照なし		9055–9068	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V29 / EthicaClosed.ThroughVEternalKnowledge.V29RoutesFromOwnEssentialBody
+V.29	主証明	II.26	登録名の直接・間接参照なし		9055–9068	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V29 / EthicaClosed.ThroughVEternalKnowledge.V29RoutesFromOwnEssentialBody
+V.29	主証明	I.D8	宣言名への対応未登録		9055–9068	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V29 / EthicaClosed.ThroughVEternalKnowledge.V29RoutesFromOwnEssentialBody
+V.29	主証明	I.D8e	宣言名への対応未登録		9055–9068	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V29 / EthicaClosed.ThroughVEternalKnowledge.V29RoutesFromOwnEssentialBody
+V.29	主証明	II.44c2	登録名の直接・間接参照なし		9055–9068	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V29 / EthicaClosed.ThroughVEternalKnowledge.V29RoutesFromOwnEssentialBody
+V.29	主証明	V.23	直接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V29RoutesFromOwnEssentialBody → EthicaClosed.ThroughVEternal.V23	9055–9068	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V29 / EthicaClosed.ThroughVEternalKnowledge.V29RoutesFromOwnEssentialBody
+V.29	主証明	II.13	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V29RoutesFromOwnEssentialBody → EthicaClosed.ThroughVEternal.V23 → EthicaClosed.ThroughVEternal.V23NecessaryIdeaOfDirectBody → EthicaClosed.ThroughIIConstitution.II13	9055–9068	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V29 / EthicaClosed.ThroughVEternalKnowledge.V29RoutesFromOwnEssentialBody
+V.30	主証明	I.D8	宣言名への対応未登録		9085–9091	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V30 / EthicaClosed.ThroughVEternalKnowledge.V30DependenceOfMindAndItsBody
+V.31	主証明	V.29	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V31 → EthicaClosed.ThroughVEternalKnowledge.V31ThroughAttributeSeed → EthicaClosed.ThroughVEternalKnowledge.V29	9098–9108	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V31 / EthicaClosed.ThroughVEternalKnowledge.V31AdequacyFromSingletonDerivation
+V.31	主証明	V.21	登録名の直接・間接参照なし		9098–9108	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V31 / EthicaClosed.ThroughVEternalKnowledge.V31AdequacyFromSingletonDerivation
+V.31	主証明	V.23	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V31 → EthicaClosed.ThroughVEternalKnowledge.V31ThroughAttributeSeed → EthicaClosed.ThroughVEternal.V23	9098–9108	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V31 / EthicaClosed.ThroughVEternalKnowledge.V31AdequacyFromSingletonDerivation
+V.31	主証明	V.30	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V31 → EthicaClosed.ThroughVEternalKnowledge.V31DivineSeed → EthicaClosed.ThroughVEternalKnowledge.V30	9098–9108	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V31 / EthicaClosed.ThroughVEternalKnowledge.V31AdequacyFromSingletonDerivation
+V.31	主証明	II.46	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V31 → EthicaClosed.ThroughVEternalKnowledge.V31DivineSeed → EthicaClosed.ThroughIIConstitution.II47 → EthicaClosed.ThroughIIConstitution.II46	9098–9108	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V31 / EthicaClosed.ThroughVEternalKnowledge.V31AdequacyFromSingletonDerivation
+V.31	主証明	II.40	直接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V31AdequacyFromSingletonDerivation → EthicaClosed.ThroughIIConstitution.II40	9098–9108	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V31 / EthicaClosed.ThroughVEternalKnowledge.V31AdequacyFromSingletonDerivation
+V.31	主証明	II.40s2	宣言名への対応未登録		9098–9108	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V31 / EthicaClosed.ThroughVEternalKnowledge.V31AdequacyFromSingletonDerivation
+V.31	主証明	III.D1	宣言名への対応未登録		9098–9108	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V31 / EthicaClosed.ThroughVEternalKnowledge.V31AdequacyFromSingletonDerivation
+V.32	主証明	V.27	登録名の直接・間接参照なし		9127–9132	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V32
+V.32	主証明	III.AffD25	宣言名への対応未登録		9127–9132	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V32
+V.32	主証明	V.30	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V32 → EthicaClosed.ThroughVEternalKnowledge.V31 → EthicaClosed.ThroughVEternalKnowledge.V31DivineSeed → EthicaClosed.ThroughVEternalKnowledge.V30	9127–9132	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V32
+V.32c	系の論証	V.32	現行グラフの照合起点なし		9135–9140	原文の番号・名称による指示		
+V.32c	系の論証	III.AffD6	現行グラフの照合起点なし		9135–9140	原文の番号・名称による指示		
+V.32c	系の論証	V.29	現行グラフの照合起点なし		9135–9140	原文の番号・名称による指示		
+V.33	主証明	V.31	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V33 → EthicaClosed.ThroughVEternalKnowledge.V33WithAdequateConclusion → EthicaClosed.ThroughVEternalKnowledge.V31	9148–9151	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V33 / EthicaClosed.ThroughVEternalKnowledge.V33EternalAspectFromActualRoute
+V.33	主証明	I.A3	登録名の直接・間接参照なし		9148–9151	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V33 / EthicaClosed.ThroughVEternalKnowledge.V33EternalAspectFromActualRoute
+V.34	主証明	II.17s	宣言名への対応未登録		9168–9175	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V34 / EthicaClosed.ThroughVEternalKnowledge.V34NoDatedPassionWithoutThisBody
+V.34	主証明	II.16c2	宣言名への対応未登録		9168–9175	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V34 / EthicaClosed.ThroughVEternalKnowledge.V34NoDatedPassionWithoutThisBody
+V.34	主証明	III.AffDGeneral	宣言名への対応未登録		9168–9175	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V34 / EthicaClosed.ThroughVEternalKnowledge.V34NoDatedPassionWithoutThisBody
+V.34	主証明	V.21	直接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V34 → EthicaPartV.V21	9168–9175	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V34 / EthicaClosed.ThroughVEternalKnowledge.V34NoDatedPassionWithoutThisBody
+V.34c	系の論証	V.34	登録名の直接・間接参照なし		9178–9179	「ここから」等の帰結		EthicaPartV.V34c
+V.35	主証明	I.D6	宣言名への対応未登録		9193–9197	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V35 / EthicaClosed.ThroughVEternalKnowledge.V35DivineSelfConceptionBeforeLove
+V.35	主証明	II.D6	宣言名への対応未登録		9193–9197	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V35 / EthicaClosed.ThroughVEternalKnowledge.V35DivineSelfConceptionBeforeLove
+V.35	主証明	II.3	直接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V35DivineSelfConceptionBeforeLove → EthicaClosed.ThroughII.II03	9193–9197	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V35 / EthicaClosed.ThroughVEternalKnowledge.V35DivineSelfConceptionBeforeLove
+V.35	主証明	I.11	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V35DivineSelfConceptionBeforeLove → EthicaClosed.ThroughII.II03 → EthicaPartII.Extended.II03OnlyInGodWithSharedInherence → EthicaPartII.Extended.II03OnlyInGodRawUnderLocusLaw → EthicaPartII.Extended.II03OnlyInGodAsSubstance → EthicaPartII.Extended.II03 → EthicaPartI.Extended.I14c1 → EthicaPartI.Extended.I14 → EthicaPartI.Extended.I11	9193–9197	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V35 / EthicaClosed.ThroughVEternalKnowledge.V35DivineSelfConceptionBeforeLove
+V.35	主証明	I.D1	登録名の直接・間接参照なし		9193–9197	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V35 / EthicaClosed.ThroughVEternalKnowledge.V35DivineSelfConceptionBeforeLove
+V.35	主証明	V.32c	登録名の直接・間接参照なし		9193–9197	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V35 / EthicaClosed.ThroughVEternalKnowledge.V35DivineSelfConceptionBeforeLove
+V.36	主証明	V.32c	登録名の直接・間接参照なし		9207–9214	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V36 / EthicaClosed.ThroughVEternalKnowledge.V36SameGodForFiniteDependence
+V.36	主証明	III.3	登録名の直接・間接参照なし		9207–9214	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V36 / EthicaClosed.ThroughVEternalKnowledge.V36SameGodForFiniteDependence
+V.36	主証明	V.32	登録名の直接・間接参照なし		9207–9214	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V36 / EthicaClosed.ThroughVEternalKnowledge.V36SameGodForFiniteDependence
+V.36	主証明	I.25c	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V36 → EthicaClosed.ThroughVEternalKnowledge.V33 → EthicaClosed.ThroughVEternalKnowledge.V33WithAdequateConclusion → EthicaClosed.ThroughVEternalKnowledge.V31 → EthicaClosed.ThroughVEternalKnowledge.V31ThroughAttributeSeed → EthicaClosed.ThroughIIConstitution.II13 → EthicaPartI.Extended.I36 → EthicaPartI.Extended.I25c	9207–9214	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V36 / EthicaClosed.ThroughVEternalKnowledge.V36SameGodForFiniteDependence
+V.36	主証明	II.11c	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V36 → EthicaClosed.ThroughVEternalKnowledge.V33 → EthicaClosed.ThroughVEternalKnowledge.V33WithAdequateConclusion → EthicaClosed.ThroughVEternalKnowledge.V31 → EthicaClosed.ThroughVEternalKnowledge.V31ThroughAttributeSeed → EthicaClosed.ThroughIIConstitution.II13 → EthicaPartII.Extended.II11c	9207–9214	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V36 / EthicaClosed.ThroughVEternalKnowledge.V36SameGodForFiniteDependence
+V.36	主証明	V.35	直接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V36 → EthicaClosed.ThroughVEternalKnowledge.V35	9207–9214	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V36 / EthicaClosed.ThroughVEternalKnowledge.V36SameGodForFiniteDependence
+V.36c	系の論証	V.36	現行グラフの照合起点なし		9217–9219	「ここから」等の帰結		
+V.37	主証明	V.33	直接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V37 → EthicaClosed.ThroughVEternalKnowledge.V33	9254–9260	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V37 / EthicaClosed.ThroughVEternalKnowledge.V37NoRemovalOfTrueAspect
+V.37	主証明	V.29	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V37 → EthicaClosed.ThroughVEternalKnowledge.V33 → EthicaClosed.ThroughVEternalKnowledge.V33WithAdequateConclusion → EthicaClosed.ThroughVEternalKnowledge.V31 → EthicaClosed.ThroughVEternalKnowledge.V31ThroughAttributeSeed → EthicaClosed.ThroughVEternalKnowledge.V29	9254–9260	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V37 / EthicaClosed.ThroughVEternalKnowledge.V37NoRemovalOfTrueAspect
+V.38	主証明	II.11	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V38ReasonedContentProtection → EthicaClosed.ThroughIIConstitution.II44 → EthicaClosed.ThroughIIConstitution.II41 → EthicaClosed.ThroughIIConstitution.II34 → EthicaPartII.Extended.II11c → EthicaPartII.Extended.II11	9274–9281	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V38 / EthicaClosed.ThroughVEternalKnowledge.V38ReasonedContentProtection
+V.38	主証明	V.23	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V38ReasonedContentProtection → EthicaClosed.ThroughVEternalKnowledge.V29 → EthicaClosed.ThroughVEternalKnowledge.V29RoutesFromOwnEssentialBody → EthicaClosed.ThroughVEternal.V23	9274–9281	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V38 / EthicaClosed.ThroughVEternalKnowledge.V38ReasonedContentProtection
+V.38	主証明	V.29	直接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V38ReasonedContentProtection → EthicaClosed.ThroughVEternalKnowledge.V29	9274–9281	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V38 / EthicaClosed.ThroughVEternalKnowledge.V38ReasonedContentProtection
+V.38	主証明	V.37	間接の宣言名参照	EthicaClosed.ThroughVEternalKnowledge.V38 → EthicaClosed.ThroughVEternalKnowledge.V38Protection → EthicaClosed.ThroughVEternalKnowledge.V37	9274–9281	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V38 / EthicaClosed.ThroughVEternalKnowledge.V38ReasonedContentProtection
+V.38	主証明	IV.30	登録名の直接・間接参照なし		9274–9281	原文の番号・名称による指示		EthicaClosed.ThroughVEternalKnowledge.V38 / EthicaClosed.ThroughVEternalKnowledge.V38ReasonedContentProtection
+II.11	主証明	II.10c	直接の宣言名参照	EthicaPartII.Extended.II11 → EthicaPartII.Extended.II10c	1895–1906	原文の番号・名称による指示		EthicaPartII.Extended.II11
+II.11	主証明	II.A2	宣言名への対応未登録		1895–1906	原文の番号・名称による指示		EthicaPartII.Extended.II11
+II.11	主証明	II.A3	宣言名への対応未登録		1895–1906	原文の番号・名称による指示		EthicaPartII.Extended.II11
+II.11	主証明	II.8c	宣言名への対応未登録		1895–1906	原文の番号・名称による指示		EthicaPartII.Extended.II11
+II.11	主証明	I.21	直接の宣言名参照	EthicaPartII.Extended.II11 → EthicaPartI.Extended.I21	1895–1906	原文の番号・名称による指示		EthicaPartII.Extended.II11
+II.11	主証明	I.22	直接の宣言名参照	EthicaPartII.Extended.II11 → EthicaPartI.Extended.I22	1895–1906	原文の番号・名称による指示		EthicaPartII.Extended.II11
+II.11	主証明	II.A1	宣言名への対応未登録		1895–1906	原文の番号・名称による指示		EthicaPartII.Extended.II11
+II.11c	系の論証	II.11	現行グラフの照合起点なし		1908–1917	「ここから」等の帰結		
+II.12	主証明	II.9c	登録名の直接・間接参照なし		1933–1941	原文の番号・名称による指示	観念の対象に生じること	EthicaClosed.ThroughIIConstitution.II12
+II.12	主証明	II.11	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II12 → EthicaPartII.Extended.II11	1933–1941	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II12
+II.12	主証明	II.11c	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II12 → EthicaClosed.ThroughIIConstitution.II12ForPrimary → EthicaClosed.ThroughIIConstitution.II12ForPrimaryFinite → EthicaPartII.Extended.II11c	1933–1941	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II12
+II.12s	備考の別経路	II.7s	現行グラフの照合起点なし		1944–1945	原文の番号・名称による指示		
+II.13	主証明	II.9c	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II13 → EthicaClosed.ThroughIIConstitution.II09c	1954–1966	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II13
+II.13	主証明	II.11c	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II13 → EthicaPartII.Extended.II11c	1954–1966	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II13
+II.13	主証明	II.A4	宣言名への対応未登録		1954–1966	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II13
+II.13	主証明	II.11	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II13 → EthicaPartII.Extended.II11	1954–1966	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II13
+II.13	主証明	I.36	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II13 → EthicaPartI.Extended.I36	1954–1966	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II13
+II.13	主証明	II.12	直接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIIConstitution.II13 → EthicaClosed.ThroughIIConstitution.II12ForPrimary	1954–1966	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II13
+II.13	主証明	II.A5	宣言名への対応未登録		1954–1966	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II13
+II.13c	系の論証	II.13	現行グラフの照合起点なし		1969–1970	「ここから」等の帰結		
+II.14	主証明	II.Post3	宣言名への対応未登録		2200–2206	原文の番号・名称による指示		EthicaPartII.Extended.II14
+II.14	主証明	II.Post6	宣言名への対応未登録		2200–2206	原文の番号・名称による指示		EthicaPartII.Extended.II14
+II.14	主証明	II.12	登録名の直接・間接参照なし		2200–2206	原文の番号・名称による指示		EthicaPartII.Extended.II14
+II.15	主証明	II.13	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II15 → EthicaClosed.ThroughIIConstitution.II13	2214–2219	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II15
+II.15	主証明	II.Post1	宣言名への対応未登録		2214–2219	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II15
+II.15	主証明	II.8c	宣言名への対応未登録		2214–2219	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II15
+II.15	主証明	II.7	登録名の直接・間接参照なし		2214–2219	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II15
+II.16	主証明	II.PhysA1AfterL3	宣言名への対応未登録		2228–2234	原文の番号・名称による指示		EthicaPartII.Extended.II16 / EthicaClosed.ThroughIIConstitution.II16Perceived
+II.16	主証明	I.A4	直接の宣言名参照	EthicaPartII.Extended.II16 → EthicaPartI.Core.A4	2228–2234	原文の番号・名称による指示		EthicaPartII.Extended.II16 / EthicaClosed.ThroughIIConstitution.II16Perceived
+II.16c1	系の論証	II.16	現行グラフの照合起点なし		2237–2238	「ここから」等の帰結		
+II.16c2	系の論証	II.16	現行グラフの照合起点なし		2242–2245	「ここから」等の帰結		
+II.16c2	系の論証	I.Appendix	現行グラフの照合起点なし		2242–2245	実例または定義の所在		
+II.17	主証明	II.12	間接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIIConstitution.II17 → EthicaClosed.ThroughIIConstitution.II16Perceived → EthicaClosed.ThroughIIConstitution.II13 → EthicaClosed.ThroughIIConstitution.II12ForPrimary	2255–2262	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II17
+II.17	主証明	II.16	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II17 → EthicaClosed.ThroughIIConstitution.II16Perceived → EthicaPartII.Extended.II16	2255–2262	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II17
+II.17	主証明	II.16c1	登録名の直接・間接参照なし		2255–2262	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II17
+II.17c	系の論証	II.Post5	現行グラフの照合起点なし		2271–2285	原文の番号・名称による指示		
+II.17c	系の論証	II.PhysA2AfterL3	現行グラフの照合起点なし		2271–2285	原文の番号・名称による指示		
+II.17c	系の論証	II.12	現行グラフの照合起点なし		2271–2285	原文の番号・名称による指示		
+II.17c	系の論証	II.17	現行グラフの照合起点なし		2271–2285	原文の番号・名称による指示		
+II.18	主証明	II.17c	宣言名への対応未登録		2328–2335	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II18
+II.19	主証明	II.13	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II19 → EthicaClosed.ThroughIIConstitution.II13	2374–2390	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II19
+II.19	主証明	II.9	宣言名への対応未登録		2374–2390	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II19
+II.19	主証明	II.Post4	宣言名への対応未登録		2374–2390	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II19
+II.19	主証明	II.7	登録名の直接・間接参照なし		2374–2390	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II19
+II.19	主証明	II.11c	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II19 → EthicaPartII.Extended.II11c	2374–2390	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II19
+II.19	主証明	II.12	間接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIIConstitution.II19 → EthicaClosed.ThroughIIConstitution.II13 → EthicaClosed.ThroughIIConstitution.II12ForPrimary	2374–2390	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II19
+II.19	主証明	II.16	登録名の直接・間接参照なし		2374–2390	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II19
+II.19	主証明	II.17	登録名の直接・間接参照なし		2374–2390	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II19
+II.20	主証明	II.1	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II20 → EthicaClosed.ThroughIIConstitution.II20ForChosenBody → EthicaPartII.Extended.II01	2398–2407	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II20
+II.20	主証明	II.3	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II20 → EthicaClosed.ThroughIIConstitution.II20ForChosenBody → EthicaClosed.ThroughII.II03	2398–2407	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II20
+II.20	主証明	II.11	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II20 → EthicaClosed.ThroughIIConstitution.II13 → EthicaPartII.Extended.II11	2398–2407	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II20
+II.20	主証明	II.9	宣言名への対応未登録		2398–2407	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II20
+II.20	主証明	II.7	登録名の直接・間接参照なし		2398–2407	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II20
+II.21	主証明	II.12	間接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIIConstitution.II21 → EthicaClosed.ThroughIIConstitution.II13 → EthicaClosed.ThroughIIConstitution.II12ForPrimary	2416–2420	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II21
+II.21	主証明	II.13	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II21 → EthicaClosed.ThroughIIConstitution.II13	2416–2420	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II21
+II.22	主証明	II.20	登録名の直接・間接参照なし		2442–2451	証明方法の指示		EthicaClosed.ThroughIIConstitution.II22
+II.22	主証明	II.12	間接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIIConstitution.II22 → EthicaClosed.ThroughIIConstitution.II21 → EthicaClosed.ThroughIIConstitution.II13 → EthicaClosed.ThroughIIConstitution.II12ForPrimary	2442–2451	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II22
+II.22	主証明	II.11c	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II22 → EthicaPartII.Extended.II11c	2442–2451	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II22
+II.22	主証明	II.21	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II22 → EthicaClosed.ThroughIIConstitution.II21	2442–2451	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II22
+II.23	主証明	II.20	登録名の直接・間接参照なし		2458–2472	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II23
+II.23	主証明	II.19	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II23 → EthicaClosed.ThroughIIConstitution.II19	2458–2472	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II23
+II.23	主証明	II.11c	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II23 → EthicaClosed.ThroughIIConstitution.II13 → EthicaPartII.Extended.II11c	2458–2472	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II23
+II.23	主証明	II.16	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II23 → EthicaPartII.Extended.II16	2458–2472	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II23
+II.23	主証明	II.13	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II23 → EthicaClosed.ThroughIIConstitution.II13	2458–2472	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II23
+II.23	主証明	II.22	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II23 → EthicaClosed.ThroughIIConstitution.II22	2458–2472	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II23
+II.24	主証明	II.PhysIndividualDef	宣言名への対応未登録		2479–2499	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II24
+II.24	主証明	II.Post1	宣言名への対応未登録		2479–2499	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II24
+II.24	主証明	II.PhysL4	宣言名への対応未登録		2479–2499	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II24
+II.24	主証明	II.PhysA1AfterL3	宣言名への対応未登録		2479–2499	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II24
+II.24	主証明	II.3	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II24 → EthicaClosed.ThroughII.II03	2479–2499	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II24
+II.24	主証明	II.9	宣言名への対応未登録		2479–2499	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II24
+II.24	主証明	II.7	登録名の直接・間接参照なし		2479–2499	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II24
+II.24	主証明	II.13	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II24 → EthicaClosed.ThroughIIConstitution.II13	2479–2499	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II24
+II.24	主証明	II.11c	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II24 → EthicaClosed.ThroughIIConstitution.II13 → EthicaPartII.Extended.II11c	2479–2499	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II24
+II.25	主証明	II.16	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II25ForAnyPercept → EthicaPartII.Extended.II16	2506–2516	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II25ForAnyPercept
+II.25	主証明	II.9	宣言名への対応未登録		2506–2516	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II25ForAnyPercept
+II.25	主証明	II.7	登録名の直接・間接参照なし		2506–2516	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II25ForAnyPercept
+II.26	主証明	II.7	登録名の直接・間接参照なし		2524–2531	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II26
+II.26	主証明	II.13	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II26 → EthicaClosed.ThroughIIConstitution.II13	2524–2531	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II26
+II.26	主証明	II.16	登録名の直接・間接参照なし		2524–2531	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II26
+II.26	主証明	II.16c1	登録名の直接・間接参照なし		2524–2531	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II26
+II.26c	系の論証	II.17s	現行グラフの照合起点なし		2538–2544	原文の番号・名称による指示		
+II.26c	系の論証	II.26	現行グラフの照合起点なし		2538–2544	原文の番号・名称による指示		
+II.26c	系の論証	II.25	現行グラフの照合起点なし		2538–2544	原文の番号・名称による指示		
+II.27	主証明	II.16	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II27 → EthicaPartII.Extended.II16	2552–2557	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II27
+II.27	主証明	II.25	登録名の直接・間接参照なし		2552–2557	証明方法の指示		EthicaClosed.ThroughIIConstitution.II27
+II.28	主証明	II.16	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II28 → EthicaPartII.Extended.II16	2565–2578	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II28
+II.28	主証明	II.Post3	宣言名への対応未登録		2565–2578	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II28
+II.28	主証明	II.24	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II28 → EthicaClosed.ThroughIIConstitution.II24	2565–2578	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II28
+II.28	主証明	II.25	登録名の直接・間接参照なし		2565–2578	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II28
+II.29	主証明	II.27	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II29 → EthicaClosed.ThroughIIConstitution.II27	2593–2598	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II29
+II.29	主証明	II.13	登録名の直接・間接参照なし		2593–2598	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II29
+II.29	主証明	I.A6	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II29 → EthicaClosed.ThroughIIConstitution.II27 → EthicaPartII.Extended.II09OneStep → EthicaPartI.Extended.I28FinitePredecessor → EthicaPartI.Extended.I08 → EthicaPartI.Extended.I05 → _private.Ethica.I05I06Proof.0.EthicaPartI.Extended.agreesOnSubstance → EthicaPartI.Core.A6	2593–2598	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II29
+II.29c	系の論証	II.23	現行グラフの照合起点なし		2604–2612	原文の番号・名称による指示		
+II.29c	系の論証	II.19	現行グラフの照合起点なし		2604–2612	原文の番号・名称による指示		
+II.29c	系の論証	II.26	現行グラフの照合起点なし		2604–2612	原文の番号・名称による指示		
+II.29c	系の論証	II.29	現行グラフの照合起点なし		2604–2612	原文の番号・名称による指示		
+II.29c	系の論証	II.27	現行グラフの照合起点なし		2604–2612	原文の番号・名称による指示		
+II.29c	系の論証	II.25	現行グラフの照合起点なし		2604–2612	原文の番号・名称による指示		
+II.29c	系の論証	II.28	現行グラフの照合起点なし		2604–2612	原文の番号・名称による指示		
+II.29c	系の論証	II.28s	現行グラフの照合起点なし		2604–2612	原文の番号・名称による指示		
+II.30	主証明	II.A1	宣言名への対応未登録		2629–2642	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II30
+II.30	主証明	I.21	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II30 → EthicaClosed.ThroughIIConstitution.II13 → EthicaPartII.Extended.II11 → EthicaPartI.Extended.I21	2629–2642	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II30
+II.30	主証明	I.28	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II30 → EthicaClosed.ThroughIIConstitution.durationWitnessFromFiniteOrder → EthicaPartI.Extended.I28	2629–2642	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II30
+II.30	主証明	II.9c	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II30 → EthicaClosed.ThroughIIConstitution.II13 → EthicaClosed.ThroughIIConstitution.II09c	2629–2642	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II30
+II.30	主証明	II.11c	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II30 → EthicaClosed.ThroughIIConstitution.II13 → EthicaPartII.Extended.II11c	2629–2642	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II30
+II.31	主証明	I.28	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II31 → EthicaClosed.ThroughIIConstitution.durationWitnessFromFiniteOrder → EthicaPartI.Extended.I28	2649–2657	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II31
+II.31	主証明	II.30	登録名の直接・間接参照なし		2649–2657	証明方法の指示		EthicaClosed.ThroughIIConstitution.II31
+II.31c	系の論証	II.31	現行グラフの照合起点なし		2660–2665	原文の番号・名称による指示		
+II.31c	系の論証	I.33s1	現行グラフの照合起点なし		2660–2665	原文の番号・名称による指示		
+II.31c	系の論証	I.29	現行グラフの照合起点なし		2660–2665	原文の番号・名称による指示		
+II.32	主証明	II.7c	宣言名への対応未登録		2670–2672	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II32
+II.32	主証明	I.A6	登録名の直接・間接参照なし		2670–2672	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II32
+II.33	主証明	II.32	間接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIIConstitution.II33 → EthicaPartII.Extended.II33FromAgreement → EthicaPartII.Extended.II32Agreement	2679–2684	原文の番号・名称による指示	現行再構成では対象との一致のみ。真理への移行は不要	EthicaClosed.ThroughIIConstitution.II33
+II.33	主証明	I.15	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II33 → EthicaPartII.Extended.II33FromAgreement → EthicaPartI.Extended.I15	2679–2684	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II33
+II.34	主証明	II.11c	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II34 → EthicaPartII.Extended.II11c	2692–2696	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II34
+II.34	主証明	II.32	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II34 → EthicaClosed.ThroughIIConstitution.II32	2692–2696	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II34
+II.35	主証明	II.33	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II35 → EthicaClosed.ThroughIIConstitution.II33	2705–2711	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II35
+II.36	主証明	I.15	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II36 → EthicaPartI.Extended.I15	2742–2748	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II36
+II.36	主証明	II.32	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II36 → EthicaClosed.ThroughIIConstitution.II32	2742–2748	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II36
+II.36	主証明	II.7c	宣言名への対応未登録		2742–2748	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II36
+II.36	主証明	II.24	登録名の直接・間接参照なし		2742–2748	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II36
+II.36	主証明	II.28	登録名の直接・間接参照なし		2742–2748	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II36
+II.36	主証明	II.6c	宣言名への対応未登録		2742–2748	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II36
+II.37	主証明	II.D2	宣言名への対応未登録		2757–2761	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II37
+II.38	主証明	II.7c	宣言名への対応未登録		2768–2780	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II38
+II.38	主証明	II.16	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II38 → EthicaClosed.ThroughIIConstitution.commonNotionAtAffection → EthicaClosed.ThroughIIConstitution.II16Perceived → EthicaPartII.Extended.II16	2768–2780	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II38
+II.38	主証明	II.25	登録名の直接・間接参照なし		2768–2780	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II38
+II.38	主証明	II.27	登録名の直接・間接参照なし		2768–2780	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II38
+II.38	主証明	II.12	間接の宣言名参照（限定された照合経路）	EthicaClosed.ThroughIIConstitution.II38 → EthicaClosed.ThroughIIConstitution.II13 → EthicaClosed.ThroughIIConstitution.II12ForPrimary	2768–2780	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II38
+II.38	主証明	II.13	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II38 → EthicaClosed.ThroughIIConstitution.II13	2768–2780	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II38
+II.38	主証明	II.11c	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II38 → EthicaClosed.ThroughIIConstitution.II13 → EthicaPartII.Extended.II11c	2768–2780	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II38
+II.38c	系の論証	II.PhysL2	現行グラフの照合起点なし		2783–2786	原文の番号・名称による指示		
+II.38c	系の論証	II.38	現行グラフの照合起点なし		2783–2786	原文の番号・名称による指示		
+II.39	主証明	II.7c	宣言名への対応未登録		2797–2810	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II39
+II.39	主証明	II.16	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II39 → EthicaClosed.ThroughIIConstitution.commonNotionAtAffection → EthicaClosed.ThroughIIConstitution.II16Perceived → EthicaPartII.Extended.II16	2797–2810	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II39
+II.39	主証明	II.13	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II39 → EthicaClosed.ThroughIIConstitution.commonNotionAtAffection → EthicaClosed.ThroughIIConstitution.II16Perceived → EthicaClosed.ThroughIIConstitution.II13	2797–2810	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II39
+II.39	主証明	II.11c	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II39 → EthicaClosed.ThroughIIConstitution.commonNotionAtAffection → EthicaClosed.ThroughIIConstitution.II16Perceived → EthicaClosed.ThroughIIConstitution.II13 → EthicaPartII.Extended.II11c	2797–2810	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II39
+II.39c	系の論証	II.39	現行グラフの照合起点なし		2813–2814	「ここから」等の帰結		
+II.40	主証明	II.11c	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II40 → EthicaPartII.Extended.II11c	2822–2828	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II40
+II.41	主証明	II.40s2	宣言名への対応未登録		2925–2930	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II41
+II.41	主証明	II.35	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II41 → EthicaClosed.ThroughIIConstitution.II35	2925–2930	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II41
+II.41	主証明	II.34	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II41 → EthicaClosed.ThroughIIConstitution.II34	2925–2930	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II41
+II.42	主証明	II.40s2	宣言名への対応未登録		2938–2941	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II42
+II.43	主証明	II.11c	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II43 → EthicaPartII.Extended.II11c	2949–2963	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II43
+II.43	主証明	II.20	登録名の直接・間接参照なし		2949–2963	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II43
+II.43	主証明	II.34	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II43 → EthicaClosed.ThroughIIConstitution.II34	2949–2963	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II43
+II.44	主証明	II.41	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II44 → EthicaClosed.ThroughIIConstitution.II41	3011–3013	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II44
+II.44	主証明	I.A6	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II44 → EthicaPartI.Core.A6	3011–3013	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II44
+II.44	主証明	I.29	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II44 → EthicaPartI.Extended.I29	3011–3013	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II44
+II.44c1	系の論証	II.44	現行グラフの照合起点なし		3017–3018	「ここから」等の帰結		
+II.44c2	系の論証	II.44	現行グラフの照合起点なし		3062–3072	原文の番号・名称による指示		
+II.44c2	系の論証	II.41	現行グラフの照合起点なし		3062–3072	原文の番号・名称による指示		
+II.44c2	系の論証	I.A6	現行グラフの照合起点なし		3062–3072	原文の番号・名称による指示		
+II.44c2	系の論証	I.16	現行グラフの照合起点なし		3062–3072	原文の番号・名称による指示		
+II.44c2	系の論証	II.38	現行グラフの照合起点なし		3062–3072	原文の番号・名称による指示		
+II.44c2	系の論証	II.37	現行グラフの照合起点なし		3062–3072	原文の番号・名称による指示		
+II.45	主証明	II.8c	宣言名への対応未登録		3081–3088	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II45
+II.45	主証明	I.15	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II45 → EthicaPartI.Extended.I15	3081–3088	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II45
+II.45	主証明	II.6	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II45 → EthicaPartII.Extended.II06	3081–3088	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II45
+II.45	主証明	I.A4	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II45 → EthicaPartI.Core.A4	3081–3088	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II45
+II.45	主証明	I.D6	宣言名への対応未登録		3081–3088	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II45
+II.46	主証明	II.45	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II46 → EthicaClosed.ThroughIIConstitution.II45	3107–3112	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II46
+II.46	主証明	II.38	登録名の直接・間接参照なし		3107–3112	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II46
+II.47	主証明	II.22	登録名の直接・間接参照なし		3120–3124	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II47
+II.47	主証明	II.23	登録名の直接・間接参照なし		3120–3124	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II47
+II.47	主証明	II.19	登録名の直接・間接参照なし		3120–3124	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II47
+II.47	主証明	II.16c1	登録名の直接・間接参照なし		3120–3124	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II47
+II.47	主証明	II.17	登録名の直接・間接参照なし		3120–3124	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II47
+II.47	主証明	II.45	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II47 → EthicaClosed.ThroughIIConstitution.II46 → EthicaClosed.ThroughIIConstitution.II45	3120–3124	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II47
+II.47	主証明	II.46	直接の宣言名参照	EthicaClosed.ThroughIIConstitution.II47 → EthicaClosed.ThroughIIConstitution.II46	3120–3124	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II47
+II.48	主証明	II.11	間接の宣言名参照	EthicaClosed.ThroughIIConstitution.II48ForDeterminateWilling → EthicaClosed.ThroughIIConstitution.II13 → EthicaPartII.Extended.II11	3161–3166	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II48 / EthicaClosed.ThroughIIConstitution.II48ForDeterminateWilling
+II.48	主証明	I.17c2	登録名の直接・間接参照なし		3161–3166	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II48 / EthicaClosed.ThroughIIConstitution.II48ForDeterminateWilling
+II.48	主証明	I.28	登録名の直接・間接参照なし		3161–3166	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II48 / EthicaClosed.ThroughIIConstitution.II48ForDeterminateWilling
+II.49	主証明	II.48	登録名の直接・間接参照なし		3199–3217	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II49 / EthicaClosed.ThroughIIConstitution.II49DependenceWithoutNumericalIdentity / EthicaClosed.ThroughIIConstitution.II49IdentityIfI04ProfilesAgree
+II.49	主証明	II.A3	宣言名への対応未登録		3199–3217	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II49 / EthicaClosed.ThroughIIConstitution.II49DependenceWithoutNumericalIdentity / EthicaClosed.ThroughIIConstitution.II49IdentityIfI04ProfilesAgree
+II.49	主証明	II.D2	宣言名への対応未登録		3199–3217	原文の番号・名称による指示		EthicaClosed.ThroughIIConstitution.II49 / EthicaClosed.ThroughIIConstitution.II49DependenceWithoutNumericalIdentity / EthicaClosed.ThroughIIConstitution.II49IdentityIfI04ProfilesAgree
+II.49c	系の論証	II.48	現行グラフの照合起点なし		3225–3228	原文の番号・名称による指示		
+II.49c	系の論証	II.48s	現行グラフの照合起点なし		3225–3228	原文の番号・名称による指示		
+II.49c	系の論証	II.49	現行グラフの照合起点なし		3225–3228	原文の番号・名称による指示		
+I.1	主証明	I.D3	直接の宣言名参照	EthicaPartI.Extended.I01 → EthicaPartI.Core.D3	131	原文の番号・名称による指示		EthicaPartI.Extended.I01
+I.1	主証明	I.D5	直接の宣言名参照	EthicaPartI.Extended.I01 → EthicaPartI.Core.D5	131	原文の番号・名称による指示		EthicaPartI.Extended.I01
+I.2	主証明	I.D3	直接の宣言名参照	EthicaPartI.Extended.I02 → EthicaPartI.Core.D3	140–141	原文の番号・名称による指示		EthicaPartI.Extended.I02
+I.3	主証明	I.A5	直接の宣言名参照	EthicaPartI.Extended.I03 → EthicaPartI.Core.A5	149–151	原文の番号・名称による指示		EthicaPartI.Extended.I03
+I.3	主証明	I.A4	直接の宣言名参照	EthicaPartI.Extended.I03 → EthicaPartI.Core.A4	149–151	原文の番号・名称による指示		EthicaPartI.Extended.I03
+I.4	主証明	I.A1	間接の宣言名参照	EthicaPartI.Extended.I04 → EthicaPartI.Extended.I04Classification → EthicaPartI.Core.A1	160–165	原文の番号・名称による指示		EthicaPartI.Extended.I04
+I.4	主証明	I.D3	登録名の直接・間接参照なし		160–165	原文の番号・名称による指示		EthicaPartI.Extended.I04
+I.4	主証明	I.D5	間接の宣言名参照	EthicaPartI.Extended.I04 → EthicaPartI.Extended.I04Classification → EthicaPartI.Core.D5	160–165	原文の番号・名称による指示		EthicaPartI.Extended.I04
+I.4	主証明	I.D4	宣言名への対応未登録		160–165	原文の番号・名称による指示		EthicaPartI.Extended.I04
+I.5	主証明	I.4	直接の宣言名参照	EthicaPartI.Extended.I05 → EthicaPartI.Extended.I04	173–181	原文の番号・名称による指示		EthicaPartI.Extended.I05
+I.5	主証明	I.1	直接の宣言名参照	EthicaPartI.Extended.I05 → EthicaPartI.Extended.I01	173–181	原文の番号・名称による指示		EthicaPartI.Extended.I05
+I.5	主証明	I.D3	直接の宣言名参照	EthicaPartI.Extended.I05 → EthicaPartI.Core.D3	173–181	原文の番号・名称による指示		EthicaPartI.Extended.I05
+I.5	主証明	I.A6	間接の宣言名参照	EthicaPartI.Extended.I05 → _private.Ethica.I05I06Proof.0.EthicaPartI.Extended.agreesOnSubstance → EthicaPartI.Core.A6	173–181	原文の番号・名称による指示		EthicaPartI.Extended.I05
+I.6	主証明	I.5	直接の宣言名参照	EthicaPartI.Extended.I06 → EthicaPartI.Extended.I05	188–191	原文の番号・名称による指示		EthicaPartI.Extended.I06
+I.6	主証明	I.2	直接の宣言名参照	EthicaPartI.Extended.I06 → EthicaPartI.Extended.I02	188–191	原文の番号・名称による指示		EthicaPartI.Extended.I06
+I.6	主証明	I.3	直接の宣言名参照	EthicaPartI.Extended.I06 → EthicaPartI.Extended.I03	188–191	原文の番号・名称による指示		EthicaPartI.Extended.I06
+I.6c	系の論証	I.A1	間接の宣言名参照	EthicaPartI.Extended.I06cMainRepaired → EthicaPartI.Extended.I04Classification → EthicaPartI.Core.A1	195–198	原文の番号・名称による指示		EthicaPartI.Extended.I06cMainRepaired
+I.6c	系の論証	I.D3	間接の宣言名参照	EthicaPartI.Extended.I06cMainRepaired → EthicaPartI.Extended.I06cAliter → EthicaPartI.Core.D3	195–198	原文の番号・名称による指示		EthicaPartI.Extended.I06cMainRepaired
+I.6c	系の論証	I.D5	間接の宣言名参照	EthicaPartI.Extended.I06cMainRepaired → EthicaPartI.Extended.I04Classification → EthicaPartI.Core.D5	195–198	原文の番号・名称による指示		EthicaPartI.Extended.I06cMainRepaired
+I.6c	系の論証	I.6	直接の宣言名参照	EthicaPartI.Extended.I06cMainRepaired → EthicaPartI.Extended.I06	195–198	原文の番号・名称による指示		EthicaPartI.Extended.I06cMainRepaired
+I.6c	別証	I.A4	直接の宣言名参照	EthicaPartI.Extended.I06cAliter → EthicaPartI.Core.A4	201–206	原文の番号・名称による指示		EthicaPartI.Extended.I06cAliter
+I.6c	別証	I.D3	直接の宣言名参照	EthicaPartI.Extended.I06cAliter → EthicaPartI.Core.D3	201–206	原文の番号・名称による指示		EthicaPartI.Extended.I06cAliter
+I.7	主証明	I.6c	直接の宣言名参照（限定された照合経路）	EthicaPartI.Extended.I07 → EthicaPartI.Extended.I06cMainRepaired	212–215	原文の番号・名称による指示		EthicaPartI.Extended.I07
+I.7	主証明	I.D1	登録名の直接・間接参照なし		212–215	原文の番号・名称による指示		EthicaPartI.Extended.I07
+I.8	主証明	I.5	直接の宣言名参照	EthicaPartI.Extended.I08 → EthicaPartI.Extended.I05	222–228	原文の番号・名称による指示		EthicaPartI.Extended.I08
+I.8	主証明	I.7	直接の宣言名参照	EthicaPartI.Extended.I08 → EthicaPartI.Extended.I07	222–228	原文の番号・名称による指示		EthicaPartI.Extended.I08
+I.8	主証明	I.D2	登録名の直接・間接参照なし		222–228	原文の番号・名称による指示		EthicaPartI.Extended.I08
+I.9	主証明	I.D4	宣言名への対応未登録		313	原文の番号・名称による指示		EthicaPartI.Extended.I09
+I.10	主証明	I.D4	宣言名への対応未登録		322–324	原文の番号・名称による指示		EthicaPartI.Extended.I10
+I.10	主証明	I.D3	直接の宣言名参照	EthicaPartI.Extended.I10 → EthicaPartI.Core.D3	322–324	原文の番号・名称による指示		EthicaPartI.Extended.I10
+I.11	主証明	I.A7	間接の宣言名参照	EthicaPartI.Extended.I11 → EthicaPartI.Extended.I11GivenCandidate → EthicaPartI.Core.A7	355–358	原文の番号・名称による指示		EthicaPartI.Extended.I11
+I.11	主証明	I.7	間接の宣言名参照	EthicaPartI.Extended.I11 → EthicaPartI.Extended.I11GivenCandidate → EthicaPartI.Extended.I07	355–358	原文の番号・名称による指示		EthicaPartI.Extended.I11
+I.11	別証1	I.7	間接の宣言名参照	EthicaPartI.Extended.I11AliterOne → EthicaPartI.Extended.I11AliterOneGivenCandidate → EthicaPartI.Extended.I07	361–390	原文の番号・名称による指示		EthicaPartI.Extended.I11AliterOne
+I.11	別証1	I.2	間接の宣言名参照	EthicaPartI.Extended.I11AliterOne → EthicaPartI.Extended.I11AliterOneGivenCandidate → EthicaPartI.Extended.I02	361–390	原文の番号・名称による指示		EthicaPartI.Extended.I11AliterOne
+I.11	別証2	I.A1	間接の宣言名参照	EthicaPartI.Extended.I11AliterTwo → EthicaPartI.Extended.I11AliterTwoNecessaryBearer → EthicaPartI.Extended.I04Classification → EthicaPartI.Core.A1	392–399	原文の番号・名称による指示		EthicaPartI.Extended.I11AliterTwo
+I.11	別証2	I.7	間接の宣言名参照	EthicaPartI.Extended.I11AliterTwo → EthicaPartI.Extended.I11AliterTwoNecessaryBearer → EthicaPartI.Extended.I07	392–399	原文の番号・名称による指示		EthicaPartI.Extended.I11AliterTwo
+I.11	別証2	I.D6	宣言名への対応未登録		392–399	原文の番号・名称による指示		EthicaPartI.Extended.I11AliterTwo
+I.12	主証明	I.8	間接の宣言名参照	EthicaPartI.Extended.I12 → EthicaPartI.Extended.I12RetainedNatureProduction → EthicaPartI.Extended.I08	442–454	原文の番号・名称による指示		EthicaPartI.Extended.I12
+I.12	主証明	I.6	間接の宣言名参照	EthicaPartI.Extended.I12 → EthicaPartI.Extended.I12RetainedNatureProduction → EthicaPartI.Extended.I06	442–454	原文の番号・名称による指示	自己原因の箇所と、産出の矛盾の箇所の両方	EthicaPartI.Extended.I12
+I.12	主証明	I.5	間接の宣言名参照	EthicaPartI.Extended.I12 → EthicaPartI.Extended.I12RetainedNatureProduction → EthicaPartI.Extended.I06 → EthicaPartI.Extended.I05	442–454	原文の番号・名称による指示		EthicaPartI.Extended.I12
+I.12	主証明	I.2	間接の宣言名参照	EthicaPartI.Extended.I12 → EthicaPartI.Extended.I12RetainedNatureSeparateExistence → EthicaPartI.Extended.I02	442–454	原文の番号・名称による指示		EthicaPartI.Extended.I12
+I.12	主証明	I.D4	宣言名への対応未登録		442–454	原文の番号・名称による指示		EthicaPartI.Extended.I12
+I.12	主証明	I.10	間接の宣言名参照	EthicaPartI.Extended.I12 → EthicaPartI.Extended.I12RetainedNatureSeparateExistence → EthicaPartI.Extended.I10	442–454	原文の番号・名称による指示		EthicaPartI.Extended.I12
+I.12	主証明	I.7	間接の宣言名参照	EthicaPartI.Extended.I12 → EthicaPartI.Extended.I12NonretainingBranch → EthicaPartI.Extended.I07	442–454	原文の番号・名称による指示		EthicaPartI.Extended.I12
+I.13	主証明	I.5	直接の宣言名参照	EthicaPartI.Extended.I13 → EthicaPartI.Extended.I05	461–465	原文の番号・名称による指示		EthicaPartI.Extended.I13
+I.13	主証明	I.11	登録名の直接・間接参照なし		461–465	原文の番号・名称による指示		EthicaPartI.Extended.I13
+I.13c	系の論証	I.13	直接の宣言名参照	EthicaPartI.Extended.I13c → EthicaPartI.Extended.I13	468–469	「ここから」等の帰結		EthicaPartI.Extended.I13c
+I.13s	備考の別経路	I.8	現行グラフの照合起点なし		473–477	原文の番号・名称による指示		
+I.14	主証明	I.D6	宣言名への対応未登録		483–492	原文の番号・名称による指示		EthicaPartI.Extended.I14
+I.14	主証明	I.11	直接の宣言名参照	EthicaPartI.Extended.I14 → EthicaPartI.Extended.I11	483–492	原文の番号・名称による指示		EthicaPartI.Extended.I14
+I.14	主証明	I.5	直接の宣言名参照	EthicaPartI.Extended.I14 → EthicaPartI.Extended.I05	483–492	原文の番号・名称による指示		EthicaPartI.Extended.I14
+I.14c1	系の論証	I.14	直接の宣言名参照	EthicaPartI.Extended.I14c1 → EthicaPartI.Extended.I14	495–497	「ここから」等の帰結		EthicaPartI.Extended.I14c1
+I.14c1	系の論証	I.D6	宣言名への対応未登録		495–497	原文の番号・名称による指示		EthicaPartI.Extended.I14c1
+I.14c1	系の論証	I.10s	宣言名への対応未登録		495–497	原文の番号・名称による指示		EthicaPartI.Extended.I14c1
+I.14c2	系の論証	I.14	間接の宣言名参照	EthicaPartI.Extended.I14c2 → EthicaPartI.Extended.I14c1 → EthicaPartI.Extended.I14	501–502	「ここから」等の帰結		EthicaPartI.Extended.I14c2
+I.14c2	系の論証	I.A1	間接の宣言名参照	EthicaPartI.Extended.I14c2 → EthicaPartI.Extended.I04Classification → EthicaPartI.Core.A1	501–502	原文の番号・名称による指示		EthicaPartI.Extended.I14c2
+I.15	主証明	I.14	直接の宣言名参照	EthicaPartI.Extended.I15 → EthicaPartI.Extended.I14	510–516	原文の番号・名称による指示		EthicaPartI.Extended.I15
+I.15	主証明	I.D3	間接の宣言名参照	EthicaPartI.Extended.I15 → EthicaPartI.Extended.I14 → EthicaPartI.Extended.I05 → EthicaPartI.Core.D3	510–516	原文の番号・名称による指示		EthicaPartI.Extended.I15
+I.15	主証明	I.D5	間接の宣言名参照	EthicaPartI.Extended.I15 → EthicaPartI.Extended.I04Classification → EthicaPartI.Core.D5	510–516	原文の番号・名称による指示		EthicaPartI.Extended.I15
+I.15	主証明	I.A1	間接の宣言名参照	EthicaPartI.Extended.I15 → EthicaPartI.Extended.I04Classification → EthicaPartI.Core.A1	510–516	原文の番号・名称による指示		EthicaPartI.Extended.I15
+I.16	主証明	I.D6	宣言名への対応未登録		645–654	原文の番号・名称による指示		EthicaPartI.Extended.I16
+I.16c1	系の論証	I.16	直接の宣言名参照	EthicaPartI.Extended.I16c1 → EthicaPartI.Extended.I16	657–658	「ここから」等の帰結		EthicaPartI.Extended.I16c1
+I.16c2	系の論証	I.16	直接の宣言名参照	EthicaPartI.Extended.I16c2 → EthicaPartI.Extended.I16	663	「ここから」等の帰結		EthicaPartI.Extended.I16c2
+I.16c3	系の論証	I.16	間接の宣言名参照	EthicaPartI.Extended.I16c3 → EthicaPartI.Extended.I16c1 → EthicaPartI.Extended.I16	667	「ここから」等の帰結		EthicaPartI.Extended.I16c3
+I.17	主証明	I.16	直接の宣言名参照	EthicaPartI.Extended.I17 → EthicaPartI.Extended.I16	675–681	原文の番号・名称による指示		EthicaPartI.Extended.I17
+I.17	主証明	I.15	直接の宣言名参照	EthicaPartI.Extended.I17 → EthicaPartI.Extended.I15	675–681	原文の番号・名称による指示		EthicaPartI.Extended.I17
+I.17c1	系の論証	I.17	直接の宣言名参照	EthicaPartI.Extended.I17c1 → EthicaPartI.Extended.I17	684–687	「ここから」等の帰結		EthicaPartI.Extended.I17c1
+I.17c2	系の論証	I.11	間接の宣言名参照	EthicaPartI.Extended.I17c2 → EthicaPartI.Extended.I14c1 → EthicaPartI.Extended.I14 → EthicaPartI.Extended.I11	690–693	原文の番号・名称による指示		EthicaPartI.Extended.I17c2
+I.17c2	系の論証	I.14c1	直接の宣言名参照	EthicaPartI.Extended.I17c2 → EthicaPartI.Extended.I14c1	690–693	原文の番号・名称による指示		EthicaPartI.Extended.I17c2
+I.17c2	系の論証	I.17	直接の宣言名参照	EthicaPartI.Extended.I17c2 → EthicaPartI.Extended.I17	690–693	原文の番号・名称による指示		EthicaPartI.Extended.I17c2
+I.17c2	系の論証	I.D7	宣言名への対応未登録		690–693	原文の番号・名称による指示		EthicaPartI.Extended.I17c2
+I.18	主証明	I.15	直接の宣言名参照	EthicaPartI.Extended.I18 → EthicaPartI.Extended.I15	776–781	原文の番号・名称による指示		EthicaPartI.Extended.I18
+I.18	主証明	I.16c1	直接の宣言名参照	EthicaPartI.Extended.I18 → EthicaPartI.Extended.I16c1	776–781	原文の番号・名称による指示		EthicaPartI.Extended.I18
+I.18	主証明	I.14	直接の宣言名参照	EthicaPartI.Extended.I18 → EthicaPartI.Extended.I14	776–781	原文の番号・名称による指示		EthicaPartI.Extended.I18
+I.18	主証明	I.D3	間接の宣言名参照	EthicaPartI.Extended.I18 → EthicaPartI.Extended.I14 → EthicaPartI.Extended.I05 → EthicaPartI.Core.D3	776–781	原文の番号・名称による指示		EthicaPartI.Extended.I18
+I.19	主証明	I.D6	宣言名への対応未登録		787–796	原文の番号・名称による指示		EthicaPartI.Extended.I19
+I.19	主証明	I.11	登録名の直接・間接参照なし		787–796	原文の番号・名称による指示		EthicaPartI.Extended.I19
+I.19	主証明	I.7	直接の宣言名参照	EthicaPartI.Extended.I19 → EthicaPartI.Extended.I07	787–796	原文の番号・名称による指示		EthicaPartI.Extended.I19
+I.19	主証明	I.D8	宣言名への対応未登録		787–796	原文の番号・名称による指示		EthicaPartI.Extended.I19
+I.19	主証明	I.D4	宣言名への対応未登録		787–796	原文の番号・名称による指示		EthicaPartI.Extended.I19
+I.20	主証明	I.19	直接の宣言名参照	EthicaPartI.Extended.I20 → EthicaPartI.Extended.I19	810–816	原文の番号・名称による指示		EthicaPartI.Extended.I20
+I.20	主証明	I.D8	宣言名への対応未登録		810–816	原文の番号・名称による指示		EthicaPartI.Extended.I20
+I.20	主証明	I.D4	宣言名への対応未登録		810–816	原文の番号・名称による指示		EthicaPartI.Extended.I20
+I.20c1	系の論証	I.20	直接の宣言名参照	EthicaPartI.Extended.I20c1 → EthicaPartI.Extended.I20	819–820	「ここから」等の帰結		EthicaPartI.Extended.I20c1
+I.20c2	系の論証	I.20	間接の宣言名参照	EthicaPartI.Extended.I20c2 → EthicaPartI.Extended.I20c1 → EthicaPartI.Extended.I20	824–827	「ここから」等の帰結		EthicaPartI.Extended.I20c2
+I.21	主証明	I.11	登録名の直接・間接参照なし		835–868	原文の番号・名称による指示		EthicaPartI.Extended.I21
+I.21	主証明	I.D2	登録名の直接・間接参照なし		835–868	原文の番号・名称による指示		EthicaPartI.Extended.I21
+I.21	主証明	I.20c2	間接の宣言名参照	EthicaPartI.Extended.I21 → EthicaPartI.Extended.I21DurationReductio → EthicaPartI.Extended.I20c2	835–868	原文の番号・名称による指示		EthicaPartI.Extended.I21
+I.22	主証明	I.21	登録名の直接・間接参照なし		877–878	証明方法の指示		EthicaPartI.Extended.I22
+I.23	主証明	I.D5	間接の宣言名参照	EthicaPartI.Extended.I23 → EthicaPartI.Extended.I15 → EthicaPartI.Extended.I04Classification → EthicaPartI.Core.D5	887–898	原文の番号・名称による指示		EthicaPartI.Extended.I23
+I.23	主証明	I.15	直接の宣言名参照	EthicaPartI.Extended.I23 → EthicaPartI.Extended.I15	887–898	原文の番号・名称による指示		EthicaPartI.Extended.I23
+I.23	主証明	I.D8	宣言名への対応未登録		887–898	原文の番号・名称による指示		EthicaPartI.Extended.I23
+I.23	主証明	I.D6	宣言名への対応未登録		887–898	原文の番号・名称による指示		EthicaPartI.Extended.I23
+I.23	主証明	I.19	間接の宣言名参照	EthicaPartI.Extended.I23 → EthicaPartI.Extended.I23RootByWellFoundedDescent → EthicaPartI.Extended.I19	887–898	原文の番号・名称による指示		EthicaPartI.Extended.I23
+I.23	主証明	I.21	間接の宣言名参照	EthicaPartI.Extended.I23 → EthicaPartI.Extended.I23RootByWellFoundedDescent → EthicaPartI.Extended.I21	887–898	原文の番号・名称による指示		EthicaPartI.Extended.I23
+I.23	主証明	I.22	登録名の直接・間接参照なし		887–898	原文の番号・名称による指示		EthicaPartI.Extended.I23
+I.24	主証明	I.D1	登録名の直接・間接参照なし		905–907	原文の番号・名称による指示		EthicaPartI.Extended.I24
+I.24c	系の論証	I.24	直接の宣言名参照	EthicaPartI.Extended.I24c → EthicaPartI.Extended.I24	910–917	「ここから」等の帰結		EthicaPartI.Extended.I24c
+I.24c	系の論証	I.14c1	直接の宣言名参照	EthicaPartI.Extended.I24c → EthicaPartI.Extended.I14c1	910–917	原文の番号・名称による指示		EthicaPartI.Extended.I24c
+I.25	主証明	I.A4	間接の宣言名参照	EthicaPartI.Extended.I25 → EthicaPartI.Extended.I15 → EthicaPartI.Extended.I07 → EthicaPartI.Extended.I06cMainRepaired → EthicaPartI.Extended.I06cAliter → EthicaPartI.Core.A4	925–928	原文の番号・名称による指示		EthicaPartI.Extended.I25
+I.25	主証明	I.15	直接の宣言名参照	EthicaPartI.Extended.I25 → EthicaPartI.Extended.I15	925–928	原文の番号・名称による指示		EthicaPartI.Extended.I25
+I.25s	備考の別経路	I.16	現行グラフの照合起点なし		931–935	原文の番号・名称による指示		
+I.25c	系の論証	I.15	直接の宣言名参照	EthicaPartI.Extended.I25c → EthicaPartI.Extended.I15	939–940	原文の番号・名称による指示		EthicaPartI.Extended.I25c
+I.25c	系の論証	I.D5	間接の宣言名参照	EthicaPartI.Extended.I25c → EthicaPartI.Extended.I15 → EthicaPartI.Extended.I04Classification → EthicaPartI.Core.D5	939–940	原文の番号・名称による指示		EthicaPartI.Extended.I25c
+I.26	主証明	I.25	直接の宣言名参照	EthicaPartI.Extended.I26 → EthicaPartI.Extended.I25	949–955	原文の番号・名称による指示		EthicaPartI.Extended.I26
+I.26	主証明	I.16	間接の宣言名参照	EthicaPartI.Extended.I26 → EthicaPartI.Extended.I16c1 → EthicaPartI.Extended.I16	949–955	原文の番号・名称による指示		EthicaPartI.Extended.I26
+I.27	主証明	I.A3	直接の宣言名参照	EthicaPartI.Extended.I27 → EthicaPartI.Core.A3	963	原文の番号・名称による指示		EthicaPartI.Extended.I27
+I.28	主証明	I.26	間接の宣言名参照	EthicaPartI.Extended.I28 → EthicaPartI.Extended.I28FinitePredecessor → EthicaPartI.Extended.I26	977–996	原文の番号・名称による指示		EthicaPartI.Extended.I28
+I.28	主証明	I.24c	間接の宣言名参照	EthicaPartI.Extended.I28 → EthicaPartI.Extended.I28FinitePredecessor → EthicaPartI.Extended.I24c	977–996	原文の番号・名称による指示		EthicaPartI.Extended.I28
+I.28	主証明	I.21	間接の宣言名参照	EthicaPartI.Extended.I28 → EthicaPartI.Extended.I28FinitePredecessor → EthicaPartI.Extended.I21	977–996	原文の番号・名称による指示		EthicaPartI.Extended.I28
+I.28	主証明	I.A1	間接の宣言名参照	EthicaPartI.Extended.I28 → EthicaPartI.Extended.I28FinitePredecessor → EthicaPartI.Extended.I25c → EthicaPartI.Extended.I15 → EthicaPartI.Extended.I04Classification → EthicaPartI.Core.A1	977–996	原文の番号・名称による指示		EthicaPartI.Extended.I28
+I.28	主証明	I.D3	間接の宣言名参照	EthicaPartI.Extended.I28 → EthicaPartI.Extended.I28FinitePredecessor → EthicaPartI.Extended.I08 → EthicaPartI.Extended.I05 → EthicaPartI.Core.D3	977–996	原文の番号・名称による指示		EthicaPartI.Extended.I28
+I.28	主証明	I.D5	間接の宣言名参照	EthicaPartI.Extended.I28 → EthicaPartI.Extended.I28FinitePredecessor → EthicaPartI.Extended.I08 → EthicaPartI.Extended.I05 → EthicaPartI.Extended.I01 → EthicaPartI.Core.D5	977–996	原文の番号・名称による指示		EthicaPartI.Extended.I28
+I.28	主証明	I.25c	間接の宣言名参照	EthicaPartI.Extended.I28 → EthicaPartI.Extended.I28FinitePredecessor → EthicaPartI.Extended.I25c	977–996	原文の番号・名称による指示		EthicaPartI.Extended.I28
+I.28	主証明	I.22	間接の宣言名参照	EthicaPartI.Extended.I28 → EthicaPartI.Extended.I28FinitePredecessor → EthicaPartI.Extended.I22	977–996	原文の番号・名称による指示		EthicaPartI.Extended.I28
+I.29	主証明	I.15	間接の宣言名参照	EthicaPartI.Extended.I29 → EthicaPartI.Extended.I26 → EthicaPartI.Extended.I25 → EthicaPartI.Extended.I15	1021–1034	原文の番号・名称による指示		EthicaPartI.Extended.I29
+I.29	主証明	I.11	間接の宣言名参照	EthicaPartI.Extended.I29 → EthicaPartI.Extended.I24c → EthicaPartI.Extended.I14c1 → EthicaPartI.Extended.I14 → EthicaPartI.Extended.I11	1021–1034	原文の番号・名称による指示		EthicaPartI.Extended.I29
+I.29	主証明	I.16	間接の宣言名参照	EthicaPartI.Extended.I29 → EthicaPartI.Extended.I16c1 → EthicaPartI.Extended.I16	1021–1034	原文の番号・名称による指示		EthicaPartI.Extended.I29
+I.29	主証明	I.21	登録名の直接・間接参照なし		1021–1034	原文の番号・名称による指示		EthicaPartI.Extended.I29
+I.29	主証明	I.27	直接の宣言名参照	EthicaPartI.Extended.I29 → EthicaPartI.Extended.I27	1021–1034	原文の番号・名称による指示		EthicaPartI.Extended.I29
+I.29	主証明	I.24c	直接の宣言名参照	EthicaPartI.Extended.I29 → EthicaPartI.Extended.I24c	1021–1034	原文の番号・名称による指示		EthicaPartI.Extended.I29
+I.29	主証明	I.26	直接の宣言名参照	EthicaPartI.Extended.I29 → EthicaPartI.Extended.I26	1021–1034	原文の番号・名称による指示		EthicaPartI.Extended.I29
+I.30	主証明	I.A6	直接の宣言名参照	EthicaPartI.Extended.I30 → EthicaPartI.Core.A6	1056–1063	原文の番号・名称による指示		EthicaPartI.Extended.I30
+I.30	主証明	I.14c1	間接の宣言名参照	EthicaPartI.Extended.I30 → EthicaPartI.Extended.I25c → EthicaPartI.Extended.I14c1	1056–1063	原文の番号・名称による指示		EthicaPartI.Extended.I30
+I.30	主証明	I.15	間接の宣言名参照	EthicaPartI.Extended.I30 → EthicaPartI.Extended.I25c → EthicaPartI.Extended.I15	1056–1063	原文の番号・名称による指示		EthicaPartI.Extended.I30
+I.31	主証明	I.D5	間接の宣言名参照	EthicaPartI.Extended.I31 → EthicaPartI.Extended.ModeCannotBeSubstance → EthicaPartI.Core.D5	1072–1080	原文の番号・名称による指示		EthicaPartI.Extended.I31
+I.31	主証明	I.15	間接の宣言名参照	EthicaPartI.Extended.I31 → EthicaPartI.Extended.I29Schol → EthicaPartI.Extended.I15	1072–1080	原文の番号・名称による指示		EthicaPartI.Extended.I31
+I.31	主証明	I.D6	宣言名への対応未登録		1072–1080	原文の番号・名称による指示		EthicaPartI.Extended.I31
+I.31	主証明	I.29s	宣言名への対応未登録		1072–1080	原文の番号・名称による指示		EthicaPartI.Extended.I31
+I.32	主証明	I.28	直接の宣言名参照	EthicaPartI.Extended.I32 → EthicaPartI.Extended.I28	1095–1106	原文の番号・名称による指示		EthicaPartI.Extended.I32
+I.32	主証明	I.23	直接の宣言名参照	EthicaPartI.Extended.I32 → EthicaPartI.Extended.I23	1095–1106	原文の番号・名称による指示		EthicaPartI.Extended.I32
+I.32	主証明	I.D7	宣言名への対応未登録		1095–1106	原文の番号・名称による指示		EthicaPartI.Extended.I32
+I.32c1	系の論証	I.32	直接の宣言名参照	EthicaPartI.Extended.I32c1 → EthicaPartI.Extended.I32	1110	「ここから」等の帰結		EthicaPartI.Extended.I32c1
+I.32c2	系の論証	I.32	間接の宣言名参照	EthicaPartI.Extended.I32c2FullComparison → EthicaPartI.Extended.I32c2InfiniteEffectsDoNotMakeVolitionFree → EthicaPartI.Extended.I32	1113–1126	「ここから」等の帰結		EthicaPartI.Extended.I32c2FullComparison
+I.32c2	系の論証	I.29	間接の宣言名参照	EthicaPartI.Extended.I32c2FullComparison → EthicaPartI.Extended.I32c2 → EthicaPartI.Extended.I29	1113–1126	原文の番号・名称による指示		EthicaPartI.Extended.I32c2FullComparison
+I.33	主証明	I.16	直接の宣言名参照	EthicaPartI.Extended.I33 → EthicaPartI.Extended.I16	1133–1141	原文の番号・名称による指示		EthicaPartI.Extended.I33
+I.33	主証明	I.29	直接の宣言名参照	EthicaPartI.Extended.I33 → EthicaPartI.Extended.I29	1133–1141	原文の番号・名称による指示		EthicaPartI.Extended.I33
+I.33	主証明	I.11	間接の宣言名参照	EthicaPartI.Extended.I33 → EthicaPartI.Extended.I14c1 → EthicaPartI.Extended.I14 → EthicaPartI.Extended.I11	1133–1141	原文の番号・名称による指示		EthicaPartI.Extended.I33
+I.33	主証明	I.14c1	直接の宣言名参照	EthicaPartI.Extended.I33 → EthicaPartI.Extended.I14c1	1133–1141	原文の番号・名称による指示		EthicaPartI.Extended.I33
+I.34	主証明	I.11	登録名の直接・間接参照なし		1253–1256	原文の番号・名称による指示		EthicaPartI.Extended.I34
+I.34	主証明	I.16	直接の宣言名参照	EthicaPartI.Extended.I34 → EthicaPartI.Extended.I16	1253–1256	原文の番号・名称による指示		EthicaPartI.Extended.I34
+I.34	主証明	I.16c1	直接の宣言名参照	EthicaPartI.Extended.I34 → EthicaPartI.Extended.I16c1	1253–1256	原文の番号・名称による指示		EthicaPartI.Extended.I34
+I.35	主証明	I.34	直接の宣言名参照	EthicaPartI.Extended.I35 → EthicaPartI.Extended.I34	1263–1265	原文の番号・名称による指示		EthicaPartI.Extended.I35
+I.36	主証明	I.25c	直接の宣言名参照	EthicaPartI.Extended.I36 → EthicaPartI.Extended.I25c	1272–1276	原文の番号・名称による指示		EthicaPartI.Extended.I36
+I.36	主証明	I.34	直接の宣言名参照	EthicaPartI.Extended.I36 → EthicaPartI.Extended.I34	1272–1276	原文の番号・名称による指示		EthicaPartI.Extended.I36
+I.36	主証明	I.16	直接の宣言名参照	EthicaPartI.Extended.I36 → EthicaPartI.Extended.I16	1272–1276	原文の番号・名称による指示		EthicaPartI.Extended.I36
+I.12	追加背理法	I.2	間接の宣言名参照	EthicaPartI.Extended.I12ViaAddedReductio → EthicaPartI.Extended.I12RetainedNatureSeparateExistence → EthicaPartI.Extended.I02	448–451	原文の番号・名称による指示		EthicaPartI.Extended.I12ViaAddedReductio
+I.12	追加背理法	I.D4	宣言名への対応未登録		448–451	原文の番号・名称による指示		EthicaPartI.Extended.I12ViaAddedReductio
+I.12	追加背理法	I.10	間接の宣言名参照	EthicaPartI.Extended.I12ViaAddedReductio → EthicaPartI.Extended.I12RetainedNatureSeparateExistence → EthicaPartI.Extended.I10	448–451	原文の番号・名称による指示		EthicaPartI.Extended.I12ViaAddedReductio

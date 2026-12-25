@@ -1,0 +1,675 @@
+import Ethica.Closed.FeatureAttributeSeparation
+import Ethica.Closed.FeatureFreedomModel
+import Ethica.Closed.DivineFeatureOccurrenceModel
+import Ethica.Closed.AlignedOccurrenceModel
+import Ethica.Closed.ParallelChainModel
+import Ethica.Closed.SplitAttributeModel
+import Ethica.Closed.CounterPassionScopeAudit
+import Ethica.Closed.ReflectionScopeAudit
+import Ethica.Closed.ComprehensiveContentAudit
+import Ethica.EarlyProofs
+import Ethica.I11Aliter
+import Ethica.Closed.CausalUnderstandingOfAffects
+import Ethica.Closed.AffectOrderAndDetachment
+import Ethica.Closed.ActiveAffectAudit
+import Ethica.Closed.SelfContemplation
+import Ethica.Closed.AttributionAndVariation
+import Ethica.Closed.TransferredAffects
+import Ethica.Closed.GratitudeAndConflict
+import Ethica.Closed.AffectiveReversals
+import Ethica.Closed.AffectiveComparisons
+import Ethica.Closed.ReciprocalImages
+import Ethica.Closed.PracticalImages
+import Ethica.Closed.ImitatedAffects
+import Ethica.Closed.SocialResponses
+import Ethica.Closed.TemporalImages
+import Ethica.Closed.RationalCertainty
+import Ethica.Closed.CommonUnderstanding
+import Ethica.Closed.PreservedCognition
+import Ethica.Closed.BodilyPrincipalLove
+import Ethica.Closed.JoinedEternalModel
+import Ethica.Closed.JoinedSeedAudit
+import Ethica.Closed.IntuitiveDerivation
+import Ethica.Closed.IntellectualLoveAspects
+import Ethica.Closed.FreedomFromIntuition
+import Ethica.Closed.CommonNotionScope
+import Ethica.Closed.OrdinaryOrderIndependence
+import Ethica.Closed.ExplanatoryAccessRepair
+import Ethica.Closed.SelfAwarenessScope
+import Ethica.Closed.UnionScope
+import Ethica.Closed.ObservedEpisodeScope
+import Ethica.Closed.ActualContributorFamily
+import Ethica.Closed.OrderedBodyParts
+import Ethica.Closed.SensedConstitution
+import Ethica.Closed.DirectObjectUniqueness
+import Ethica.Closed.ConstitutiveNecessity
+import Ethica.Closed.CoherentIdeaPaths
+import Ethica.Closed.CandidateNeutralFormalIdeas
+import Ethica.I17I18Audit
+import Ethica.Closed.ScopeOfComprehensiveIdea
+import Ethica.I32I33Audit
+import Ethica.Pure.OperativeOrderModelAudit
+import Ethica.I26I27Audit
+import Ethica.Closed.ScopedAffectRegulation
+import Ethica.Closed.ScopedCommonGood
+import Ethica.Closed.FormalIdeas
+import Ethica.Closed.ConstitutivePerception
+import Ethica.Closed.ParallelRepresentation
+import Ethica.Closed.ScopedAgency
+import Ethica.Closed.PracticalAgency
+import Ethica.Closed.FreedomFromIntuition
+import Ethica.Closed.PracticalIndependence
+import Ethica.Closed.PreservedCognition
+import Ethica.Closed.BodilyPrincipalLove
+import Ethica.Closed.AffectionPerception
+import Ethica.Closed.ReflexiveThought
+import Ethica.Closed.ReflectivePerception
+import Ethica.Closed.FiniteEpistemicScope
+import Ethica.Closed.DurationKnowledge
+import Ethica.Closed.TruthAndError
+import Ethica.Closed.CommonUnderstanding
+import Ethica.Closed.RationalCertainty
+import Ethica.Closed.DivineKnowledgeAndVolition
+import Ethica.Closed.EmbodiedEffort
+import Ethica.Closed.AssociatedAffects
+import Ethica.Closed.TemporalImages
+import Ethica.Closed.SocialResponses
+import Ethica.Closed.ImitatedAffects
+import Ethica.Closed.PracticalImages
+import Ethica.Closed.ReciprocalImages
+import Ethica.Closed.AffectiveComparisons
+import Ethica.Closed.AffectiveReversals
+import Ethica.Closed.GratitudeAndConflict
+import Ethica.Closed.TransferredAffects
+import Ethica.Closed.AttributionAndVariation
+import Ethica.Closed.SelfContemplation
+import Ethica.Closed.ActiveAffectAudit
+import Ethica.Closed.Persistence
+import Ethica.Closed.PassivityFoundations
+import Ethica.Closed.FinitePassivity
+import Ethica.Closed.PassionStrength
+import Ethica.Closed.CounterPassion
+import Ethica.Closed.ConsciousEvaluation
+import Ethica.Closed.ComparativePresence
+import Ethica.Closed.ModalComparativePresence
+import Ethica.Closed.RememberedComparison
+import Ethica.Closed.EvaluativeRestraint
+import Ethica.Closed.CompetingDesire
+import Ethica.Closed.ComparativeDesire
+import Ethica.Closed.DesireByValence
+import Ethica.Closed.PracticalJudgments
+import Ethica.Closed.PracticalVirtue
+import Ethica.Closed.ReasonedEnds
+import Ethica.Closed.ScopedRationalEffort
+import Ethica.Closed.OperativeCommonAttribute
+import Ethica.Closed.CertainUtility
+import Ethica.Closed.HighestCognition
+import Ethica.Closed.SharedUsefulness
+import Ethica.Closed.PassiveDisagreement
+import Ethica.Closed.PassionOpposition
+import Ethica.Closed.RationalAgreement
+import Ethica.Closed.CommonHighestGood
+import Ethica.Closed.RationalConcern
+import Ethica.Closed.SharedGoodConcern
+import Ethica.Closed.BodilyAptitude
+import Ethica.Closed.OrganizationalContinuity
+import Ethica.Closed.CivicUsefulness
+import Ethica.Closed.DirectValence
+import Ethica.Closed.WholeBodyValence
+import Ethica.Closed.LocalPleasure
+import Ethica.Closed.ExcessiveLoveDesire
+import Ethica.Closed.HostileAim
+import Ethica.Closed.GenerousReply
+import Ethica.Closed.MixedUncertainty
+import Ethica.Closed.BiasedEsteem
+import Ethica.Closed.AidWithoutPity
+import Ethica.Closed.ActiveFavor
+import Ethica.Closed.RationalSelfSatisfaction
+import Ethica.Closed.SelfLimitationAffects
+import Ethica.Closed.DistortedSelfKnowledge
+import Ethica.Closed.PraiseAndCompany
+import Ethica.Closed.ReasonForSameOperation
+import Ethica.Closed.ScopeOfDesire
+import Ethica.Closed.RationalTimeAndFear
+import Ethica.Closed.AwarenessAndChoice
+import Ethica.Closed.ChoiceAcrossTime
+import Ethica.Closed.FreeLifeAndAdequacy
+import Ethica.Closed.CourageAndGifts
+import Ethica.Closed.FriendshipAndFidelity
+import Ethica.Closed.FreedomWithOthers
+import Ethica.Closed.AffectOrderAndDetachment
+import Ethica.Closed.CausalUnderstandingOfAffects
+import Ethica.PartV.GodAndDuration
+import Ethica.PartIII.AffectiveAssociation
+#print axioms EthicaPartI.Extended.I07
+#print axioms EthicaPartI.Extended.I14c1
+#print axioms EthicaPartI.Extended.I35
+#print axioms EthicaClosed.ThroughII.II03
+#print axioms EthicaClosed.ThroughII.II05
+#print axioms EthicaClosed.ThroughII.II07Actual
+#print axioms EthicaClosed.ThroughIIIAgency.III01
+#print axioms EthicaClosed.ThroughIIIPersistence.III07
+#print axioms EthicaClosed.ThroughIVVirtue.IV22cProfile
+#print axioms EthicaClosed.ThroughIVVirtue.IV22cFirstIntrinsicBasis
+#print axioms EthicaClosed.ThroughIVAgency.IV24FromIdea
+#print axioms EthicaClosed.ThroughVEternal.V22
+#print axioms EthicaClosed.ThroughVEternal.V23
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V31
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V32c
+#print axioms EthicaClosed.Audit.joinedHasVirtueAndEternalBodilyIdea
+#print axioms EthicaClosed.Audit.joinedPracticalPriorityIsIndependentOnMatchedAccess
+#print axioms EthicaClosed.ThroughII.actualBodyNotAnActOfThoughtOnThisReading
+#print axioms EthicaClosed.Audit.joinedBodyCoordinateBlocksAttributeSeparation
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V33
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V34
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V35
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V36
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V37
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V42
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V38
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V39
+#print axioms EthicaClosed.ThroughIIConstitution.II38ForAnyCommonFeature
+#print axioms EthicaClosed.ThroughIIConstitution.II39WithIncompleteExternalExplanation
+#print axioms EthicaClosed.ThroughIIConstitution.II40FromJointMarks
+#print axioms EthicaClosed.ThroughIIConstitution.II40True
+#print axioms EthicaClosed.ThroughIIConstitution.II44c2CommonRoute
+#print axioms EthicaClosed.ThroughIIIEmbodied.sameImageWithDifferentDoubt
+#print axioms EthicaClosed.ThroughIIIEmbodied.responseOrderNotASignConsequence
+#print axioms EthicaClosed.ThroughIIIEmbodied.III27c3
+#print axioms EthicaClosed.ThroughIIIEmbodied.strictCaseGrowthRequiresNewCase
+#print axioms EthicaClosed.ThroughIIIEmbodied.III36PromoteCircumstance
+#print axioms EthicaClosed.ThroughIIIEmbodied.affectKindCanForgetObjectKind
+#print axioms EthicaClosed.ThroughIIIAgency.V03
+#print axioms EthicaClosed.ThroughIIIAgency.V03c
+#print axioms EthicaClosed.ThroughIIConstitution.V04
+#print axioms EthicaClosed.ThroughIIConstitution.V04c
+#print axioms EthicaClosed.FiniteOccasionAudit.finiteRivalDominance
+#print axioms EthicaClosed.FiniteOccasionAudit.moreOccasionsNeedNotMeanMoreForce
+#print axioms EthicaPartI.Extended.I06cAliter
+#print axioms EthicaPartI.Extended.I11AliterOne
+#print axioms EthicaPartI.Extended.I11AliterTwo
+#print axioms EthicaClosed.ThroughII.II05Comprehensive
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV37AliterRanked
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV51Aliter
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV59Aliter
+#print axioms EthicaClosed.Audit.joinedDivineFeatureSeedMissesPilotDerivation
+#print axioms EthicaClosed.Audit.joinedMindIsNotAdequateCauseOfAnyIdeaMode
+#print axioms EthicaClosed.ThroughII.II04UniqueContent
+#print axioms EthicaClosed.ThroughII.II04FixedContent
+#print axioms EthicaClosed.ComprehensiveContentLaws.fixedContent
+#print axioms EthicaClosed.ComprehensiveContentLaws.uniqueContent
+#print axioms EthicaClosed.Audit.uniqueContentWithoutUniqueIdea
+#print axioms EthicaClosed.Audit.II04CountermodelWithII03Conclusion
+#print axioms EthicaClosed.crossAttributeExclusion
+#print axioms EthicaClosed.CrossAttributeAudit.twoRegistersHaveAPositiveCommonRepresentation
+#print axioms EthicaClosed.CrossAttributeAudit.crossTransfersAreSeparatelyNeeded
+#print axioms EthicaClosed.ThroughIVVirtue.IV22cFirstInConception
+#print axioms EthicaClosed.Audit.joinedEssenceOutputMustBeDivineSeed
+#print axioms EthicaClosed.Audit.joinedNoDistinctEssenceConclusionFromActualFeature
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V39WithIntuitiveWitness
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V39AndV42OnSameIntellectualLove
+#print axioms EthicaClosed.ThroughIIIAgency.III03AtEachActualOrigin
+#print axioms EthicaClosed.ThroughIIConstitution.II43ForPrimaryViaII20
+#print axioms EthicaClosed.ThroughIIConstitution.II43CertaintyForIdentifiedReflection
+#print axioms EthicaPartII.Extended.II32Agreement
+#print axioms EthicaPartII.Extended.II33FromAgreement
+#print axioms EthicaClosed.ThroughIIIAgency.IV07WithActualCounterStateCause
+#print axioms EthicaClosed.Audit.splitActUsesThoughtAttribute
+#print axioms EthicaClosed.Audit.splitActualBodyAndLoveHaveDistinctCauses
+#print axioms EthicaClosed.Audit.splitActualMindDerivesAnotherEssenceAndActs
+#print axioms EthicaClosed.Audit.splitOldSuccessorLosesSameAttributeAtBody
+#print axioms EthicaClosed.Audit.parallelCore
+#print axioms EthicaClosed.Audit.parallelIdeaModeInjective
+#print axioms EthicaClosed.Audit.parallelI28At
+#print axioms EthicaClosed.Audit.parallelII05Local
+#print axioms EthicaClosed.Audit.parallelII07Local
+#print axioms EthicaClosed.Audit.parallelBodyAndIdeaOrder
+#print axioms EthicaClosed.Audit.parallelFiniteIdeaLaws
+#print axioms EthicaClosed.Audit.parallelActualMindDerivesAnotherEssenceAndActs
+#print axioms EthicaClosed.Audit.occurrenceCore
+#print axioms EthicaClosed.Audit.occurrenceI28
+#print axioms EthicaClosed.Audit.occurrenceFiniteIdeaLaws
+#print axioms EthicaClosed.Audit.occurrenceBridges
+#print axioms EthicaClosed.Audit.occurrenceParallelWitness
+#print axioms EthicaClosed.Audit.occurrenceFormalCauseIsOnlyThought
+#print axioms EthicaClosed.Audit.occurrenceFormalPredecessorUnique
+#print axioms EthicaClosed.Audit.occurrenceActualMindDerivesAnotherEssenceAndActs
+#print axioms EthicaClosed.Audit.parallelOccurrenceHasNoCompatibleCausalTarget
+#print axioms EthicaClosed.Audit.featureCore
+#print axioms EthicaClosed.Audit.featureProjectionFromThisAffection
+#print axioms EthicaClosed.Audit.featureConcreteDivineRoute
+#print axioms EthicaClosed.Audit.featureI28WithSameRank
+#print axioms EthicaClosed.Audit.featureFiniteIdeaLaws
+#print axioms EthicaClosed.Audit.featureOccurrenceBridges
+#print axioms EthicaClosed.Audit.featureSameSeedAdequatelyCausesSingularConclusion
+#print axioms EthicaClosed.Audit.featureScopedDivineRecognition
+#print axioms EthicaClosed.Audit.featureRecognitionAndAdequateCauseUseSameSeed
+#print axioms EthicaClosed.Audit.featureIntellectualLoveActuallyOccurs
+#print axioms EthicaClosed.Audit.featureV42WithOperativeCoupling
+#print axioms EthicaClosed.Audit.featureV42WithoutCoupling
+#print axioms EthicaClosed.Audit.featureV42ComparativeAtThisResponse
+#print axioms EthicaClosed.Audit.scopedI36Realized
+#print axioms EthicaClosed.Audit.scopedActualNatureKeepsMentalEffect
+#print axioms EthicaClosed.Audit.featureNoCrossAttributeDetermination
+#print axioms EthicaClosed.Audit.featureParallelEdgesRemainActual
+#print axioms EthicaClosed.ThroughVEternal.V22ProjectedEssenceIdea
+#print axioms EthicaClosed.ThroughVEternal.V23NecessaryIdeaOfDirectBody
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V29
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V29RoutesFromOwnEssentialBody
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V30
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V30DependenceOfMindAndItsBody
+#print axioms EthicaClosed.ThroughIVVirtue.IV22cForVirtue
+#print axioms EthicaClosed.ThroughIVAgency.IV23
+#print axioms EthicaClosed.ThroughIVVirtue.IV24
+#print axioms EthicaClosed.ThroughIVAgency.IV24OriginSplit
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V31AdequacyFromSingletonDerivation
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V33EternalAspectFromActualRoute
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V35DivineSelfConceptionBeforeLove
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V37NoRemovalOfTrueAspect
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V42WithVirtuousEffect
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V42RealizedVirtuousAct
+#print axioms EthicaClosed.ThroughII.II07ActualPaths
+#print axioms EthicaClosed.ThroughII.III02
+#print axioms EthicaClosed.ThroughIIIAgency.III03
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V36SameGodForFiniteDependence
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V38ReasonedContentProtection
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V39OrderingBeforePrincipalEpisode
+#print axioms EthicaClosed.ComparisonOfPerfection.V40
+#print axioms EthicaClosed.ThroughIIIAgency.V40WithLocatedEffects
+#print axioms EthicaClosed.ThroughIIIAgency.V40LocatedOriginsDisjoint
+#print axioms EthicaClosed.ThroughIVVirtue.V41FromRetainedGrounds
+#print axioms EthicaClosed.ThroughIVVirtue.V41PriorityFromAvailableUtility
+#print axioms EthicaClosed.ThroughIIConstitution.II09c
+#print axioms EthicaClosed.ThroughIIConstitution.II12
+#print axioms EthicaClosed.ThroughIIConstitution.II13
+#print axioms EthicaClosed.ThroughIIConstitution.II15
+#print axioms EthicaClosed.ThroughIIConstitution.II16c1
+#print axioms EthicaClosed.ThroughIIConstitution.II17
+#print axioms EthicaClosed.ThroughIIConstitution.II17cTrace
+#print axioms EthicaClosed.ThroughIIConstitution.II18
+#print axioms EthicaClosed.ThroughIIConstitution.II19
+#print axioms EthicaClosed.ThroughIIConstitution.II20
+#print axioms EthicaClosed.ThroughIIConstitution.II21
+#print axioms EthicaClosed.ThroughIIConstitution.II22
+#print axioms EthicaClosed.ThroughIIConstitution.II23
+#print axioms EthicaClosed.ThroughIIConstitution.II24
+#print axioms EthicaClosed.ThroughIIConstitution.II25ForAnyPercept
+#print axioms EthicaClosed.ThroughIIConstitution.II26
+#print axioms EthicaClosed.ThroughIIConstitution.II26c
+#print axioms EthicaClosed.ThroughIIConstitution.II27
+#print axioms EthicaClosed.ThroughIIConstitution.II28
+#print axioms EthicaClosed.ThroughIIConstitution.II29
+#print axioms EthicaClosed.ThroughIIConstitution.II29c
+#print axioms EthicaClosed.ThroughIIConstitution.II30
+#print axioms EthicaClosed.ThroughIIConstitution.II31
+#print axioms EthicaClosed.ThroughIIConstitution.II31c
+#print axioms EthicaClosed.ThroughIIConstitution.II32
+#print axioms EthicaClosed.ThroughIIConstitution.II33
+#print axioms EthicaClosed.ThroughIIConstitution.II34
+#print axioms EthicaClosed.ThroughIIConstitution.II35
+#print axioms EthicaClosed.ThroughIIConstitution.II36
+#print axioms EthicaClosed.ThroughIIConstitution.II37
+#print axioms EthicaClosed.ThroughIIConstitution.II38
+#print axioms EthicaClosed.ThroughIIConstitution.II38c
+#print axioms EthicaClosed.ThroughIIConstitution.II39
+#print axioms EthicaClosed.ThroughIIConstitution.II39c
+#print axioms EthicaClosed.ThroughIIConstitution.II40
+#print axioms EthicaClosed.ThroughIIConstitution.II41
+#print axioms EthicaClosed.ThroughIIConstitution.II42
+#print axioms EthicaClosed.ThroughIIConstitution.II43
+#print axioms EthicaClosed.ThroughIIConstitution.II44
+#print axioms EthicaClosed.ThroughIIConstitution.II44c1
+#print axioms EthicaClosed.ThroughIIConstitution.II44c2
+#print axioms EthicaClosed.ThroughIIConstitution.II45
+#print axioms EthicaClosed.ThroughIIConstitution.II46
+#print axioms EthicaClosed.ThroughIIConstitution.II47
+#print axioms EthicaClosed.ThroughIIConstitution.II48
+#print axioms EthicaClosed.ThroughIIConstitution.II48ForDeterminateWilling
+#print axioms EthicaClosed.ThroughIIConstitution.II49
+#print axioms EthicaClosed.ThroughIIConstitution.II49DependenceWithoutNumericalIdentity
+#print axioms EthicaClosed.ThroughIIConstitution.II49IdentityIfI04ProfilesAgree
+#print axioms EthicaClosed.ThroughIIConstitution.II49c
+#print axioms EthicaClosed.ThroughIIIEmbodied.III09
+#print axioms EthicaClosed.ThroughIIIEmbodied.III10
+#print axioms EthicaClosed.ThroughIIIEmbodied.III11
+#print axioms EthicaClosed.ThroughIIIEmbodied.III12
+#print axioms EthicaClosed.ThroughIIIEmbodied.III13
+#print axioms EthicaClosed.ThroughIIIEmbodied.III13c
+#print axioms EthicaClosed.ThroughIIIEmbodied.III14
+#print axioms EthicaClosed.ThroughIIIEmbodied.III15
+#print axioms EthicaClosed.ThroughIIIEmbodied.III15c
+#print axioms EthicaClosed.ThroughIIIEmbodied.III16
+#print axioms EthicaClosed.ThroughIIIEmbodied.III17
+#print axioms EthicaClosed.ThroughIIIEmbodied.III18
+#print axioms EthicaClosed.ThroughIIIEmbodied.III19
+#print axioms EthicaClosed.ThroughIIIEmbodied.III20
+#print axioms EthicaClosed.ThroughIIIEmbodied.III21Direction
+#print axioms EthicaClosed.ThroughIIIEmbodied.III21PresentedDirection
+#print axioms EthicaClosed.ThroughIIIEmbodied.III22
+#print axioms EthicaClosed.ThroughIIIEmbodied.III22Presented
+#print axioms EthicaClosed.ThroughIIIEmbodied.III23Direction
+#print axioms EthicaClosed.ThroughIIIEmbodied.III23PresentedDirection
+#print axioms EthicaClosed.ThroughIIIEmbodied.III24
+#print axioms EthicaClosed.ThroughIIIEmbodied.III24Presented
+#print axioms EthicaClosed.ThroughIIIEmbodied.III25Presented
+#print axioms EthicaClosed.ThroughIIIEmbodied.III26Presented
+#print axioms EthicaClosed.ThroughIIIEmbodied.III27
+#print axioms EthicaClosed.ThroughIIIEmbodied.III27c1
+#print axioms EthicaClosed.ThroughIIIEmbodied.III27c2
+#print axioms EthicaClosed.ThroughIIIEmbodied.III27c3FromImitation
+#print axioms EthicaClosed.ThroughIIIEmbodied.III28Promote
+#print axioms EthicaClosed.ThroughIIIEmbodied.III28Remove
+#print axioms EthicaClosed.ThroughIIIEmbodied.III29
+#print axioms EthicaClosed.ThroughIIIEmbodied.III30
+#print axioms EthicaClosed.ThroughIIIEmbodied.III31
+#print axioms EthicaClosed.ThroughIIIEmbodied.III31Conflict
+#print axioms EthicaClosed.ThroughIIIEmbodied.III31c
+#print axioms EthicaClosed.ThroughIIIEmbodied.III32
+#print axioms EthicaClosed.ThroughIIIEmbodied.III33
+#print axioms EthicaClosed.ThroughIIIEmbodied.III34
+#print axioms EthicaClosed.ThroughIIIEmbodied.III35
+#print axioms EthicaClosed.ThroughIIIEmbodied.III36Bundle
+#print axioms EthicaClosed.ThroughIIIEmbodied.III36c
+#print axioms EthicaClosed.ThroughIIIEmbodied.III37
+#print axioms EthicaClosed.ThroughIIIEmbodied.III38
+#print axioms EthicaClosed.ThroughIIIEmbodied.III38AboveBaseline
+#print axioms EthicaClosed.ThroughIIIEmbodied.III39
+#print axioms EthicaClosed.ThroughIIIEmbodied.III40
+#print axioms EthicaClosed.ThroughIIIEmbodied.III40c1
+#print axioms EthicaClosed.ThroughIIIEmbodied.III41
+#print axioms EthicaClosed.ThroughIIIEmbodied.III41c
+#print axioms EthicaClosed.ThroughIIIEmbodied.III42
+#print axioms EthicaClosed.ThroughIIIEmbodied.III43AddedHatred
+#print axioms EthicaClosed.ThroughIIIEmbodied.III43Suppressed
+#print axioms EthicaClosed.ThroughIIIEmbodied.III44
+#print axioms EthicaClosed.ThroughIIIEmbodied.III44SameObject
+#print axioms EthicaClosed.ThroughIIIEmbodied.III45
+#print axioms EthicaClosed.ThroughIIIEmbodied.III46
+#print axioms EthicaClosed.ThroughIIIEmbodied.III47
+#print axioms EthicaClosed.ThroughIIIEmbodied.III48
+#print axioms EthicaClosed.ThroughIIIEmbodied.III48AllRoutes
+#print axioms EthicaClosed.ThroughIIIEmbodied.III48Partial
+#print axioms EthicaClosed.ThroughIIIEmbodied.III49
+#print axioms EthicaClosed.ThroughIIIEmbodied.III50
+#print axioms EthicaClosed.ThroughIIIEmbodied.III51Both
+#print axioms EthicaClosed.ThroughIIIEmbodied.III52
+#print axioms EthicaClosed.ThroughIIIEmbodied.III53
+#print axioms EthicaClosed.ThroughIIIEmbodied.III53AcrossContributors
+#print axioms EthicaClosed.ThroughIIIEmbodied.III54
+#print axioms EthicaClosed.ThroughIIIEmbodied.III55
+#print axioms EthicaClosed.ThroughIIIEmbodied.III56
+#print axioms EthicaClosed.ThroughIIIEmbodied.III57
+#print axioms EthicaClosed.ThroughIIIEmbodied.III58
+#print axioms EthicaClosed.ThroughIIIEmbodied.III59
+#print axioms EthicaClosed.ThroughIIIPersistence.III04
+#print axioms EthicaClosed.ThroughIIIPersistence.III05
+#print axioms EthicaClosed.ThroughIIIPersistence.III06
+#print axioms EthicaClosed.ThroughIIIPersistence.III08
+#print axioms EthicaClosed.ThroughIIIAgency.IV01
+#print axioms EthicaClosed.ThroughIIIAgency.IV02
+#print axioms EthicaClosed.ThroughIIIAgency.IV03
+#print axioms EthicaClosed.ThroughIIIAgency.IV04
+#print axioms EthicaClosed.ThroughIIIAgency.IV05
+#print axioms EthicaClosed.ThroughIIIAgency.IV05FromCause
+#print axioms EthicaClosed.ThroughIIIAgency.IV06
+#print axioms EthicaClosed.ThroughIIIAgency.IV06WithCause
+#print axioms EthicaClosed.ThroughIIIAgency.IV07
+#print axioms EthicaClosed.ThroughIIIAgency.IV07c
+#print axioms EthicaClosed.ThroughIIIAgency.IV08
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV09
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV09Compare
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV09c
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV10
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV11
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV12
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV12c
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV13
+#print axioms EthicaClosed.ThroughIIIAgency.IV14TruthAspect
+#print axioms EthicaClosed.ThroughIIIAgency.IV14AffectAspect
+#print axioms EthicaClosed.ThroughIIIAgency.IV15
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV16
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV16WithFixedPresentation
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV17
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV18
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV19
+#print axioms EthicaClosed.ThroughIVVirtue.IV20
+#print axioms EthicaClosed.ThroughIVVirtue.IV21
+#print axioms EthicaClosed.ThroughIVVirtue.IV22
+#print axioms EthicaClosed.ThroughIVVirtue.IV25
+#print axioms EthicaClosed.ThroughIVVirtue.IV25FromPriority
+#print axioms EthicaClosed.ThroughIVAgency.IV26RationalEffort
+#print axioms EthicaClosed.ThroughIVVirtue.IV26
+#print axioms EthicaClosed.ThroughIVAgency.IV26FromRegisteredPremises
+#print axioms EthicaClosed.ThroughIVAgency.IV27
+#print axioms EthicaClosed.ThroughIVAgency.IV27Positive
+#print axioms EthicaClosed.ThroughIVAgency.IV27AtDerivedTarget
+#print axioms EthicaClosed.ThroughIVAgency.IV28
+#print axioms EthicaClosed.ThroughIVAgency.IV28OrdersForSameTargets
+#print axioms EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveAndAct
+#print axioms EthicaClosed.ThroughIVAgency.IV28ScopedCognitiveActAndIntrinsicEffort
+#print axioms EthicaClosed.ThroughIVAgency.IV29
+#print axioms EthicaClosed.ThroughIVAgency.IV29Power
+#print axioms EthicaClosed.ThroughIVAgency.IV30
+#print axioms EthicaClosed.ThroughIVAgency.IV30DestructiveBodyEpisode
+#print axioms EthicaClosed.ThroughIVAgency.IV31
+#print axioms EthicaClosed.ThroughIVAgency.IV31GoodFromWitnessedTransfer
+#print axioms EthicaClosed.ThroughIVAgency.IV31c
+#print axioms EthicaPartIV.Extended.IV31cRanks
+#print axioms EthicaClosed.ThroughIVAgency.IV31cGoodIffSomeCertifiedEpisode
+#print axioms EthicaClosed.ThroughIVAgency.IV32
+#print axioms EthicaClosed.ThroughIVAgency.IV32NoPositiveGroundAtPassiveEffect
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV33
+#print axioms EthicaClosed.ThroughIVAgency.IV33FromLocatedPassions
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV34BySimilarity
+#print axioms EthicaClosed.ThroughIVAgency.IV34ContrarietyAtBothDestructiveEpisodes
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV34s
+#print axioms EthicaClosed.ThroughIVAgency.IV35
+#print axioms EthicaClosed.ThroughIVAgency.IV35ReasonedDeedsAndScopedCounterpartGood
+#print axioms EthicaClosed.ThroughIVAgency.IV35c1
+#print axioms EthicaClosed.ThroughIVAgency.IV35c2
+#print axioms EthicaClosed.ThroughIVAgency.IV36
+#print axioms EthicaClosed.ThroughIIConstitution.IV36GreatestIffDivineBearer
+#print axioms EthicaClosed.ThroughIVAgency.IV37
+#print axioms EthicaClosed.ThroughIIConstitution.IV37SharedCognitivePlanIff
+#print axioms EthicaClosed.ThroughIVAgency.IV38
+#print axioms EthicaClosed.ThroughIVAgency.IV38InputIdeaRosterInclusion
+#print axioms EthicaClosed.ThroughIVAgency.IV39
+#print axioms EthicaClosed.ThroughIVAgency.IV39NoStrictBroadeningWithSameOperations
+#print axioms EthicaClosed.ThroughIVAgency.IV39s
+#print axioms EthicaClosed.ThroughIVAgency.IV40
+#print axioms EthicaClosed.ThroughIVAgency.IV40AtMembersDerivedTarget
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV41
+#print axioms EthicaClosed.ThroughIIIAgency.IV41OperationLevelValenceAndWarrant
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV42
+#print axioms EthicaClosed.ThroughIVAgency.IV42MixedRangesIncomparable
+#print axioms EthicaClosed.ThroughIVAgency.IV43Excess
+#print axioms EthicaClosed.ThroughIVAgency.IV43Pain
+#print axioms EthicaClosed.ThroughIVAgency.IV43PainWithNamedInput
+#print axioms EthicaClosed.ThroughIVAgency.IV44
+#print axioms EthicaClosed.ThroughIVAgency.IV44RankOfNamedDesires
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV45
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV45c1
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV45c2
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV45c2AtNamedObstruction
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV46
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV46Relief
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV46LaterJoyAfterCessation
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV47
+#print axioms EthicaClosed.ThroughIVAgency.IV47Indirect
+#print axioms EthicaClosed.ThroughIVAgency.IV47IndirectWithNamedInput
+#print axioms EthicaClosed.ThroughIVAgency.IV48
+#print axioms EthicaClosed.ThroughIVAgency.IV48NotReasonAtSameObjectMismatch
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV49Presented
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV49AcceptsExactPresentedPraise
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV50
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV50RationalAidMotiveAtNamedEnd
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV50c
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV51
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV51ActiveAtSameReasonEffect
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV52
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV52TopRequiresRationalOrigin
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV53
+#print axioms EthicaClosed.ThroughIIIEmbodied.noVirtueOrReasonInThisSadEffect
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV54
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV55
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV56
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV56ReflectsBasisOfVirtuousEffect
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV56c
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV57
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV58
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV58GloryForNamedRationalDeed
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV59
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV60
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV60OmittedProperPart
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV61
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV61ExecutableForNamedAdequateDesire
+#print axioms EthicaClosed.ThroughIIConstitution.IV62
+#print axioms EthicaClosed.ThroughIIConstitution.IV62ProfileWithoutTemporalLabel
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV63
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV63c
+#print axioms EthicaClosed.ThroughIIIAgency.IV64
+#print axioms EthicaClosed.ThroughIIIAgency.IV64WithExactPassiveWitness
+#print axioms EthicaClosed.ThroughIIIAgency.IV64c
+#print axioms EthicaClosed.FeasibleChoiceOrder.IV65
+#print axioms EthicaClosed.FeasibleChoiceOrder.IV65c
+#print axioms EthicaClosed.ThroughIIConstitution.IV66
+#print axioms EthicaClosed.ThroughIIConstitution.IV66MatchedOptionComparison
+#print axioms EthicaClosed.FeasibleChoiceOrder.IV66c
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV67
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV67NoFearAsThisMotive
+#print axioms EthicaClosed.ThroughIIIAgency.IV68
+#print axioms EthicaClosed.ThroughIIIAgency.IV68s
+#print axioms EthicaClosed.ThroughIIIAgency.IV69
+#print axioms EthicaClosed.ThroughIIIAgency.IV69CounteraffectInNamedCase
+#print axioms EthicaClosed.ThroughIIIAgency.IV69c
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV70
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV70s
+#print axioms EthicaClosed.ThroughIVAgency.IV71
+#print axioms EthicaClosed.ThroughIVAgency.IV71MaximumAmongComparablePairsRequiresTwoFree
+#print axioms EthicaClosed.ThroughIVAgency.IV72
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV73
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV73RationalParticipationWithoutFear
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV73s
+#print axioms EthicaClosed.ThroughII.V01
+#print axioms EthicaClosed.ThroughII.V01ScopedOrderTransport
+#print axioms EthicaClosed.ThroughIIIEmbodied.V02
+#print axioms EthicaClosed.ThroughIIIEmbodied.V02ConsideredCause
+#print axioms EthicaClosed.ThroughIIIAgency.V03SameEffectConversionExcludesRetainedPassivity
+#print axioms EthicaClosed.ThroughIIConstitution.V04AtRecognizedChange
+#print axioms EthicaClosed.ThroughIIIEmbodied.V05
+#print axioms EthicaClosed.ThroughIIIEmbodied.V06
+#print axioms EthicaClosed.ThroughIIIEmbodied.V06LowerChargeAtSameTarget
+#print axioms EthicaClosed.ThroughIIIEmbodied.V07
+#print axioms EthicaClosed.ThroughIIIEmbodied.V07BlockedPresenceFromRepresentedTrace
+#print axioms EthicaClosed.ThroughIIIEmbodied.V08
+#print axioms EthicaClosed.ThroughIIIEmbodied.V09
+#print axioms EthicaClosed.ThroughIIIEmbodied.V09WithinOneAffect
+#print axioms EthicaClosed.ThroughIIConstitution.V10
+#print axioms EthicaClosed.ThroughIIConstitution.V10AdequateDerivationWithNamedMentalOrder
+#print axioms EthicaClosed.ThroughIIIEmbodied.V11
+#print axioms EthicaClosed.ThroughIIConstitution.V12
+#print axioms EthicaClosed.ThroughIIConstitution.V12BindingFromRecalledAdequateCue
+#print axioms EthicaClosed.ThroughIIConstitution.V13
+#print axioms EthicaClosed.ThroughIIConstitution.V13RepeatedDateDoesNotExtend
+#print axioms EthicaClosed.ThroughIIConstitution.V14
+#print axioms EthicaClosed.ThroughIIConstitution.V14AtRecognizedChange
+#print axioms EthicaClosed.ThroughIIConstitution.V14AdequateAspectAndDependence
+#print axioms EthicaClosed.ThroughIIIEmbodied.V15
+#print axioms EthicaClosed.ThroughIIIEmbodied.V15AcrossContributors
+#print axioms EthicaClosed.ThroughIIIEmbodied.V16
+#print axioms EthicaClosed.ThroughIIIEmbodied.V16OccasionCoverage
+#print axioms EthicaClosed.ThroughIIIEmbodied.V17
+#print axioms EthicaClosed.V17NoDivineExpressionChange
+#print axioms EthicaClosed.ThroughIIIEmbodied.V17c
+#print axioms EthicaClosed.ThroughIIIEmbodied.V18
+#print axioms EthicaClosed.ThroughIIIEmbodied.V18SameAdequateOriginExcludesSadness
+#print axioms EthicaClosed.ThroughIIIEmbodied.V18c
+#print axioms EthicaClosed.ThroughIIIEmbodied.V19
+#print axioms EthicaClosed.ThroughIIIEmbodied.V19NoOrdinaryReturn
+#print axioms EthicaClosed.ThroughIIIEmbodied.V20
+#print axioms EthicaClosed.ThroughIIIEmbodied.V20StrengthFromNewJointCause
+#print axioms EthicaClosed.ThroughIIConstitution.V21
+#print axioms EthicaClosed.ThroughIIConstitution.V21RecallNeedsOwnCarrier
+#print axioms EthicaClosed.ThroughII.V24
+#print axioms EthicaClosed.ThroughII.V24ImprovedGraspOfExpression
+#print axioms EthicaClosed.ThroughIVAgency.V25
+#print axioms EthicaClosed.ThroughIVAgency.V25EffortAndAdequacyBeforeRanking
+#print axioms EthicaClosed.ThroughIVAgency.V25EffortFromActuallyDerivedThirdKind
+#print axioms EthicaClosed.ThroughII.V26
+#print axioms EthicaClosed.ThroughIIConstitution.V27
+#print axioms EthicaClosed.ThroughIIConstitution.V27OwnPowerBeforeMaximalSatisfaction
+#print axioms EthicaClosed.ThroughIIConstitution.V28
+#print axioms EthicaClosed.ThroughIIConstitution.V28FromActualRationalPremise
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V32
+#print axioms EthicaPartII.Extended.II01
+#print axioms EthicaPartII.Extended.II02
+#print axioms EthicaClosed.ThroughII.II04
+#print axioms EthicaClosed.ThroughII.II04ActualContentIffIntellectScope
+#print axioms EthicaClosed.ThroughII.II04SameTokenViaFormalMode
+#print axioms EthicaClosed.ThroughII.II06
+#print axioms EthicaPartII.Extended.II08Conditional
+#print axioms EthicaPartII.Extended.II08cConditional
+#print axioms EthicaPartII.Extended.II09FormalModeChain
+#print axioms EthicaClosed.ThroughII.II09WithFormalRole
+#print axioms EthicaPartII.Extended.II09cConditional
+#print axioms EthicaPartII.Extended.II10
+#print axioms EthicaPartII.Extended.II10ForGodFromAbsenceCaseAgreement
+#print axioms EthicaPartII.Extended.II10c
+#print axioms EthicaPartII.Extended.II11
+#print axioms EthicaPartII.Extended.II11c
+#print axioms EthicaPartII.Extended.II14
+#print axioms EthicaPartII.Extended.II16
+#print axioms EthicaClosed.ThroughIIConstitution.II16Perceived
+#print axioms EthicaClosed.ThroughIIIAgency.V40cFromPartEffects
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V42CompareSameStages
+#print axioms EthicaClosed.ThroughVEternalKnowledge.V34NoDatedPassionWithoutThisBody
+#print axioms EthicaPartI.Extended.I07FromObtaining
+#print axioms EthicaPartI.Audit.i24EquivalentToProducedClassification
+#print axioms EthicaPartI.Audit.i25TwoBridgesAgreeAtSharedPair
+#print axioms EthicaPartI.Audit.i27EquivalentToSomeCauseAtAttempt
+#print axioms EthicaPartI.Audit.i29OperationInvariantWhenBothCasesAttempt
+#print axioms EthicaPure.Audit.i29OperationIffCauseTransport
+#print axioms EthicaPure.Audit.i29AndI33FailEvenWithI26I27OneActualAttempt
+#print axioms EthicaPure.Audit.i29AndI33HoldWhileFixedTargetsCauseChanges
+#print axioms EthicaPartI.Audit.i33B100AtPairIffSameOrder
+#print axioms EthicaPartI.Audit.i33UnderI29IffAllOrdersSame
+#print axioms EthicaPartI.Audit.i33DifferentLabelsWithUniqueGodAndSameEffects
+#print axioms EthicaPartI.Audit.i18CanHoldWithoutB57Coverage
+#print axioms EthicaClosed.CandidateNeutralIdeaLaws.II05ForActualIdea
+#print axioms EthicaClosed.ThroughII.II07LiftAlongTagSection
+#print axioms EthicaClosed.ThroughII.II07ProjectTypedIdeaPath
+#print axioms EthicaClosed.ThroughII.II09ProjectAlignedFormalPath
+#print axioms EthicaClosed.ThroughIIConstitution.II11DeterminationIfFiniteKind
+#print axioms EthicaClosed.ThroughIIConstitution.II13PrimaryBodyNecessaryYetNotStable
+#print axioms EthicaPartII.Vocabulary.II13DirectUniquenessFromUniquePrimary
+#print axioms EthicaClosed.ThroughIIConstitution.II13cSensedConstitutivePair
+#print axioms EthicaClosed.ThroughIIConstitution.II15OrderedPartsBeforeMereology
+#print axioms EthicaClosed.ThroughIIConstitution.II16c1AlongActualContributorFamily
+#print axioms EthicaClosed.ThroughIIConstitution.II16ObservedEpisodeWithBothNatures
+#print axioms EthicaPartII.II21TagAndActualSufficeForReflectionUnion
+#print axioms EthicaClosed.ThroughIIConstitution.II23OwnReflectedAffectionWitness
+#print axioms EthicaClosed.ThroughIIConstitution.II38cWithoutReadoutTransfer
+#print axioms EthicaClosed.ThroughIIConstitution.II29cWithoutIsolationFlag
+#print axioms EthicaPartII.singleRequiredCoordinateSuffices
+#print axioms EthicaPartII.missingOtherCoordinateSurvives
+#print axioms EthicaClosed.ThroughIIIEmbodied.III36cPresented
+#print axioms EthicaClosed.ThroughIIIEmbodied.III45Presented
+#print axioms EthicaClosed.ThroughIIIEmbodied.III47AtEarlierNeutrality
+#print axioms EthicaClosed.ThroughIIIEmbodied.III50FromRecurrence
+#print axioms EthicaClosed.ThroughIIIEmbodied.III59IffExcludesActiveSadness
+#print axioms EthicaClosed.ThroughIIIEmbodied.noVirtueOrReasonFromIII59Conclusion
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV63FearCannotBeRationalOriginFromIII59
+#print axioms EthicaClosed.ThroughIIIEmbodied.IV67NoFearAsThisMotiveFromIII59
+#print axioms EthicaClosed.ThroughIIIEmbodied.V18SameAdequateOriginFromIII59
+#print axioms EthicaClosed.ThroughIIIEmbodied.V18FromIII59Conclusion
+#print axioms EthicaClosed.ThroughIIIEmbodied.V08AdditiveNewCauseExactlyPositive
+#print axioms EthicaClosed.ThroughIIIEmbodied.V20SameGoodImaginedSupport
+#print axioms EthicaClosed.ThroughIIIEmbodied.V20NoJealousyThroughV18
+#print axioms EthicaClosed.ThroughIIIEmbodied.V20NoEnvyInThisEnjoyedResponse
+#print axioms EthicaClosed.ThroughIIIEmbodied.III31OnMatchedImitatedEpisode
+#print axioms EthicaClosed.ThroughIIIEmbodied.V20SupportAtMatchedImitatedEpisode
+#print axioms EthicaClosed.ThroughIIIEmbodied.V19FeasibilityPremiseIffNoAim
+#print axioms EthicaPartV.Extended.V19OpposingAimsFromRepresentedLoss
+#print axioms EthicaPartV.Extended.V19LocalCoherenceThroughIII05
+#print axioms EthicaPartIII.AssociatedPower.III53JoyCriterionForAttributedAdvance
+#print axioms EthicaPartIII.AssociatedPower.III53StrictContributionOrderAfterOtherEffects

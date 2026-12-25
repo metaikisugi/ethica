@@ -1,0 +1,434 @@
+label	part	field	source	role	note	match
+SB-II-1	II	SubstantialInherenceLaws.selfLocusIsSubstance	Ethica/InherenceScope.lean	内在先の制約	自立的な内在の場所は実体である。集合への所属や身体の部分を含まない。	内在先は実体
+SB-II-1b	II	SubstantialInherenceLaws.otherLocusIsSubstance	Ethica/InherenceScope.lean	内在先の制約	他のもののうちにあるという関係の内在先は実体である。	
+SB-II-2	II	FormalExplanationLaws.mediated	Ethica/Closed/PartII.lean	説明の資格	様態の形式的存在の説明は属性のもとで与える。属性による原因と表象対象の資格を分ける。	形式的様態の説明は属性を介する
+SB-II-3	II	FormalExplanationLaws.realize	Ethica/Closed/PartII.lean	説明の資格	属性による形式因が与えられると、その属性のもとの説明がある。	
+SB-II-4	II	ExistenceIdeaCoverage.representsActual	Ethica/Closed/PartII.lean	存在・被覆	現実の各対象について、その存在を表す観念が少なくとも一つある。観念が唯一とは言わない。	表象被覆
+SB-III-1	III	ScopedAgencyLaws.realizeFormalEffect	Ethica/Closed/ScopedAgency.lean	作用の実現	観念の形式的効果は、その精神で実現する効果を持つ。二つを同じ個物とはしない。	有限精神への実現
+SB-III-2	III	ScopedAgencyLaws.sufficientScope	Ethica/Closed/ScopedAgency.lean	説明の範囲	精神のうちにある十全な観念の説明に、別の精神の範囲を加えなくてよい。	説明範囲の接続
+SB-III-2b	III	ScopedAgencyLaws.insufficientScope	Ethica/Closed/ScopedAgency.lean	説明の範囲	非十全な観念を説明するには、当の精神だけより広い範囲を要する。	
+SB-III-02a	III	AttrDeterminationBridges.b02AttributesDistinct	Ethica/PartIII/Agency.lean	思惟と延長の区別	思惟と延長を、同じ形式的属性とはみなさない。	
+SB-III-02b	III	AttrDeterminationBridges.b02CrossEffectWouldUseBodyAttribute	Ethica/PartIII/Agency.lean	身体から思惟への決定と形式因	身体が思惟を決定すると仮定し、その決定を身体の属性による当の観念の形式的説明に移す。	
+SB-III-02c	III	AttrDeterminationBridges.b02ReverseEffectWouldUseThoughtAttribute	Ethica/PartIII/Agency.lean	思惟から身体への決定と形式因	思惟が身体を決定すると仮定し、その決定を思惟属性による当の身体の形式的説明に移す。	
+SB-III-3	III	ScopedAgencyLaws.adequateRealization	Ethica/Closed/ScopedAgency.lean	作用の説明	十分な範囲で実現した効果は、その精神の本性から従い、その精神だけで明晰に説明できる。	
+SB-III-4	III	ScopedAgencyLaws.partialRealization	Ethica/Closed/ScopedAgency.lean	作用の説明	広い範囲を要する実現では、当の精神は寄与するが、それだけで効果を明晰に説明できない。	
+SB-III-5	III	ScopedProximateOriginLaws.locatesOrigin	Ethica/Closed/ScopedAgency.lean	由来の存在	指定された至近の精神的効果を、その精神の複合観念のうちの適切な由来と結ぶ。	至近の由来
+SB-III-6	III	ScopedAgencyLaws.perceptIsActual	Ethica/Closed/ScopedAgency.lean	存在・被覆	現に知覚される観念の形式的様態は存在する。	
+SB-IV-1	IV	PracticalBridges.b22cLivingDesireSuppliesUtilityBasis	Ethica/PartIV/Virtue.lean	利益への接続	徳に属する作用について、現に生きる欲望から自己の利益の基礎を導く。	利益への接続
+SB-IV-2	IV	PracticalBridges.b23PartialEffectNotThroughOwnLaws	Ethica/PartIV/Virtue.lean	能動と説明	その人が部分的な原因にとどまる効果は、その人自身の本性の法則だけでは説明できない。	自身の法則では説明できない
+SB-IV-3	IV	PracticalBridges.b23AdequateAgencySatisfiesOwnLaws	Ethica/PartIV/Virtue.lean	能動と説明	能動の効果は、その人の本性とその法則によって説明できる。	自身の法則による説明
+SB-IV-4	IV	PracticalBridges.b24RationalOriginSufficesForThisEffect	Ethica/PartIV/Virtue.lean	理性と能動	理性によると特定された作用を、その人の能動に分類する。	理性的作用はその人の本性で説明できる
+SB-V-1	V	ThroughVEternal.eternalEssenceInPower	Ethica/Closed/EternalMind.lean	様相・存在	神のうちにある永遠な身体本質の観念を、同じ神の思惟の力に含める。	神の思惟の力への包摂
+SB-V-2	V	IntuitiveCausalLaws.seedUnderAttribute	Ethica/Closed/IntuitiveDerivation.lean	内容の接続	十全な神的本質の特徴観念を、神のある属性の本質の観念として確定する。認識の最初の観念とは同一視しない。	属性への接続
+SB-V-3	V	IntuitiveCausalLaws.formalContribution	Ethica/Closed/IntuitiveDerivation.lean	形相因	永遠の相における身体本質への関係のもとで、精神が導出結果の形式的様態に因果的に寄与する。	
+SB-V-4	V	IntuitiveCausalLaws.finiteMindSufficesUnderThisAspect	Ethica/Closed/IntuitiveDerivation.lean	形相因	適切な十全観念から導いた個物本質の観念を、その精神だけで明晰に説明できる。	説明の十分性
+SB-V-5	V	IntuitiveJoyLaws.fulfilment	Ethica/Closed/IntuitiveDerivation.lean	認識と感情	十全な理解は指定の経路において自己認識と充足を伴う。	同じ認識に自己の認識と充足が伴う
+SB-V-6	V	IntuitiveJoyLaws.graspsEternalCause	Ethica/Closed/IntuitiveDerivation.lean	認識と感情	神への依存の認識を、充足の永遠の原因の認識へ結ぶ。	同じ依存の認識から永遠の原因へ移す
+SB-V-7	V	LoveAspectLaws.derivationHasEternalGround	Ethica/Closed/IntellectualLoveAspects.lean	永遠の根拠	特定の属性観念からの個物の本質の導出は永遠の根拠に立つ。	
+SB-V-8	V	LoveAspectLaws.loveInheritsEternalGround	Ethica/Closed/IntellectualLoveAspects.lean	永遠の根拠	その導出に由来する知的愛は永遠の相を持つ。	永遠の根拠を知的愛へ継承
+SB-V-9	V	TemporalPassionScope.classifiesPassion	Ethica/Closed/IntellectualLoveAspects.lean	時点と感情	ある時点で受動として生じた作用は受動に属する。	受動の分類
+SB-V-10	V	TemporalPassionScope.presentImage	Ethica/Closed/IntellectualLoveAspects.lean	時点と感情	ある受動が生じるのと同じ時点に、その身体の現在状態を示す像がある。	同時点の現前像
+SB-V-11	V	LoveAspectLaws.divineSelfConception	Ethica/Closed/IntellectualLoveAspects.lean	神の自己理解	包括観念を通じ、神は己を観照し、己を永遠の原因として認識する。	神の自己認識とその無限性
+SB-V-12	V	LoveAspectLaws.fulfilmentOfDivineSelfConception	Ethica/Closed/IntellectualLoveAspects.lean	神の自己理解	神の無限の完全性と自己観照を無限な知的愛の充足に結ぶ。	
+SB-V-13	V	LoveAspectLaws.restrictedSelfConception	Ethica/Closed/IntellectualLoveAspects.lean	作用の制限	有限な精神を通じて説明された自己観照は、神の無限な自己観照を限定したものになる。	一つの神の働きを有限な側から説明
+SB-V-14	V	IrremovabilityReading.oppositionWouldFalsify	Ethica/Closed/IntellectualLoveAspects.lean	永遠の真理	永遠な愛への反対が、その相のもとでの真理を偽にするという接続。	真理は偽にならない
+SB-V-15	V	IrremovabilityReading.removalOpposes	Ethica/Closed/IntellectualLoveAspects.lean	永遠の真理	愛を取り除くことはその愛に反対することを含む。	除去は反対を含む
+SB-V-16	V	Freedom.b42AdequateActivityEnablesRestraint	Ethica/PartV/Freedom.lean	至福と抑制	知的愛の能動は抑制する能力を与える。全面的に抑えられることは含まない。	能動・充足からの接続
+SB-V-17	V	Freedom.b42ActiveFulfillmentNotReceivedAsReward	Ethica/PartV/Freedom.lean	至福と報い	この能動の充足は先行する抑制への報いではない。	
+SB-II-5	II	ObjectOccurrenceBridges.b09cComprehensiveIdeaCoversFormallyOperatingOccurrence	Ethica/PartII/BridgeAxioms.lean	出来事への射影	包括観念から、指定された対象に起こる出来事を表す観念を取り出す。	包括観念から出来事への射影
+SB-II-6	II	ObjectOccurrenceBridges.b09cCausalEdgeAndFormalPredecessorAlign	Ethica/PartII/BridgeAxioms.lean	原因の対象	観念の至近の形式的原因を、指定された同じ対象の存在を表す観念と結ぶ。	因果の同じ対象への限定
+SB-II-7	II	MindPartBridges.b12SameObjectPredecessorFixesMindQualification	Ethica/PartII/BridgeAxioms.lean	有限精神への帰属	同じ対象について資格づけられた観念から、その対象の構成観念を持つ当の精神への帰属を得る。	同じ対象の精神への接続
+SB-II-8	II	MindBodyBridges.b13DistinctObjectHasPerceptuallyDisallowedEffect	Ethica/PartII/BridgeAxioms.lean	背理法の移送	別の直接対象があれば、その効果は公理5で許されない知覚として当の精神に到達する。	別対象の効果の移送
+SB-II-9	II	IdeaCompositionBridges.b15ContainmentAndConstitutiveOrderAreMereological	Ethica/PartII/II15.lean	観念の組成	身体部分の観念が全体の観念の真部分であることを、包含関係と構成的な因果順序から導く。	組成への接続
+SB-V-38a	V	RationalPreservationLaws.sameNecessaryContentUnderEternity	Ethica/Closed/PreservedCognition.lean	認識の資格	第二種認識で真に必然と捉えた当の内容を、永遠の相のもとに把握する。	必然性から永遠の相へ
+SB-V-38b	V	RationalPreservationLaws.atemporalContentNotRemoved	Ethica/Closed/PreservedCognition.lean	認識の保持	身体の持続ではなく本質に即した第二種認識の内容は、受動によって除去されない。	
+SB-V-38c	V	RetainedContentComparison.protectedGrowthReducesBadPassivity	Ethica/Closed/PreservedCognition.lean	比較の接続	同じ精神について、除去されない認識内容が真に増える場合に有害な受動が減ると置く。	
+SB-V-38d	V	RetainedContentComparison.diminishedPassivityReducesFear	Ethica/Closed/PreservedCognition.lean	比較の接続	比較する二状態において、有害な受動の減少が死への恐れの減少につながると置く。	
+SB-V-39a	V	PrincipalLoveGrounds.locatesIntuitiveDerivation	Ethica/Closed/BodilyPrincipalLove.lean	同一の愛の根拠	精神を主に占める愛の知的側面が、同じ精神・神についての第三種認識の導出に現れる。	主要な愛の知的な根拠
+SB-II-16a	II	ExternalDiversity.distinctContributors	Ethica/Closed/AffectionPerception.lean	外部物体の多様性	多数の作用を同じ身体に加える外部物体が、数としても区別されるように選べる。	外部の原因の多様性
+SB-II-26a	II	DatedPresentationLaws.externalContentTouchesPrimaryIdea	Ethica/Closed/FiniteEpistemicScope.lean	観念と身体	外物を現にあるものとして知覚する場合、当の物体の存在を表す観念と当の身体の主観念が連結する。	現前する外物と身体の観念の連結
+SB-II-26b	II	DatedPresentationLaws.identifiesBodilyHistoryForSameIdea	Ethica/Closed/FiniteEpistemicScope.lean	時点の区別	外物による過去または現在の身体変状が、外物の現前を表す当の観念の履歴にあると置く。	同じ観念の身体履歴
+SB-II-26c	II	DatedPresentationLaws.presentationMakesActualClaim	Ethica/Closed/FiniteEpistemicScope.lean	表象と実在の区別	外部物体の現前像では外物を現実のものとして捉える。外物の当座の実在は従わない。	現前像から現実のものとしての見立てへ
+SB-II-29a	II	OrdinaryOrderScope.encounterOccurs	Ethica/Closed/FiniteEpistemicScope.lean	一つの遭遇の範囲	外物との遭遇は、同じ身体に起きる共同作用としての変状を伴う。	出会いは身体に生じた変状
+SB-III-14a	III	AffectiveRecall.b14RecallOfCueReinstatesAffect	Ethica/PartIII/AffectiveAssociation.lean	想起と感情の再発	二つの感情を同時に経験し、一方を再び感じるとき、他方の物体の想起によって当の感情も戻る。	想起と元の感情を再接続
+SB-III-15a	III	AffectAttribution.b15Accidental	Ethica/Closed/AssociatedAffects.lean	偶然的な誘発	中立的な感情の作用因が、一緒に戻った感情を、作用因でなくても誘発する。	再発した感情の偶然的誘発
+SB-III-15b	III	AffectAttribution.b15IdeaAccompanies	Ethica/Closed/AssociatedAffects.lean	外部原因の観念	誘発のきっかけを、経験された感情に伴う外部原因として思い浮かべる。	外部原因として思い浮かべる条件
+SB-III-16a	III	AffectAttribution.b16FeatureActivation	Ethica/Closed/AssociatedAffects.lean	共通特徴と感情	共通して想像された特徴を通じて、新しい対象が同じ感情を呼び起こす。	共通特徴による感情の誘発
+SB-III-17a	III	AffectAttribution.b17DirectCauseAppearsAsSuch	Ethica/Closed/AssociatedAffects.lean	直接原因とその観念	現に経験する感情の直接原因を想像するとき、その原因の観念が感情に伴う。	悲しみの直接原因の観念
+SB-III-18a	III	TemporalImageCore.b18IsolatedAspectTracksSameOccurrence	Ethica/Closed/TemporalImages.lean	時間と身体変状の区別	時間指定を切り離した像の身体的な面は、当の観念が表す同じ身体変状に対応する。	分離した像と同じ身体変状
+SB-III-19a	III	PresentedFateLaws.b19LovedImageSupportsThinking	Ethica/Closed/TemporalImages.lean	愛する対象の像と想像の努力	愛する対象を現前させる同じ観念が思惟の働きを支える。	愛と身体の活動への接続
+SB-III-19b	III	PresentedFateLaws.b19PreservingImageSupportsTendency	Ethica/Closed/TemporalImages.lean	保存を想像する効果	保存の像が当の対象を想像しようとする努力を助ける。	保存の像が同じ努力を助ける
+SB-III-19c	III	PresentedFateLaws.b19DestructiveImageOpposesTendency	Ethica/Closed/TemporalImages.lean	破壊を想像する効果	対象を守ろうとする側で、破壊の像が当の対象を想像する努力を妨げる。	破壊の像が同じ努力を妨げる
+SB-III-19d	III	PresentedFateLaws.b19AidClassifiesAsJoy	Ethica/Closed/TemporalImages.lean	援助の喜びへの分類	努力への助けを、当の像がもたらす喜びに分類する。命題20でも同じ条件を使う。	助けを喜びとする分類
+SB-III-19e	III	PresentedFateLaws.b19ImpedimentClassifiesAsSadness	Ethica/Closed/TemporalImages.lean	妨げの悲しみへの分類	努力への妨げを当の像がもたらす悲しみに分類する。	妨げを悲しみとする分類
+SB-III-20a	III	PresentedFateLaws.b20HatedImageRestrictsThinking	Ethica/Closed/TemporalImages.lean	憎む対象の像と排除の努力	憎む対象を現前させる同じ観念が思惟の働きを妨げる。	憎しみと身体の活動への接続
+SB-III-20b	III	PresentedFateLaws.b20DestructiveImageSupportsExclusion	Ethica/Closed/TemporalImages.lean	破壊像と排除の努力	対象を遠ざけようとする側で、破壊の像が当の対象の現前を打ち消す像への努力を助ける。	破壊の像が排除の努力を助ける
+SB-III-21a	III	PresentedSocialImageTransfer.b21JoyOfOtherFiguresAsPreservation	Ethica/Closed/TemporalImages.lean	他者の喜びの移送	愛する対象の喜びを想像することはその対象の保存を想像することになる。	他者の喜びを保存として捉える
+SB-III-21b	III	PresentedSocialImageTransfer.b21SadnessOfOtherFiguresAsDestruction	Ethica/Closed/TemporalImages.lean	他者の悲しみの移送	愛する対象の悲しみを想像することはその対象の破壊を想像することになる。	他者の悲しみを破壊として捉える
+SB-III-22a	III	PresentedSocialImageTransfer.b22CauseAppearsWithOwnAffect	Ethica/Closed/TemporalImages.lean	外部原因の観念を共有	相手の感情の原因として想像した当の対象の観念が、自分に生じる感情にも伴う。	外部原因の観念が当の感情にも伴う
+SB-III-23a	III	PresentedOpposingExclusion.b23PreservedImageHindersExclusion	Ethica/Closed/SocialResponses.lean	排除の努力への妨げ	憎む対象の保存の像が、同じ対象の現前を排除しようとする努力を妨げる。	保存の像が排除の努力を妨げる
+SB-III-25a	III	PredicatedPresentationEffort.favorable	Ethica/Closed/SocialResponses.lean	当の像による思惟の助け	感情を別の外的物体とみなさず、喜びの事例が結び付いた当の観念に限って思惟への助けを置く。	当の像による思惟の助け
+SB-III-25b	III	PredicatedPresentationEffort.harmful	Ethica/Closed/SocialResponses.lean	当の像による思惟の妨げ	悲しみの事例が結び付いた当の観念に限って思惟への妨げを置く。	当の像による思惟の妨げ
+SB-III-25c	III	PredicatedPresentationEffort.seeksAsAffirmativeEffort	Ethica/Closed/SocialResponses.lean	肯定への努力	像を求めることを、その像が関係する当の対象について肯定しようとする努力とみなす。	肯定への努力
+SB-III-25d	III	PredicatedPresentationEffort.avoidsAsNegativeEffort	Ethica/Closed/SocialResponses.lean	否定への努力	当の像を排除しようとすることを、その像が関係する当の対象について否定しようとする努力とみなす。	否定への努力
+SB-III-27a	III	ImitationConditions.b27SimilarityPreservesRepresentedKind	Ethica/Closed/ImitatedAffects.lean	類似から同種の反応へ	当の観念が両身体の本性を含み、相手の感情を描くとき、類似した身体にも同じ種類の反応が現れる。	身体の類似から同種の反応へ
+SB-III-27b	III	ImitationConditions.b27ResponseIsExperiencedByNeutralObserver	Ethica/Closed/ImitatedAffects.lean	同種反応を感情として経験	相手に先行感情がなく、同じ像を現に知覚するとき、同種の身体反応を当人も感情として経験する。	先行感情のない観察者に生じる
+SB-III-27c1	III	ImitationConditions.b27c1CauseCarriesToImitatedAffect	Ethica/Closed/ImitatedAffects.lean	模倣された感情への原因帰属	同じ像で相手に感情を与えると見なした第三者を、自分に生じた感情の原因としても描く。	同じ像での原因の移送
+SB-III-27c3a	III	CompassionateEffort.b27c3SameCauseHindersObserver	Ethica/Closed/ImitatedAffects.lean	同情と原因の影響	相手を苦しませる原因が、同情する当人の身体の活動をも妨げる。	同情と苦しみの原因を接続
+SB-III-27c3b	III	CompassionateEffort.b27c3ExcludingDistressSourceMeansSeekingRelief	Ethica/Closed/ImitatedAffects.lean	軽減へ向かう努力	相手を苦しませる原因の現前を排除する像を求める努力が、相手の苦しみの軽減に向かう。	苦しみを除こうとする努力への接続
+SB-III-28a	III	PracticalIntent.b28PresentationEffortAimsAtProduction	Ethica/Closed/PracticalImages.lean	現前像と成立への志向	あるものの像を求める努力から、当のものの成立を目指すことに移る。	像の努力から成立への志向
+SB-III-28b	III	PracticalIntent.b28OutcomeOfRemovalTargetsSameObject	Ethica/Closed/PracticalImages.lean	成立への志向と対象の排除	ある結果を目指し、その結果が当の対象の排除を意味するとき、その対象の排除を目指す。	排除と同じ対象の接続
+SB-III-29a	III	SocialConduct.b29ReviewAttributesResponseToReviewedAct	Ethica/Closed/PracticalImages.lean	評定を行為に帰属	他者の評定を示した当の観念から生じた反応を、評定された行為に帰属する。	当の行為への評定の帰属
+SB-III-29b	III	SocialConduct.b29CarrierTransfersAssessment	Ethica/Closed/PracticalImages.lean	像の担い手に評定を移す	行為を表す担い手が定まるとき、同じ評定の帰属をその担い手に移す。	担い手への評定の移送
+SB-III-29c	III	SocialConduct.b29CarrierAimIsPracticalAimForAct	Ethica/Closed/PracticalImages.lean	行為への志向	行為の担い手へ向かう努力が、当の行為を行おうとする方向に移る。	担い手の志向から行為への志向
+SB-III-29d	III	SocialConduct.b29DisapprovalMovesToWithholding	Ethica/Closed/PracticalImages.lean	行為を差し控える	模倣した悲しみが行為に帰属するとき、その行為を差し控える方向に向かう。	否定的な評定から差し控え
+SB-III-30a	III	SelfAssessment.b30MediatedAwarenessAndAttribution	Ethica/Closed/PracticalImages.lean	自己原因の帰属	当の行為と同じ変状から得た自己認識を、自分を当の感情の原因と見なすことへ接続する。	同じ行為への自己原因帰属
+SB-III-31a	III	ReciprocalImages.b31JoyKeepsItsObject	Ethica/Closed/ReciprocalImages.lean	喜びが対象を保持する	他者の愛から学んだ喜びに、同じ対象の外部原因の観念が伴う。	
+SB-III-31b	III	ReciprocalImages.b31SadnessKeepsItsObject	Ethica/Closed/ReciprocalImages.lean	悲しみが対象を保持する	他者の憎しみを模倣した悲しみに、同じ対象の外部原因の観念が伴う。	
+SB-III-31d	III	ReciprocalImages.b31DesireKeepsItsObject	Ethica/Closed/ReciprocalImages.lean	欲望が対象を保持する	種別として移った欲望が、他者の欲望と同じ対象に向く。	
+SB-III-31e	III	ReciprocalImages.b31ImitationSuppliesSupport	Ethica/Closed/ReciprocalImages.lean	模倣からの支え	同じ対象への態度を模倣した場合、その模倣をもとの支えとは区別して記録する。	模倣による支えの帰属
+SB-III-31c	III	DesiredAgreement.b31cOutcomeAimConcernsAgreement	Ethica/Closed/ReciprocalImages.lean	一致への志向	目指す結果が当の対象についての評価の一致を意味するとき、その一致が努力の対象になる。	一致の結果に向かう努力
+SB-III-32a	III	ExclusiveHolding.b32ExclusiveEnjoymentIsImaginedAsObstacle	Ethica/Closed/ReciprocalImages.lean	排他的保有と享受への障害	自分も好む物を他者だけが享受すると考え、その保有を自分の享受の障害と見なす。	排他的な享受を障害として捉える
+SB-III-32b	III	ExclusiveHolding.b32AimConcernsHolding	Ethica/Closed/ReciprocalImages.lean	保有の終了を目指す	妨げを除こうとする努力を、その妨げをなす保有が続かないことへ向ける。	保有の終了への志向
+SB-III-33a	III	ReciprocalAim.b33ImageEffortGivesPriority	Ethica/Closed/ReciprocalImages.lean	愛する相手の像を優先	愛する相手を想像しようとする努力を、他の像よりその相手を優先することにつなぐ。	愛する相手の像を優先する
+SB-III-33b	III	ReciprocalAim.b33PromotedJoyIncludesSelfAsCause	Ethica/Closed/ReciprocalImages.lean	自分を原因とする喜びへの志向	愛する相手に喜びを望む際、自分が原因として現れる喜びを目指す場面を定める。	相手の喜びに自分の原因の観念を伴わせる
+SB-III-34a	III	EsteemComparison.b34ReceivedLoveSupportsAim	Ethica/Closed/AffectiveComparisons.lean	好意の像による努力の支持	返ってくる好意を想像することが、その好意を目指す努力を助ける。	想像上の好意が努力を助ける
+SB-III-34b	III	EsteemComparison.b34MoreLoveGivesGreaterAid	Ethica/Closed/AffectiveComparisons.lean	好意から助けへの順序	想像した好意の大小が、二つの努力の助けの大小に保たれる。	好意の順序から助けの順序へ
+SB-III-34c	III	EsteemComparison.b34AidProducesAttributedJoy	Ethica/Closed/AffectiveComparisons.lean	助けに伴う自己帰属	努力への助けに、自分を原因として考える喜びが伴う。	
+SB-III-34d	III	EsteemComparison.b34GreaterAidYieldsGreaterJoy	Ethica/Closed/AffectiveComparisons.lean	助けから自己への喜びの順序	二つの助けの大小が自己を原因と見なす喜びの大小に残る。	助けの順序から自己への喜びの順序へ
+SB-III-35a	III	RivalBond.b35BondFrustrationWithAttribution	Ethica/Closed/AffectiveComparisons.lean	競合する関係と悲しみの帰属	元の関係と同等以上の絆を相手が別人と結ぶ像により悲しみ、相手を原因と考え、その悲しみを別人にも連合させる。	妨げと二つの原因帰属
+SB-III-38a	III	ReversalComparison.priorEffortStrict	Ethica/Closed/AffectiveReversals.lean	以前の愛と努力の大小	以前の愛の大小が、それに伴う努力の大小に保たれる。	
+SB-III-38b	III	ReversalComparison.thwartingStrict	Ethica/Closed/AffectiveReversals.lean	妨げられた努力と悲しみの大小	妨げられた努力の大小が、それによって生じる悲しみの大小に保たれる。	
+SB-III-38c	III	ReversalComparison.combinesSameCauseStrictly	Ethica/Closed/AffectiveReversals.lean	同じ原因での合成	外的原因を固定したとき、妨げによる悲しみが大きい方で合成後の比較も大きくなる。	同じ外的原因での合成の順序
+SB-III-40a	III	DirectReciprocity.b40MatchesResponseToRemainingCause	Ethica/Closed/AffectiveReversals.lean	残った原因への帰属	自分を原因と見なさず、相手だけを残った原因と表す場面では、その相手の像に結びつく当の反応を相手に帰属する。	当の反応の残った原因への帰属
+SB-III-42a	III	ExpectedGratitude.b42GratitudeExpectedAsFavoredImage	Ethica/Closed/GratitudeAndConflict.lean	感謝の像を好む	恩恵を与えた当人が、期待した感謝を好ましいものとして表す。	感謝の予期を好ましい像として捉える
+SB-III-42b	III	ExpectedGratitude.b42UngratefulJudgmentExcludesExpectedImage	Ethica/Closed/GratitudeAndConflict.lean	不感謝の判断と期待の像	不感謝だという判断が、期待した反応の現前を否定する像になる。	不感謝の判断が予期した像を退ける
+SB-III-43a	III	OppositionOfAffects.b43GreaterCounterEffortEndsPriorInfluence	Ethica/Closed/GratitudeAndConflict.lean	同じ葛藤における努力の優劣	同じ葛藤で比較される二努力のうち、後の方が厳密に大きければ、当の先行する働きを終わらせる。	同じ葛藤で強い努力が先行する努力を終わらせる
+SB-III-45a	III	CrossPerspective.b45RespondedHatredBecomesObservedSadness	Ethica/Closed/TransferredAffects.lean	観察者の描く悲しみ	観察者が、愛する相手が第三者を憎み返すと描くとき、その相手の悲しみをも描く。	相手の憎しみから観察者の描く悲しみへ
+SB-III-45b	III	CrossPerspective.b45ObservedHostilitySuppliesSameCause	Ethica/Closed/TransferredAffects.lean	観察者への原因帰属	観察者の描く相手の悲しみを、相手が憎み返す当の第三者へ帰属させる。	観察者の像に同じ原因を移す
+SB-III-46a	III	UniversalLabeling.b46LabelIsCue	Ethica/Closed/TransferredAffects.lean	分類名の手がかり	ある分類に属するものとして表象する際、その分類名を感情に連合する手がかりとして扱う。	同じ分類名が手がかりになる
+SB-III-48a	III	AttributionOrder.b48LowerChargeLowersTargetAffect	Ethica/Closed/AttributionAndVariation.lean	原因の割り当てと強さの順序	同じ喜び・悲しみを保ったとき、対象への原因の割り当てが小さくなると、その対象への愛憎も小さくなる。	帰属の順序が対象への感情に残る
+SB-III-49a	III	ImaginedCausation.b49OtherCausesDiminishCharge	Ethica/Closed/AttributionAndVariation.lean	他の原因の関与と割り当て	必然的なものと想像した同じ対象には、自由と想像した場合より小さく原因を割り当てる。	他の原因との分担が帰属を減らす
+SB-III-51a	III	StateSensitiveAffect.b51ContrastRecognizedInAffect	Ethica/Closed/AttributionAndVariation.lean	身体状態の差と感情の種類	同一の物体に接する二つの身体状態について、当の状態の差が観念を通じた感情の種類に現れる。	身体の対照が感情にも現れる
+SB-III-52a	III	AttentionComparison.b52RecallCanDisplaceAttention	Ethica/Closed/AttributionAndVariation.lean	想起と注意の移動	もともとの対象と別の対象が思い出された場面で、観想がその別の対象へ移る。	想起が注意を別の対象へ移す
+SB-III-52b	III	AttentionComparison.b52SwitchShortensComparedWithSingularImage	Ethica/Closed/AttributionAndVariation.lean	注意移動と観想の長さ	観想を移す場合は、固有の特徴に留まる比較場面よりもその対象の観想が短い。	注意の移動と観想時間の比較
+SB-III-53a	III	ContemplationOfPower.b53RecognitionOfPowerIsAffirming	Ethica/Closed/SelfContemplation.lean	自己の力の観想と喜び	身体変状を通じて自分を認識し、その力を観想する場面で喜びが生じる。	自己の力を観想すると喜びが生じる
+SB-III-53b	III	ContemplationOfPower.b53ClarityPreservesOrderOfJoy	Ethica/Closed/SelfContemplation.lean	明晰さと喜びの順序	同じ人の自己の力への観想の明晰さの順序が、対応する喜びの順序に残る。	明晰さの順序が喜びに残る
+SB-III-54a	III	SelectiveEffort.b54ProfileAffirmsOwnPower	Ethica/Closed/SelfContemplation.lean	努力と自らの力の肯定	同じ作用範囲を持つ現実的本質のもと、自らの本性によって想像しようとするものは自らの力を肯定する。	自己の本性からの努力には力の肯定がある
+SB-III-55a	III	SelectiveEffort.b55ImpotenceOccursAsThwartedEffort	Ethica/Closed/SelfContemplation.lean	無力の像と妨げられた努力	無力を想像する場合に、妨げられている当の努力があるとする。	無力の像から妨げられた努力を取り出す
+SB-III-55b	III	SelectiveEffort.b55ThwartingOfAffirmativeEffortIsSadness	Ethica/Closed/SelfContemplation.lean	努力の妨げと悲しみ	当の力を肯定しようとする努力が妨げられるとき、当の反応を悲しみとする。	肯定する努力の妨げを悲しみとする
+SB-III-56a	III	SpeciesCorrespondence.b56AttributionRetainsObjectKind	Ethica/Closed/ActiveAffectAudit.lean	対象の種類を復元する	対象によって生じた感情の種類の標識から、対象の種類を復元できる。	感情の種類から対象の種類を復元
+SB-III-56b	III	SpeciesCorrespondence.b56NoExtraAffectKindInScope	Ethica/Closed/ActiveAffectAudit.lean	感情の種類を網羅する	対象の種類から対応づけられない感情の種類は、この範囲にない。	範囲内の感情を網羅
+SB-III-57a	III	IndividualContrast.b57SameConditionPreservesMark	Ethica/Closed/ActiveAffectAudit.lean	同条件での反応の標識	同じ条件で同じ本質の標識をもつ場合に、同じ反応の標識を得る。	同じ条件なら同じ本質標識に同じ反応標識
+SB-III-57b	III	IndividualContrast.b57ResponseRecoversEssenceMark	Ethica/Closed/ActiveAffectAudit.lean	反応から本質の標識を復元	同じ条件であれば反応の標識から本質の標識に戻れる。	反応から本質の標識を復元
+SB-III-58a	III	ActiveAffecting.b58AdequateReflectionAttendsOwnPower	Ethica/Closed/ActiveAffectAudit.lean	反省から自分の力の観想へ	同じ十全な観念の反省が、自身の力をめぐる当の観想に結びつく。	
+SB-III-58b	III	ActiveAffecting.b58JoyBelongsToAdequateEffect	Ethica/Closed/ActiveAffectAudit.lean	能動的な喜びへの接続	反省に対応する観想の喜びを、同じ十全な観念の能動の範囲に帰属させる。	反省と能動的な喜びの接続
+SB-III-58c	III	ActiveAffecting.b58DesireBelongsToAdequateEffort	Ethica/Closed/ActiveAffectAudit.lean	能動的な欲望への接続	自己保存に向かう努力が当の十全な観念による能動のもとで欲望として現れる。	能動の努力から欲望へ
+SB-III-59a	III	SadnessInScope.b59ThisSadnessIsPassive	Ethica/Closed/ActiveAffectAudit.lean	同じ作用の悲しみと受動	当の作用の悲しみを、当の作用における受動として分類する。	当の悲しみは当の受動
+SB-IV-01a	IV	PositiveContentLaws.divineScopeForPositiveContent	Ethica/Closed/PassivityFoundations.lean	観念の範囲	非十全な判断にもある積極的内容を、同じ観念について神の完全な範囲へ置く。	積極的内容の神的範囲
+SB-IV-01b	IV	PositiveContentLaws.erasureWouldBeInternalDestruction	Ethica/Closed/PassivityFoundations.lean	同一内容の保存	真であることだけによる積極的内容の消失を、その内容の内的な自己破壊に接続する。	同一内容の内部からの破壊
+SB-IV-02a	IV	DependenceAtEffect.partialNaturalCause	Ethica/Closed/PassivityFoundations.lean	概念上の依存	人間の部分原因性を、同じ作用に関する概念上の他への依存へ結ぶ。	作用に限った概念上の依存
+SB-IV-04a	IV	FinitePassivityLaws.preservationAsDivineExpression	Ethica/Closed/FinitePassivity.lean	人間の力の由来	同一の神による保存と同一の作用範囲から、当の有限者を自然の部分と位置づける。	保存する力の有限な表現
+SB-IV-04b	IV	FinitePassivityLaws.soleScopeExcludesDestruction	Ethica/Closed/FinitePassivity.lean	外的破壊の排除	自らの本性による変化しかありえないと仮定したとき、破壊原因も内側に限定される。	自らの変化だけなら外の破壊を排除
+SB-IV-04c	IV	FinitePassivityLaws.indestructiblePursuitSecuresPermanence	Ethica/Closed/FinitePassivity.lean	様相と持続	自己保存の努力と破壊の排除を、永久に保存されることへ移す。	破壊排除から永久保存
+SB-IV-04d	IV	FinitePassivityLaws.twoSourcesOfPermanentSecurity	Ethica/Closed/FinitePassivity.lean	保存の起源の網羅	仮定上の永久保存の源を、本人の有限な力か、神の無限な力かに分ける。	保存原因の二分
+SB-IV-04e	IV	FinitePassivityLaws.finiteSecurityExcludesExternalDestroyer	Ethica/Closed/FinitePassivity.lean	有限な自己保存	本人の力だけで永久保存されるなら、より強い外因にも本人を破壊する力はないとする。	自己保存なら対抗できる
+SB-IV-04f	IV	FinitePassivityLaws.infiniteSecurityNeedsHumanView	Ethica/Closed/FinitePassivity.lean	無限な保存と自然の秩序	全秩序の帰結を、永久保存の対象である当人の観念のもとでの帰結に限定し直す。	人間の観念に即した全秩序
+SB-IV-04g	IV	FinitePassivityLaws.humanViewOfWholeOrderMakesImmediate	Ethica/Closed/FinitePassivity.lean	属性からの直接帰結	その資格で全秩序が出ることを、当人が神のある属性から直接に従うことへ接続する。	全秩序から当人の直接帰結
+SB-IV-05a	IV	PassionStrengthLaws.externalEpisodeHasBodilyContribution	Ethica/Closed/PassionStrength.lean	同じ受動の外因	当の作用の他者への依存から、同じ事例で現に寄与する別の身体を得る。	外的身体の寄与
+SB-IV-05b	IV	PassionStrengthLaws.episodeUsesSameBodilyInteraction	Ethica/Closed/PassionStrength.lean	同じ身体の相互作用	当の変状を本人の直接の身体と外の身体が一緒に定める。	同じ身体の相互作用
+SB-IV-05c	IV	PassionStrengthLaws.ownEssenceInsufficientForPower	Ethica/Closed/PassionStrength.lean	自己の力だけでは説明できない	本性だけでは当の受動を説明できないことを、自己保存の力だけでは定まらないことへ移す。	自己の本質だけでは不足
+SB-IV-05d	IV	PassionStrengthLaws.twoNaturesDetermineComparisons	Ethica/Closed/PassionStrength.lean	力・増大・存続の比較	同じ変状に関わる二つの身体の本性から、三つの力の比較に移る。	両本性から三つの力の比較
+SB-IV-06a	IV	PassionStrengthLaws.strongerCauseCanOccurInEpisode	Ethica/Closed/PassionStrength.lean	同じ受動への可能な寄与	より強い外因が当の人間の受動に寄与する許容事例を与える。	強い外因が同じ受動に寄与しうる
+SB-IV-06b	IV	PassionStrengthLaws.strongerCauseTransfersToPassion	Ethica/Closed/PassionStrength.lean	外因の優越の移送	同じ外因によって比較される受動の力が、本人の力を上回る。	外因の優越を受動へ移す
+SB-IV-06c	IV	PassionStrengthLaws.greatPersistenceCanHoldPassion	Ethica/Closed/PassionStrength.lean	受動の固着	優越と存続の比較から、同じ受動がしつこくとどまることへ移る。	優越から同じ受動の固着
+SB-IV-07a	IV	CounterPassionLaws.interventionHasBodilyEvent	Ethica/Closed/CounterPassion.lean	変状の介入	抑制または除去を、同じ身体のより強い働きに結びつける。	介入する同じ身体の出来事
+SB-IV-07b	IV	CounterPassionLaws.checkingCountsAsOpposition	Ethica/Closed/CounterPassion.lean	抑制と対立	破壊とは異なる力の抑制から、同じ身体的事情における対立に移る。	抑制から当の身体での対立
+SB-IV-07c	IV	CounterPassionLaws.destructionOppositionAtEpisode	Ethica/Closed/CounterPassion.lean	破壊と対立	第三部命題5の一般的な対立を、当の身体変状の対立に移す。	破壊から当の身体での対立
+SB-IV-07d	IV	CounterPassionLaws.representedStatePreservesComparison	Ethica/Closed/CounterPassion.lean	身体から感情への比較	同じ身体の同じ出来事の観念に即して、身体変状の対立と強さを精神の感情の関係に移す。	身体の比較を当の感情へ移す
+SB-IV-08a	IV	ConsciousEvaluationLaws.preservationAndCapacity	Ethica/Closed/ConsciousEvaluation.lean	評価と活動力	そのものが同じ身体変状に関わる条件のもと、自己保存への効用と善の阻害を活動力の増減に結ぶ。	保存と力の増減の対応
+SB-IV-08b	IV	ConsciousEvaluationLaws.demonstratedAttribution	Ethica/Closed/ConsciousEvaluation.lean	確かな帰属	効用についての確かな知と、同じ善への阻害についての確かな知を、変状に基づく判断でも保持する。	確かな帰属を保持
+SB-IV-08c	IV	ConsciousEvaluationLaws.sameOccurrenceValence	Ethica/Closed/ConsciousEvaluation.lean	同じ変状に即した喜びと悲しみ	本人の身体の一つの出来事について、活動力の増加・減少と、その観念における喜び・悲しみをそれぞれ対応させる。	同じ変状の喜びと悲しみ
+SB-IV-08d	IV	ConsciousEvaluationLaws.reflectiveUptakeAcrossSameOccurrence	Ethica/Closed/ConsciousEvaluation.lean	当の感情の自覚	同じ身体変状の観念と、その観念を指す反省的観念への知覚を、その変状についての自覚へ結ぶ。	同じ変状の反省として自覚
+SB-IV-09a	IV	ComparativeImageLaws.lessExclusionStrengthensSameImage	Ethica/Closed/ComparativePresence.lean	排除と像の強さ	同じ原因の同じ像に注意する比較では、現在の現前を排除する度合いが弱い方の像が強い。	排除差から像の強さ
+SB-IV-09b	IV	ComparativeImageLaws.imageStrengthTransfersToAffect	Ethica/Closed/ComparativePresence.lean	像から感情への比較	同じ身体変状に即した像が強いとき、それに対応する感情も強い。	同じ像から感情の強さ
+SB-IV-09d	IV	ComparativeImageLaws.presentComparedToExclusion	Ethica/Closed/ComparativePresence.lean	現前と排除	現在の現前を想像する場合は、現在の現前を排除する場合より排除が弱い。	現前と排除の比較
+SB-IV-09ca	IV	ComparativeImageLaws.timeSideSuppliesExclusion	Ethica/Closed/ComparativePresence.lean	時づけと現在の排除	現在と過去・未来を比較する際、後者が当の原因の現在の現前を排除する場合を取る。	時づけの違いによる現在の排除
+SB-IV-10a	IV	ComparativeImageLaws.nearOnSameSideLessExcluding	Ethica/Closed/ComparativePresence.lean	想像上の距離	同じ過去または未来に属する比較では、近いと想像する方が現在の現前の排除が弱い。	近い想像は排除が弱い
+SB-IV-11a	IV	ModalComparisonLaws.necessaryViewAffirmsNow	Ethica/Closed/ModalComparativePresence.lean	必然の想像と現前	同じ物事を必然と想像した場合、比較の当の時点でその現前を肯定する。	必然と想像すると現前を肯定
+SB-IV-11b	IV	ModalComparisonLaws.nonnecessaryViewExcludesInComparison	Ethica/Closed/ModalComparativePresence.lean	非必然の想像と排除	同じ物事の非必然性を想像した場合、比較される現在にそれが現前することを想像上で排除する。	非必然の想像から現前の排除
+SB-IV-12a	IV	ModalComparisonLaws.futureSupportWithUndecidedCauses	Ethica/Closed/ModalComparativePresence.lean	可能性を支える像	原因が決めきれず可能な未来として想像する場合に、その存在を支持する像を与える。	原因未決定でも将来を支持する像
+SB-IV-12b	IV	ModalComparisonLaws.noSupportWithUndecidedEssence	Ethica/Closed/ModalComparativePresence.lean	支持像の欠如	本質からは決めきれず偶然として想像する比較事例では、将来の存在を支持する像がない。	本質未決定で支持像がない場合
+SB-IV-12d	IV	ModalComparisonLaws.supportLessExcludingWithSharedAbsence	Ethica/Closed/ModalComparativePresence.lean	支持と排除の比較	現在の不在についての知を揃え、存在を支持する像がある方で、想像上の排除は弱いとする。	現在の不在を揃えた支持の比較
+SB-IV-12ca	IV	ModalComparisonLaws.strictAffectComparisonComposes	Ethica/Closed/ModalComparativePresence.lean	厳密比較の推移性	同じ観念・主体・時刻での感情の強さについて、連続した厳密比較をつなぐ。	感情の強さの比較を合成
+SB-IV-13a	IV	RememberedComparisonLaws.rememberedPastSupportsExistence	Ethica/Closed/RememberedComparison.lean	回想に伴う支持像	同じ対象について現在の実在を主張せず、過去としての回想と現前のような像を、存在を支持するはたらきへ接続する。	過去の回想が存在を支持
+SB-IV-14a	IV	EvaluativeRestraintLaws.truthAttenuationWouldEraseContent	Ethica/Closed/EvaluativeRestraint.lean	抑制と積極的内容の除去	認識の真であることだけでその感情を抑えるとしたら、指定した積極的内容が除去されるとする。	真だけによる抑制なら積極的内容を除去
+SB-IV-14b	IV	EvaluativeRestraintLaws.evaluationIntervenesInSameEpisode	Ethica/Closed/EvaluativeRestraint.lean	同一の受動への介入	その評価が抑制する場合に、同じ受動で抑制または除去の出来事が起きるとする。	評価は同じ受動への介入
+SB-IV-14c	IV	EvaluativeRestraintLaws.exactInterventionMatchesEvaluation	Ethica/Closed/EvaluativeRestraint.lean	評価と対抗感情の同定	同じ身体的出来事に対応づけられた意識的な評価と対抗感情を、同じ感情上の働きとして結ぶ。	対抗感情と同じ評価の照合
+SB-IV-15a	IV	CompetingDesireLaws.evaluationYieldsDesireOfAdequateOrigin	Ethica/Closed/CompetingDesire.lean	評価を意識することから欲望へ	当の身体作用に関わる評価対象を、その作用を表す観念で意識し、その反省的観念を真で十全なものとして知る場合に、その観念を原因とする欲望が生じる。	意識した評価から同じ欲望
+SB-IV-15b	IV	CompetingDesireLaws.activeDesireExplainedByOwnPower	Ethica/Closed/CompetingDesire.lean	能動的欲望の力	評価からの欲望が能動で、本人の現実の本質と自己保存が同じ作用範囲を持つなら、その欲望は本人の力だけで説明される。	能動の欲望は本人の力だけで説明
+SB-IV-15c	IV	CompetingDesireLaws.strongerPassionCanYieldAnOpposedDesire	Ethica/Closed/CompetingDesire.lean	受動から対立し優越する欲望へ	外因との比較で本人の力を上回る同一の受動に、当の能動的欲望より強く対立する欲望を対応させる。	より強く対立する欲望への移行
+SB-IV-15d	IV	CompetingDesireLaws.opposedStrongerActuallyChecksInThisCase	Ethica/Closed/CompetingDesire.lean	抑制の実現	その事例において、対立して優越する受動的な欲望が、能動的な欲望を抑制または消滅させる。	その事例での抑制または消滅
+SB-IV-16a	IV	CircumstantialResistanceLaws.presentCompetitorInScopedComparison	Ethica/Closed/ComparativeDesire.lean	現在快いものへの競合	比較される基準の欲望を抑えた競合が、当の事例では現在快い事物への欲望であるとする。	同じ競合を現在の快に位置づける
+SB-IV-16b	IV	CircumstantialResistanceLaws.desireComparisonPreservesAffectDifference	Ethica/Closed/ComparativeDesire.lean	感情から欲望の比較への移行	同じ評価を異なる見方から比べ、その相対的な感情の強さを対応する欲望の比較へ移す。感情を抑える競合が生じる事例とは区別する。	感情差を欲望の比較へ移す
+SB-IV-16c	IV	CircumstantialResistanceLaws.sameCompetitorChecksWeakerMoreReadily	Ethica/Closed/ComparativeDesire.lean	同じ競合による抑制の容易さ	現在快いものへの同じ欲望が基準を抑えた場合に、より弱い方をいっそう容易に抑えるとする。	同じ競合による抑えやすさ
+SB-IV-18a	IV	DesireByValenceLaws.sharedDesireBasisExpressesEssence	Ethica/Closed/DesireByValence.lean	欲望の共通の基礎	喜びと悲しみから来る二つの欲望が本人における同じ基礎を持つ場合、それを本人の現実的本質の作用とする。	同じ欲望の基礎は本質の作用
+SB-IV-18b	IV	DesireByValenceLaws.joyfulContributionStrictlySupports	Ethica/Closed/DesireByValence.lean	喜びによる加勢	当の喜びに寄与する外因と本人の基礎が同じ欲望を助け、その欲望は基礎の力を厳密に上回る。	喜びの外因による助け
+SB-IV-18c	IV	DesireByValenceLaws.sadnessLimitsTheComparedDesire	Ethica/Closed/DesireByValence.lean	悲しみによる妨げ	同じ基礎のもとで悲しみが当の欲望を妨げ、その欲望の力は基礎を超えない。	悲しみによる妨げ
+SB-IV-18d	IV	DesireByValenceLaws.weakThenStrictComparison	Ethica/Closed/DesireByValence.lean	力の比較の合成	弱い順序関係に厳密な順序関係が続けば、両端も厳密に比較できる。	弱い比較と厳密比較の合成
+SB-IV-19a	IV	JudgmentTendencyLaws.positiveJudgmentHasFeltEffectAndCause	Ethica/Closed/PracticalJudgments.lean	善の判断と感情	当のものを善いと判断するとき、同じ対象に帰属する喜びがあるとする。	善いとの判断と喜びの帰属
+SB-IV-19b	IV	JudgmentTendencyLaws.negativeJudgmentHasFeltEffectAndCause	Ethica/Closed/PracticalJudgments.lean	悪の判断と感情	当のものを悪いと判断するとき、同じ対象に悲しみが帰属するとする。	悪いとの判断と悲しみの帰属
+SB-IV-19c	IV	JudgmentTendencyLaws.pursuitExpressesOwnNature	Ethica/Closed/PracticalJudgments.lean	促進と本人の欲求	対象を実現しようとする志向を、本人の本性に即した追求の作用につなぐ。	促進の欲求を本人の本性へ
+SB-IV-19d	IV	JudgmentTendencyLaws.avoidanceExpressesOwnNature	Ethica/Closed/PracticalJudgments.lean	回避と本人の欲求	対象を取り除こうとする志向を、本人の本性に即した回避の作用につなぐ。	回避の欲求を本人の本性へ
+SB-IV-20a	IV	PracticalBridges.b20VirtueOrderPreservesCapacityOrder	Ethica/PartIV/Virtue.lean	保存能力と徳の比較	保存能力の厳密な比較の向きを、徳の比較へ移す。	保存能力の順序を徳へ
+SB-IV-20b	IV	PracticalBridges.b20NeglectShowsImpotence	Ethica/PartIV/Virtue.lean	保存に限った無力	自らを保存することを怠るなら、その保存に関して無力であるとする。	保存の怠りと当の無力
+SB-IV-21a	IV	PracticalBridges.b21DesiringWellExpressesActualEssence	Ethica/PartIV/Virtue.lean	よく生きることと本質	よく生きようとする欲望に現実の本質の作用がある。	よく生きる欲望と現実的本質
+SB-IV-21b	IV	PracticalBridges.b21SameEndInPersistentEffort	Ethica/PartIV/Virtue.lean	同じ本人の生への欲望	その現実的な欲望が自己保存の作用でもあるとき、同じ本人の生への欲望を含む。	同じ努力のうちの生への欲望
+SB-IV-22a	IV	PracticalBridges.b22VirtueUsesThisEssence	Ethica/PartIV/Virtue.lean	徳と本質	当の徳の作用を、本人の現実的本質の作用とする。	徳と本質の同じ作用
+SB-IV-22b	IV	PracticalBridges.b22PriorityWouldTransferToSameEssence	Ethica/PartIV/Virtue.lean	先行関係の移送	自己保存の努力にともに由来する二つの作用の先行を、同じ本人の本質の先行へ移す。	同じ本質への先行関係の移送
+SB-IV-22d	IV	PracticalBridges.b22EssenceCannotPrecedeItself	Ethica/PartIV/Virtue.lean	本質の自己先行の排除	本人の同じ本質が自己に先立つことを排する。	本質は自身に先立たない
+SB-IV-25a	IV	Understanding.b25ForeignEndWouldNotIssueFromSameEssence	Ethica/PartIV/Understanding.lean	外部目的と同じ本質	自己保存を別のもののためとする当の作用は、本人の現実的本質そのものからは出ないと置く。	他の最終目的なら本人の本質から出ない
+SB-IV-26a	IV	RationalEffortLaws.directsTheSameEffort	Ethica/Closed/ReasonedEnds.lean	理性の同じ努力と導出	理性に導かれる同じ保存の作用について、当の努力を表す観念と十全な前提からの導出を特定する。	同じ努力を十全な導出へ結ぶ
+SB-IV-26b	IV	Understanding.b26AdequateDerivationIsUnderstanding	Ethica/PartIV/Understanding.lean	十全な観念と理解	当人が知覚する十全な観念を理解と認める。	十全な観念を理解として扱う
+SB-IV-26c	IV	Understanding.b26RationalUsefulnessBelongsToSomePreservativeEffort	Ethica/PartIV/Understanding.lean	理性的な有用性の作用範囲	有用と判断する対象を、同じ本人の自己保存の努力と理解の場面に結びつける。	理性的な判断を同じ努力に置く
+SB-IV-26d	IV	Understanding.b26InThisScopeNotContributingWouldMakeItAnUltimateEnd	Ethica/PartIV/Understanding.lean	理解へ寄与しない外部目的	同じ理性的な努力において、理解に寄与しない対象を有用と見なせば、外部の最終目的としているとする。	役立たなければ外部の最終目的
+SB-IV-27a	IV	CertainUtilityLaws.goodHasActualRationalEvaluation	Ethica/Closed/CertainUtility.lean	当の善を確かに評価する観念	確かな善の判断に対応する、同じ対象についての本人の理性的観念を指定する。	善を判断した同じ対象の理性的観念
+SB-IV-27b	IV	CertainUtilityLaws.evaluatedGoodAsRationalUtility	Ethica/Closed/CertainUtility.lean	理性的な有用判断への移送	確かな評価と同じ対象を、当人が理性の下で有用と判断する対象に結ぶ。	確かな評価を理性的な有用判断へ
+SB-IV-27c	IV	Understanding.b27ObstructionInheritedOnlyForSpecifiedBenefit	Ethica/PartIV/Understanding.lean	同じ善への阻害	理解に資する同じ善を妨げることを、理解への阻害へ移す。	その善の妨害から理解の阻害へ
+SB-IV-28a	IV	HighestCognitionLaws.divineKnowledgeHere	Ethica/Closed/HighestCognition.lean	本人にとって善である神の認識	同じ神を対象とする、本人が知覚する十全な認識があり、その観念の様態が本人にとって善である。	同じ神についての善である認識
+SB-IV-28b	IV	HighestCognitionLaws.goodInTheComparisonHasActualTarget	Ethica/Closed/HighestCognition.lean	認識上の善の対象	理解に役立つ善を比較するとき、対応する認識には現実にある対象がある。	
+SB-IV-28c	IV	HighestCognitionLaws.virtueInTheComparisonHasActualTarget	Ethica/Closed/HighestCognition.lean	認識上の徳の対象	認識として比較できる徳は現実にある対象に関わる。	
+SB-IV-28d	IV	HighestCognitionLaws.divineEffectHasSameTarget	Ethica/Closed/HighestCognition.lean	行為と対象の同一範囲	神の十全な観念から生じる当の能動的な作用でも、認識の対象を同じ神に保つ。	認識作用の対象は同じ神
+SB-IV-28e	IV	HighestCognitionLaws.dependencyBoundsUnderstanding	Ethica/Closed/HighestCognition.lean	依存と理解の順位	認識対象が神を通じて考えられるなら、神自身が理解上その対象に劣らないと置く。	神への依存と理解の比較
+SB-IV-28f	IV	HighestCognitionLaws.comparisonOfGoodsUsesTheirObjects	Ethica/Closed/HighestCognition.lean	認識から善の比較へ	対象の理解上の順位を、それに対応して理解に役立つ善の比較へ移す。	認識対象から善の比較へ
+SB-IV-28g	IV	HighestCognitionLaws.comparisonOfVirtuesUsesTheirObjects	Ethica/Closed/HighestCognition.lean	認識から徳の比較へ	対象の理解上の順位を、同じ対象に関わる徳の比較へ移す。	認識対象から徳の比較へ
+SB-IV-29a	IV	SharedUsefulnessLaws.changesOnFiniteChain	Ethica/Closed/SharedUsefulness.lean	有限因果鎖の作用の特定	有限の先行原因が存在することと、当の作用を増減させた対象をその中で特定することを結ぶ。	有限の因果鎖の同じ寄与
+SB-IV-29b	IV	Agreement.b29PowerChangeUsesSameFormalAttribute	Ethica/PartIV/Agreement.lean	増減と原因の属性	同じ作用における助けと阻害を、当の原因が考えられる属性に関係づける。	作用を同じ属性の原因へ
+SB-IV-29c	IV	Agreement.b29OneAttributeGivesARelevantCommonRespect	Ethica/PartIV/Agreement.lean	属性と共通性	同じ属性のもとで考えられるものについて、当の作用の面での共通性を特定する。	同じ属性から関わる本性の共通性
+SB-IV-29d	IV	Agreement.b29EvaluationRequiresAnActualPowerChange	Ethica/PartIV/Agreement.lean	善悪と同じ作用の増減	善か悪かという認識があるなら、同じ対象による力の増減があるとする。	評価と同じ作用の増減
+SB-IV-30a	IV	SharedUsefulnessLaws.sharedHarmWouldDestroyItsBearerFromWithin	Ethica/Closed/SharedUsefulness.lean	共通性を通じた害と内部の破壊	同じ面を共有しその面で害があるなら、共通のはたらきの現実の担い手が内側から破壊されるとする。	共通の担い手の内部からの破壊
+SB-IV-30b	IV	Agreement.b30HarmAtRespectMakesTheTwoPowersContrary	Ethica/PartIV/Agreement.lean	害と対立の範囲	害の領域における破壊の関係から、同じ面での対立へ移す。	害の範囲に対立を移す
+SB-IV-31a	IV	Agreement.b31AgreementSharesTheSameRespect	Ethica/PartIV/Agreement.lean	一致する同じ面の共通性	本性に一致するその面で、共有していることを得る。	一致する同じ面で共通
+SB-IV-31b	IV	Agreement.b31OwnConatusHasRelevantPositiveWork	Ethica/PartIV/Agreement.lean	相手の自己保存	相手の保存の努力を当の面での積極的な保存への寄与とする。	相手の自己保存の作用
+SB-IV-31d	IV	Agreement.b31AgreementTransportsConservationAtSameRespect	Ethica/PartIV/Agreement.lean	保存への寄与の移送	本性に一致する同じ面で、相手自身の保存への寄与をこちらの保存への寄与に移す。	一致する保存の作用を移す
+SB-IV-31e	IV	Agreement.b31NotGoodAndNotBadExcludesConservation	Ethica/PartIV/Agreement.lean	中立と保存	善でも悪でもないなら、当の面でこちらの保存に寄与しないとする。	善でも悪でもないなら寄与しない
+SB-IV-31ca	IV	SharedUsefulnessLaws.sameRespectGoodIsEffective	Ethica/Closed/SharedUsefulness.lean	善と同じ面の寄与	同じ面で善であれば、その面で力の増減に関わっているとする。	同じ面で善なら作用上の寄与
+SB-IV-31cb	IV	SharedUsefulnessLaws.sharedDisagreementInThisRespectIsOpposition	Ethica/Closed/SharedUsefulness.lean	共通の面における不一致の内訳	同じ面を共有するのに一致しなければその同じ面で対立しているとする。	同じ面で共通だが不一致なら対立
+SB-IV-31cc	IV	Agreement.b31cOppositeNotGoodAtSameRespect	Ethica/PartIV/Agreement.lean	同じ面での対立と善	対立する同じ面において善ではないと排する。	対立なら同じ面で善ではない
+SB-IV-31cd	IV	Agreement.b31cRankComparisonPreservesNoMoreThanAgreement	Ethica/PartIV/Agreement.lean	合致から有用性の弱い順序	どちらも本性と一致する面があるとき、合致の順位の弱い順序を有用性の弱い順序へ移す。	合致から弱い有用性の順序
+SB-IV-31ce	IV	Agreement.b31cStrictAgreementChangesUsefulness	Ethica/PartIV/Agreement.lean	合致から有用性の強い順序	どちらも本性と一致する面があるとき、合致の順位が厳密に高い方は有用性の順位も厳密に高いとする。	合致から厳密な有用性の順序
+SB-IV-32a	IV	PassiveAgreementLaws.positiveGroundOfAgreedEffect	Ethica/Closed/PassiveDisagreement.lean	一致が支える同じ作用	当の作用で力が一致するなら、それは同じ人の自己保存の努力の作用である。	一致が同じ保存作用の力をもつ
+SB-IV-32b	IV	PassiveAgreementLaws.thisPositiveGroundIsActive	Ethica/Closed/PassiveDisagreement.lean	同じ作用における能動	一致する面で本人の現実的本質に帰属する作用を、この範囲で能動へ結ぶ。	同じ本質の正の作用を能動とする
+SB-IV-33a	IV	PassiveVariationLaws.crossResponsesGiveDifferentRespects	Ethica/Closed/PassiveDisagreement.lean	二人の同じ対象への応答	同時刻の二人の応答の違いを、当の対象に関する受動の面での本性の違いへ移す。	同時刻の応答差を当の受動に移す
+SB-IV-33b	IV	PassiveVariationLaws.changingResponseGivesVariation	Ethica/Closed/PassiveDisagreement.lean	同じ人の反応の変化	一人の違う時刻での応答差を、同じ対象に関する受動の変化へ移す。	異時刻の応答差を当の受動に移す
+SB-IV-34a	IV	SimilarityOppositionLaws.associatedSadnessCanBeThisHarm	Ethica/Closed/PassionOpposition.lean	連想と同じ受動の害	特定の悲しみを同じ受動へ同定し、その面における相手の害とする。	連想の悲しみを同じ受動の害へ
+SB-IV-34b	IV	SocialAgreement.b34SharedLoveDifferentFromPossession	Ethica/PartIV/SocialAgreement.lean	愛の共有	同じものを愛する側面で、本性の共通性を得る。	同じものを愛する面は共有
+SB-IV-34c	IV	SocialAgreement.b34PossessionAndLossFixTheOpposingRespect	Ethica/PartIV/SocialAgreement.lean	排他的所持の面での害	双方が愛するものを一方が所持し他方が失ったと思う場合、共有と別の面での害とする。	所持と喪失による別の面の害
+SB-IV-35a	IV	RationalAgreementLaws.reasonInThisOperation	Ethica/Closed/RationalAgreement.lean	同じ働きにおける第二種の認識	当の働きを導く観念をその人の第二種の認識に同定する。	同じ働きにおける第二種の認識
+SB-IV-35b	IV	RationalAgreementLaws.rationalProductIsGoodForCounterpart	Ethica/Closed/RationalAgreement.lean	真の理性的観念と産出物の善	二人を導く観念の真と一方の産出物から、同じ面で他方にとっての善さを得る。	真の理性的観念と産出物の善
+SB-IV-35c	IV	RationalAgreementLaws.agreementWithProductTransfersToItsProducer	Ethica/Closed/RationalAgreement.lean	産出物との一致を産出者へ	産出物と当の面で一致するとき、その面を維持して産出者との一致へ移す。	産出物との一致を産出者へ
+SB-IV-35c1	IV	RationalComparisonLaws.rationalCounterpartBoundsComparableAgreement	Ethica/Closed/RationalAgreement.lean	比較範囲内の一致度の上界	比較対象にも一致する面があれば、理性的な相手との一致度がそれ以上とする。	比較範囲内の一致度の上界
+SB-IV-35c2	IV	RationalComparisonLaws.greaterVirtueImprovesAgreementUnderMatchedReason	Ethica/Closed/RationalAgreement.lean	徳の順位を同じ比較者への一致度へ	同じ比較者の理性的な一致が揃うとき、徳の順位から一致度の順位へ移す。	徳の順位を同じ比較者への一致度へ
+SB-IV-36a	IV	CommonHighestGoodLaws.sharedDivineFeatureAdmitsNonRivalAccess	Ethica/Closed/CommonHighestGood.lean	同じ神の認識を共同で享受できる	同じ神の本質をそれぞれ十全に認識することから、互いの接近を排除しないとする。	同じ神の認識を共同で享受できる
+SB-IV-36b	IV	CommonHighestGoodLaws.nonRivalAccessToThisHighestGoodGivesEqualEligibility	Ethica/Closed/CommonHighestGood.lean	同じ最高善への共同の接近から等しい享受の資格へ	同一対象について最高善が成立し、共同で接近できるとき、等しく享受する資格を認める。	同じ最高善への共同の接近から等しい享受の資格へ
+SB-IV-37a	IV	RationalConcernLaws.rationalUnderstandingLocatesTheShareableEnd	Ethica/Closed/RationalConcern.lean	同じ理性的な目的を共有できる	理性的な努力で目指す善について相手と一致する面を固定し、その善を共有できるとする。	同じ理性的な目的を共有できる
+SB-IV-37b	IV	RationalConcernLaws.desireOfSameEndExtendsToOther	Ethica/Closed/RationalConcern.lean	自分に欲する同じ善を相手にも欲する	自分に欲する共有可能な善を相手にも欲するという移行を明示する。	自分に欲する同じ善を相手にも欲する
+SB-IV-37c	IV	RationalConcernLaws.divineUnderstandingStrengthensImpactInThisDesire	Ethica/Closed/RationalConcern.lean	同じ神の認識の比較を作用の比較へ	同じ神を認識する二つの許容された段階を、同じ欲望への作用の大小に移す。	同じ神の認識の比較を作用の比較へ
+SB-IV-37d	IV	RationalConcernLaws.sameImpactStrengthensSameDesire	Ethica/Closed/RationalConcern.lean	同じ作用の比較を欲望の比較へ	同じ対象と相手を保ち、作用の厳密な増加がこの欲望の厳密な増加をもたらすとする。	同じ作用の比較を欲望の比較へ
+SB-IV-37aa	IV	SharedGoodConcernLaws.sharedTargetTurnsLoveAgreementIntoConcern	Ethica/Closed/SharedGoodConcern.lean	愛の一致を望むことから相手の享受へ	両者に享受の資格があり、相手の愛を見ることが新たな支えになり、同じ愛での一致を目指している場合、その同じ相手の享受も望むとする。	愛の一致を望むことから相手の享受へ
+SB-IV-38a	IV	BodilyAptitudeLaws.eligibleInputUsesSameBody	Ethica/Closed/BodilyAptitude.lean	受けられる変状を同じ身体へ	条件ごとに指定した入力の仕方を、命題14の同じ身体の外からの変状として認める。	受けられる変状を同じ身体へ
+SB-IV-38b	IV	BodilyAptitudeLaws.eligibleOutputUsesSameBody	Ethica/Closed/BodilyAptitude.lean	働きかけられる変状を同じ身体へ	条件ごとに指定した出力の仕方を、命題14の同じ身体から他物への働きかけとして認める。	働きかけられる変状を同じ身体へ
+SB-IV-38c	IV	BodilyAptitudeLaws.realGainInPerceptibleUseIsRationallyUseful	Ethica/Closed/BodilyAptitude.lean	知覚できる働きの拡大を理性的な有用性へ	新しい働きが知覚対象になるとき、この拡大について理性的な有用性を認める。	知覚できる働きの拡大を理性的な有用性へ
+SB-IV-38d	IV	BodilyAptitudeLaws.rationalRecognitionOfThisGainCountsAsGood	Ethica/Closed/BodilyAptitude.lean	当の拡大の理性的評価を善へ	この拡大が理性的に有用と判断され、理解に寄与するとき、このものを善とする。	当の拡大の理性的評価を善へ
+SB-IV-38e	IV	BodilyAptitudeLaws.realLossOfPerceptibleUseIsBad	Ethica/Closed/BodilyAptitude.lean	知覚できる働きの縮小が害になる	同じ身体の知覚できる働きについて縮小へ向かう変化を、この主体にとって悪いとする。	知覚できる働きの縮小が害になる
+SB-IV-39a	IV	OrganizationalContinuityLaws.retainedFormKeepsBroaderAptitude	Ethica/Closed/OrganizationalContinuity.lean	形相を保つ処置と能力の比較	定めた比較基準に対して形相を保った処置が働ける範囲を広く保つとする。	形相を保つ処置と能力の比較
+SB-IV-39b	IV	OrganizationalContinuityLaws.changedRatioEndsFormerIndividual	Ethica/Closed/OrganizationalContinuity.lean	比の変更と以前の個体の終わり	同じ身体について部分間の比が変わるとき、変更前の組織としての個体が終わるとする。生理的な停止は含めない。	比の変更と以前の個体の終わり
+SB-IV-39c	IV	OrganizationalContinuityLaws.lossOfFormerFormDisablesSomeOperations	Ethica/Closed/OrganizationalContinuity.lean	以前の個体の終わりと働きの喪失	以前の個体が終わる変化が、以前は可能だった働きを比較の範囲内で失わせるとする。	以前の個体の終わりと働きの喪失
+SB-IV-40a	IV	CivicUsefulnessLaws.memberConcordEnablesAReasonedEffort	Ethica/Closed/CivicUsefulness.lean	当人の理性的努力を支える協調	共同生活での協調が当の構成員の理性的努力を可能にする場合を定める。	当人の理性的努力を支える協調
+SB-IV-40b	IV	CivicUsefulnessLaws.realizedContributionCompletesGoodJudgment	Ethica/Closed/CivicUsefulness.lean	当の努力を可能にするものの善さ	当のものが可能にした同じ理性的努力が理解に達するとき、その人について善とする。	当の努力を可能にするものの善さ
+SB-IV-40c	IV	CivicUsefulnessLaws.discordObstructsAParticularKnownGood	Ethica/Closed/CivicUsefulness.lean	特定の善を妨げる不和	当の不和がある善を妨げることを、その構成員が確かに知る場合を定める。	特定の善を妨げる不和
+SB-IV-41a	IV	DirectValenceLaws.joyHasSupportivePower	Ethica/Closed/DirectValence.lean	喜びと活動の助長	人体に関わる喜びを当の身体の活動を助ける変状に結ぶ。	喜びと活動の助長
+SB-IV-41b	IV	DirectValenceLaws.directJoyRetainsAndAddsPerceptibleOperations	Ethica/Closed/DirectValence.lean	喜びによる同じ身体の範囲の拡大	思考を助ける同じ変状が、身体が働きかけたり働きかけられたりする範囲を広げるとする。	喜びによる同じ身体の範囲の拡大
+SB-IV-41c	IV	DirectValenceLaws.sadnessHasInhibitoryPower	Ethica/Closed/DirectValence.lean	悲しみと活動の阻害	人体に関わる悲しみを当の身体の活動を妨げる変状に結ぶ。	悲しみと活動の阻害
+SB-IV-41d	IV	DirectValenceLaws.directSadnessLosesPerceptibleOperations	Ethica/Closed/DirectValence.lean	悲しみによる同じ身体の範囲の縮小	思考を妨げる同じ変状が、身体が働きかけたり働きかけられたりする範囲を狭めるとする。	悲しみによる同じ身体の範囲の縮小
+SB-IV-42a	IV	WholeBodyValenceLaws.wholeBodyJoyKeepsForm	Ethica/Closed/WholeBodyValence.lean	全身の快活さが形相を保つ	快活さを当の身体全体に関わる変化に結び、部分間の組織と比が保たれるとする。	全身の快活さが形相を保つ
+SB-IV-42b	IV	WholeBodyValenceLaws.melancholyPresentsBodilySadness	Ethica/Closed/WholeBodyValence.lean	憂鬱は身体全体の悲しみ	憂鬱を命題41が扱う同じ身体の悲しみとして扱う。	憂鬱は身体全体の悲しみ
+SB-IV-43a	IV	LocalPleasureLaws.persistingLocalPleasureDisplacesOperations	Ethica/Closed/LocalPleasure.lean	残る局部の快さが他の働きを妨げる	同じ外因で長く残る局部の快さが、他の働きを妨げ、同じ身体の能力範囲を狭めるとする。	残る局部の快さが他の働きを妨げる
+SB-IV-43b	IV	LocalPleasureLaws.sameSuppressionByPainCanRetainCapacity	Ethica/Closed/LocalPleasure.lean	当の抑止が働きの保持に結びつく	同じ局部の快さに対抗する痛みが、その抑止において働きを保持するとする。	当の抑止が働きの保持に結びつく
+SB-IV-43c	IV	LocalPleasureLaws.retainedCapacityMakesThisPainIndirectlyUseful	Ethica/Closed/LocalPleasure.lean	働きの保持による間接的な有用性	同じ痛みが当の働きを保持したことを、痛みの間接的な有用性と判定する。	働きの保持による間接的な有用性
+SB-IV-44a	IV	ExcessiveLoveDesireLaws.pleasureHasJoyWithThisExternalAttribution	Ethica/Closed/ExcessiveLoveDesire.lean	同じ外因を伴う喜び	局部の快さが、同じ外因の観念が伴う喜びだと同定する。	同じ外因を伴う喜び
+SB-IV-44b	IV	ExcessiveLoveDesireLaws.harmfulDominanceIdentifiesCompetingDesires	Ethica/Closed/ExcessiveLoveDesire.lean	競合する欲望とその由来の同定	当の快さの持続と害を足がかりに、別の弱い感情に由来する競合の欲望を指定する。	競合する欲望とその由来の同定
+SB-IV-44c	IV	ExcessiveLoveDesireLaws.sameSourceDesireTakesTheResultingEffort	Ethica/Closed/ExcessiveLoveDesire.lean	同じ由来から生じた努力の度合い	欲望を、それを生んだ感情とその作用に対応する努力の度合いと結ぶ。	同じ由来から生じた努力の度合い
+SB-IV-44d	IV	ExcessiveLoveDesireLaws.strictAffectImpact	Ethica/Closed/ExcessiveLoveDesire.lean	感情の強弱から作用の強弱へ	同じ尺度内でより強い感情から厳密に強い作用が生じるとする。	感情の強弱から作用の強弱へ
+SB-IV-44e	IV	ExcessiveLoveDesireLaws.strictImpactEffort	Ethica/Closed/ExcessiveLoveDesire.lean	作用の強弱から努力の強弱へ	同じ尺度内でより強い作用から厳密に強い努力が生じるとする。	作用の強弱から努力の強弱へ
+SB-IV-44f	IV	ExcessiveLoveDesireLaws.strongerDesireFromThisExcessHindersAlternatives	Ethica/Closed/ExcessiveLoveDesire.lean	欲望の強さから競合する欲望の阻害へ	この過剰な感情から生まれた強い欲望が、同じ事例の競合する欲望を妨げるとする。	欲望の強さから競合する欲望の阻害へ
+SB-IV-45a	IV	HostileAimLaws.tendencyAimsAtObstructionOfSameHuman	Ethica/Closed/HostileAim.lean	同じ相手に対する妨害の意図	同じ人を取り除こうとすることが、その相手に対する妨害を目指すとする。	同じ相手に対する妨害の意図
+SB-IV-45b	IV	HostileAimLaws.intendedObstructionWouldBeBadForTarget	Ethica/Closed/HostileAim.lean	妨害の内容を相手の悪さとして判定	意図された妨害の内容を、その相手にとっての悪と認める。	妨害の内容を相手の悪さとして判定
+SB-IV-45c	IV	HostileAimLaws.hostileAimIsNotGoodAsHatred	Ethica/Closed/HostileAim.lean	妨害を目指す憎しみ自体は善でない	相手にとって悪い妨害を目指す限りで、当の憎しみ自体を善と判定しない。	妨害を目指す憎しみ自体は善でない
+SB-IV-45c1	IV	HostileAimLaws.relatedAffectPreservesSameAim	Ethica/Closed/HostileAim.lean	同じ妨害の意図における評価の移送	関連感情のうち同じ相手への妨害に関わる面に、憎しみの評価を移す。	同じ妨害の意図における評価の移送
+SB-IV-45c2a	IV	HostileAimLaws.fromHatredTargetsTheSameObstruction	Ethica/Closed/HostileAim.lean	当の欲望と同じ妨害の対応	憎しみから生まれた欲望が当の妨害と同じ人を目指すとする。	当の欲望と同じ妨害の対応
+SB-IV-45c2b	IV	HostileAimLaws.badAimFromHatredIsDishonorable	Ethica/Closed/HostileAim.lean	悪い妨害を欲することは恥ずべき	同じ相手にとって悪い妨害を憎しみから欲することを、恥ずべきものと判定する。	悪い妨害を欲することは恥ずべき
+SB-IV-45c2c	IV	HostileAimLaws.civilProhibitionMakesTheSameAimUnjust	Ethica/Closed/HostileAim.lean	同じ欲望への市民状態の規準	その人が属する共同体で禁じられた妨害を憎しみから望む場合、その規準において不正とする。	同じ欲望への市民状態の規準
+SB-IV-46a	IV	GenerousReplyLaws.distinguishesBadAspectAndAvoidsRetaliation	Ethica/Closed/GenerousReply.lean	理性的に報復を避ける	同じ相手の敵意についてその面で善でないと識別した理性的な人が、報復を避けるよう努めるとする。	理性的に報復を避ける
+SB-IV-46b	IV	GenerousReplyLaws.availableGenerosityOffersRationalResponse	Ethica/Closed/GenerousReply.lean	可能な寛仁を試みる	報復を避けようとする理性的な人が、可能な場合は同じ相手に寛仁を試みるとする。	可能な寛仁を試みる
+SB-IV-46c	IV	GenerousReliefLaws.endingInfluenceExcludesAlignedSadness	Ethica/Closed/GenerousReply.lean	後の悲しみが同じ面で止む条件	別の時点の当の対象への悲しみと、抑えられた初めの働きとの対応を固定して、同じ面で悲しみが止むとする。	後の悲しみが同じ面で止む条件
+SB-IV-47a	IV	UncertainValenceLaws.fearHasSadnessInItsOwnEpisode	Ethica/Closed/MixedUncertainty.lean	同じ恐れの身体における悲しみ	当の身体と観念を固定した悲しみの事例があるとする。	同じ恐れの身体における悲しみ
+SB-IV-47b	IV	UncertainValenceLaws.directFearHarmPrecludesGoodInItself	Ethica/Closed/MixedUncertainty.lean	恐れは直接の害を含むので純粋に善くない	当の恐れが直接に悪い場合、恐れそれ自体を善としない。	恐れは直接の害を含むので純粋に善くない
+SB-IV-47c	IV	UncertainValenceLaws.sameFearPrecludesHopeAsPureGood	Ethica/Closed/MixedUncertainty.lean	同じ不確実事態の恐れは希望にも伴う	同じ出来事の恐れが直接に悪いなら、これを伴う希望を純粋に善いとは判定しない。	同じ不確実事態の恐れは希望にも伴う
+SB-IV-47d	IV	ScopedUncertainty.hopeHasFearOfSameUncertainEvent	Ethica/Closed/MixedUncertainty.lean	同じ不確実事態についての希望と恐れ	同じ人の希望と同じ不確実事態に関わる恐れの存在を結ぶ。	同じ不確実事態についての希望と恐れ
+SB-IV-48a	IV	BiasedEsteemLaws.wrongMeasureAgainstSameObject	Ethica/Closed/BiasedEsteem.lean	同じ対象における評価の不一致	その対象への過大・過小評価の観念が、同じ対象の適切な評価に一致しないとする。	同じ対象における評価の不一致
+SB-IV-48b	IV	BiasedEsteemLaws.excessOrDefectBlocksKnownBenefit	Ethica/Closed/BiasedEsteem.lean	同じ誤った評価が既知の善を妨げる	当人の同じ評価が、ある既知の善を妨げるとする。	同じ誤った評価が既知の善を妨げる
+SB-IV-49a	IV	PresentedInwardPraise.samePraiseBringsJoy	Ethica/Closed/BiasedEsteem.lean	同じ過大な称賛を喜ぶ	同じ性質についての過大な称賛を見て、それを喜ばしいものと捉えて喜ぶとする。	同じ過大な称賛を喜ぶ
+SB-IV-49b	IV	PresentedInwardPraise.affirmativeEffortAdmitsSamePraise	Ethica/Closed/BiasedEsteem.lean	同じ肯定が称賛の受容に進む	当の性質の肯定を、同じ称賛の受容に移す。	同じ肯定が称賛の受容に進む
+SB-IV-49c	IV	PresentedInwardPraise.acceptedOverpraiseUnderSelfLoveInflatesEstimate	Ethica/Closed/BiasedEsteem.lean	自愛のもとで同じ受容が自己評価を過大にする	同じ性質についての称賛を受け入れ、それを自愛のもとで過大な自己評価にする。	自愛のもとで同じ受容が自己評価を過大にする
+SB-IV-50a	IV	AidWithoutPityLaws.pityHasOwnSadnessEpisode	Ethica/Closed/AidWithoutPity.lean	同情は同じ身体の悲しみ	当の同情を同じ人の身体の悲しみの事例として読む。	同情は同じ身体の悲しみ
+SB-IV-50b	IV	AidWithoutPityLaws.aidMotiveDoesNotRequirePityForThisEnd	Ethica/Closed/AidWithoutPity.lean	同じ援助に理性的な動機が足りる	相手の苦境を和らげる同じ善をその人にも欲することが、この援助の理性的な動機として十分とする。	同じ援助に理性的な動機が足りる
+SB-IV-50c	IV	AidWithoutPityLaws.avoidsSadMotiveWhenAidHasRationalGround	Ethica/Closed/AidWithoutPity.lean	援助の動機を保って同情を避ける	理性的な動機が同じ援助を支えられるとき、援助は保ちつつ悲しみとしての同情を避けるよう努めるとする。	援助の動機を保って同情を避ける
+SB-IV-51aa	IV	FavorFromSharedAimLaws.observedBeneficenceSupportsSameEffort	Ethica/Closed/ActiveFavor.lean	目撃した援助が同じ努力を助ける	受け手にも欲している同じ善を他人が生じさせたとき、その受け手のための同じ努力が支えられるとする。	目撃した援助が同じ努力を助ける
+SB-IV-51ab	IV	FavorFromSharedAimLaws.supportDoesBringJoyAttributedToThisBenefactor	Ethica/Closed/ActiveFavor.lean	同じ援助者に帰される喜び	助けられた努力にひもづく喜びがあり、その外因として当の援助者が捉えられるとする。	同じ援助者に帰される喜び
+SB-IV-52a	IV	SatisfactionComparison.linksThisContemplationToItsIdea	Ethica/Closed/RationalSelfSatisfaction.lean	当の観念への帰属	当の作用能力の観想と、そこで生じる喜びを同一の観念に帰属させる。	当の観念への帰属
+SB-IV-52b	IV	SatisfactionRanking.comparison	Ethica/Closed/RationalSelfSatisfaction.lean	候補の判明さの比較	各候補を生じる観想の判明さは、理性に従う比較基準と同等か、より低い。	候補の判明さの比較
+SB-IV-52c	IV	SatisfactionRanking.equalClarityNotAbove	Ethica/Closed/RationalSelfSatisfaction.lean	同等の判明さで上回らない	同等の判明さから生じる満足は基準の満足を上回らない。	同等の判明さで上回らない
+SB-IV-52d	IV	SatisfactionRanking.strictForNonRational	Ethica/Closed/RationalSelfSatisfaction.lean	非理性的な候補との厳密な差	理性に由来しない候補を生む観想は、理性的な基準より厳密に判明さが低い。	非理性的な候補との厳密な差
+SB-IV-52e	IV	SatisfactionRanking.strictlyLowerIsNotAbove	Ethica/Closed/RationalSelfSatisfaction.lean	厳密に弱い候補は上回らない	強度の厳密な下位から比較で上回らないことを得る。	厳密に弱い候補は上回らない
+SB-IV-52f	IV	SatisfactionRanking.strictlyLowerCannotBound	Ethica/Closed/RationalSelfSatisfaction.lean	厳密に弱い候補は最高位にならない	比較で厳密に弱い候補は、当の強い候補を上から抑えられない。	厳密に弱い候補は最高位にならない
+SB-IV-54a	IV	EarlierDesireBridge.earlierDisorderedDesireForThisDeed	Ethica/Closed/SelfLimitationAffects.lean	同じ行為に先行する欲望への服従	後悔する当の行為に先立ち、歪んだ欲望に服従してその行為をしたとする。	同じ行為に先行する欲望への服従
+SB-IV-55a	IV	EstimateIgnoranceTransfer.distortionOrderToIgnorance	Ethica/Closed/DistortedSelfKnowledge.lean	評価の偏りから自己無知の順序へ	高慢・自己卑下に該当する候補同士の歪みの比較を、自己無知の順序に移す。	評価の偏りから自己無知の順序へ
+SB-IV-55b	IV	EstimateIgnoranceTransfer.otherCandidatesDoNotExceed	Ethica/Closed/DistortedSelfKnowledge.lean	二つの偏りに該当しない候補の比較	高慢・自己卑下のどちらも示さない比較候補が当の人物の自己無知を上回らないとする。	二つの偏りに該当しない候補の比較
+SB-IV-56a	IV	ReflectivePracticalLimits.greatestIgnoranceExcludesKnowledgeOfBasis	Ethica/Closed/DistortedSelfKnowledge.lean	最大の無知と徳の基礎	最大の自己無知は当の作用における自己保存の基礎を知ることと両立しない。	最大の無知と徳の基礎
+SB-IV-56b	IV	ReflectivePracticalLimits.rationalActHasTrueSelfRepresentation	Ethica/Closed/DistortedSelfKnowledge.lean	同じ理性的作用の真なる表象	当の理性的作用を生じさせた有限な観念が、同じ人にとって真であるとする。	同じ理性的作用の真なる表象
+SB-IV-56c	IV	ReflectivePracticalLimits.reflectionKnowsBasisOfSameAct	Ethica/Closed/DistortedSelfKnowledge.lean	自己無知と当の作用の反省	同じ観念についての確実性が、当の作用の自己保存の基礎についての知識になるとする。	自己無知と当の作用の反省
+SB-IV-56d	IV	ReflectivePracticalLimits.absenceOfVirtuousActsBoundsIncapacity	Ethica/Closed/DistortedSelfKnowledge.lean	徳ある作用の不在と無力の順位	徳ある作用の不在を指定された同一候補群における無力の上限として扱う。	徳ある作用の不在と無力の順位
+SB-IV-56ca	IV	AffectExposure.liabilityFollowsSameIncapacityOrder	Ethica/Closed/DistortedSelfKnowledge.lean	無力から感情への従属性	同じ候補同士で心の無力の順位を、感情に左右されやすい傾向の順位へ移す。	無力から感情への従属性
+SB-IV-57a	IV	CompanyResponse.flatteringCompanyBringsAttributedJoy	Ethica/Closed/PraiseAndCompany.lean	追従者に帰される喜び	維持したい同じ自己像を支える同席が、当の追従者に帰される喜びを生む。	追従者に帰される喜び
+SB-IV-57b	IV	CompanyResponse.resistedCorrectionBringsAttributedSadness	Ethica/Closed/PraiseAndCompany.lean	訂正者に帰される悲しみ	自己像を保ちたい主体が正当な評価に抵抗するとき、当の訂正者に帰される悲しみが生じる。	訂正者に帰される悲しみ
+SB-IV-57c	IV	CompanyResponse.rejectsThisSadCompany	Ethica/Closed/PraiseAndCompany.lean	当の訂正者からの離反	当の訂正者を外因とする悲しみと同じ自己像を保つ努力から、その人を避けることに進む。	当の訂正者からの離反
+SB-IV-58a	IV	HonourableFriendshipWish.thisHonourableWishCanBeImaginedPraised	Ethica/Closed/PraiseAndCompany.lean	友愛を望む行いへの称賛の観念	理性による当の友愛の願いについて、その行いが称賛されると想像する。	友愛を望む行いへの称賛の観念
+SB-IV-58b	IV	PraiseResponse.imaginesPraiseBringsDeedJoy	Ethica/Closed/PraiseAndCompany.lean	称賛を思う同じ行いの喜び	想像された称賛と同じ行いに向けられた喜びが生じる。	称賛を思う同じ行いの喜び
+SB-IV-59a	IV	PassionAlternatives.lossNeedNotBeCausalMeans	Ethica/Closed/ReasonForSameOperation.lean	悲しみなしで同じ動作が可能	その悲しみがなくても当の動作の独立な可能性を保持するとする。	悲しみなしで同じ動作が可能
+SB-IV-59b	IV	PassionAlternatives.narrowingIsDispensableInThisOperation	Ethica/Closed/ReasonForSameOperation.lean	行為力を狭める喜びから動作を切り離す	行為力を狭める喜びなしに当の動作を保てるとする。	行為力を狭める喜びから動作を切り離す
+SB-IV-59c	IV	PassionAlternatives.adequateUnderstandingRetainsUsefulOperation	Ethica/Closed/ReasonForSameOperation.lean	助ける喜びから動作を切り離す	当の助ける喜びに依存せず同じ有用な動作が可能だとする。	助ける喜びから動作を切り離す
+SB-IV-59d	IV	PassionAlternatives.rationalEffortCanRetainDesiredOperation	Ethica/Closed/ReasonForSameOperation.lean	欲望の動作を独立に保つ	自己保存の努力と関連する欲望について、前の欲望なしでも同じ動作が可能だとする。	欲望の動作を独立に保つ
+SB-IV-59e	IV	ReasonReplacement.independentIdeaOfSameOperation	Ethica/Closed/ReasonForSameOperation.lean	前の受動なしの同じ動作へ向かう十全な観念	独立に可能で理性的な目的に適合する動作について、前の受動に依存せずその動作を生じる十全な観念を置く。	前の受動なしの同じ動作へ向かう十全な観念
+SB-IV-59aa	IV	RevaluationOfSameOperation.goodJudgmentForAlternativeContext	Ethica/Closed/ReasonForSameOperation.lean	別の目的の善の判定	憎しみの側面の評価とは別に、同じ動作が実現する正当な別の目的を善と判断する。	別の目的の善の判定
+SB-IV-59ab	IV	RevaluationOfSameOperation.pursuitOfThisGoodEndFitsOperation	Ethica/Closed/ReasonForSameOperation.lean	同じ動作が別の目的に適合する	正当な別の目的を求める傾向を、当の動作の理性的な目的への適合へ移す。	同じ動作が別の目的に適合する
+SB-IV-60a	IV	PartPreservationLaws.strengthenedPartKeepsItsState	Ethica/Closed/ScopeOfDesire.lean	強まった部分が局所の状態を保つ	同じ真部分の活動力を外因が増し、その部分が勝る場合に、当の局所状態を保とうとする。	強まった部分が局所の状態を保つ
+SB-IV-60b	IV	PartPreservationLaws.weakenedPartFixesDesireOnThisState	Ethica/Closed/ScopeOfDesire.lean	弱まった部分による局所への固定	同じ有限な真部分が外因に抑えられた場合も、欲望の因果に関わる局所状態を他の部分から区別する。	弱まった部分による局所への固定
+SB-IV-60c	IV	PartPreservationLaws.localPreservationLeavesOtherUtilityOut	Ethica/Closed/ScopeOfDesire.lean	同じ局所の欲望が他の部分の効用を考慮しない	当の変状に由来する欲望が考慮に入れない、別の真部分を指定する。	同じ局所の欲望が他の部分の効用を考慮しない
+SB-IV-61a	IV	OwnPowerDesireLaws.sameAdequateDesireUsesEffectsOfOwnEssence	Ethica/Closed/ScopeOfDesire.lean	理性的欲望が自分の本質の作用を求める	当の十全な観念による欲望が求める各動作を、同じ目的についての自己の現実的本質の作用に結ぶ。	理性的欲望が自分の本質の作用を求める
+SB-IV-61b	IV	OwnPowerDesireLaws.sameConatusEffectEnablesThisOperation	Ethica/Closed/ScopeOfDesire.lean	同じ目的に使える保存の作用	当の動作と目的を表す作用が自己保存の作用であるとき、同じ目的に対する自らの力に属するとする。	同じ目的に使える保存の作用
+SB-IV-63ca	IV	DirectPursuitConsequences.recognizesTheGoodAsEnd	Ethica/Closed/RationalTimeAndFear.lean	理性で認める同じ善の判断	当の理性的欲望が向かう善の認識を、善いという判断に移す。	理性で認める同じ善の判断
+SB-IV-63cb	IV	DirectPursuitConsequences.rationalDesireIsDirectedAtThisGood	Ethica/Closed/RationalTimeAndFear.lean	同じ善への直接の欲望	当の理性的欲望によって同じ善を求める傾向が直接の追求となる。	同じ善への直接の欲望
+SB-IV-63cc	IV	DirectPursuitConsequences.consequentAvoidanceIsNotDirectMotive	Ethica/Closed/RationalTimeAndFear.lean	害の回避は同じ追求の帰結	同じ善を直接追求して害を防ぐ場合、その害は間接的に避けられるとする。	害の回避は同じ追求の帰結
+SB-IV-64a	IV	BadAwarenessLink.sameAwarenessCarriesInhibitorySource	Ethica/Closed/AwarenessAndChoice.lean	第一の観念が当の受動を生じる	当の身体変状について意識される第一階の観念を、同じ受動的な悲しみを生じる観念に結ぶ。	第一の観念が当の受動を生じる
+SB-IV-65a	IV	FeasibleChoiceOrder.comparisonMakesThisOptionRelativelyGood	Ethica/Closed/AwarenessAndChoice.lean	比較で優る案の相対的な善	ともに実行可能な二案の全体の比較で優る方は、当の比較において善と判定される。	比較で優る案の相対的な善
+SB-IV-65b	IV	FeasibleChoiceOrder.rationallySeeksTheRelativeGood	Ethica/Closed/AwarenessAndChoice.lean	相対的な善を選ぶ	その比較の下で相対的な善と判定された、実行可能な方を理性的に選ぶ。	相対的な善を選ぶ
+SB-IV-65ca	IV	FeasibleChoiceOrder.MixedAlternative.completeBundleOutranksRival	Ethica/Closed/AwarenessAndChoice.lean	混合した二案全体の順位	小さい悪を払って大きい善を得る案が、小さい善のために大きい悪を招く案より、全体として優るとする。	混合した二案全体の順位
+SB-IV-66a	IV	ComparisonAcrossTime.matchedOptionTransfersFirstPosition	Ethica/Closed/ChoiceAcrossTime.lean	比較の第一項を未来へ移す	同じ案・対象・理性的認識を保ち、優位な方の時ラベルを現在から未来に移して順序を保つ。	比較の第一項を未来へ移す
+SB-IV-66b	IV	ComparisonAcrossTime.matchedOptionTransfersSecondPosition	Ethica/Closed/ChoiceAcrossTime.lean	比較の第二項を未来へ移す	同じ案・対象・理性的認識を保ち、劣る方の時ラベルを現在から未来に移して順序を保つ。	比較の第二項を未来へ移す
+SB-IV-66ca	IV	FeasibleChoiceOrder.PresentFutureBundle.yieldingBundleBetterThanAlternative	Ethica/Closed/ChoiceAcrossTime.lean	小さい費用を払う案全体が優る	未来の帰結を含め、現在の小さい悪を払う案全体が別の案より優るとする。	小さい費用を払う案全体が優る
+SB-IV-66cb	IV	FeasibleChoiceOrder.PresentFutureBundle.escapingFutureHarmBetterThanTemptingBundle	Ethica/Closed/ChoiceAcrossTime.lean	大きい害を招く案全体が劣る	未来の帰結を含め、現在の小さい善が大きい悪を招く案全体は、それを回避する案に劣るとする。	大きい害を招く案全体が劣る
+SB-IV-67a	IV	FreeLifeFocus.underReasonOnlyThisGuidanceWouldBeRational	Ethica/Closed/FreeLifeAndAdequacy.lean	理性だけに導かれる範囲	この範囲で当の動機が行いを導くとすれば、その同じ動機は理性的でなければならない。	理性だけに導かれる範囲
+SB-IV-67b	IV	FreeLifeFocus.directLifePreservationDeterminesPracticalFocus	Ethica/Closed/FreeLifeAndAdequacy.lean	生の保存から思索の優先順位へ	生の善を直接に求め自らを保存し、死への恐れに導かれないことを、生を思索の主題とすることに移す。	生の保存から思索の優先順位へ
+SB-IV-68a	IV	FreedomFromBirth.underThisHypothesisAllPerceivedIdeasAreAdequate	Ethica/Closed/FreeLifeAndAdequacy.lean	生来の完全な自由と知覚観念の十全性	生来の完全な自由が続く仮定の下で、当の人が知覚するすべての観念が十全だとする。	生来の完全な自由と知覚観念の十全性
+SB-IV-68b	IV	FreedomFromBirth.badConceptHasThisConsciousOccurrence	Ethica/Closed/FreeLifeAndAdequacy.lean	悪の概念に対応する意識経験	この範囲の悪の概念に、命題8が扱う当の身体変状と悪の認識を対応づける。	悪の概念に対応する意識経験
+SB-IV-68c	IV	FreedomFromBirth.goodConceptInThisSensePresupposesBad	Ethica/Closed/FreeLifeAndAdequacy.lean	この意味の善の概念が悪の概念を要求する	比較上の善の概念を悪の概念と相関させ、善の概念を形成する場合に悪の概念も要求する。	この意味の善の概念が悪の概念を要求する
+SB-IV-68sa	IV	AbsoluteBirthFreedom.freedomExcludesAnyExtrinsicChange	Ethica/Closed/FreeLifeAndAdequacy.lean	生来の完全な自由の強い読み	生来の完全な自由が続く場合は、当の人に自己の本性だけから説明される変化しか可能でないとする。	生来の完全な自由の強い読み
+SB-IV-69a	IV	DangerComparison.equalLevelGivesSameThreshold	Ethica/Closed/CourageAndGifts.lean	同じ危険で閾値を対応させる	同じ水準として比較できる恐れと無謀さについて、候補になる感情の強さが閾値を超える条件を対応づける。	同じ危険で閾値を対応させる
+SB-IV-69ca	IV	FortitudeInDanger.sameAvailableStrengthSupportsTwoRationalOptions	Ethica/Closed/CourageAndGifts.lean	同じ強さで可能な二つの選択	閾値を超えて実際に使える同じ強さを、それぞれの場合に理性的に退くことと立ち向かうことに結ぶ。	同じ強さで可能な二つの選択
+SB-IV-70a	IV	FriendlyAidJudgment.courteousRefusalPreservesIndependentConcern	Ethica/Closed/CourageAndGifts.lean	友愛と判断を保つ丁寧な辞退	同じ提供者を気遣いつつ、従属の懸念があり丁寧に断れる贈与を辞退しようとする。	友愛と判断を保つ丁寧な辞退
+SB-IV-70sa	IV	NecessaryAidLaws.necessaryAidCanBeAcceptedWithoutServility	Ethica/Closed/CourageAndGifts.lean	必要な援助の受容と判断の独立	相手の善にも配慮しつつ、必要な援助を判断の独立を保って受けられるとする。	必要な援助の受容と判断の独立
+SB-IV-71a	IV	ReciprocalGratitudeLaws.mutualConcernAndUsefulnessFormsFriendship	Ethica/Closed/FriendshipAndFidelity.lean	互いへの配慮と有用性から友愛へ	同じ面での相互の一致と比較上の有用性、互いの善への配慮を、具体的な友愛へ結ぶ。	互いへの配慮と有用性から友愛へ
+SB-IV-71b	IV	ReciprocalGratitudeLaws.friendshipIsReciprocal	Ethica/Closed/FriendshipAndFidelity.lean	互いの友愛の両方向	当の二人の同じ友愛が、相手の側からも成立する。	互いの友愛の両方向
+SB-IV-71c	IV	ReciprocalGratitudeLaws.sameConcernIsGratitudeTowardsBenefactor	Ethica/Closed/FriendshipAndFidelity.lean	同じ恩人への感謝	同じ相手を恩人と知ったうえで、その相手を助けたいと願うことを当の恩への感謝として捉える。	同じ恩人への感謝
+SB-IV-71d	IV	ReciprocalGratitudeLaws.mutualGratitudeUnderReasonBoundsComparablePairs	Ethica/Closed/FriendshipAndFidelity.lean	相互の感謝の比較上の最大性	自由な二人の当の相互の感謝が、同じ範囲の比較対象より劣らないとする。	相互の感謝の比較上の最大性
+SB-IV-71e	IV	ReciprocalGratitudeLaws.oneUnfreePrecludesThisMaximum	Ethica/Closed/FriendshipAndFidelity.lean	比較範囲内の最大性と、自由でない組の排除	どちらかが自由でない比較対象について、最大性に反する比較対象があるとする。	比較範囲内の最大性と、自由でない組の排除
+SB-IV-72a	IV	FidelityScope.virtueInThisDeceitWouldRecommendItUniversally	Ethica/Closed/FriendshipAndFidelity.lean	欺きの徳を万人に一般化する	同じ契約の面で欺きが徳となると仮定すれば、その欺きが万人に勧められるとする。	欺きの徳を万人に一般化する
+SB-IV-72b	IV	FidelityScope.universalDeceitMakesSpecificCompactMerelyVerbal	Ethica/Closed/FriendshipAndFidelity.lean	一般化された欺きで合意が言葉だけになる	同じ合意の面で万人が欺きを勧められるなら、その実質的な合意は言葉だけになるとする。	一般化された欺きで合意が言葉だけになる
+SB-IV-72c	IV	FidelityScope.verbalOnlyIsOppositionAtThisOperation	Ethica/Closed/FriendshipAndFidelity.lean	口先だけの合意と実質的な対立	当の面での口先だけの合意は、当の人たちがその面で対立することを含む。	口先だけの合意と実質的な対立
+SB-IV-72d	IV	FidelityScope.sharedNondeceptiveActCountsAsFaith	Ethica/Closed/FriendshipAndFidelity.lean	共有した非欺瞞の行為を誠実とする	実質的に共有した合意に関わり、欺きのない当の行為を誠実と判定する。	共有した非欺瞞の行為を誠実とする
+SB-IV-73a	IV	CivilReasonLaws.rationalObedienceWouldNotBeFoundedInFear	Ethica/Closed/FreedomWithOthers.lean	理性的な参加を恐れに基礎づけない	当の理性的な参加を導くとされる同じ動機は、理性的な由来をもたねばならない。	理性的な参加を恐れに基礎づけない
+SB-IV-73b	IV	CivilReasonLaws.commonConcernAndGenuineCompactYieldRationalParticipation	Ethica/Closed/FreedomWithOthers.lean	他者の善と実質のある合意から理性的な参加へ	同じ相手に善を願い、共通の決定が実質ある合意として当の人に適用される場合、理性的に参加する。	他者の善と実質のある合意から理性的な参加へ
+SB-IV-73c	IV	CivilReasonLaws.cooperativeOrderPreservesExistingRationalOptions	Ethica/Closed/FreedomWithOthers.lean	孤立での選択肢の保持	同じ人が孤立しているときに理性的に可能だった行いを、当の共同行為の秩序が保持する。	孤立での選択肢の保持
+SB-IV-73d	IV	CivilReasonLaws.cooperativeOrderProvidesAnAdditionalRationalOption	Ethica/Closed/FreedomWithOthers.lean	共同行為による新しい選択肢	同じ人について、孤立時にはなく当の共同行為の秩序で可能な理性的選択肢がある。	共同行為による新しい選択肢
+SB-V-01a	V	LocalAffectParallelism.scopedBodyChainIsTaggedCausalOrder	Ethica/Closed/AffectOrderAndDetachment.lean	身体内の連結と同じ対象の因果	同じ身体に属する二つの変状の連結を、当の対象同士の因果に対応させる。	身体内の連結と同じ対象の因果
+SB-V-01b	V	LocalAffectParallelism.scopedThoughtChainIsThisIdeaOrder	Ethica/Closed/AffectOrderAndDetachment.lean	同じ身体と精神に範囲を固定する	当の精神に現れる二つの観念の連結を、同じタグの観念の連結に対応させる。	同じ身体と精神に範囲を固定する
+SB-V-02a	V	AttributionDetachment.derivativeVacillationNeedsDirectedJoyOrSadness	Ethica/Closed/AffectOrderAndDetachment.lean	動揺がこの愛憎に依存する	ここで消える動揺を、この同じ外因に向けられた当の愛または憎しみに依存するものに限る。	動揺がこの愛憎に依存する
+SB-V-03a	V	AdequateAffectUnderstanding.convertsOperativeExplanation	Ethica/Closed/AffectOrderAndDetachment.lean	当の感情を十全な観念によって説明する	感情の混乱した観念に即した説明から、同じ精神の面を捉える十全な観念に即した同じ結果の説明へ移す。	同じ感情を十全な観念によって説明する
+SB-V-03ca	V	ComparativeAffectUnderstanding.greaterKnowledgeYieldsGreaterGovernment	Ethica/Closed/AffectOrderAndDetachment.lean	認識と支配の比較	同じ側面を比較し、よりよく知る場合は同じ感情をより支配する。	よりよく知れば支配が増す
+SB-V-03cb	V	ComparativeAffectUnderstanding.greaterGovernmentYieldsLessPassivity	Ethica/Closed/AffectOrderAndDetachment.lean	支配と受動の比較	同じ側面を比較し、支配が増した場合には受動の度合いが減る。	支配が増せば受動は減る
+SB-V-04a	V	CommonAspectOfModification.exposesUniversalAspect	Ethica/Closed/AffectOrderAndDetachment.lean	当の身体変状に共通の性質を捉える	当の身体変状の知覚から、これを共通の性質のもとで捉える観念を得る。	当の変状のうちに共通の性質を捉える
+SB-V-04ca	V	ReflectingOnAnAffect.sameChangeCarriesTheAspect	Ethica/Closed/AffectOrderAndDetachment.lean	共通の側面を感情の観念にも保持する	感情の観念が同じ変状を表すとき、その変状の側面を認識する観念を含む。	同じ変状の側面を感情の観念にも保持する
+SB-V-05a	V	ComparedCausalImages.simpleWithoutKnownCauseIsImaginedFree	Ethica/Closed/CausalUnderstandingOfAffects.lean	原因を知らない単純な想像	行為を決めた原因を知らず単純に想像するとき、その対象を自由なものとして想像する。	原因を知らない単純な像は自由だと見なす
+SB-V-05b	V	ComparedCausalImages.necessaryViewGivesDeterminedAttribution	Ethica/Closed/CausalUnderstandingOfAffects.lean	必然と見なす像を帰属の仕方に結ぶ	必然と見なす場合を、同じ感情の対象が他によって決定されたと見なす帰属に対応させる。	必然と見なす像を決定された帰属に対応させる
+SB-V-05c	V	ComparedCausalImages.sameEpisodeComparisonTransfersToImage	Ethica/Closed/CausalUnderstandingOfAffects.lean	帰属と感情の強さの比較を整列させる	同じ感情と対象について、第三部命題49の帰属の比較を第四部の像の比較に結ぶ。	帰属比較を同じ像の感情強度につなぐ
+SB-V-05d	V	ComparedCausalImages.possibleViewIsNonnecessary	Ethica/Closed/CausalUnderstandingOfAffects.lean	可能と見なす場合の比較範囲	可能と想像する場合を第四部命題11の非必然の比較に入れる。	可能と見なす像は非必然の比較に入る
+SB-V-05e	V	ComparedCausalImages.contingentViewIsNonnecessary	Ethica/Closed/CausalUnderstandingOfAffects.lean	偶然と見なす場合の比較範囲	偶然と想像する場合を第四部命題11の非必然の比較に入れる。	偶然と見なす像は非必然の比較に入る
+SB-V-06a	V	TracingCausalNecessity.tracesTheCauseOfTheSameTarget	Ethica/Closed/CausalUnderstandingOfAffects.lean	対象の必然的な決定の理解と帰属	当の対象を決める因果を理解し、その対象に感情を帰す度合いを下げる場合を指定する。	同じ対象の原因を理解して帰属が弱まる
+SB-V-06b	V	TracingCausalNecessity.sameReattributionReducesPassiveDependence	Ethica/Closed/CausalUnderstandingOfAffects.lean	同じ感情の帰属と受動性	同じ対象の必然性を理解して帰属が弱まるとき、その感情の受動性を減らすとする。	帰属の弱まりと受動の減少を結ぶ
+SB-V-07a	V	UnreinforcedOpposition.rationalAffectTakesUpCommonConcept	Ethica/Closed/CausalUnderstandingOfAffects.lean	理性的感情が共通の性質を捉える	当の感情が理性に由来するとき、当人が知覚する共通の性質の観念に結ぶ。	理性的感情と共通の観念をつなぐ
+SB-V-07b	V	UnreinforcedOpposition.absentTargetPermitsRestraint	Ethica/Closed/CausalUnderstandingOfAffects.lean	不在の対象への感情の外的支持	現前を妨げる身体の変状がある当の比較で、その不在の対象への感情が外から支えられないとする。	同じ対象の現前を妨げ、当の感情は外から支えられない
+SB-V-07c	V	UnreinforcedOpposition.rationalAspectStaysStableInThisContest	Ethica/Closed/CausalUnderstandingOfAffects.lean	対立における理性的感情の安定	共通の性質の観念が十全であり、対立する感情に外からの支持がない場合に、理性的な側が変わらないとする。	当の対立では理性的な側が安定
+SB-V-08a	V	ConcurrentAffectCauses.strictEffectiveAddition	Ethica/Closed/CausalUnderstandingOfAffects.lean	原因の有効な追加と共同の力	もとの原因を保ち、同じ作用の面に新たな一因が加わると、共同して働く力が増すとする。	同じ面の共同作用を増す有効な追加
+SB-V-08b	V	ConcurrentAffectCauses.increaseReachesThisAffect	Ethica/Closed/CausalUnderstandingOfAffects.lean	共同の力と感情の強度の整列	両感情を同じ面から説明したとき、共同作用の力の増加が当の感情の強さの増加として現れる。	共同作用の増加をその感情の比較へ移す
+SB-V-09a	V	DistributedAffectiveAttention.broadAttentionIsLessRestrictive	Ethica/Closed/CausalUnderstandingOfAffects.lean	広く考えることと拘束の緩和	同じ大きさの感情の比較で、より多くの原因を一緒に考えるとき、思考の拘束は弱いとする。	広く考えられることと拘束の緩和を結ぶ
+SB-V-09b	V	DistributedAffectiveAttention.lesserRestrictionIsLessHarmInThisRespect	Ethica/Closed/CausalUnderstandingOfAffects.lean	思考の拘束と害の比較	同じ思考への拘束が弱ければ、その面での害は小さいとする。	思考の拘束の弱まりを害に反映する
+SB-V-09c	V	DistributedAffectiveAttention.lesserRestrictionLessensPassiveDependence	Ethica/Closed/CausalUnderstandingOfAffects.lean	思考の拘束と受動性の比較	同じ当人の自己保存の働きを固定して、思考への拘束が弱ければ受動性も小さいとする。	思考の拘束の弱まりを受動に反映する
+SB-V-09d	V	DistributedAffectiveAttention.narrowsEachComparableAttribution	Ethica/Closed/CausalUnderstandingOfAffects.lean	照合した各原因への帰属	比較が揃う外的原因一つずつについて、広く配分されたときの帰属が元の基準より弱いとする。	照合した各原因への帰属が弱まる
+SB-V-09e	V	DistributedAffectiveAttention.matchedNarrowAttributionPreservesComparison	Ethica/Closed/CausalUnderstandingOfAffects.lean	二つの感情で比較の基準を揃える	同じ原因に対する比較の基準を、前者の感情から後者の感情に移しても保存する。	もう一方の感情に比較の基準を対応させる
+SB-V-10a	V	RationalOrderingOfAffections.freeToUseReasonWithoutThisObstacle	Ethica/Closed/CausalUnderstandingOfAffects.lean	妨げのない場合の十全な観念の基礎	当の妨げがなく、理性が働く足場があるとき、指定した前提観念を実際に知覚し十全に持つとする。	妨げがなく指定した十全な観念を使える
+SB-V-10b	V	RationalOrderingOfAffections.realizingThisDerivationGivesMentalOrder	Ethica/Closed/CausalUnderstandingOfAffects.lean	実際の導出を観念の連結として捉える	同じ精神における実際の導出を、指定した二つの観念の連結に移す。	同じ導出に観念の連結を対応させる
+SB-V-11a	V	AffectiveEngagement.observedRecurrenceAndPowerIncreaseEngagement	Ethica/Closed/CausalUnderstandingOfAffects.lean	同じ像の頻度・作用の強度と精神の占有	同じ観察範囲で想起時点が増え、同じ面の感情の強さも増えれば、精神をより占めるとする。	想起と作用の増加を精神の占有に結ぶ
+SB-V-12a	V	BindingOpportunities.adequateCueCanCoincideWithTarget	Ethica/Closed/CausalUnderstandingOfAffects.lean	十全な観念と同時に考える機会	同じ手掛かりを十全に知覚し実際に想起したとき、当の事物を一緒に考える機会を得るとする。	十全な観念を同時に考える機会につなぐ
+SB-V-12b	V	BindingOpportunities.jointAttentionRealizesBodilyAssociation	Ethica/Closed/CausalUnderstandingOfAffects.lean	同時の考察と身体の連合	同じ当人が二つを一緒に考える機会を、同じ身体に連合を作る機会として扱う。	同時に考える機会を身体の連合に結ぶ
+SB-V-14a	V	ReferringAffectionsToGod.conceptLinksThisAffectionToGod	Ethica/Closed/CausalUnderstandingOfAffects.lean	当の身体変状と神の観念	同じ対象が神を通して考えられ、当の変状の側面が十全に知覚される場合、その変状を神の観念に関係づける。	当の変状の観念を神へ関係づける
+SB-V-15a	V	DivineAttributionOfSelfUnderstanding.godIsTheConceivedCauseOfThisJoy	Ethica/Closed/CausalUnderstandingOfAffects.lean	この自己理解の喜びの原因としての神	同じ自己観察から来る喜びが、当の十全な観念を通じて神に原因として帰されることを明示する。	同じ喜びの原因を神として捉える
+SB-V-15b	V	DivineAttributionOfSelfUnderstanding.strongerJoyWithSameCauseMakesStrongerLove	Ethica/Closed/CausalUnderstandingOfAffects.lean	同じ原因をもつ二つの愛の比較	同じ原因の下で比較できる二つの自己観察の喜びについて、喜びの増加を愛の増加に移す。	同じ原因への喜びの比較を愛の比較に移す
+SB-V-16a	V	OccupationWithinWindow.eachRivalOccasionHasRelevantSelfJoy	Ethica/Closed/CausalUnderstandingOfAffects.lean	比較相手の想起に対応する当の変状と喜び	観察範囲内で比較相手が想起される各時点に、同じ身体の関連する変状および自己理解の喜びを確かめる。	相手の各想起時点を当の変状と喜びに結ぶ
+SB-V-16b	V	OccupationWithinWindow.recognizedJoySustainsThisSameLove	Ethica/Closed/CausalUnderstandingOfAffects.lean	同じ愛への支持	各機会に生じる神への喜びが、一つの比較対象としての同じ愛をその時点で支える。	その機会が同じ愛を支える
+SB-V-16c	V	OccupationWithinWindow.contributionNoSmallerAtMatchedOccasions	Ethica/Closed/CausalUnderstandingOfAffects.lean	同じ時点の寄与の比較	相手の想起がある時点ごとに、その時点での神への愛の寄与が相手に劣らない。	同じ時点で愛への寄与は劣らない
+SB-V-16d	V	OccupationWithinWindow.occupationOrderRespectsBothComparisons	Ethica/Closed/CausalUnderstandingOfAffects.lean	頻度と寄与から精神の占有への対応	想起回数と寄与の和で劣らないとき、同じ範囲の精神の占有でも劣らないとする。	両方の比較を精神の占有へ移す
+SB-V-17a	V	DivinePassivityScope.passionNeedsInadequacyInThisDivineScope	Ethica/Closed/CausalUnderstandingOfAffects.lean	神の受動と不十全な観念	受動が神の側にあるなら、神の完全な範囲に関係づける不十全な観念があるとする。	受動にはこの範囲の不十全な観念が要る
+SB-V-17b	V	DivinePassivityScope.truthIsAdequacyInCompleteDivineScope	Ethica/Closed/CausalUnderstandingOfAffects.lean	神の完全な範囲の真と十全	神の完全な範囲に限定して、真である観念を十全とする。	完全な神の範囲で真と十全を結ぶ
+SB-V-17c	V	DivinePassivityScope.transitionRequiresChangeInDivineExpression	Ethica/Closed/CausalUnderstandingOfAffects.lean	感情の移行と神の属性の現れ	神の側の喜びや悲しみを、同じ属性の現れの変化を含む移行として扱う。	喜び・悲しみには神の属性の現れの変化が要る
+SB-V-18a	V	AdequateDivineContemplation.sameEffectFollowsFromThisDivineIdea	Ethica/Closed/CausalUnderstandingOfAffects.lean	この十全な神認識が同じ結果の原因である	神を十全に捉える範囲に限り、当の感情とされる結果を同じ十全な観念に因果的に結ぶ。	同じ結果がその十全な観念を通じて生じる
+SB-V-18b	V	AdequateDivineContemplation.sameSadEpisodeFitsActiveAffectClassification	Ethica/Closed/CausalUnderstandingOfAffects.lean	同じ悲しみの分類の整列	当の悲しみを、能動と受動の分類を適用する同じ結果として捉える。	当の悲しみを同じ結果に分類する
+SB-V-19a	V	RationalReciprocation.thisRationalEndRequiresPossibleOrdinaryReturn	Ethica/Closed/CausalUnderstandingOfAffects.lean	神を神として愛し続ける返愛の目的	同じ神をそのまま愛して普通の感情としての返愛を理性的な目的にするなら、その返愛は実現可能でなければならない。	同じ神から実現可能な返愛だけを目指す
+SB-V-20a	V	SharedSupportOfDivineLove.envyOpposesTheOthersEnjoyment	Ethica/Closed/CausalUnderstandingOfAffects.lean	当の善の享受をめぐる妬み	当の善について相手の享受を妬むなら、その享受を望んではいないとする。	妬みは他者の享受を望むことと両立しない
+SB-V-20b	V	SharedSupportOfDivineLove.jealousyRequiresRivalryHere	Ethica/Closed/CausalUnderstandingOfAffects.lean	同じ愛をめぐる嫉妬と競合	この愛に関する嫉妬には、当の相手と同じ愛をめぐる競合が要る。	この嫉妬には同じ愛をめぐる競合が要る
+SB-V-20c	V	SharedSupportOfDivineLove.freshImageSupportAddsToThisSameLove	Ethica/Closed/CausalUnderstandingOfAffects.lean	他者の像を同じ愛の共同作用に結ぶ	当の対象に向いた従来の支えと新たな像による支えを、同じ愛の共同作用への参加として捉える。	新しい支えを同じ愛の作用に結ぶ
+SB-V-21a	V	BodilyDurationOfImagination.imaginationUsesPresentBodilyCarrier	Ethica/Closed/CausalUnderstandingOfAffects.lean	想像における現在の身体的な支え	対象を今思い浮かべることが、同じ身体にある現在の変状に支えられるとする。	想像には現在の身体的な支えが要る
+SB-V-21b	V	BodilyDurationOfImagination.recollectionUsesPresentBodilyCarrier	Ethica/Closed/CausalUnderstandingOfAffects.lean	想起における現在の身体的な支え	過去のものを想起することが、同じ身体にある現在の変状に支えられるとする。	想起にも現在の身体的な支えが要る
+SB-V-21c	V	BodilyDurationOfImagination.presentCarrierRequiresOwnBodyDuration	Ethica/Closed/CausalUnderstandingOfAffects.lean	現在の身体変状と同じ身体の存続	当の現在の変状が働くとき、その人の精神が対象とする同じ身体がその時に実在する。	当の支えには同じ身体の存続が要る
+SB-V-24a	V	IncreasingSingularUnderstanding.improvementReachesDeterminateExpression	Ethica/Closed/CausalUnderstandingOfAffects.lean	個物の理解と当の表現の理解	個物の理解の増加が、当の個物が属性を表す仕方の理解に現れること。	個物の理解の増加を当の表現に結ぶ
+SB-V-24b	V	IncreasingSingularUnderstanding.greaterUnderstandingOfSameExpressionRevealsGod	Ethica/Closed/CausalUnderstandingOfAffects.lean	当の表現と神の理解の比較	同じ属性の表現の理解が深くなることを、同じ神の理解に移す。	同じ表現の理解を神の理解に結ぶ
+SB-V-25a	V	HighestIntuitiveEffort.highestVirtueCanProceedThroughDivineAttribute	Ethica/Closed/CausalUnderstandingOfAffects.lean	認識上の徳を第三種の認識に結ぶ	神を対象とするその認識上の行為が、神の属性を通じて第三種の認識を実現すること。	同じ認識の徳を第三種の認識に結ぶ
+SB-V-25b	V	HighestIntuitiveEffort.rankOfVirtuousEffectTransfersToSameEffort	Ethica/Closed/CausalUnderstandingOfAffects.lean	同じ行為の徳と努力の比較	いずれも自己保存の努力に属する行為について、徳の比較を努力の比較に移す。	同じ行為における徳の比較を努力に移す
+SB-V-26a	V	AptitudeForIntuition.largerAptitudeIsMoreDeterminationInSameRespect	Ethica/Closed/CausalUnderstandingOfAffects.lean	同じ目的での適性と決定の差	同じ第三種の認識へのより大きな適性が、その認識へより強く決定されることを含むとする。	同じ目的への適性の差を決定の差へ移す
+SB-V-26b	V	AptitudeForIntuition.determinationForSameOperationOrdersDesire	Ethica/Closed/CausalUnderstandingOfAffects.lean	同じ認識への決定と欲望の差	同じ認識への決定の差が、その認識への欲望の差にも現れるとする。	同じ決定の差を欲望の差へ移す
+SB-V-27a	V	IntuitiveSatisfaction.thirdKindAtUpperBoundRealizesPerfection	Ethica/Closed/CausalUnderstandingOfAffects.lean	第三種の認識による完全性	同じ範囲の認識上の上界に達した第三種の認識から、当の認識での完全性を得る。	第三種の認識がこの比較の上界に達する
+SB-V-27b	V	IntuitiveSatisfaction.realizedPerfectionGivesGreatestJoy	Ethica/Closed/CausalUnderstandingOfAffects.lean	認識の完全性と最高の喜び	当の認識がその範囲で完全性に達したことが、同じ比較範囲の最高の喜びとなるとする。	認識の完全性を最高の喜びに結ぶ
+SB-V-27c	V	IntuitiveSatisfaction.certifiedReflectionShowsOwnPower	Ethica/Closed/CausalUnderstandingOfAffects.lean	知の反省と自己の力の理解	知を確実にする同じ反省が、自己の力についての認識になることを明示する。	当の反省で自己の力を捉える
+SB-V-27d	V	IntuitiveSatisfaction.greatestJoyWithSelfReflectionIsGreatestSatisfaction	Ethica/Closed/CausalUnderstandingOfAffects.lean	反省を伴う最高の喜びと最高の満足	自己の力を捉える反省を伴った、その範囲で最高の喜びを最高の満足に結ぶ。	最高の喜びと自己観察を満足に結ぶ
+SB-V-28a	V	DesireForIntuitiveDerivation.productiveIntuitiveDesireNeedsAdequateSource	Ethica/Closed/CausalUnderstandingOfAffects.lean	第三種の理解への欲望と十全な根拠	第三種の認識を生産する意味での欲望には十全な根拠が要るとする。	生産的な欲望には十全な出発点が要る
+SB-V-28b	V	DesireForIntuitiveDerivation.carriedThroughThisSecondKindPremise	Ethica/Closed/CausalUnderstandingOfAffects.lean	特定の第二種の前提と第三種の帰結	実際に指定された導出で、当の第二種の前提を当の第三種の帰結の由来と認める。	第二種の当の前提に第三種の帰結を結ぶ
+SB-V-28c	V	DesireForIntuitiveDerivation.realizesDesireForThisKnowledge	Ethica/Closed/CausalUnderstandingOfAffects.lean	認識への道筋を欲望に結ぶ	第三種の認識を実現する当の道筋に、その同じ認識への欲望を結ぶ。	実現した同じ認識から欲望へ移す
+SB-V-32ca	V	IntuitiveJoyLaws.notPresentImageAlone	Ethica/Closed/IntuitiveDerivation.lean	永遠の原因と現前像の区別	原因を永遠に理解する場合、この愛が現前する像だけには基づかないとする。	現前する像だけに基づくのではない
+SB-V-40a	V	ComparedMentalEffects.locates	Ethica/Closed/PracticalIndependence.lean	作用の由来	比較対象に入る各効果について、それを生じさせた知覚済みの観念を同じ精神で特定できる。	
+SB-V-40b	V	PerfectionFromLocatedIdeas.adequacyComparison	Ethica/Closed/PracticalIndependence.lean	完全性と十全性	完全性が厳密に増すことを、由来を明らかにした十全な効果の集合の真包含と対応づける。	
+SB-V-40c	V	PerfectionFromLocatedIdeas.lessInadequate	Ethica/Closed/PracticalIndependence.lean	完全性と受動	完全性が厳密に増すとき、非十全な観念に由来する効果の集合が真に縮小するとする。	
+SB-V-40ca	V	ComparedPartsOfMind.imaginedHasInadequateOrigin	Ethica/Closed/PracticalIndependence.lean	想像の範囲	比較対象の想像の各効果に、その同じ精神が知覚する非十全な由来を与える。	
+SB-V-40cb	V	ComparedPartsOfMind.intellectualHasAdequateEffect	Ethica/Closed/PracticalIndependence.lean	知性の範囲	比較対象の知性に、その同じ精神が知覚する十全な由来を持つ効果が少なくとも一つある。	
+SB-V-40cc	V	ComparedPartsOfMind.lowerActiveByProfile	Ethica/Closed/PracticalIndependence.lean	精神の部分の比較	選んだ能動の集合の真包含から、この同じ精神の部分の能動の比較に移る。	
+SB-V-41a	V	PracticalEvidenceContext.prioritizesFromRetainedGround	Ethica/Closed/PracticalIndependence.lean	実践的優先	その場面で利用できる実践上の理由を、同じ徳ある行為の理性・自己保存・利益の根拠と照合して優先を認める。	
+SB-V-42a	V	IntuitiveActRealization.locatesRealizedAct	Ethica/Closed/FreedomFromIntuition.lean	愛の作用	実際に導かれた十全な知的愛の観念に由来し、その愛を具体化する同じ精神の作用を特定する。	
+SB-V-42c	V	Freedom.b42BlessednessIsThisIntellectualLove	Ethica/PartV/Freedom.lean	至福の同定	至福を、同じ精神・神・観念における知的愛と同定する。	
+SB-V-42d	V	Freedom.b42IntuitiveLoveIsActive	Ethica/PartV/Freedom.lean	知的愛の能動	同じ知的愛を能動とみなす。個別の作用が十全な観念から生じることは別に検査する。	
+SB-V-42e	V	Freedom.b42AdequateActivityIsVirtue	Ethica/PartV/Freedom.lean	能動する知的愛と徳	知的愛の能動を観念の水準で徳そのものと扱う。具体的作用の徳は第三部命題1・第四部命題23・24から別に検証する。	
+SB-V-42xa	V	ComparativeIntuitiveJoy.joyTracksKnowledgeOfThisAspect	Ethica/Closed/FreedomFromIntuition.lean	比較の接続	同じ知的愛をより享受することを、同じ感情の側面についてのより多い知識へ結ぶ。保持内容の真増加はこの条件とは別に確かめる。	
+SB-IV-37ad	IV	SharedConcernRank.locatesTheOtherDirectedDesire	Ethica/Closed/SharedGoodConcern.lean	同じ欲望の特定	同じ他者・共同の対象・場面について、享受を求める特定の欲望を選ぶ。	
+SB-IV-37ai	IV	SharedConcernRank.enjoymentIncreasesImpact	Ethica/Closed/SharedGoodConcern.lean	享受と作用	比較する享受の程度の増加を、作用の強さの増加に移す。	
+SB-IV-37ae	IV	SharedConcernRank.impactIncreasesEffort	Ethica/Closed/SharedGoodConcern.lean	作用と努力	その同じ作用の強さの増加を、努力の強さの増加に移す。	
+SB-IV-37ar	IV	SharedConcernRank.sameDesireReadsThatEffort	Ethica/Closed/SharedGoodConcern.lean	同じ欲望の比較	求める相手・共同の対象・場面を固定し、特定した同じ欲望の強さをこの努力の尺度で読む。	
+SB-IV-22cp1	IV	FoundationConceptionOrder.asymmetric	Ethica/Closed/PracticalConsequences.lean	構想上の先行は逆向きと両立しない	徳の基礎の候補について、一方が他方に構想上先立つなら逆向きには先立たない。	
+SB-IV-22cp2	IV	FoundationConceptionOrder.strictCoverage	Ethica/Closed/PracticalConsequences.lean	作用範囲の真包含から構想上の先行へ	徳の基礎の候補どうしで、狭い方にない作用が広い方にあれば、広い方が構想上先立つ。	

@@ -1,0 +1,318 @@
+'EthicaPartIII.Audit.iii06WholeConclusionAfterDroppingPositivePersistence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartIV.Audit.iv55WholeConclusionWithoutOtherDeviationBound' does not depend on any axioms
+'EthicaPartV.Audit.v33WholeConclusionWithoutInheritance' does not depend on any axioms
+'EthicaPartII.Extended.II03OnlyInGodAsSubstance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Extended.II03OnlyInGodRawUnderLocusLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Audit.ii07TaggedDropForwardDespiteReverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Audit.nonactualEssencePartIICore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Audit.ii08BothRemovalDirections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Audit.ii04FailsDespiteBothCoreAndUniformContent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartII.Audit.ii04DropContentSeparatesTokens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Audit.ii09DropPredecessorIdeaBearer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Audit.ii11WholeConclusionFailsInEarlyExtendedModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartII.Audit.ii13WholeConclusionFailsInDiagnosticGapModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartIII.Audit.iii07WholeConclusionWithoutReverseEffectTransfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartII.Audit.ii08DropInclusionDespiteGlobalII07' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnProofLater.iii08ScopeDoesNotExcludeUndestroyedCessation' does not depend on any axioms
+'OwnProofLater.iii31NewCauseNeedNotEnlargeSupport' does not depend on any axioms
+'OwnProofLater.iv46GoalAndFeasibleRemedyDoNotChooseThatRemedy' does not depend on any axioms
+'OwnProofLater.iii48ProportionalWithConservedAttribution' depends on axioms: [propext, Quot.sound]
+'EthicaPartIV.Audit.iv55LocalGap' does not depend on any axioms
+'EthicaPartIV.Audit.iv73LocalGap' does not depend on any axioms
+'EthicaPartV.Audit.v33LocalGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnProofLater.iv63RetainedGroundsSuffice' does not depend on any axioms
+'OwnProofLater.v11MoreSupportCanCoincideInTime' depends on axioms: [propext]
+'OwnProofLater.v13RecallImplicationsDoNotSeparateOccurrences' depends on axioms: [propext]
+'EthicaPartI.Audit.i22ExactAfterGrantingI21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Audit.i26ExactAfterGrantingI25AndI16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Audit.i27OperativityGapEvenWhenI26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Audit.i34ExactAfterGrantingI11I16I16c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Audit.i35GapEvenWhenPowerIsEssence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Audit.i33ExactAfterGrantingI11I14c1I16I29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaOriginalLocal.ii49MutualEssenceNeedNotIdentifyAffirmation' depends on axioms: [propext]
+'EthicaOriginalLocal.iii03CompositionAndIII1DoNotLocateSameEffect' depends on axioms: [propext]
+'EthicaOriginalLocal.ii43FormalReflectionNeedNotStayInSameMind' depends on axioms: [propext]
+'EthicaOriginalLocal.ii32ExactMatchedOrderAndA6NeedNotYieldTruth' depends on axioms: [propext, Quot.sound]
+'EthicaOriginalLocal.iv07BodilyStrengthAndPerceptionDoNotGiveAffectiveStrength' depends on axioms: [propext]
+'EthicaOriginalLocal.ii37SharedPartWholeFeatureNeedNotSeparateFromSingularEssence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaOriginalLocal.iii05DestroyingOneCooccurringItemNeedNotDestroyBearer' does not depend on any axioms
+'EthicaOriginalLocal.iii11OrderAndPerceptBreadthDoNotGivePowerDirection' does not depend on any axioms
+'EthicaOriginalLocal.v04UniversalCommonNotionNeedNotBeAboutEveryPerceivedOccurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaOriginalLocal.v02RemovingLoveFormNeedNotRemoveEarlierWavering' does not depend on any axioms
+'EthicaOriginalLocal.v03SharingMentalThemeNeedNotTransferAdequateCause' does not depend on any axioms
+'EthicaOriginalLocal.v05IgnoranceOfCausesDoesNotForceFreePresentation' does not depend on any axioms
+'EthicaOriginalLocal.v06UnderstandingDeterminationNeedNotRedistributeThisAffect' does not depend on any axioms
+'EthicaOriginalLocal.v07ActualConflictResolves' depends on axioms: [propext, Quot.sound]
+'EthicaOriginalLocal.v07ResolutionNeedNotYieldStrictIntensity' depends on axioms: [propext]
+'EthicaOriginalLocal.v08DistinctEffectiveCausesNeedNotIncreasePowerInThisRespect' does not depend on any axioms
+'EthicaOriginalLocal.v08ExactTransferUsesSameRespectOrder' does not depend on any axioms
+'EthicaOriginalLocal.v09III48RequiresSameCauseReduction' does not depend on any axioms
+'EthicaOriginalLocal.v09MoreConsideredCausesNeedNotDiminishEachOldCause' does not depend on any axioms
+'EthicaOriginalLocal.iii09BodilySelfAwarenessNeedNotRecognizeEffort' does not depend on any axioms
+'EthicaOriginalLocal.iii09AwarenessOfActualEssenceTransfers' does not depend on any axioms
+'EthicaOriginalLocal.iv27ObstructionOfKnownAidNeedNotPreventUnderstanding' does not depend on any axioms
+'EthicaOriginalLocal.iv27BlockedIndispensableAidGivesActualLoss' does not depend on any axioms
+'EthicaPartI.Audit.i01FromSameBearerReading' does not depend on any axioms
+'EthicaPartI.Audit.i01WeakD5LeavesPriorityUnderdetermined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Audit.i31ClassificationFromPriorScholium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Audit.i31I15AndI29ScholDoNotFixAttribute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaOriginalLocal.ii11NecessaryObjectNeedNotMakeItsFiniteMindNecessary' does not depend on any axioms
+'EthicaOriginalLocal.ii11WithNecessaryObjectToConstitutiveIdea' does not depend on any axioms
+'EthicaOriginalLocal.ii12SameObjectAloneNeedNotFixTheMindScope' does not depend on any axioms
+'EthicaOriginalLocal.ii12SameConstitutiveTokenSuffices' does not depend on any axioms
+'EthicaOriginalLocal.ii13I36AndII12EffectsNeedNotExcludeAnotherObject' does not depend on any axioms
+'EthicaOriginalLocal.ii13DiagnosticEffectExcludesExtraObject' does not depend on any axioms
+'EthicaOriginalLocal.ii13BodyAffectionCanBeKnownInOverlappingScopes' does not depend on any axioms
+'EthicaOriginalLocal.ii14MoreBodilyModesCanLeaveTheSamePercepts' depends on axioms: [propext, Quot.sound]
+'EthicaOriginalLocal.ii14NovelPerceptGivesStrictRepertoireExpansion' does not depend on any axioms
+'EthicaOriginalLocal.ii15SameOrderAndNestedPartsNeedNotMakeThePrimaryIdeaComposite' depends on axioms: [propext,
+ Quot.sound]
+'EthicaOriginalLocal.ii15MereologicalTransportPreservesPlurality' does not depend on any axioms
+'EthicaOriginalLocal.ii16BothSameOperationCausesEnterItsIdea' does not depend on any axioms
+'EthicaOriginalLocal.ii16BothActualBodiesInvolvedThoughAffectionIdeaIsConfused' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaOriginalLocal.ii17NoExclusionNeedNotAffirmPresence' does not depend on any axioms
+'EthicaOriginalLocal.ii17FromExhaustivePresenceDichotomy' does not depend on any axioms
+'EthicaOriginalLocal.ii18ExactCueReplayNeedNotReactivateWholeJointEpisode' does not depend on any axioms
+'EthicaOriginalLocal.ii18JointDispositionReplaySuffices' does not depend on any axioms
+'EthicaOriginalLocal.ii19RenewalDependenceDoesNotExcludeOwnMindQualification' does not depend on any axioms
+'EthicaOriginalLocal.ii19ExclusiveScopeExcludesPerception' does not depend on any axioms
+'EthicaOriginalLocal.ii20SameFinitePatternDoesNotAlignTheRenewalEdge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaOriginalLocal.ii21FirstUnionDoesNotForceUnionAtReflexiveLevel' does not depend on any axioms
+'EthicaOriginalLocal.ii21UniversalRuleOfUnionTransfersToSameReflectedObject' does not depend on any axioms
+'EthicaOriginalLocal.ii22ActualReflectionCouldBelongToAnotherMind' does not depend on any axioms
+'EthicaOriginalLocal.ii22SameScopePermitsSecondOrderPerception' does not depend on any axioms
+'EthicaOriginalLocal.ii23SameFinitePatternDoesNotTransferNegativeScope' does not depend on any axioms
+'EthicaOriginalLocal.ii23AttendingToAffectionDoesNotTransferSelfAspect' does not depend on any axioms
+'EthicaOriginalLocal.ii23AlignedQualificationTransfersNegative' does not depend on any axioms
+'EthicaPartII.Audit.taggedII24ExternalPredecessorDoesNotForceItsUnavailability' depends on axioms: [propext, Quot.sound]
+'EthicaPartII.Audit.taggedII24RepresentationWithIndependentHistoryExcluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartII.Audit.taggedII25InteractionNeedNotExcludeExternalExplanation' does not depend on any axioms
+'EthicaPartII.Audit.taggedII26ParallelismDoesNotIdentifyThePresentedRoute' depends on axioms: [propext, Quot.sound]
+'EthicaPartII.Audit.taggedII26AffectionStillSupportsPresence' does not depend on any axioms
+'EthicaPartII.Audit.taggedII27VariedAffectionsNeedNotPreventOwnExplanation' does not depend on any axioms
+'EthicaPartII.Audit.taggedII28IncompleteYetDistinctInOccurredAspect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartII.Audit.taggedII28PrimaryAbsenceNeedNotBeEpisodeAbsence' does not depend on any axioms
+'EthicaPartII.Audit.ii28MissingExternalPremiseExcludesCompleteClarity' does not depend on any axioms
+'EthicaPartII.Audit.taggedII29ReflectionNeedNotInheritOriginalLack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartII.Audit.taggedII30InfiniteOrderDoesNotForceIncompleteDuration' depends on axioms: [propext, Quot.sound]
+'EthicaPartII.Audit.taggedII31SharedCausalLawDoesNotTransferIgnorance' depends on axioms: [propext, Quot.sound]
+'EthicaOriginalLocal.ii33FromExactInGodAndTruth' does not depend on any axioms
+'EthicaOriginalLocal.ii34FromMindQualificationAndDivineTruth' does not depend on any axioms
+'EthicaOriginalLocal.ii35NoIntrinsicErrorAndNoIgnoranceNeedNotBeLack' does not depend on any axioms
+'EthicaOriginalLocal.ii35ExhaustivePartitionLeavesPrivation' does not depend on any axioms
+'EthicaPartII.Audit.taggedII36OneCausalLawDoesNotMeanOnePredecessor' does not depend on any axioms
+'EthicaPartII.Audit.ii36CommonModalLawForActualModes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartII.Audit.taggedII38CommonFeatureNeedNotYieldFiniteAdequacy' does not depend on any axioms
+'EthicaPartII.Audit.taggedII39ActualSharedActionNeedNotGiveAdequacy' does not depend on any axioms
+'EthicaPartII.Audit.taggedII40SameMindCausalLinkNeedNotPreserveMarks' does not depend on any axioms
+'EthicaOriginalLocal.ii01EachThoughtModeNeedNotGiveOneSharedAttribute' does not depend on any axioms
+'EthicaOriginalLocal.ii02UnifiedThoughtDoesNotUnifyExtendedModes' does not depend on any axioms
+'EthicaOriginalLocal.ii03UnlimitedThoughtNeedNotBeOneComprehensiveIdea' does not depend on any axioms
+'EthicaOriginalLocal.ii06IndependentAttributesNeedNotExcludeCrossQualification' does not depend on any axioms
+'EthicaOriginalLocal.ii41ClassificationAndEarlierResultsSuffice' does not depend on any axioms
+'EthicaOriginalLocal.ii42NecessaryAdequacyDoesNotSufficeForDiscrimination' does not depend on any axioms
+'EthicaPartII.Audit.taggedII44TruthAndNecessityDoNotFixPresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartII.Audit.taggedII45GeneralCausalKnowledgeDoesNotExposeAttribute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartII.Audit.taggedII46CommonTargetNeedNotBeCommonExplanatoryFeature' does not depend on any axioms
+'EthicaOriginalLocal.ii47AdequateContentInASeenIdeaGivesKnowledge' does not depend on any axioms
+'EthicaPartII.Audit.ii48NoAbsoluteWillInAnOperativeFiniteMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaOriginalLocal.iii01ScopeOfIdeaDoesNotFixScopeOfItsEffect' does not depend on any axioms
+'EthicaOriginalLocal.iii04SameTimeAffirmationDoesNotConstrainEveryEvolution' does not depend on any axioms
+'EthicaOriginalLocal.iii10NegationElsewhereDoesNotDisplaceConstitutiveAffirmation' does not depend on any axioms
+'EthicaOriginalLocal.iii10DestroyerExclusionNeedNotBanDenialToken' does not depend on any axioms
+'EthicaOriginalLocal.iii02ExclusiveFormalQualificationNeedNotExcludeFiniteCrossing' does not depend on any axioms
+'EthicaOriginalLocal.iii12SupportedImageNeedNotBeSoughtAsMeans' does not depend on any axioms
+'EthicaOriginalLocal.iii13ConatusNeedNotSelectRecall' does not depend on any axioms
+'EthicaOriginalLocal.iii14ActualRecallNeedNotReplayCoupledAffect' does not depend on any axioms
+'EthicaOriginalLocal.iii15TransferAtAnActualPairDoesNotGiveAllPairs' does not depend on any axioms
+'EthicaOriginalLocal.iii16SharedFeatureNeedNotActivateLearnedCue' does not depend on any axioms
+'EthicaOriginalLocal.iii17SameTargetAndEpisodeSufficeForAmbivalence' does not depend on any axioms
+'EthicaOriginalLocal.iii17SourceEqualityDoesNotTransferActualMagnitude' does not depend on any axioms
+'EthicaOriginalLocal.iii18FixedIsolatedPresentationGivesSameReadout' does not depend on any axioms
+'EthicaOriginalLocal.iii19ParticularEffortDoesNotFixNetAffect' does not depend on any axioms
+'EthicaOriginalLocal.iii20BlockingThreatDoesNotFixNetJoy' does not depend on any axioms
+'EthicaOriginalLocal.iii21SamePositiveDirectionNeedNotPreserveMagnitude' does not depend on any axioms
+'EthicaOriginalLocal.iii22III24AttributedPolarityGivesOrientation' does not depend on any axioms
+'EthicaOriginalLocal.iii23OppositeDirectionNeedNotPreserveForce' does not depend on any axioms
+'EthicaOriginalLocal.iii25III26SoughtImagesNeedNotBeEndorsed' does not depend on any axioms
+'EthicaOriginalLocal.iii27SimilarityNeedNotSupplySameBodilyAffection' does not depend on any axioms
+'EthicaOriginalLocal.iii25III26PresentationSenseIsEnough' does not depend on any axioms
+'EthicaOriginalLocal.iii28ParallelStrivingNeedNotProduceSameExternalTarget' does not depend on any axioms
+'EthicaOriginalLocal.iii29IfTransferredMotiveIsForSameAction' does not depend on any axioms
+'EthicaOriginalLocal.iii30SelfAwarenessOfActionDoesNotCoupleCopiedAffect' does not depend on any axioms
+'EthicaOriginalLocal.iii31AdditionalActiveCauseDoesNotGiveConstancy' does not depend on any axioms
+'EthicaOriginalLocal.iii32ExclusiveOwnershipAllowsTemporalSuccession' does not depend on any axioms
+'EthicaOriginalLocal.iii33OfferingJoyNeedNotAimAtReciprocalAttribution' does not depend on any axioms
+'EthicaOriginalLocal.iii34SelfAttributionDoesNotForceForcePreservation' does not depend on any axioms
+'EthicaOriginalLocal.iii35RivalImageNeedNotBecomeAnAttributedCause' does not depend on any axioms
+'EthicaOriginalLocal.iii36AllOriginalContextNeedNotBeAPairedCue' does not depend on any axioms
+'EthicaOriginalLocal.iii37MoreOppositionNeedNotGiveStrongerAttempt' does not depend on any axioms
+'EthicaOriginalLocal.iii38AdditionalSadnessNeedNotIncreaseComparison' does not depend on any axioms
+'EthicaOriginalLocal.iii39FearNeedNotPickAbstentionAsPreventive' does not depend on any axioms
+'EthicaOriginalLocal.iii40III41NoSelfCauseDoesNotEnsureOtherAttribution' does not depend on any axioms
+'EthicaOriginalLocal.iii42IngratitudeNeedNotBlockTheIntendedReward' does not depend on any axioms
+'EthicaOriginalLocal.iii41JoyNeedNotBeAttributedToThePersonWhoLoves' does not depend on any axioms
+'EthicaOriginalLocal.iii43NoStrictIncreaseUnderSaturatingCombination' does not depend on any axioms
+'EthicaOriginalLocal.iii44GenuineReliefNeedNotIncreaseLoveComparison' does not depend on any axioms
+'EthicaOriginalLocal.iii45ImaginedHatredNeedNotMeetIII40Antecedent' does not depend on any axioms
+'EthicaOriginalLocal.iii46ClassNameNeedNotActAsUniformCue' does not depend on any axioms
+'EthicaOriginalLocal.iii47ImitationDoesNotEnsureSadnessForEveryHatedObject' does not depend on any axioms
+'EthicaOriginalLocal.iii48RemovingSomeAttributionNeedNotStrictlyReduceStrength' does not depend on any axioms
+'EthicaOriginalLocal.iii49AdditionalCausesNeedNotDiluteDirectedValence' does not depend on any axioms
+'EthicaOriginalLocal.iii50OccasionalJoyNeedNotIncludeUncertainOutcome' does not depend on any axioms
+'EthicaOriginalLocal.iii51VariedReceptionDoesNotForceVariedReceptionOfThisObject' does not depend on any axioms
+'EthicaOriginalLocal.iii52RecallingAnotherNeedNotShortenObjectAttention' does not depend on any axioms
+'EthicaOriginalLocal.iii53SelfContemplationNeedNotIncreaseActualPower' does not depend on any axioms
+'EthicaOriginalLocal.iii54EffortCanDepictAnObstacleAsAMeans' does not depend on any axioms
+'EthicaOriginalLocal.iii55InabilityNeedNotBeAboutAnEffortNowObstructed' does not depend on any axioms
+'EthicaOriginalLocal.iii56DistinctIncludedNaturesNeedNotGiveDistinctAffectTypes' does not depend on any axioms
+'EthicaOriginalLocal.iii57DifferentEssenceNeedNotGiveDifferentResponseDegree' does not depend on any axioms
+'EthicaOriginalLocal.iii58AdequateActionAndSelfJoyNeedNotHaveTheSameOrigin' does not depend on any axioms
+'EthicaOriginalLocal.iii59DecreasingPowerDoesNotAloneExcludeAnAdequateCause' does not depend on any axioms
+'EthicaOriginalLocal.iii51FixedObjectCanDistinguishDifferentReceptiveConfigurations' does not depend on any axioms
+'EthicaOriginalLocal.iii56OneObjectCanLeaveDifferentCombinedTypes' does not depend on any axioms
+'EthicaOriginalLocal.iii58GivenAdequateStrivingGivesActiveDesire' does not depend on any axioms
+'EthicaOriginalLocal.iv01ReplacingAnAppearanceNeedNotBeSelfDestruction' does not depend on any axioms
+'EthicaOriginalLocal.iv02ForTheSameAspect' does not depend on any axioms
+'EthicaOriginalLocal.iv03IncreasingOrderDoesNotForceUnboundedScale' depends on axioms: [propext, Quot.sound]
+'EthicaOriginalLocal.iv04CapacityDoesNotByItselfGiveAnActualChange' does not depend on any axioms
+'EthicaOriginalLocal.iv05ComparativeStrengthNeedNotDeterminePersistenceAlone' does not depend on any axioms
+'EthicaOriginalLocal.iv04InfiniteOrderDoesNotRequireInfiniteRecipient' does not depend on any axioms
+'EthicaOriginalLocal.iv06GreaterExteriorNeedNotYieldDominatingRealizedPassion' depends on axioms: [propext, Quot.sound]
+'EthicaOriginalLocal.iv08AwarenessDoesNotForceActualUtility' does not depend on any axioms
+'EthicaOriginalLocal.iv09AbsenceOfAffirmationNeedNotWeakenAnUnblockedImage' does not depend on any axioms
+'EthicaOriginalLocal.iv10TimeLabelsNeedNotVaryTheBlocker' does not depend on any axioms
+'EthicaOriginalLocal.iv11NonnecessityIsNotDenialOfPresentExistence' does not depend on any axioms
+'EthicaOriginalLocal.iv12ConsideringUnknownCausesNeedNotStrengthenAffect' does not depend on any axioms
+'EthicaOriginalLocal.iv06EvenStrictResponseCanStayBelowOwnPower' depends on axioms: [propext, Quot.sound]
+'EthicaOriginalLocal.iv09ExclusionNeedNotStrictlyDecreaseActualStrength' does not depend on any axioms
+'EthicaOriginalLocal.iv10PresentAbsentComparisonDoesNotGradeTwoAbsences' depends on axioms: [propext]
+'EthicaOriginalLocal.iv13RecalledPastNeedNotDisplaceExclusion' does not depend on any axioms
+'EthicaOriginalLocal.iv14RestraintNeedsAnOpposingAffectivePath' does not depend on any axioms
+'EthicaOriginalLocal.iv15StrongerDesireNeedNotOpposeRationalDesire' does not depend on any axioms
+'EthicaOriginalLocal.iv16WeakerFutureDoesNotEnlargeAvailableSuppressors' does not depend on any axioms
+'EthicaOriginalLocal.iv17StillWeakerContingentDoesNotEnlargeAvailableSuppressors' does not depend on any axioms
+'EthicaOriginalLocal.iv18CommonDesireBaselineAndOppositeDirectionsGiveStrictComparison' does not depend on any axioms
+'EthicaOriginalLocal.iv19NatureLawDoesNotExcludeAnAdditionalCause' does not depend on any axioms
+'EthicaOriginalLocal.iv20ObservedNeglectNeedNotShowLowerIntrinsicPower' does not depend on any axioms
+'EthicaOriginalLocal.iv21WantingAnEndDoesNotNecessarilyRepresentItsPrerequisite' does not depend on any axioms
+'EthicaOriginalLocal.iv22NoPriorVirtueUnderTheSamePriority' does not depend on any axioms
+'EthicaOriginalLocal.iv23VirtueAtTheAspectThatIsDetermining' does not depend on any axioms
+'EthicaOriginalLocal.iv24RationalActivityGivesVirtueWhenTheSameNaturalLawIsAtIssue' does not depend on any axioms
+'EthicaOriginalLocal.iv25ConstitutiveGroundDoesNotExcludeASeparateIntendedPurpose' does not depend on any axioms
+'EthicaOriginalLocal.iv26InstrumentalUsefulnessForTheSameRationalEnd' does not depend on any axioms
+'EthicaOriginalLocal.iv26NoExternalUltimateEndDoesNotMakeEveryMeansAidUnderstanding' does not depend on any axioms
+'EthicaOriginalLocal.iv28DependenceOfAllObjectsDoesNotOrderUtilityOfKnowing' does not depend on any axioms
+'EthicaOriginalLocal.iv29NoAffectiveDeterminationAcrossDisjointAttributes' does not depend on any axioms
+'EthicaOriginalLocal.iv30SharedAspectCanRestrainAnotherWithoutSelfDestruction' does not depend on any axioms
+'EthicaOriginalLocal.iv31PreservingSameKindDoesNotPreserveTheOtherIndividual' does not depend on any axioms
+'EthicaOriginalLocal.iv32ExternallySharedLackDoesNotSupplyCommonIntrinsicPower' does not depend on any axioms
+'EthicaOriginalLocal.iv33DifferentResponsesDistinguishSituationalProfiles' does not depend on any axioms
+'EthicaOriginalLocal.iv34ReciprocalHatredDoesNotEnsureReciprocalHarmfulStriving' does not depend on any axioms
+'EthicaOriginalLocal.iv35LocalTrueUtilityDoesNotGiveUtilityForEveryPerson' does not depend on any axioms
+'EthicaOriginalLocal.iv36CommonKnownObjectDoesNotGiveEqualActualEnjoyment' does not depend on any axioms
+'EthicaOriginalLocal.iv37SharedGoodAndOneRecipientDoNotGiveEveryRecipient' does not depend on any axioms
+'EthicaOriginalLocal.iv37MoreKnowledgeDoesNotNumericallyStrengthenEveryDesire' does not depend on any axioms
+'EthicaOriginalLocal.iv38WiderPerceptionNeedNotIncreaseUnderstanding' does not depend on any axioms
+'EthicaOriginalLocal.iv39TheSameFormNeedNotGuaranteeGreaterAptness' does not depend on any axioms
+'EthicaOriginalLocal.iv40AgreementByHabitNeedNotComeFromReason' does not depend on any axioms
+'EthicaOriginalLocal.iv41MorePowerNeedNotMeanGreaterBreadth' does not depend on any axioms
+'EthicaOriginalLocal.iv42EqualAdditiveImprovementCanChangeRatio' does not depend on any axioms
+'EthicaOriginalLocal.iv43MorePowerAndSomeOppositionDoNotGiveStrongerOpposition' does not depend on any axioms
+'EthicaOriginalLocal.iv44DominantAffectNeedNotYieldDominantDesire' does not depend on any axioms
+'EthicaOriginalLocal.iv44StrictWithinEachDesireNeedNotGiveBetweenDesireDominance' does not depend on any axioms
+'EthicaOriginalLocal.iv45FearExceptionLeavesHateWithoutOutwardAttempt' does not depend on any axioms
+'EthicaOriginalLocal.iv46HavingAGoodMeansDoesNotRequireThatMeansOnEveryOccasion' does not depend on any axioms
+'EthicaOriginalLocal.iv47OneAspectHurtsWithoutErasingTheDistinctPositiveAspect' does not depend on any axioms
+'EthicaOriginalLocal.iv48FalseEstimateNeedNotImpactTheExerciseOfUnderstanding' does not depend on any axioms
+'EthicaOriginalLocal.iv49PleasureAtPraiseDoesNotEntailAcceptingTheEstimate' does not depend on any axioms
+'EthicaOriginalLocal.iv50SameAidMayBeAvailableWithoutIdenticalTimeliness' does not depend on any axioms
+'EthicaOriginalLocal.iv51ObservationAndApprovalDoNotMakeTheEmotionAdequate' does not depend on any axioms
+'EthicaOriginalLocal.iv52BothWaysCanShareAnObservedMaximum' does not depend on any axioms
+'EthicaOriginalLocal.iv53RecognitionAndSadnessCanCoincideWithDifferentOrigins' does not depend on any axioms
+'EthicaOriginalLocal.iv54RegretDoesNotByDefinitionMarkEarlierWrongDesire' does not depend on any axioms
+'EthicaOriginalLocal.iv55GreaterErrorOnOneDimensionNeedNotGiveGreaterGeneralIgnorance' does not depend on any axioms
+'EthicaOriginalLocal.iv56GlobalIgnoranceNeedNotExcludeOneKnownRationalAction' does not depend on any axioms
+'EthicaOriginalLocal.iv57LikingOnePersonForPraiseNeedNotDemandAvoidingAnother' does not depend on any axioms
+'EthicaOriginalLocal.iv58RationalApprovalDoesNotSetTheCauseOfAnotherPersonsPride' does not depend on any axioms
+'EthicaOriginalLocal.iv59SameMovementNeedNotBeSameIntentionalAction' does not depend on any axioms
+'EthicaOriginalLocal.iv60LocalOriginDoesNotExcludeAConcurrentWholeAssessment' does not depend on any axioms
+'EthicaOriginalLocal.iv61NoExcessAtTheIdenticalCapacityBound' does not depend on any axioms
+'EthicaOriginalLocal.iv62CertaintyDoesNotDetermineIntensityAcrossTimes' does not depend on any axioms
+'EthicaOriginalLocal.iv63NoReasonAsTheIdenticalFearMotive' does not depend on any axioms
+'EthicaOriginalLocal.iv64AdequateUnderstandingCanConcernTheSameEpisodeWithoutBeingTheFeeling' does not depend on any axioms
+'EthicaOriginalLocal.iv65RankingGoodsDoesNotMakeThemIncompatible' does not depend on any axioms
+'EthicaOriginalLocal.iv66TimeNeutralEvaluationAndGivenPreferenceCompose' does not depend on any axioms
+'EthicaOriginalLocal.iv67NoFearDoesNotRankSubjectsOfThought' does not depend on any axioms
+'EthicaOriginalLocal.iv68HavingNoBadConceptDoesNotErasePositiveUsefulness' does not depend on any axioms
+'EthicaOriginalLocal.iv69EqualObstaclesCanBeOvercomeByTwoUnequalSufficientPowers' does not depend on any axioms
+'EthicaOriginalLocal.iv70IgnoranceDoesNotMakeEveryFavorConditional' does not depend on any axioms
+'EthicaOriginalLocal.iv71ExtremalObservedGratitudeDoesNotImplyFreedom' does not depend on any axioms
+'EthicaOriginalLocal.iv72CaseWiseRationalityDoesNotMakeOneChoiceRationalInEveryCase' does not depend on any axioms
+'EthicaOriginalLocal.iv73DesiringCooperativeLawDoesNotGuaranteeRealizedFreedom' does not depend on any axioms
+'EthicaOriginalLocal.iv69EqualResistanceDoesNotFixEqualFeasibleThreshold' does not depend on any axioms
+'EthicaOriginalLocal.v01CorrespondingOrderInBothDirections' does not depend on any axioms
+'EthicaOriginalLocal.v10AbsenceOfThisObstacleDoesNotProduceOrderingAbility' does not depend on any axioms
+'EthicaOriginalLocal.v12MoreFrequentSeparatePresentationsNeedNotMakeJointPresentationsMoreFrequent' does not depend on any axioms
+'EthicaOriginalLocal.v14OntologyAndDistinctnessDoNotSupplyAnAssociativeAct' does not depend on any axioms
+'EthicaOriginalLocal.v15LoveCanHoldAtBothLevelsWithoutAStrengthIncrease' does not depend on any axioms
+'EthicaOriginalLocal.v16MoreAssociationsDoesNotEntailOccupyingTheMindMost' does not depend on any axioms
+'EthicaOriginalLocal.v17NoJoyOrSadnessFromAnInvariantPerfection' does not depend on any axioms
+'EthicaOriginalLocal.v18ExclusionWithinAdequateUnderstandingDoesNotExcludeASeparateConfusedIdea' does not depend on any axioms
+'EthicaOriginalLocal.v19ImpossibleRequitalAndItsIntentAreDistinct' does not depend on any axioms
+'EthicaOriginalLocal.v20CommunalityDoesNotForceStrictIncreaseWithEachCoLover' does not depend on any axioms
+'EthicaOriginalLocal.v14AvailableIdeaNeedNotGiveAnAvailableRelatingOperation' does not depend on any axioms
+'EthicaOriginalLocal.v17TruthOfAllDoesNotByItselfExcludeAnInadequateBearer' does not depend on any axioms
+'EthicaOriginalLocal.v21BodyAsConditionOfActualMemoryAndImagination' does not depend on any axioms
+'EthicaOriginalLocal.v22FormalCausalGroundAndDivineIdea' does not depend on any axioms
+'EthicaOriginalLocal.v23EternalRepresentationNeedNotConstituteThisMind' does not depend on any axioms
+'EthicaOriginalLocal.v24PluralModeKnowledgeCanUseExactlyTheSameDivineContent' does not depend on any axioms
+'EthicaOriginalLocal.v25SameHighestObjectNeedNotRankTheWaysItIsKnown' does not depend on any axioms
+'EthicaOriginalLocal.v26GreaterAptitudeNeedNotIncreaseActualDesire' does not depend on any axioms
+'EthicaOriginalLocal.v27GreaterPerfectionGainNeedNotRaiseSelfSatisfaction' does not depend on any axioms
+'EthicaOriginalLocal.v28EpistemicNonEntailmentDoesNotExcludeAMotivatingOccasion' does not depend on any axioms
+'EthicaOriginalLocal.v29ExcludingDurationDoesNotProveExhaustivenessOfTwoSources' does not depend on any axioms
+'EthicaOriginalLocal.v30DependenceDoesNotByItselfGiveRecognitionOfDependence' does not depend on any axioms
+'EthicaOriginalLocal.v31CapacityDoesNotItselfRealizeAnActOfFormalCausation' does not depend on any axioms
+'EthicaOriginalLocal.v32ExistenceOfSatisfactionDoesNotDistributeToEveryExercise' does not depend on any axioms
+'EthicaOriginalLocal.v27HigherEndPointNeedNotYieldGreaterTransition' does not depend on any axioms
+'EthicaOriginalLocal.v34PassionOnlyDuringBodyAtTheSameImaginativeAspect' does not depend on any axioms
+'EthicaOriginalLocal.v35FullPerfectionIsNotATransition' does not depend on any axioms
+'EthicaOriginalLocal.v36CommonOriginNeedNotIdentifyTheActTokens' does not depend on any axioms
+'EthicaOriginalLocal.v37AnEternalTruthCannotBeNegatedAtTheIdenticalScope' does not depend on any axioms
+'EthicaOriginalLocal.v38LargerUnharmedAspectDoesNotReduceFearInAnotherAspect' does not depend on any axioms
+'EthicaOriginalLocal.v39AttentionProminenceNeedNotBeAMajorityOfParts' does not depend on any axioms
+'EthicaOriginalLocal.v40StrictForwardMapOnACommonTotalOrderGivesReverse' does not depend on any axioms
+'EthicaOriginalLocal.v41ThePartIVRouteDoesNotUseTheEternalHypothesis' does not depend on any axioms
+'EthicaOriginalLocal.v42SharedGroundDoesNotTurnARestraintOutcomeIntoItsCause' does not depend on any axioms
+'EthicaOriginalLocal.v42QualitativeOriginDoesNotMakeDegreeInvertible' does not depend on any axioms

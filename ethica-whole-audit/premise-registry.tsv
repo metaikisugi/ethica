@@ -1,0 +1,612 @@
+同一参照キー	部	表示番号	参照回数（異なる表示番号）	位置種別	類型候補（重複可・未校閲）	既存分類	日本語要旨（初出）	意味上の独立性
+BridgeAxioms.lean:102#b12IndependentOfPartAllowsSeparation	I	I-B35	1	構造体の証明フィールド	存在・網羅	語彙・解釈の接続規約	共通性のない部分に依存しない全体は、その部分なしで存在できるとする。	未判定
+BridgeAxioms.lean:106#b12DivisionCannotOmitAComponent	I	I-B36	1	構造体の証明フィールド	存在・網羅	語彙・解釈の接続規約	分割された全体は、その一部分を存在と構想の双方において省けないとする。	未判定
+BridgeAxioms.lean:109#b12NonretainingSplitHasEqualRefinement	I	I-B37	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	全本性を失う分割を、等しい大きさの部分を持つ分割に取り直せるとする。	未判定
+BridgeAxioms.lean:114#b12EqualSplitThatLosesNatureDestroysWhole	I	I-B38	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	全本性を失う等分割を、全体の不在に結びつける。	未判定
+BridgeAxioms.lean:117#b13ActualCaseAdmissible	I	I-B39	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	現実事例を許容事例の一つとする。	未判定
+BridgeAxioms.lean:118#b13RetainedAbsoluteNatureSharesAnAttribute	I	I-B40	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	絶対的な本性を保つ神の部分は、神と属性を共有する。	未判定
+BridgeAxioms.lean:121#b13EachDivisibleSubstanceHasTrueDivisionAttribute	I	I-B41	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	実体の二分割には、その分割を真に構想できる属性がある。	未判定
+BridgeAxioms.lean:124#b13ScholSubstantialProperPartFinite	I	I-B42	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	実体の真部分が実体ならば、その部分は何らかの類で有限である。	未判定
+BridgeAxioms.lean:127#b14AnyActualSubstanceHasAffirmativeAttribute	I	I-B43	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	現実の実体は否定なしに本質を表す属性を持つ。	未判定
+BridgeAxioms.lean:13#b02CommonNeedsOutsideConcept	I	I-B2	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	属性を共有しない実体に共通性があるなら、外部への概念依存を要求する。	未判定
+BridgeAxioms.lean:130#b14SubstanceConceptionHasSubstantialBearer	I	I-B44	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	実体として構想される対象を、語彙上の実体に対応づける。	未判定
+BridgeAxioms.lean:132#b14c2SubstantialBodyOrThoughtRepresentsAnAttribute	I	I-B45	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	実体としての物体と思惟を、その実体が表す属性に対応づける。	未判定
+BridgeAxioms.lean:135#b14c2ModalBodyOrThoughtIsUnderABearerAttribute	I	I-B46	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	様態としての物体と思惟を、その基体の属性のもとに置く。	未判定
+BridgeAxioms.lean:138#bD1CauseCoordinate	I	I-B47	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続／因果・能動・様相	語彙・解釈の接続規約	実体が自分の存在を引き起こすことを、自己原因の定義に結びつける。	未判定
+BridgeAxioms.lean:16#b03InclusionOnExistenceTarget	I	I-B3	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続／因果・能動・様相	語彙・解釈の接続規約	存在の知に含まれる別の原因を、事物がそれを通じて構想される関係へ移す。	未判定
+BridgeAxioms.lean:167#b16EachIntelligibleThingFollowsDefinition	I	I-B48	1	構造体の証明フィールド	類型未確定	哲学的追加公理	知性の範囲にある各事物を、神の定義の帰結とする。	未判定
+BridgeAxioms.lean:169#b16DefinitionsHaveNaturalConsequences	I	I-B49	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	定義上の帰結を、本性から従うという関係へ移す。	未判定
+BridgeAxioms.lean:171#b16AttributesHaveDistinctIntelligibleConsequences	I	I-B50	1	構造体の証明フィールド	語彙・意味・対象の接続	哲学的追加公理	神の異なる属性に、相異なる可知的な帰結を対応させる。	未判定
+BridgeAxioms.lean:176#b16c1NecessityIsEfficientProduction	I	I-B51	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続	哲学的追加公理	神の本性からの必然的帰結を、存在の作用因による産出に結びつける。	未判定
+BridgeAxioms.lean:179#b17ExternalDeterminerIsOutsideGod	I	I-B52	1	構造体の証明フィールド	存在・網羅	語彙・解釈の接続規約	神を外から規定するものは現実に存在し、神のうちにないとする。	未判定
+BridgeAxioms.lean:18#b04SelfInherenceIsSelfConception	I	I-B4	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	現実にそれ自体のうちにあることを、それ自体による構想に結びつける。	未判定
+BridgeAxioms.lean:182#b17NaturalConsequencesAndUnforcedAction	I	I-B53	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	帰結の本性依存と外部規定の不在を、神の自律的作用に結びつける。	未判定
+BridgeAxioms.lean:187#b17c1AlienIncitementIsExternalDetermination	I	I-B54	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	神の本性の完全性でない誘因を、外部規定に移す。	未判定
+BridgeAxioms.lean:190#b17c2SubstantialSelfCauseSuffices	I	I-B55	1	構造体の証明フィールド	存在・網羅／因果・能動・様相	語彙・解釈の接続規約	必然的に存在する自己原因の実体を、自らの本性だけで存在に足るものとする。	未判定
+BridgeAxioms.lean:193#b17c2IntrinsicSufficiencyIsSubstantial	I	I-B56	1	構造体の証明フィールド	存在・網羅	語彙・解釈の接続規約	本性だけで存在に足りる対象を実体とする。	未判定
+BridgeAxioms.lean:195#b18ActualEffectInIntellectScope	I	I-B57	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	神以外の現実的な事物を、知性の範囲に入れる。	未判定
+BridgeAxioms.lean:197#b19SubstantialEssenceEntailsExistenceInDefinition	I	I-B58	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続	語彙・解釈の接続規約	実体の本質に含まれる存在を、許容された定義の読みの中での存在へ移す。	未判定
+BridgeAxioms.lean:20#b04OtherInherenceYieldsAConception	I	I-B5	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	別のもののうちにあることから、内在と構想の双方を満たす依存先を得る。	未判定
+BridgeAxioms.lean:201#b19ConstitutiveAttributeInheritsDefinitionalEternity	I	I-B59	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相	語彙・解釈の接続規約	神の永遠性を、その本性を構成する属性の永遠性へ移す。	未判定
+BridgeAxioms.lean:203#b20AttributeGroundConstitutesEssence	I	I-B60	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	神の属性の構成根拠を、神の本質の側面につなぐ。	未判定
+BridgeAxioms.lean:206#b20DefinitionalEternityMakesGroundConstitutiveOfExistence	I	I-B61	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続／因果・能動・様相	語彙・解釈の接続規約	神と属性の定義上の永遠性から、その構成根拠を存在側面につなぐ。	未判定
+BridgeAxioms.lean:209#b20c1EternalExistenceMakesItsAspectEternallyTrue	I	I-B62	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続／因果・能動・様相	語彙・解釈の接続規約	神の永遠性を、存在側面の永遠的真理として表す。	未判定
+BridgeAxioms.lean:211#b20c2EternalTruthHoldsInAdmissibleCases	I	I-B63	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	永遠に真である側面を、全許容事例で真とする。	未判定
+BridgeAxioms.lean:214#b20c2GroundTruthCoordinatesAttributeExpression	I	I-B64	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	構成根拠の事例内真理と、その事例での属性の発現を対応させる。	未判定
+BridgeAxioms.lean:217#b21ConsequenceUniformInViews	I	I-B65	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	属性からの帰結は、同じ基礎を持つ許容された読みのすべてで構成されるとする。	未判定
+BridgeAxioms.lean:221#b21FiniteLimiterSuppliesAlternativeView	I	I-B66	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	有限に限界づけられる効果には、限定者に相対的な別の読みがあるとする。	未判定
+BridgeAxioms.lean:227#b21LimitingViewDoesNotConstituteEffect	I	I-B67	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	限定者に相対的な読みでは、当の効果を構成しないとする。	未判定
+BridgeAxioms.lean:23#b04ProfilesSeparate	I	I-B6	1	構造体の証明フィールド	類型未確定	哲学的追加公理	属性と変状の全プロフィールが同じなら、二つの対象を同一とする。	未判定
+BridgeAxioms.lean:230#b21AttributePresentAtAllTimes	I	I-B68	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	事例に依存しない永遠な属性を、各事例のあらゆる時点で成立させる。	未判定
+BridgeAxioms.lean:235#b21ConsequencePresentWheneverBaseIs	I	I-B69	1	構造体の証明フィールド	存在・網羅	語彙・解釈の接続規約	属性の基礎がある時点で、そこからの帰結も存在するとする。	未判定
+BridgeAxioms.lean:239#b21UnboundedDurationSupportsCaseExistence	I	I-B70	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続	哲学的追加公理	際限のない持続から、全許容事例での存在へ移す。	未判定
+BridgeAxioms.lean:241#b23StableModeHasExplanatoryAttribute	I	I-B71	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	安定した無限様態に、説明となる神の属性を割り当てる。	未判定
+BridgeAxioms.lean:245#b23ExplanatoryAttributeHasLocalSource	I	I-B72	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	説明属性のもとで、直接の起源か一つの無限な先行様態を要求する。	未判定
+BridgeAxioms.lean:249#b23PredecessorsWellFounded	I	I-B73	1	構造体の証明フィールド	類型未確定	哲学的追加公理	無限様態の説明上の先行関係を整礎とする。	未判定
+BridgeAxioms.lean:251#b23CompositionPreservesAttributeGrounding	I	I-B74	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	変状を介する二つの関係を、同じ属性のもとで合成する。	未判定
+BridgeAxioms.lean:255#b24SelfCausedThingIsSubstantial	I	I-B75	1	構造体の証明フィールド	因果・能動・様相	語彙・解釈の接続規約	自己原因を実体の側に分類する。	未判定
+BridgeAxioms.lean:257#b24cIntrinsicDurationEntailsIntrinsicExistence	I	I-B76	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続	語彙・解釈の接続規約	本質が持続を含むことから、その本質が存在を含むことへ移す。	未判定
+BridgeAxioms.lean:259#b24cUltimateConservationExists	I	I-B77	1	構造体の証明フィールド	類型未確定	哲学的追加公理	本質から持続しない現実の事物に、究極の保存者を要求する。	未判定
+BridgeAxioms.lean:261#b24cUltimateSustainerIsIntrinsic	I	I-B78	1	構造体の証明フィールド	因果・能動・様相	語彙・解釈の接続規約	究極の保存者を自己原因とする。	未判定
+BridgeAxioms.lean:263#b24cUltimateSustainerCausesDuration	I	I-B79	1	構造体の証明フィールド	因果・能動・様相	語彙・解釈の接続規約	究極の保存を持続の原因に写す。	未判定
+BridgeAxioms.lean:265#b25AbsenceOfEssenceCauseAllowsConceptionWithout	I	I-B80	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相	哲学的追加公理	神が本質の原因でなければ、その様態は神を通じて構想されないとする。	未判定
+BridgeAxioms.lean:267#b25ScholNaturalConsequenceIncludesEssenceCause	I	I-B81	1	構造体の証明フィールド	因果・能動・様相	哲学的追加公理	神の本性から従うことから、神がその事物の本質の原因であるとする。	未判定
+BridgeAxioms.lean:269#b25cModalAffectionHasDeterminateAttribute	I	I-B82	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	神の変状である事物を、その本質を定まった仕方で表す属性に置く。	未判定
+BridgeAxioms.lean:27#b05SharedAttributeMatchesProfiles	I	I-B7	1	構造体の証明フィールド	類型未確定	哲学的追加公理	実体が一属性を共有すれば、属性プロフィール全体が一致する。	未判定
+BridgeAxioms.lean:272#b26DeterminationHasPositiveGround	I	I-B83	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	特定の作用をなすという規定に、神と異なる現実かつ肯定的な根拠を要求する。	未判定
+BridgeAxioms.lean:275#b26GroundCausesTransferToDetermination	I	I-B84	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続	語彙・解釈の接続規約	規定の根拠の本質と存在を神が引き起こすことを、当の規定へ移す。	未判定
+BridgeAxioms.lean:278#b27DivineDeterminationIsOperative	I	I-B85	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相	語彙・解釈の接続規約	神による規定を、各許容事例で作用の原因が与えられることと結びつける。	未判定
+BridgeAxioms.lean:281#b28ActualFiniteDivineEffectIsProduced	I	I-B86	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続／因果・能動・様相	語彙・解釈の接続規約	神が有限で定まった事物の存在原因であることを、産出に移す。	未判定
+BridgeAxioms.lean:283#b28FiniteModeExplanatoryCases	I	I-B87	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	有限様態に、直接の帰結または同じ属性下の媒介様態という経路を要求する。	未判定
+BridgeAxioms.lean:290#b28FiniteModifierDeterminesBoth	I	I-B88	1	構造体の証明フィールド	存在・網羅	哲学的追加公理	有限様態を媒介する有限様態が、後者の存在と作用を規定するとする。	未判定
+BridgeAxioms.lean:295#b29ActualNonGodIsProduced	I	I-B89	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続／因果・能動・様相	語彙・解釈の接続規約	神が神以外の現実の事物の存在原因であることを、産出に移す。	未判定
+BridgeAxioms.lean:297#b29ConservationFixesExistenceGivenSameOrder	I	I-B90	1	構造体の証明フィールド	存在・網羅	語彙・解釈の接続規約	神の保存作用と同じ神的秩序のもとで、事物の存在判定が一致するとする。	未判定
+BridgeAxioms.lean:300#b30IntellectHasTrueIdeas	I	I-B91	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	現実の知性のうちにある観念を真とする。	未判定
+BridgeAxioms.lean:302#b30AgreementMakesObjectActual	I	I-B92	1	構造体の証明フィールド	存在・網羅	語彙・解釈の接続規約	観念がその対象と一致すれば、その対象の担い手が現実に存在するとする。	未判定
+BridgeAxioms.lean:304#b30IdeaInIntellectOccupiesTheObjectAttribute	I	I-B93	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	対象の属性から、観念を置く属性を決める。	未判定
+BridgeAxioms.lean:308#b31ActOfThoughtIsMode	I	I-B94	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	現実の思惟作用を様態とする。	未判定
+BridgeAxioms.lean:31#b05TrueSubstanceIdea	I	I-B8	1	構造体の証明フィールド	存在・網羅	語彙・解釈の接続規約	現実の実体ごとに、その存在を対象とする真なる観念を要求する。	未判定
+BridgeAxioms.lean:310#b31ActIsUnderThoughtAttribute	I	I-B95	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	神によって構想される思惟作用を、神の思惟属性のもとに置く。	未判定
+BridgeAxioms.lean:313#b32VolitionsFiniteOrStable	I	I-B96	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	現実の意志作用を、有限で定まったものか安定した無限効果に分類する。	未判定
+BridgeAxioms.lean:315#b32VolitionRouteUsesThought	I	I-B97	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	絶対的起点から従う意志作用の属性を、思惟に限定する。	未判定
+BridgeAxioms.lean:317#b32InfiniteVolitionHasDeterminerThroughThought	I	I-B98	1	構造体の証明フィールド	存在・網羅／因果・能動・様相	語彙・解釈の接続規約	思惟属性から従う無限な意志作用に、存在原因と作用の規定を与える。	未判定
+BridgeAxioms.lean:321#b32ExternalCauseExcludesIntrinsicSufficiency	I	I-B99	1	構造体の証明フィールド	存在・網羅／因果・能動・様相	語彙・解釈の接続規約	別の原因による存在と作用の規定があれば、自らの本性だけでは存在に足りない。	未判定
+BridgeAxioms.lean:324#b33VariantOrderRequiresDifferentGod	I	I-B100	1	構造体の証明フィールド	存在・網羅	哲学的追加公理	神的秩序が異なるなら、その違いを別の神の存在に求める。	未判定
+BridgeAxioms.lean:328#b34AspectProfilesSeparate	I	I-B101	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	二つの側面が同じ対象をすべて含めば、その二側面を同一とする。	未判定
+BridgeAxioms.lean:331#b34PowerProfile	I	I-B102	1	構造体の証明フィールド	因果・能動・様相	語彙・解釈の接続規約	神の力の側面の範囲を、自己および原因としての神が包摂するものとする。	未判定
+BridgeAxioms.lean:335#b34EssenceProfile	I	I-B103	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	神の本質の側面の範囲を、自己および本性から従うものとする。	未判定
+BridgeAxioms.lean:339#b35PowerConceptionHasObjectInProfile	I	I-B104	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	神の力において構想されるものを、力の側面の範囲に入れる。	未判定
+BridgeAxioms.lean:34#b05AffectionContrastRequiresReversePriority	I	I-B9	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	変状だけで実体を区別しようとすれば、実体の構想が変状へ逆に依存する。	未判定
+BridgeAxioms.lean:341#b35EssentialConsequenceNecessarilyExists	I	I-B105	1	構造体の証明フィールド	存在・網羅	哲学的追加公理	神の本性から従う可知的なものは、必然的に存在するとする。	未判定
+BridgeAxioms.lean:343#b36ModalExpressionExpressesEssence	I	I-B106	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	様態がある属性を定まった仕方で表すことを、神の本質側面の表現へ移す。	未判定
+BridgeAxioms.lean:346#b36ExpressedPowerGivesLocalEffect	I	I-B107	1	構造体の証明フィールド	類型未確定	哲学的追加公理	神の力がある様態に表されるなら、その様態の有限な本性から効果が従うとする。	未判定
+BridgeAxioms.lean:353#b08s2DefinitionDoesNotFixMultiplicity	I	I-B108	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	類の本性の定義だけでは、個体数は定まらないとする。	未判定
+BridgeAxioms.lean:355#b08s2ActualIndividualHasCause	I	I-B109	1	構造体の証明フィールド	存在・網羅／因果・能動・様相	語彙・解釈の接続規約	現実に存在する個体には、その存在の原因があるとする。	未判定
+BridgeAxioms.lean:357#b08s2PluralCensusHasReason	I	I-B110	1	構造体の証明フィールド	因果・能動・様相	哲学的追加公理	各個体の原因とは別に、一定数の個体があることにも理由を要求する。	未判定
+BridgeAxioms.lean:361#b08s2InternalReasonWouldFixDefinition	I	I-B111	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	個体数の理由が類の本性の内にあるなら、それを定義が個体数を定めることに移す。	未判定
+BridgeAxioms.lean:364#b08s2ExternalCensusReasonTransmitsToIndividuals	I	I-B112	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続／因果・能動・様相	語彙・解釈の接続規約	集団の個体数を説明する外部理由を、それぞれの個体の存在原因へ移す。	未判定
+BridgeAxioms.lean:368#b31sUnderstandingContributesToSelfKnowledge	I	I-B113	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	現実の知性にある観念を、その知性の自己理解を進めるものとする。	未判定
+BridgeAxioms.lean:372#b33sSameFacultiesFixDecree	I	I-B114	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	神の知性と意志が事例間で同じなら、神の秩序も同じとする。	未判定
+BridgeAxioms.lean:376#b33sActualFacultiesNotSeparateFromEssence	I	I-B115	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	神の本質が同じなら、その知性と意志も事例間で同じとする。	未判定
+BridgeAxioms.lean:380#b15sRealPartsAdmitSeparation	I	I-B116	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	実体の実在的な二分割を、一部分だけの不在が可能な分離と結びつける。	未判定
+BridgeAxioms.lean:383#b15sSeparatedRealPartWouldLeaveGap	I	I-B117	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	物体の実在的な部分を分離すると、間に真空が生じるとする。	未判定
+BridgeAxioms.lean:386#b17sConstitutiveFacilitySameBearer	I	I-B118	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	神を構成する知性・意志の担い手を、神自身と同定する。	未判定
+BridgeAxioms.lean:388#b17sEssenceEffectDiffersRespectively	I	I-B119	1	構造体の証明フィールド	因果・能動・様相	語彙・解釈の接続規約	別の対象の本質の原因であることから、その対象と同じ本質ではないとする。	未判定
+BridgeAxioms.lean:390#b17sExistenceEffectDiffersRespectively	I	I-B120	1	構造体の証明フィールド	存在・網羅／因果・能動・様相	語彙・解釈の接続規約	別の対象の存在の原因であることから、その対象と同じ存在ではないとする。	未判定
+BridgeAxioms.lean:393#b11sIntrinsicPowerRespectsReality	I	I-B121	1	構造体の証明フィールド	尺度・順序／存在・網羅／語彙・意味・対象の接続	語彙・解釈の接続規約	実在性の厳密な大小を、存在力の厳密な大小へ移す。	未判定
+BridgeAxioms.lean:395#b11sStrictPowerIrreflexive	I	I-B122	1	構造体の証明フィールド	尺度・順序／存在・網羅	語彙・解釈の接続規約	厳密な存在力の比較で、自己が自己を上回らないとする。	未判定
+BridgeAxioms.lean:398#b11sAbsoluteNatureMaximalInIntrinsicPower	I	I-B123	1	構造体の証明フィールド	存在・網羅／因果・能動・様相	語彙・解釈の接続規約	絶対に無限な神の存在力を、全対象について最大とする。	未判定
+BridgeAxioms.lean:400#b17sConstitutiveFacilityReceivesObjectiveEssence	I	I-B124	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	神を構成する知性・意志に、現実の様態の客観的本質を対応づける。	未判定
+BridgeAxioms.lean:403#b17sObjectiveEssenceInConstitutiveFacilityIsCaused	I	I-B125	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相	語彙・解釈の接続規約	構成的な知性・意志に含まれる客観的本質を、その側からの本質の因果関係に移す。	未判定
+BridgeAxioms.lean:407#b08s2TrueSubstanceIdeaAtExistenceHasInvariableObject	I	I-B126	1	構造体の証明フィールド	存在・網羅	語彙・解釈の接続規約	実体の存在を対象とする真なる観念から、その実体の必然的存在へ移る。	未判定
+BridgeAxioms.lean:410#b08s2SubstantialAbsenceConceivableHasCase	I	I-B127	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	実体の不在が構想可能なら、それを実現する許容事例があるとする。	未判定
+BridgeAxioms.lean:42#b06ProductionMakesEndpointsActual	I	I-B10	1	構造体の証明フィールド	存在・網羅	語彙・解釈の接続規約	産出されたものと産出者を、いずれも現実に存在するものとする。	未判定
+BridgeAxioms.lean:44#b06ProductionIsExistenceCause	I	I-B11	1	構造体の証明フィールド	存在・網羅／因果・能動・様相	語彙・解釈の接続規約	産出を存在の因果関係に写す。	未判定
+BridgeAxioms.lean:46#b07ExistenceCauseCoverage	I	I-B12	1	構造体の証明フィールド	存在・網羅／因果・能動・様相	哲学的追加公理	すべての実体に、存在を説明する原因があるとする。	未判定
+BridgeAxioms.lean:48#b07ForeignExistenceCauseIsProduction	I	I-B13	1	構造体の証明フィールド	存在・網羅／因果・能動・様相	語彙・解釈の接続規約	実体の別の存在原因を、その実体の産出者とする。	未判定
+BridgeAxioms.lean:50#b06cKnowledgeDependenceOnExistenceTarget	I	I-B14	1	構造体の証明フィールド	存在・網羅／因果・能動・様相	語彙・解釈の接続規約	存在の知が別の原因に依存することを、構想の依存に写す。	未判定
+BridgeAxioms.lean:52#b08SubstantialEssenceIsActual	I	I-B15	1	構造体の証明フィールド	存在・網羅	語彙・解釈の接続規約	本質が存在を含む実体を、現実に存在するものとする。	未判定
+BridgeAxioms.lean:54#b08SameKindLimiterIsSubstantial	I	I-B16	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	実体を同じ類で限定する相手も実体とする。	未判定
+BridgeAxioms.lean:57#b08SameKindLimiterSharesAttribute	I	I-B17	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	同じ類で実体を限定する実体は、当の実体と属性を共有する。	未判定
+BridgeAxioms.lean:61#b09CardinalComparison	I	I-B18	1	構造体の証明フィールド	尺度・順序	語彙・解釈の接続規約	任意の二つの属性集合を、少なくとも一方向の単射で比較できるとする。	未判定
+BridgeAxioms.lean:63#b09RealityRespectsAttributeEmbedding	I	I-B19	1	構造体の証明フィールド	語彙・意味・対象の接続	語彙・解釈の接続規約	属性の単射が向かう先を、同等以上の実在性に対応づける。	未判定
+BridgeAxioms.lean:65#b10AttributeDependenceDescends	I	I-B20	1	構造体の証明フィールド	類型未確定	哲学的追加公理	属性間の依存があれば、その実体自身に外部への概念依存があるとする。	未判定
+BridgeAxioms.lean:68#b11GodCandidate	I	I-B21	1	構造体の証明フィールド	類型未確定	哲学的追加公理	神の定義を満たす候補が少なくとも一つあるとする。	未判定
+BridgeAxioms.lean:69#b11MissingCaseMakesConceivable	I	I-B22	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	許容事例に神がいなければ、神の不在を構想できるとする。	未判定
+BridgeAxioms.lean:71#b11aNonexistenceHasReason	I	I-B23	1	構造体の証明フィールド	類型未確定	哲学的追加公理	神の不在には内的障害または外的妨害という理由があるとする。	未判定
+BridgeAxioms.lean:74#b11aInternalObstacleExcludesIntrinsicExistence	I	I-B24	1	構造体の証明フィールド	存在・網羅	語彙・解釈の接続規約	内的障害があれば、本質は存在を含まないとする。	未判定
+BridgeAxioms.lean:76#b11aExternalBlockerIsSubstantialAndPresent	I	I-B25	1	構造体の証明フィールド	存在・網羅／因果・能動・様相	語彙・解釈の接続規約	神を外から妨げるものを、その事例に存在する実体とする。	未判定
+BridgeAxioms.lean:79#b11aExternalBlockerSharesFeature	I	I-B26	1	構造体の証明フィールド	存在・網羅／因果・能動・様相	語彙・解釈の接続規約	神の存在を妨げるものは神と何かを共有するとする。	未判定
+BridgeAxioms.lean:81#b11bSomethingActuallyExists	I	I-B27	1	構造体の証明フィールド	存在・網羅	語彙・解釈の接続規約	現実に少なくとも一つ事物が存在する。	未判定
+BridgeAxioms.lean:83#b11bSubstantialEssenceAcrossCases	I	I-B28	1	構造体の証明フィールド	存在・網羅	語彙・解釈の接続規約	実体の本質に存在が含まれるなら、全許容事例で存在するとする。	未判定
+BridgeAxioms.lean:85#b11bLackOfNecessityLowersPower	I	I-B29	1	構造体の証明フィールド	存在・網羅／因果・能動・様相	語彙・解釈の接続規約	必然的に存在しない神の存在力を、必然的存在者より下に置く。	未判定
+BridgeAxioms.lean:88#b11bNonGodCannotOutpowerGod	I	I-B30	1	構造体の証明フィールド	存在・網羅	哲学的追加公理	神でないものの存在力は、神を上回らないとする。	未判定
+BridgeAxioms.lean:9#b01KeepsSameBearer	I	I-B1	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	様態の定義で現れる依存先を、実際の基体に一致させる。	未判定
+BridgeAxioms.lean:90#b12ConceivedDivisionYieldsSplit	I	I-B31	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	属性を分割できるという真なる構想から、二部分への分割を得る。	未判定
+BridgeAxioms.lean:93#b12RetentionUniform	I	I-B32	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	二つの部分が元の全本性を保つかどうかは同時に決まるとする。	未判定
+BridgeAxioms.lean:96#b12RetentionYieldsSubstantialPart	I	I-B33	1	構造体の証明フィールド	類型未確定	語彙・解釈の接続規約	実体の全本性を保つ真部分も実体とする。	未判定
+BridgeAxioms.lean:98#b12RetainingInfSelfCausedPartsConstituted	I	I-B34	1	構造体の証明フィールド	因果・能動・様相	語彙・解釈の接続規約	無限かつ自己原因で属性を共有しない両部分を持つ分割では、全体が部分を産出するとする。	未判定
+PartII/BodyMotion.lean:46#ax2SpeedVariation	II	II-PB1	1	構造体の証明フィールド	語彙・意味・対象の接続	原文表現	身体論の公理2に対応し、身体に速さの変化を持ちうることを課す。	未判定
+PartII/BodyMotion.lean:47#noIndividuationBeyondMotionForSimplest	II	II-PB2	1	構造体の証明フィールド	類型未確定	接続※	最単純な身体について、全許容時点・場合で運動状態が同じなら同一とする。	未判定
+PartII/BodyMotion.lean:51#possibleMoveAndRest	II	II-PB3	1	構造体の証明フィールド	語彙・意味・対象の接続	原文表現	身体論の公理1に対応し、身体の運動と静止の可能性を明示する。	未判定
+PartII/BodyMotion.lean:64#bL2BodyIsParticularExtension	II	II-PB4	1	構造体の証明フィールド	類型未確定	接続	身体を延長の個別様態に位置づける。	未判定
+PartII/BodyMotion.lean:85#bL3PredecessorHasMatchingOperation	II	II-PB5	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相	接続※	有限な先行身体を、因果鎖で要求される一致した作用に結びつける。	未判定
+PartII/BodyPersistence.lean:17#startNeedsExternal	II	II-PB6	1	構造体の証明フィールド	類型未確定	哲学	同じ身体が静止から運動へ移るには異なる外的身体の作用を要するとする。	未判定
+PartII/BodyPersistence.lean:20#stopNeedsExternal	II	II-PB7	1	構造体の証明フィールド	類型未確定	哲学	同じ身体が運動から静止へ移るには異なる外的身体の作用を要するとする。	未判定
+PartII/BridgeAxioms.lean:10#b01DifferentThoughtsShareAttribute	II	II-B1b	1	構造体の証明フィールド	類型未確定	哲学	異なる個別的思惟は一つの思惟属性を共有するとする。	未判定
+PartII/BridgeAxioms.lean:104#b10SubstantialNecessitySurvivesIntrinsicRestriction	II	II-B10	1	構造体の証明フィールド	類型未確定	哲学	実体の必然性は、内的本性だけに制限しても失われないとする。	未判定
+PartII/BridgeAxioms.lean:107#b10cActualHumanHasEssenceRepresentative	II	II-B10c	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続	接続※	現実の人間の本質を表すものの存在を与える。	未判定
+PartII/BridgeAxioms.lean:114#b11PriorIdeasConstituteActualMind	II	II-B11a	1	構造体の証明フィールド	類型未確定	接続※	先行する観念から同じ現実の精神が構成されるとする。	未判定
+PartII/BridgeAxioms.lean:121#b11ActualPrimaryIdeaHasExistenceIdeatum	II	II-B11b	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続	接続※	現実の第一の観念の対象を、個物の現実存在として表す。	未判定
+PartII/BridgeAxioms.lean:124#b11NonsingularActualObjectNeedsAttributeRoute	II	II-B11c	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	個別でない現実の対象が、属性に直接結び付く経路を要するとする。	未判定
+PartII/BridgeAxioms.lean:13#b02SensedBodyHasAModalWitness	II	II-B2a	1	構造体の証明フィールド	存在・網羅	接続※	身体的変状の感覚から、実在する延長の様態を取り出す。	未判定
+PartII/BridgeAxioms.lean:130#b11PrimaryStableInfiniteObjectSupportsIntrinsicHumanExistence	II	II-B11d	1	構造体の証明フィールド	存在・網羅	哲学	安定した無限の対象が第一なら、人間の内的本性の範囲に存在の必然性が持ち越されるとする。	未判定
+PartII/BridgeAxioms.lean:135#b11cPrimaryFiniteIdeaMakesMindPart	II	II-B11c-a	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	当の有限な第一観念から、神の知性における精神の部分性を表す。	未判定
+PartII/BridgeAxioms.lean:138#b11cQuaMindSupportsPerception	II	II-B11c-b	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	神を当の精神によって限定して考えるとき、同じ精神の知覚として帰属する。	未判定
+PartII/BridgeAxioms.lean:141#b12SameObjectPredecessorFixesMindQualification	II	II-B12	1	構造体の証明フィールド	類型未確定	接続※	同じ対象の先行観念を、精神を限定する同じ範囲に結ぶ。	未判定
+PartII/BridgeAxioms.lean:152#b13SensedBodySample	II	II-B13a	1	構造体の証明フィールド	類型未確定	接続※	内的な身体知覚の当の例に適用できる身体を与える。	未判定
+PartII/BridgeAxioms.lean:157#b13DifferentPrimaryObjectExcludesQuaMind	II	II-B13b	1	構造体の証明フィールド	類型未確定	接続※	異なる対象の第一性は、同じ精神のもとでの限定とは両立しないとする。	未判定
+PartII/BridgeAxioms.lean:16#b02DifferentExtendedModesShareAttribute	II	II-B2b	1	構造体の証明フィールド	類型未確定	哲学	異なる延長様態は一つの延長属性を共有するとする。	未判定
+PartII/BridgeAxioms.lean:160#b13ActualPrimaryTargetIsDirect	II	II-B13c	1	構造体の証明フィールド	類型未確定	接続※	精神を構成する第一の観念の現実の対象を、直接の対象とする。	未判定
+PartII/BridgeAxioms.lean:163#b13DirectObjectHasFiniteConstitutiveIdea	II	II-B13d	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	直接の対象に対応する、有限な構成的観念を置く。	未判定
+PartII/BridgeAxioms.lean:166#b13DistinctObjectHasPerceptuallyDisallowedEffect	II	II-B13e	1	構造体の証明フィールド	類型未確定	接続※	別の対象なら、精神の知覚範囲で許されない効果が生じるとする。	未判定
+PartII/BridgeAxioms.lean:172#b13cPrimaryIdeaAndSensedBodyConstituteHuman	II	II-B13c-a	1	構造体の証明フィールド	類型未確定	接続※	第一の観念と知覚された身体の一致を、人間の構成に結ぶ。	未判定
+PartII/BridgeAxioms.lean:19#b03ThoughtAndNatureConsequencesYieldComprehensiveCandidate	II	II-B3	1	構造体の証明フィールド	類型未確定	哲学	神の本性からの帰結を包括する観念の候補が、思惟属性のもとにあるとする。	未判定
+PartII/BridgeAxioms.lean:24#b04ComprehensiveIdeaInActualIntellect	II	II-B4a	1	構造体の証明フィールド	類型未確定	接続※	包括的観念の属する現実の知性を指定する。	未判定
+PartII/BridgeAxioms.lean:26#b04ComprehensiveScopeIsFixed	II	II-B4b	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	包括的観念が表す内容を、神自身と神の本性からの帰結に固定する。	未判定
+PartII/BridgeAxioms.lean:32#b04SameComprehensiveContentSeparatesIdeaTokens	II	II-B4c	1	構造体の証明フィールド	類型未確定	哲学	包括的内容の一致が、観念の数的同一性を保証するとする。	未判定
+PartII/BridgeAxioms.lean:35#b05ActualFormalIdeaIsAParticularThought	II	II-B5	1	構造体の証明フィールド	存在・網羅	接続※	現実の観念の形式的存在を個別の思惟様態に属させる。	未判定
+PartII/BridgeAxioms.lean:38#b06AssignedAttributeCorrespondsToConcept	II	II-B6a	1	構造体の証明フィールド	類型未確定	接続※	様態に割り当てた属性が、その様態の概念に含まれるとする。	未判定
+PartII/BridgeAxioms.lean:40#b06SelfConceivedAttributeExcludesOtherAttributeFromMode	II	II-B6b	1	構造体の証明フィールド	類型未確定	哲学	自己によって概念される属性を含む様態の概念から、異なる属性を排除する。	未判定
+PartII/BridgeAxioms.lean:43#b06AttributedModeHasFormalCauseQuaAttribute	II	II-B6c	1	構造体の証明フィールド	存在・網羅／因果・能動・様相	接続※	神による様態の現実存在の因果を、当の属性のもとでの形式因に限定する。	未判定
+PartII/BridgeAxioms.lean:46#b06AttributedCauseControlsAttributeOfConcept	II	II-B6d	1	構造体の証明フィールド	因果・能動・様相	接続※	属性としての形式的原因から、様態の概念にその属性が含まれるとする。	未判定
+PartII/BridgeAxioms.lean:48#b07AlignedKnowledgeYieldsIdeaOrder	II	II-B7a	1	構造体の証明フィールド	類型未確定	哲学	一致した対象の認識依存を観念間の順序に写す。	未判定
+PartII/BridgeAxioms.lean:51#b07IdeaOrderReflectsCausation	II	II-B7b	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相	哲学	一致した対象の観念間の順序に、対象側の因果を対応させる。	未判定
+PartII/BridgeAxioms.lean:59#b08FormalEssenceContainmentMatchesEssentialProduction	II	II-B8a	1	構造体の証明フィールド	語彙・意味・対象の接続	哲学	形式的本質の属性内での包含と、神による本質の産出を対応させる。	未判定
+PartII/BridgeAxioms.lean:62#b08ObjectiveContainmentMatchesLinkedIdeas	II	II-B8b	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	表象的包含を、包括的観念と個別観念の連関に同定する。	未判定
+PartII/BridgeAxioms.lean:66#b08DurationRequiresFurtherRepresentationalContent	II	II-B8c	1	構造体の証明フィールド	類型未確定	接続※	持続の表象には本質の表象以外の条件が要るとする。	未判定
+PartII/BridgeAxioms.lean:7#b01ThinkingHasAModalWitness	II	II-B1a	1	構造体の証明フィールド	存在・網羅	接続※	人間が現に思惟することから、思惟の現実の様態を取り出す。	未判定
+PartII/BridgeAxioms.lean:74#b09ActualSingularIdeaHasFiniteFormalMode	II	II-B9a	1	構造体の証明フィールド	類型未確定	接続※	現実の個物の観念の形式的様態を有限とする。	未判定
+PartII/BridgeAxioms.lean:76#b09PriorFiniteThoughtStateHasIdeaBearer	II	II-B9b	1	構造体の証明フィールド	類型未確定	接続※	先行する有限な思惟の状態に、同じ状態を担う観念を取る。	未判定
+PartII/BridgeAxioms.lean:85#b09cComprehensiveIdeaCoversFormallyOperatingOccurrence	II	II-B9c-a	1	構造体の証明フィールド	類型未確定	哲学	包括的観念が有限な個物の現実の作用の表象まで覆うとする。	未判定
+PartII/BridgeAxioms.lean:91#b09cOccurrenceHasCausalTarget	II	II-B9c-b	1	構造体の証明フィールド	因果・能動・様相	接続※	作用の表象に、当の個物を原因とする対象への因果を割り当てる。	未判定
+PartII/BridgeAxioms.lean:94#b09cCausalEdgeAndFormalPredecessorAlign	II	II-B9c-c	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相	接続※	対象側の因果辺と形式側の先行状態を、対応する同じ対象に揃える。	未判定
+PartII/II14.lean:19#b14AffectedInputIsOccurrence	II	II-B14a	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	外から作用を受けうることを、表象される出来事として表す。	未判定
+PartII/II14.lean:21#b14AffectingDispositionIsOccurrence	II	II-B14b	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	外の身体へ作用しうることを、表象される出来事として表す。	未判定
+PartII/II15.lean:11#b15PartsHaveDurationalAndEssentialWitnesses	II	II-B15b	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続	接続※	当の部分ごとに持続と本質を表す証人を同じ構成に置く。	未判定
+PartII/II15.lean:16#b15PartExertsConstitutiveCause	II	II-B15c	1	構造体の証明フィールド	因果・能動・様相	接続※	各部分が全体の構成に関する原因をなすとする。	未判定
+PartII/II15.lean:18#b15ContainmentAndConstitutiveOrderAreMereological	II	II-B15d	1	構造体の証明フィールド	類型未確定	接続※	観念の包含と構成の順序を部分・全体関係に結ぶ。	未判定
+PartII/II15.lean:9#b15RootRepresentsGodExistence	II	II-B15a	1	構造体の証明フィールド	存在・網羅	接続※	根に置いた包括的観念の対象を神の現実存在に固定する。	未判定
+PartII/II16.lean:11#b16KnowledgeDependenceYieldsContent	II	II-B16b	1	構造体の証明フィールド	因果・能動・様相	接続※	原因への認識依存から、観念が当の原因の本性を含むとする。	未判定
+PartII/II16.lean:14#b16AffectionMakesBodilyOccurrence	II	II-B16c	1	構造体の証明フィールド	類型未確定	接続※	当の変状を自己の身体の現実の出来事とする。	未判定
+PartII/II16.lean:8#b16ParticipantIsKnowledgeRelevantCause	II	II-B16a	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相	接続※	関与した身体を、当の観念に認識上必要な原因として扱う。	未判定
+PartII/II17II18.lean:21#b17OccurringAffectionUsesJointNature	II	II-B17a	1	構造体の証明フィールド	類型未確定	接続※	現にある変状に、自己の身体と外部身体の両方の本性が関与するとする。	未判定
+PartII/II17II18.lean:23#b17UnblockedInvolvingPerceptPresentsAsHere	II	II-B17b	1	構造体の証明フィールド	因果・能動・様相	接続※	妨げのない知覚において、関与する外部の対象が現在するかのように提示される。	未判定
+PartII/II17II18.lean:28#b17RepeatedSurfaceReplayRestoresTheSameKindOfAffection	II	II-B17c	1	構造体の証明フィールド	類型未確定	接続※	同じ表面の運動の再演が、同種の身体変状を回復するとする。	未判定
+PartII/II17II18.lean:40#b18ReplayOfOneCuesOtherDisposition	II	II-B18a	1	構造体の証明フィールド	類型未確定	接続※	一方の像の再演が共同する他方の傾向を喚起する。	未判定
+PartII/II17II18.lean:43#b18AssociatedPresentationIsRecall	II	II-B18b	1	構造体の証明フィールド	語彙・意味・対象の接続	接続	連合を通じた再提示を想起として読む。	未判定
+PartII/II19.lean:10#b19RenewingBodyProvidesLinkedRepresentation	II	II-B19a	1	構造体の証明フィールド	類型未確定	接続※	身体を更新する身体から、当の更新に結ばれる表象を得る。	未判定
+PartII/II19.lean:13#b19RenewalScopeNotMindAlone	II	II-B19b	1	構造体の証明フィールド	類型未確定	接続※	身体の更新を説明する観念の範囲を、精神だけを考察する範囲から区別する。	未判定
+PartII/II19.lean:17#b19DirectKnowledgeRequiresConstitutivePercept	II	II-B19c	1	構造体の証明フィールド	類型未確定	接続※	直接的な身体認識には、その身体を構成対象とする知覚が必要とする。	未判定
+PartII/II19.lean:20#b19ChannelsExhaustOwnBodyKnowledge	II	II-B19d	1	構造体の証明フィールド	存在・網羅	哲学	自己身体の認識経路が指定の経路で尽きるとする。	未判定
+PartII/II20II21.lean:14#b21ActualObjectAndPerceptionSupportFirstUnion	II	II-B21a	1	構造体の証明フィールド	類型未確定	接続※	現実の対象とその知覚が、身体と精神の最初の合一の記述を支える。	未判定
+PartII/II20II21.lean:19#b21PreservesSameUnionUnderOneLevelOfReflection	II	II-B21b	1	構造体の証明フィールド	類型未確定	哲学	一段階反省しても同じ合一関係が保たれるとする。	未判定
+PartII/II20II21.lean:8#b20ComprehensiveThoughtSuppliesReflectiveCandidate	II	II-B20	1	構造体の証明フィールド	類型未確定	哲学	神の包括的思惟から、当の精神を対象とする反省観念の候補を得る。	未判定
+PartII/II22II23.lean:11#b22ReflectiveScopeIsSameSubject	II	II-B22b	1	構造体の証明フィールド	類型未確定	接続※	反省段階でも、当の観念を把握する同じ主体に範囲を固定する。	未判定
+PartII/II22II23.lean:51#b23AlignedDirectScope	II	II-B23a	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	直接の自己認識を与えるものと、神を精神によって限定して考える範囲とを対応させる。	未判定
+PartII/II22II23.lean:53#b23SelfKnowledgeIsDirectOrThroughBodilyAffection	II	II-B23b	1	構造体の証明フィールド	存在・網羅	哲学	自己認識の経路は直接の認識と身体変状による認識で尽きるとする。	未判定
+PartII/II22II23.lean:7#b22AffectionPerceptHasActualReflectiveIdea	II	II-B22a	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続	接続※	変状の知覚に対応する現実の反省観念の存在を置く。	未判定
+PartII/II24II25.lean:20#b24NestedPartCanLeaveWithoutChangeOfComponentForm	II	II-B24a	1	構造体の証明フィールド	類型未確定	接続※	構成要素の形を失わずに、その内部の部分が離れうるとする。	未判定
+PartII/II24II25.lean:25#b24DivineIdeaOfPartHasFormalState	II	II-B24b	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	部分についての神の観念に、その同じ部分の形式的状態を対応させる。	未判定
+PartII/II24II25.lean:30#b24IndependentHistoryNotAvailableFromWhole	II	II-B24c	1	構造体の証明フィールド	因果・能動・様相	哲学	全体の観念からは各部分の独立の因果履歴を得られないとする。	未判定
+PartII/II24II25.lean:40#b25ExternalBodyHasIndependentlyCausedIdea	II	II-B25a	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相	接続※	外部身体を表す観念は、当の相互作用に限られない原因からも規定される。	未判定
+PartII/II24II25.lean:44#b25ExternalHistoryNotAvailableFromInteraction	II	II-B25b	1	構造体の証明フィールド	類型未確定	哲学	一つの相互作用からは、外部身体を規定する独立の履歴を十分には認識できない。	未判定
+PartII/II26II27.lean:11#b26CauseBelongsToBodilyAffectionHistory	II	II-B26b	1	構造体の証明フィールド	因果・能動・様相	接続※	表象された外部の原因を、当の身体変状に至る履歴の中に位置づける。	未判定
+PartII/II26II27.lean:18#b27BodyAsIndividualHasAlternativeCausalState	II	II-B27a	1	構造体の証明フィールド	因果・能動・様相	哲学	同じ変状が与えられても身体個体について別の因果状態が残るとする。	未判定
+PartII/II26II27.lean:22#b27AlternativeBodyExplanationNotGivenInTheAffection	II	II-B27b	1	構造体の証明フィールド	類型未確定	接続※	身体の個体としての別の説明は、当の変状の観念には与えられないとする。	未判定
+PartII/II26II27.lean:7#b26PresentedThingLinksToIdeaOfThisBody	II	II-B26a	1	構造体の証明フィールド	類型未確定	接続※	提示された対象と同じ自己身体の観念を、当の知覚経路で結ぶ。	未判定
+PartII/II28II29.lean:25#b28BodyAndExternalInvolvementAreConclusions	II	II-B28a	1	構造体の証明フィールド	因果・能動・様相	接続※	自己身体と外部身体の関与を、知覚の原因そのものではなく導かれる内容として区別する。	未判定
+PartII/II28II29.lean:28#b28ActualAffectionIncludesPartConclusions	II	II-B28b	1	構造体の証明フィールド	類型未確定	接続※	身体の現実の変状が、部分に関する帰結を含むとする。	未判定
+PartII/II28II29.lean:33#b28WholeIdeaBoundsAccessiblePartPremises	II	II-B28c	1	構造体の証明フィールド	類型未確定	接続※	変状全体の観念から、どの部分に関する前提が利用できるかを制約する。	未判定
+PartII/II28II29.lean:37#b28ConclusionWithoutPremiseNotClear	II	II-B28d	1	構造体の証明フィールド	類型未確定	哲学	結論だけがあり前提を明らかにできない認識を、判明でないとする。	未判定
+PartII/II28II29.lean:42#b29NecessaryBodyBasisAlsoRequiredReflectively	II	II-B29a	1	構造体の証明フィールド	類型未確定	接続※	第一の知覚に必要だった身体的根拠が反省にも必要とする。	未判定
+PartII/II28II29.lean:47#b29ReflectingPreservesBodyBasisAccess	II	II-B29b	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	反省の前後において、当の身体的根拠にアクセスできる範囲を対応させる。	未判定
+PartII/II30II31.lean:11#b30ChainHasDurationRelevantEdgeMissingFromPerspective	II	II-B30a	1	構造体の証明フィールド	因果・能動・様相	哲学	持続に関わる因果鎖には、その認識視点からは欠けている辺があるとする。	未判定
+PartII/II30II31.lean:20#b30DurationCauseIsRequired	II	II-B30b	1	構造体の証明フィールド	因果・能動・様相	接続※	正しい持続の認識には、それを規定する原因の認識を要するとする。	未判定
+PartII/II32ToII34.lean:10#b32DivineIdeaHasScopedCausalMatch	II	II-B32a	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相	接続※	神に帰属する観念を、当の対象を規定する範囲づけられた因果と揃える。	未判定
+PartII/II32ToII34.lean:13#b32DivineMatchedOrderYieldsAgreement	II	II-B32b	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相	接続※	神のもとで対応した因果と観念の順序から対象との一致を得る。	未判定
+PartII/II32ToII34.lean:16#b32AgreementIsSufficientForTruthOnDivineScope	II	II-B32c	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	神に帰属する範囲で、観念と対象の一致を真理の十分条件とする。	未判定
+PartII/II32ToII34.lean:18#b33PositiveErrorWouldHaveActualMode	II	II-B33a	1	構造体の証明フィールド	類型未確定	接続※	積極的な誤謬があるなら、現実の思惟の様態を伴うとする。	未判定
+PartII/II32ToII34.lean:20#b33AdmitPositiveCandidateToCompleteGodScope	II	II-B33b	1	構造体の証明フィールド	類型未確定	接続※	積極的に存立する候補を、神の完全な説明範囲に入れる。	未判定
+PartII/II32ToII34.lean:23#b33ErrorFormDisagreesWithItsObject	II	II-B33c	1	構造体の証明フィールド	類型未確定	接続※	仮に積極的な誤謬の形があれば、その対象と不一致になるとする。	未判定
+PartII/II32ToII34.lean:25#b34AdequateQuaMindBelongsToCompleteScope	II	II-B34	1	構造体の証明フィールド	類型未確定	接続※	精神について十全な観念を、神の完全な説明範囲に位置づける。	未判定
+PartII/II35ToII37.lean:20#b35FalsityPartition	II	II-B35a	1	構造体の証明フィールド	類型未確定	接続※	偽性を指定の欠如と対照される候補に分ける。	未判定
+PartII/II35ToII37.lean:23#b35FalseJudgmentNotPureIgnorance	II	II-B35b	1	構造体の証明フィールド	類型未確定	接続※	偽なる判断を、判断そのものがない純然たる無知と区別する。	未判定
+PartII/II35ToII37.lean:25#b36CompleteJudgmentUsesDivineIdea	II	II-B36a	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	全体の説明範囲にある判断を、神に帰属する観念で扱う。	未判定
+PartII/II35ToII37.lean:27#b36TrueIdeaInCompleteJudgmentExcludesFalsity	II	II-B36b	1	構造体の証明フィールド	類型未確定	接続※	神の完全な範囲で真なる観念は、そこを偽と判断することを排除する。	未判定
+PartII/II35ToII37.lean:29#b36NonDivineFalseJudgmentUsesParticularScope	II	II-B36c	1	構造体の証明フィールド	類型未確定	接続※	偽である有限の判断を、神の完全な説明とは異なる限定範囲に置く。	未判定
+PartII/II38ToII40.lean:100#b40ScopedDerivation	II	II-B40a	1	構造体の証明フィールド	類型未確定	接続※	前提と結論が同じ精神に属する導出の範囲を固定する。	未判定
+PartII/II38ToII40.lean:103#b40ConclusionRemainsInMind	II	II-B40b	1	構造体の証明フィールド	類型未確定	接続※	同じ精神のうちで前提から従う結論も、その精神に属するとする。	未判定
+PartII/II38ToII40.lean:105#b40IntrinsicMarksPreserved	II	II-B40c	1	構造体の証明フィールド	類型未確定	接続※	導出によって十全性の内的な標識が保たれるとする。	未判定
+PartII/II38ToII40.lean:12#b38InvariantFeatureCarriedInThisAffection	II	II-B38a	1	構造体の証明フィールド	類型未確定	接続※	不変の共通特徴が当の変状にも現れるとする。	未判定
+PartII/II38ToII40.lean:18#b38ProjectionOfFeaturePreservesAccessAndMarks	II	II-B38b	1	構造体の証明フィールド	存在・網羅	接続※	共通特徴だけを取り出しても、認識へのアクセスと特徴の標識が保たれるとする。	未判定
+PartII/II38ToII40.lean:24#b38cSharedExtensionGivesPartWholeFeature	II	II-B38ca	1	構造体の証明フィールド	類型未確定	接続※	共有された延長から、部分と全体に共通な特徴を得る。	未判定
+PartII/II38ToII40.lean:27#b38cAccessToAnAffectionThroughThisExtension	II	II-B38cb	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	自己身体と外部身体に共有される延長を通じて、この変状への認識経路を与える。	未判定
+PartII/II41II42.lean:25#b41IncompleteFalseJudgmentArisesFromFirstOrigin	II	II-B41a	1	構造体の証明フィールド	類型未確定	接続※	不完全な誤判断の起源を第一種の認識に結ぶ。	未判定
+PartII/II41II42.lean:27#b41ReasonOrIntuitionSuppliesAdequateAccessibleIdea	II	II-B41b	1	構造体の証明フィールド	類型未確定	接続※	理性または直観による認識から、利用可能な十全な観念を得る。	未判定
+PartII/II41II42.lean:30#b42DiscriminationRequiresAdequateAssessment	II	II-B42a	1	構造体の証明フィールド	類型未確定	接続※	真偽の識別には十全な評価が必要とする。	未判定
+PartII/II41II42.lean:32#b42AdequateDiscriminationExhaustsRationalAndIntuitiveRoutes	II	II-B42b	1	構造体の証明フィールド	存在・網羅	哲学	十全な識別の経路は理性と直観で尽きるとする。	未判定
+PartII/II41II42.lean:35#b42NoFirstOriginAloneSuffices	II	II-B42c	1	構造体の証明フィールド	類型未確定	接続※	第一種の認識だけでは識別に足りないとする。	未判定
+PartII/II43ToII45.lean:12#b43ReflectiveIdeaPreservesAdequacyAndScope	II	II-B43b	1	構造体の証明フィールド	類型未確定	接続※	反省観念にも十全性と認識範囲が保たれるとする。	未判定
+PartII/II43ToII45.lean:16#b43AccessibleTrueReflectionGivesCertainty	II	II-B43c	1	構造体の証明フィールド	類型未確定	接続※	反省のうちで真なる観念を利用できることを、確実性の認識に結ぶ。	未判定
+PartII/II43ToII45.lean:22#b44AgreementWithInvariantOrderIsRecognizedAsNecessary	II	II-B44a	1	構造体の証明フィールド	類型未確定	接続※	不変の秩序との一致を、必然として認識することに結ぶ。	未判定
+PartII/II43ToII45.lean:32#b45ActualModeHasAttributedEssenceIdea	II	II-B45a	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	現実の様態について当の属性のもとでその本質を表す観念を与える。	未判定
+PartII/II43ToII45.lean:35#b45KnowledgeOfEffectUnderAttributeInvolvesAttribute	II	II-B45b	1	構造体の証明フィールド	類型未確定	接続※	属性のもとでの効果の認識に、その属性の認識が含まれるとする。	未判定
+PartII/II43ToII45.lean:39#b45AttributeConveysDivineEssence	II	II-B45c	1	構造体の証明フィールド	類型未確定	接続※	属性を認識することから神の本質への認識を媒介する。	未判定
+PartII/II43ToII45.lean:9#b43TrueInUsIsAdequate	II	II-B43a	1	構造体の証明フィールド	類型未確定	接続※	私たちのうちにある真なる観念を、同じ主体について十全とする。	未判定
+PartII/II46ToII49.lean:12#b47AccessibleConcreteAffection	II	II-B47a	1	構造体の証明フィールド	類型未確定	接続※	神の認識に用いる具体的な変状への認識可能性を与える。	未判定
+PartII/II46ToII49.lean:15#b46AffectionPreservesDivineAspect	II	II-B46b	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	具体的な変状を表す観念に、神的側面が保たれるとする。	未判定
+PartII/II46ToII49.lean:58#b48OperationIsDeterminate	II	II-B48a	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相	接続※	当の意志の働きに規定された作用を対応させる。	未判定
+PartII/II46ToII49.lean:61#b48IndependentSourceHasNoExternalDeterminer	II	II-B48b	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	独立の意志を、外的規定因のない源泉として表す。	未判定
+PartII/II46ToII49.lean:64#b49JudgmentCoupledToOneConcept	II	II-B49a	1	構造体の証明フィールド	語彙・意味・対象の接続	接続※	判断が帰属する当の概念を一つに限定する。	未判定
+PartII/II46ToII49.lean:67#b49ConstitutiveActNotAnExtraMode	II	II-B49b	1	構造体の証明フィールド	類型未確定	哲学	その構成的な判断は観念に加わる別個の様態ではないとする。	未判定
+PartII/II46ToII49.lean:70#b49ConceptHasConstitutiveJudgment	II	II-B49c	1	構造体の証明フィールド	因果・能動・様相	哲学	観念を構成する働きとして、その観念に即した判断があるとする。	未判定
+PartII/II46ToII49.lean:9#b46EssenceIsCommonAtBothScales	II	II-B46a	1	構造体の証明フィールド	類型未確定	哲学	神の本質は、部分と全体の双方に共通に含まれるとする。	未判定
+PartIII/ActiveAffects.lean:14#commonChange	III	III-B57	1	構造体の証明フィールド	語彙・意味・対象の接続		同じ種類の感情を同一時点で比べるとき、二人の本質に同じ補正量を加えて反応を表す。	未判定
+PartIII/ActiveAffects.lean:33#b58AdequateEffectCanBeFeltAsJoy	III	III-B58a	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相		十全な観念を通じた能動に伴う、理解の喜びの具体例を得る。	未判定
+PartIII/ActiveAffects.lean:36#b58ConativeAdequateEffectCanBeDesire	III	III-B58b	1	構造体の証明フィールド	原因・評価から意図や行為へ／語彙・意味・対象の接続／因果・能動・様相		十全な観念を通じた能動と存続の努力から、理解に伴う欲望の具体例を得る。	未判定
+PartIII/ActiveAffects.lean:39#b59SadnessReducesCapacityAsPassion	III;IV	III-B59;IV-B64a	2	構造体の証明フィールド	因果・能動・様相		悲しみが起きている作用は、その同じ作用について受動であるとする。	未判定
+PartIII/AffectiveAssociation.lean:16#b14RecallOfCueReinstatesAffect	III	III-B14	1	構造体の証明フィールド	語彙・意味・対象の接続		かつて同時に経験した対象を思い出すと、結びついていた感情も再び生じるとする。	未判定
+PartIII/AffectiveAssociation.lean:189#kindOnRecurrence	III	III-B15a	1	定理の引数	原因・評価から意図や行為へ		再来した感情を、対象の場面で指定した喜び・悲しみ・欲望のいずれかに分類する。	未判定
+PartIII/AffectiveAssociation.lean:78#attributedThroughAssociation	III	III-B15b	1	構造体の証明フィールド	類型未確定		直接の作用因でない手がかりが、連合によって感情を呼び起こすとする。	未判定
+PartIII/AffectiveAssociation.lean:82#noticeAssociatedSource	III	III-B15c	1	構造体の証明フィールド	因果・能動・様相		連合した手がかりが感情を呼び起こすとき、その手がかりを外的原因と見なすとする。	未判定
+PartIII/AffectiveAssociation.lean:84#transferAlongSharedFeature	III	III-B16	1	構造体の証明フィールド	語彙・意味・対象の接続		同じ特徴を手がかりとする別の対象を想像するとき、感情を呼ぶ連合をその対象へ移す。	未判定
+PartIII/Agency.lean:12#b01ActualPerceptHasFormalExistence	III	III-B01a	1	構造体の証明フィールド	存在・網羅		知覚される観念には現実に存在する形式的様態があるとする。	未判定
+PartIII/Agency.lean:14#b01EffectOfIdeaModeIsSameMentalEffect	III	III-B01b	1	構造体の証明フィールド	語彙・意味・対象の接続		観念の様態から生じた作用を、観念を通じて精神に生じた同じ作用として扱う。	未判定
+PartIII/Agency.lean:17#b01AdequateIdeaSufficesInMind	III	III-B01c	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相		十全な観念の説明の十分性を、当の精神が同じ作用の十全原因であることにつなぐ。	未判定
+PartIII/Agency.lean:19#b01InadequateIdeaRequiresAdditionalScope	III	III-B01d	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相		非十全な観念に必要な追加の説明範囲を、当の精神が部分原因にとどまることにつなぐ。	未判定
+PartIII/Agency.lean:21#b01SufficiencyTransfersToSameEffect	III	III-B01c	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相		十全な観念の説明の十分性を、当の精神が同じ作用の十全原因であることにつなぐ。	未判定
+PartIII/Agency.lean:24#b01AdditionalScopeMakesCausePartial	III	III-B01d	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相		非十全な観念に必要な追加の説明範囲を、当の精神が部分原因にとどまることにつなぐ。	未判定
+PartIII/Agency.lean:32#b03ComposedPrimaryIdeaLocatesOrigin	III	III-B03	1	構造体の証明フィールド	類型未確定		身体の部分に関する観念から、精神の直接の作用を生じさせる観念を選ぶ。	未判定
+PartIII/Agency.lean:41#b02CrossEffectWouldUseBodyAttribute	III	III-B02	1	構造体の証明フィールド	因果・能動・様相		心身間の決定を仮定すると、作用の属する属性とは別の属性の形式原因を要するとする。	未判定
+PartIII/Agency.lean:45#b02ReverseEffectWouldUseThoughtAttribute	III	III-B02	1	構造体の証明フィールド	因果・能動・様相		心身間の決定を仮定すると、作用の属する属性とは別の属性の形式原因を要するとする。	未判定
+PartIII/Awareness.lean:11#b09EssenceProfilePersistsInBothKinds	III	III-B09a	1	構造体の証明フィールド	類型未確定		十全な観念の場合と非十全な観念の場合の両方で、同じ本質の存続の努力が働くとする。	未判定
+PartIII/Awareness.lean:15#b09SelfAwarenessTransfersToEffort	III	III-B09b	1	構造体の証明フィールド	語彙・意味・対象の接続		身体の変状を通じた自己認識が、自己の存続の努力の自覚にも及ぶとする。	未判定
+PartIII/Awareness.lean:24#b10ExclusionHasDestroyingObject	III	III-B10a	1	構造体の証明フィールド	存在・網羅		身体の現実存在を排除する観念が、当の身体を破壊するものを対象とするとする。	未判定
+PartIII/Awareness.lean:26#b10ScopedPerceptionWouldRequireCooccurrence	III	III-B10b	1	構造体の証明フィールド	類型未確定		その観念を当の精神が知覚すると仮定すると、身体とその破壊因の共存を要するとする。	未判定
+PartIII/Awareness.lean:29#b10PrimaryIdeaAndEffortExplainOpposition	III	III-B10c	1	構造体の証明フィールド	語彙・意味・対象の接続		身体を表す第一観念と精神の存続の努力によって、排除する観念との対立を説明する。	未判定
+PartIII/Awareness.lean:37#b11PreservesComparisonAndSupport	III	III-B11	1	構造体の証明フィールド	語彙・意味・対象の接続		身体の活動力の増減や促進・阻害の向きが、対応する精神の作用にも保たれるとする。	未判定
+PartIII/Conatus.lean:26#b04DefinitionAffirms	III	III-B04a	1	構造体の証明フィールド	存在・網羅		現に存在するものについて、その定義が当の本性を肯定するとする。	未判定
+PartIII/Conatus.lean:27#b04AffirmationPrecludesInternalDestruction	III	III-B04b	1	構造体の証明フィールド	因果・能動・様相		本性を肯定する定義と、内にある原因による自己破壊とを両立させない。	未判定
+PartIII/Conatus.lean:29#b05CooccurringDestroyerWouldDestroyFromWithin	III	III-B05	1	構造体の証明フィールド	類型未確定		共存すると仮定した破壊因を、双方が属する同じ主体の内的破壊因に帰着させる。	未判定
+PartIII/Conatus.lean:32#b06RepelsWhatWouldDestroy	III	III-B06a	1	構造体の証明フィールド	類型未確定		事物の力が、当の事物を破壊するものに対抗するとする。	未判定
+PartIII/Conatus.lean:35#b06PowerInOppositionManifestsPersistence	III	III-B06b	1	構造体の証明フィールド	存在・網羅／語彙・意味・対象の接続／因果・能動・様相		破壊因に対抗する力を、存在し続けようとする積極的な努力として扱う。	未判定
+PartIII/Conatus.lean:39#b07ActualEssenceIdentifiesEffectsOfThisNature	III	III-B07a	1	構造体の証明フィールド	語彙・意味・対象の接続		現実の本質に属する作用を、当の本性に固有の作用と同定する。	未判定
+PartIII/Conatus.lean:41#b07PowerWithThisDeterminateNatureHasSameEffect	III	III-B07b	1	構造体の証明フィールド	類型未確定		同じ本性によって定まる力と存続の努力とが、同じ作用に至るとする。	未判定
+PartIII/Conduct.lean:16#c28PositiveImaginationFavorsPresentation	III	III-B28a	1	構造体の証明フィールド	因果・能動・様相		喜びとその原因の観念から、その対象が現前することを好むとする。	未判定
+PartIII/Conduct.lean:18#c28PresentationalEffortCoordinatesWithPractice	III	III-B28b	1	構造体の証明フィールド	原因・評価から意図や行為へ		対象の現前を好むことから、それを実際にもたらそうとする意図へ進む。	未判定
+PartIII/Conduct.lean:21#c28TryingForLossOfImageAimsAtRemoval	III	III-B28c	1	構造体の証明フィールド	原因・評価から意図や行為へ		憎むものが消えるという像と手段の表象から、その対象を除く意図へ進む。	未判定
+PartIII/Conduct.lean:24#c29ActAssessedThroughModeledAffect	III	III-B29a	1	構造体の証明フィールド	語彙・意味・対象の接続		相手がある行為に抱くと想像した感情を、その行為に対する自分の評価に移す。	未判定
+PartIII/Conduct.lean:27#c29NegativeAssessmentWithholdsAction	III	III-B29b	1	構造体の証明フィールド	原因・評価から意図や行為へ		相手が嫌がると想像した行為を、当人が差し控えようとする意図に結ぶ。	未判定
+PartIII/Conduct.lean:29#c30MediatedSelfAwarenessAttributesThisResponse	III	III-B30	1	構造体の証明フィールド	語彙・意味・対象の接続		模倣された感情を、自分が相手にその感情を与えたという帰属と結びつける。	未判定
+PartIII/Conflict.lean:16#b42ReciprocityOrGloryValuesAcknowledgment	III	III-B42a	1	構造体の証明フィールド	類型未確定		愛の返礼または栄誉を求める場面で、感謝を受けることを価値あるものと見なす。	未判定
+PartIII/Conflict.lean:19#b42IngratitudeImagesLossOfAcknowledgment	III	III-B42b	1	構造体の証明フィールド	類型未確定		相手が感謝しなかったと受け取ることから、期待した感謝がないという像を得る。	未判定
+PartIII/Conflict.lean:54#b45RepresentsBelovedAsSaddenedByHatred	III	III-B45	1	構造体の証明フィールド	因果・能動・様相		愛する相手が憎まれて悲しむと想像し、その悲しみの原因を第三者に帰す。	未判定
+PartIII/ImaginativeEffort.lean:27#b12SameEpisodeLinksCauseAndImage	III	III-B12a	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相		同一の想像場面で、身体側の作用、原因、変状の観念を対応づける。	未判定
+PartIII/ImaginativeEffort.lean:34#b12PersistenceFavorsPowerGain	III	III-B12b	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相		活動力を増す場面で働く存続の努力を、当の事物を思い描く傾向に結びつける。	未判定
+PartIII/ImaginativeEffort.lean:37#b13PossibleCounterimage	III	III-B13a	1	構造体の証明フィールド	因果・能動・様相		活動力を減らすものを想像する場面で、その現前を排除するための別の像を得る。	未判定
+PartIII/ImaginativeEffort.lean:40#b13CounterimageWouldBlock	III	III-B13b	1	構造体の証明フィールド	類型未確定		その別の像を思い出すと、当の対象が現前するという表象が遮られるとする。	未判定
+PartIII/ImaginativeEffort.lean:42#b13PersistenceFavorsRecall	III	III-B13c	1	構造体の証明フィールド	因果・能動・様相		存続の努力が、活動力を減らすものの現前を遮る像の想起へ向かうとする。	未判定
+PartIII/ImaginativeEffort.lean:46#b13AttemptToExcludeIsAversion	III	III-B13c-a	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相		対象の現前を退けようとする努力を、対象に対する忌避に結びつける。	未判定
+PartIII/Imitation.lean:14#b25FavorsPositiveImage	III	III-B25a	1	構造体の証明フィールド	語彙・意味・対象の接続		喜びをもたらす像へ向かうことを、その像の内容を肯定する努力に移す。	未判定
+PartIII/Imitation.lean:16#b25ExcludesNegativeImage	III	III-B25b	1	構造体の証明フィールド	語彙・意味・対象の接続		悲しみをもたらす像を退けることを、その像の内容を否定する努力に移す。	未判定
+PartIII/Imitation.lean:47#b27InvolvedSimilarNaturesHaveSimilarAffect	III	III-B27a	1	構造体の証明フィールド	類型未確定		身体の相似を含む同一の場面で、外の相手に似た感情がこちらにも生じるとする。	未判定
+PartIII/Imitation.lean:52#b27PresentingAffectRegistersItsMentalKind	III	III-B27b	1	構造体の証明フィールド	類型未確定		相手の感情をある場面で想像したとき、その感情の種別が当人の反応にも現れるとする。	未判定
+PartIII/Persistence.lean:11#b08FixedIntrinsicEndRequiresInternalDestroyer	III	III-B08a	1	構造体の証明フィールド	類型未確定		存続の努力に内在する固定の終期を仮定すると、内的な破壊因が要るとする。	未判定
+PartIII/Persistence.lean:14#b08AbsentLaterNeedsDestruction	III	III-B08b	1	構造体の証明フィールド	存在・網羅／因果・能動・様相		現に存在するものが後にいなくなるには、そのものを破壊する原因が要るとする。	未判定
+PartIII/Reciprocity.lean:31#b31ScopeAndSameObject	III	III-B31a	1	構造体の証明フィールド	語彙・意味・対象の接続		先行感情がない範囲で、相手がある対象に向けた態度を同じ対象への自分の態度へ移す。	未判定
+PartIII/Reciprocity.lean:35#b32ImitatedJoyMakesObjectDesirable	III	III-B32a	1	構造体の証明フィールド	原因・評価から意図や行為へ		相手の享受から生じた模倣の喜びを、自分もその対象を求める欲望に結ぶ。	未判定
+PartIII/Reciprocity.lean:38#b32ExclusiveAccessImaginedAsObstacle	III	III-B32b	1	構造体の証明フィールド	因果・能動・様相		自分も求める対象を相手だけが享受することを、妨げとその原因の像として受け取る。	未判定
+PartIII/Reciprocity.lean:41#b32RemovingTheObstacleConcernsHoldingNotPerson	III	III-B32c	1	構造体の証明フィールド	原因・評価から意図や行為へ／因果・能動・様相		相手の独占という妨げを、相手そのものでなく占有を妨げようとする意図に結ぶ。	未判定
+PartIII/Reciprocity.lean:44#b33LovePrioritizesBeloved	III	III-B33a	1	構造体の証明フィールド	類型未確定		愛する相手の像を、当人が優先して思い描くとする。	未判定
+PartIII/Reciprocity.lean:45#b33ScopedTransferToBelovedsJoy	III	III-B33b	1	構造体の証明フィールド	類型未確定		愛する相手の像を優先することから、その相手を喜ばせようとする努力に進む。	未判定
+PartIII/ReflectionAffects.lean:13#b52RecalledOtherShiftsAttention	III	III-B52	1	構造体の証明フィールド	類型未確定		連想で別のものを思い出す場合は、別の像へ移れない場合より対象を見る時間が短いとする。	未判定
+PartIII/ReflectionAffects.lean:44#b53SelfRecognitionAsActiveAdvance	III	III-B53a	1	構造体の証明フィールド	因果・能動・様相		自らの活動力を眺めることを、経験される活動力の増大に結ぶ。	未判定
+PartIII/ReflectionAffects.lean:46#b53GreaterDistinctnessStrengthensAdvance	III	III-B53b	1	構造体の証明フィールド	因果・能動・様相		自らの活動力をいっそう判明に眺めるほど、その増大が厳密に大きいとする。	未判定
+PartIII/ReflectionAffects.lean:64#b54WhatOwnNatureTriesAffirmsPower	III	III-B54	1	構造体の証明フィールド	因果・能動・様相		自らの本性に基づいて想像しようとするものは、自らの活動力を肯定するとする。	未判定
+PartIII/ReflectionAffects.lean:66#b55ImpotenceHasObstructedEffort	III	III-B55a	1	構造体の証明フィールド	因果・能動・様相		無力を想像するとき、活動力を肯定するものを思い描こうとする努力が妨げられているとする。	未判定
+PartIII/ReflectionAffects.lean:68#b55ObstructedPositiveEffortIsSadness	III	III-B55b	1	構造体の証明フィールド	因果・能動・様相		活動力を肯定しようとする努力を妨げられることを、当人の悲しみの発生に結ぶ。	未判定
+PartIII/Reversal.lean:10#reversalIntensity	III	III-B38	1	定義・尺度	尺度・順序／語彙・意味・対象の接続／因果・能動・様相		以前の愛の寄与と、現在の外的原因の寄与を加えて、反転後の反応の強さを表す。	未判定
+PartIII/Reversal.lean:31#compete	III	III-B39	1	定義・尺度	原因・評価から意図や行為へ		予想される損害を避ける力が追求の力より強い場合に、差し控えを選ぶ規則を置く。	未判定
+PartIII/Reversal.lean:49#b40OwnInnocenceLeavesOtherAsCause	III	III-B40a	1	構造体の証明フィールド	因果・能動・様相		自分が原因だとは思われず、相手だけが候補に残るとき、その相手に原因を帰す。	未判定
+PartIII/Reversal.lean:52#b40ImageOfDirectedHateTriggersGrief	III	III-B40b	1	構造体の証明フィールド	類型未確定		相手が自分を憎むと想像する場面から、自分に生じる悲しみを得る。	未判定
+PartIII/Reversal.lean:54#b41ImageOfDirectedLoveTriggersJoy	III	III-B41	1	構造体の証明フィールド	類型未確定		相手が自分を愛すると想像する場面から、自分に生じる喜びを得る。	未判定
+PartIII/SocialResponse.lean:14#b21BenefitCountsAsPreserving	III	III-B21a	1	構造体の証明フィールド	語彙・意味・対象の接続		相手が利益を受けたという像を、その相手が保存される像として扱う。	未判定
+PartIII/SocialResponse.lean:15#b21HarmCountsAsDestructive	III	III-B21b	1	構造体の証明フィールド	語彙・意味・対象の接続		相手が害を受けたという像を、その相手が損なわれる像として扱う。	未判定
+PartIII/SocialResponse.lean:16#b23PreservingImpedesExclusion	III	III-B23	1	構造体の証明フィールド	因果・能動・様相		憎む相手が保存される像は、その現前を退けたい努力を妨げるとする。	未判定
+PartIII/SocialResponse.lean:18#b22ImaginedCauseTransfersAttribution	III	III-B22	1	構造体の証明フィールド	因果・能動・様相		相手の喜びや悲しみの原因と見なした第三者に、自分の反応の原因も帰すとする。	未判定
+PartIII/Strength.lean:107#affectOrder	III	III-B37a	1	構造体の証明フィールド	類型未確定		同種の感情が強いほど、その努力に関連する力も厳密に大きくなるとする。	未判定
+PartIII/Strength.lean:108#effortOrder	III	III-B37b	1	構造体の証明フィールド	類型未確定		努力に関連する力が厳密に大きければ、そこから生じる努力も厳密に強いとする。	未判定
+PartIII/Strength.lean:17#b34GreaterReceptionAidsEffort	III	III-B34a	1	構造体の証明フィールド	類型未確定		より強く愛されるという想像に応じて、相手を喜ばせる努力への助けも増すとする。	未判定
+PartIII/Strength.lean:20#b34EffortOrder	III	III-B34a	1	構造体の証明フィールド	類型未確定		より強く愛されるという想像に応じて、相手を喜ばせる努力への助けも増すとする。	未判定
+PartIII/Strength.lean:23#b34SelfConsideration	III	III-B34b	1	構造体の証明フィールド	尺度・順序／語彙・意味・対象の接続		その努力への助けの差を、自分を眺める喜びの強さの差へ移す。	未判定
+PartIII/Strength.lean:25#b34SelfJoyOrder	III	III-B34b	1	構造体の証明フィールド	尺度・順序／語彙・意味・対象の接続		その努力への助けの差を、自分を眺める喜びの強さの差へ移す。	未判定
+PartIII/Strength.lean:28#b34NamesSelfJoyGlory	III	III-B34c	1	構造体の証明フィールド	因果・能動・様相		自分を原因と見て生じる喜びを、当の場面で栄誉と呼ぶ。	未判定
+PartIII/Strength.lean:51#b35AppetiteIsBlocked	III	III-B35a	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相		愛する者が競争者と結びつく像を、独占への欲求を妨げる悲しみとその原因に結ぶ。	未判定
+PartIII/Strength.lean:55#b35RivalEnjoymentCountsAsImaginedBenefit	III	III-B35b	1	構造体の証明フィールド	語彙・意味・対象の接続		競争者が愛する相手との結びつきを享受する像を、競争者の利益の像として扱う。	未判定
+PartIII/Strength.lean:76#b36OriginalCooccurrenceAssociatesPresentCircumstance	III	III-B36a	1	構造体の証明フィールド	語彙・意味・対象の接続		かつての享受を思い出すと、同時にあった事情が連合を通じて喜びを呼ぶとする。	未判定
+PartIII/Strength.lean:79#b36PromotingEveryCircumstanceFormsBundle	III	III-B36b	1	構造体の証明フィールド	原因・評価から意図や行為へ		かつての事情を一つずつ再現しようとする意図を、事情の組全体を望むことに結ぶ。	未判定
+PartIII/Strength.lean:82#b36cBundleAndAbsenceYieldLocalLoveAndLossImage	III	III-B36c	1	構造体の証明フィールド	類型未確定		望まれた事情が欠ける場合、その事情への愛と不在の像を同じ局所場面で得る。	未判定
+PartIII/TemporalAffect.lean:17#b18IsolatedTimeImageDoesNotChangeBodilyImageType	III	III-B18	1	構造体の証明フィールド	類型未確定		現在・過去・未来の標識だけを変え、ほかの像の介入を除けば、身体の像の型を保つとする。	未判定
+PartIII/TemporalAffect.lean:73#b19LovedImageIsFavored	III	III-B19a	1	構造体の証明フィールド	類型未確定		愛する対象があると想像することを、当人が好んで促すとする。	未判定
+PartIII/TemporalAffect.lean:74#b20HatedImageIsExcluded	III	III-B20a	1	構造体の証明フィールド	類型未確定		憎む対象については、その現前を退ける方向へ当人の努力が向かうとする。	未判定
+PartIII/TemporalAffect.lean:75#b19PreservationHelps	III	III-B19b	1	構造体の証明フィールド	因果・能動・様相		愛するものの保存の像は現前への努力を助け、破壊の像はそれを妨げるとする。	未判定
+PartIII/TemporalAffect.lean:76#b19DestructionImpedes	III	III-B19b	1	構造体の証明フィールド	因果・能動・様相		愛するものの保存の像は現前への努力を助け、破壊の像はそれを妨げるとする。	未判定
+PartIII/TemporalAffect.lean:77#b20DestructionHelpsExclusion	III	III-B20b	1	構造体の証明フィールド	因果・能動・様相		憎む対象の破壊の像が、その現前を退ける努力を助けるとする。	未判定
+PartIII/TemporalAffect.lean:78#helpfulImageIsPositive	III	III-B20c	1	構造体の証明フィールド	類型未確定		排除を助ける像が、当人にとって正の寄与を持つ感情を生じさせるとする。	未判定
+PartIV/Agreement.lean:20#b29PowerChangeUsesSameFormalAttribute	IV	IV-B29a	1	構造体の証明フィールド	因果・能動・様相		力の変化の形式原因	未判定
+PartIV/Agreement.lean:23#b29OneAttributeGivesARelevantCommonRespect	IV	IV-B29b	1	構造体の証明フィールド	類型未確定		同一属性を共通の観点へ	未判定
+PartIV/Agreement.lean:25#b29EvaluationRequiresAnActualPowerChange	IV	IV-B29a	1	構造体の証明フィールド	因果・能動・様相		力の変化の形式原因	未判定
+PartIV/Agreement.lean:27#b30HarmAtSharedRespectWouldSuppressItInternally	IV	IV-B30a	1	構造体の証明フィールド	類型未確定		内的な抑制に帰着	未判定
+PartIV/Agreement.lean:29#b30HarmAtRespectMakesTheTwoPowersContrary	IV	IV-B30b	1	構造体の証明フィールド	類型未確定		害を破壊と結ぶ	未判定
+PartIV/Agreement.lean:31#b31AgreementSharesTheSameRespect	IV	IV-B31a	1	構造体の証明フィールド	類型未確定		同じ観点を共有	未判定
+PartIV/Agreement.lean:35#b31AgreementTransportsConservationAtSameRespect	IV	IV-B31b	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相		保存の働きを移す	未判定
+PartIV/Agreement.lean:37#b31NotGoodAndNotBadExcludesConservation	IV	IV-B31c	1	構造体の証明フィールド	類型未確定		中立ならこの保存はない	未判定
+PartIV/Agreement.lean:39#b31cEvaluationHasRelevantWitness	IV	IV-B31ca	1	構造体の証明フィールド	類型未確定		評価の観点を選ぶ	未判定
+PartIV/Agreement.lean:41#b31cDisagreementIsDifferenceOrOpposition	IV	IV-B31cb	1	構造体の証明フィールド	類型未確定		対立すれば同じ観点では善でない	未判定
+PartIV/Agreement.lean:43#b31cOppositeNotGoodAtSameRespect	IV	IV-B31cb	1	構造体の証明フィールド	類型未確定		対立すれば同じ観点では善でない	未判定
+PartIV/CommonGood.lean:26#sharedAccess	IV	IV-B36a	1	定理の引数	類型未確定		同じ内容への共有アクセスの条件	未判定
+PartIV/CounterAffect.lean:10#b04SameProfileMakesFiniteExpression	IV	IV-B04a	1	構造体の証明フィールド	類型未確定		人間の作用の型から有限な神の表現へ	未判定
+PartIV/CounterAffect.lean:103#positivePreservesAndIsKnown	IV	IV-B08a	1	構造体の証明フィールド	類型未確定		有用性と知を伴う正の感情	未判定
+PartIV/CounterAffect.lean:104#negativeObstructsAndIsKnown	IV	IV-B08b	1	構造体の証明フィールド	因果・能動・様相		善を妨げると知る負の感情	未判定
+PartIV/CounterAffect.lean:12#b04StrongerExternalMeansVulnerability	IV	IV-B04b	1	構造体の証明フィールド	存在・網羅／因果・能動・様相		より強い外因から受動の実例へ	未判定
+PartIV/CounterAffect.lean:24#b05ExplanationNeedsExternalWitness	IV	IV-B05b	1	構造体の証明フィールド	存在・網羅		他への依存から具体的な外因を取り出す	未判定
+PartIV/CounterAffect.lean:26#b05SameEpisodeUsesRelativeForce	IV	IV-B05a;IV-B06a	2	構造体の証明フィールド	尺度・順序／因果・能動・様相		感情の強さ・増大・持続を原因との力関係で定める	未判定
+PartIV/CounterAffect.lean:31#b06GreaterCauseCanBeRealized	IV	IV-B06b	1	構造体の証明フィールド	因果・能動・様相		強い原因を感情として実現	未判定
+PartIV/CounterAffect.lean:42#b07ChangeRequiresStrongerOpposingBodilyState	IV	IV-B07a	1	構造体の証明フィールド	類型未確定		感情の抑制からより強い反対の身体変状へ	未判定
+PartIV/CounterAffect.lean:45#b07ThatStateYieldsSameCounteraffect	IV	IV-B07b	1	構造体の証明フィールド	類型未確定		身体変状とその観念を同じ反対感情に結ぶ	未判定
+PartIV/Evaluation.lean:130#seesSameGood	IV	IV-B51aa	1	定理の引数	語彙・意味・対象の接続		善い行為を喜びに結びつける条件	未判定
+PartIV/Evaluation.lean:22#b48BiasedErrorObstructs	IV	IV-B48a	1	構造体の証明フィールド	類型未確定		偏った誤評価から応答範囲の低下	未判定
+PartIV/Evaluation.lean:25#b49ApprovalCanBeTakenToHeart	IV	IV-B49a	1	構造体の証明フィールド	類型未確定		過大な称賛を受け取る条件	未判定
+PartIV/Evaluation.lean:27#b49InternalizationInflatesSelfAssessment	IV	IV-B49b	1	構造体の証明フィールド	尺度・順序		評価が自分の尺度に移る	未判定
+PartIV/Evaluation.lean:30#b50PityDirectlyDiminishes	IV	IV-B50a	1	構造体の証明フィールド	因果・能動・様相		同情は当人の力を減らす	未判定
+PartIV/Evaluation.lean:32#b50RationalAidDoesNotRequirePity	IV	IV-B50b	1	構造体の証明フィールド	類型未確定		理性的な援助	未判定
+PartIV/Evaluation.lean:33#b50CAvoidsThisPainWithoutAbandoningAid	IV	IV-B50ca	1	構造体の証明フィールド	類型未確定		援助を保って悲しみを避ける	未判定
+PartIV/Evaluation.lean:82#b51SameJoyIsAttributedToBenefactor	IV	IV-B51a	1	構造体の証明フィールド	類型未確定		喜びを恩人に帰す	未判定
+PartIV/Evaluation.lean:85#b51RationalOriginCompatible	IV	IV-B51a	1	構造体の証明フィールド	類型未確定		喜びを恩人に帰す	未判定
+PartIV/Excess.lean:14#b42BalancedKeepsForm	IV	IV-B42a	1	構造体の証明フィールド	類型未確定		形の保存から範囲の増進	未判定
+PartIV/Excess.lean:15#b42PervasiveSadnessLowersRange	IV	IV-B42b	1	構造体の証明フィールド	類型未確定		全身の悲しみが範囲を狭める	未判定
+PartIV/Excess.lean:19#b43PainCanRelieveSpecificExcess	IV	IV-B43b	1	構造体の証明フィールド	存在・網羅		痛みによる回復の証人と範囲回復	未判定
+PartIV/Excess.lean:53#localWitness	IV	IV-B43a	1	定理の引数	類型未確定		局部に集中する条件	未判定
+PartIV/Excess.lean:55#painWitness	IV	IV-B43b	1	定理の引数	存在・網羅		痛みによる回復の証人と範囲回復	未判定
+PartIV/Excess.lean:78#sameExternalCause	IV	IV-B44a	1	定理の引数	尺度・順序／因果・能動・様相		同じ外的原因への愛、過剰なら尺度が大きい	未判定
+PartIV/Excess.lean:80#compare	IV	IV-B44a	1	定理の引数	尺度・順序／因果・能動・様相		同じ外的原因への愛、過剰なら尺度が大きい	未判定
+PartIV/Freedom.lean:112#universalizes	IV	IV-B72a	1	定理の引数	類型未確定		不誠実を一般化すると合意が崩れる	未判定
+PartIV/Freedom.lean:126#keepsAgency	IV	IV-B73a	1	定理の引数	類型未確定		選択肢の維持	未判定
+PartIV/Freedom.lean:128#cooperativeOpportunity	IV	IV-B73b	1	定理の引数	類型未確定		協力による追加	未判定
+PartIV/Freedom.lean:22#representBad	IV	IV-B68a	1	定理の引数	類型未確定		悪の概念から当の悲しみの事例へ	未判定
+PartIV/Freedom.lean:24#correlative	IV	IV-B68b	1	定理の引数	類型未確定		善の概念があれば悪の概念もあるとする	未判定
+PartIV/Freedom.lean:38#b69WithdrawalThreshold	IV	IV-B69a	1	構造体の証明フィールド	類型未確定		退避と対処それぞれの閾値規約	未判定
+PartIV/Freedom.lean:39#b69FacingThreshold	IV	IV-B69a;IV-B69ca	2	構造体の証明フィールド	類型未確定		退避と対処それぞれの閾値規約	未判定
+PartIV/Freedom.lean:61#b70AvoidConditionalObligation	IV	IV-B70a	1	構造体の証明フィールド	類型未確定		強いる贈与を断る	未判定
+PartIV/Freedom.lean:64#b70NeedAllowsAcceptanceWithoutServility	IV	IV-B70b	1	構造体の証明フィールド	類型未確定		必要な援助は受ける	未判定
+PartIV/Freedom.lean:76#b71MutualPracticalConcernSecuresFriendship	IV	IV-B71a	1	構造体の証明フィールド	原因・評価から意図や行為へ		互いの善をめざすと友愛が成立	未判定
+PartIV/Freedom.lean:79#b71ReciprocalGoodWillMaximalOnThisScope	IV	IV-B71b	1	構造体の証明フィールド	尺度・順序		友愛を感謝の最大順位へ結ぶ	未判定
+PartIV/Freedom.lean:97#b72UniversalizingBadFaithUnderminesAgreement	IV	IV-B72a	1	構造体の証明フィールド	類型未確定		不誠実を一般化すると合意が崩れる	未判定
+PartIV/Freedom.lean:98#b72NondeceptiveAndAgreedCountsAsFaith	IV	IV-B72b	1	構造体の証明フィールド	類型未確定		合意を守り欺かないことが信義	未判定
+PartIV/HighestGood.lean:13#b28GodKnowableAndBeneficialHere	IV	IV-B28a	1	構造体の証明フィールド	類型未確定		神を知ることは善で、十全な作用を生む	未判定
+PartIV/HighestGood.lean:19#b28GodUnderstandingHasAdequateEffect	IV	IV-B28a	1	構造体の証明フィールド	類型未確定		神を知ることは善で、十全な作用を生む	未判定
+PartIV/HighestGood.lean:23#b28DependenceBoundsObjectRank	IV	IV-B28b	1	構造体の証明フィールド	尺度・順序／語彙・意味・対象の接続		依存の順序を比較に移す	未判定
+PartIV/HighestGood.lean:25#b28GoodComparisonRespectsUnderstandingRank	IV	IV-B28b	1	構造体の証明フィールド	尺度・順序／語彙・意味・対象の接続		依存の順序を比較に移す	未判定
+PartIV/HighestGood.lean:29#b28VirtueComparisonRespectsUnderstandingRank	IV	IV-B28b	1	構造体の証明フィールド	尺度・順序／語彙・意味・対象の接続		依存の順序を比較に移す	未判定
+PartIV/HostilityAndUncertainty.lean:20#b46ChoosesFeasibleNonRetaliation	IV	IV-B46a	1	構造体の証明フィールド	類型未確定		実行しうる寛大さを選ぶ	未判定
+PartIV/HostilityAndUncertainty.lean:23#b45HateAimsAtHarmToTheSamePerson	IV	IV-B45b	1	構造体の証明フィールド	原因・評価から意図や行為へ		同じ相手への害の意図	未判定
+PartIV/HostilityAndUncertainty.lean:24#b45HarmingTheOtherDisqualifiesHateItself	IV	IV-B45a	1	構造体の証明フィールド	原因・評価から意図や行為へ		害を目指す憎しみを評価する	未判定
+PartIV/HostilityAndUncertainty.lean:26#b45c1FamilySharesHarmfulAim	IV	IV-B45c1a	1	構造体の証明フィールド	原因・評価から意図や行為へ／語彙・意味・対象の接続		同じ有害な意図へ評価を移す	未判定
+PartIV/HostilityAndUncertainty.lean:27#b45c1HateEvaluationTransfersToSameAffect	IV	IV-B45c1a	1	構造体の証明フィールド	原因・評価から意図や行為へ／語彙・意味・対象の接続		同じ有害な意図へ評価を移す	未判定
+PartIV/HostilityAndUncertainty.lean:29#b45c2CivilCriteriaApplyToSameAim	IV	IV-B45c2a	1	構造体の証明フィールド	類型未確定		市民状態の規準	未判定
+PartIV/HostilityAndUncertainty.lean:64#b47HopeIncludesFearOfSameUncertainty	IV	IV-B47b	1	構造体の証明フィールド	類型未確定		同じ不確実性に属する悲しみ	未判定
+PartIV/HostilityAndUncertainty.lean:66#b47FearReducesRange	IV	IV-B47a	1	構造体の証明フィールド	類型未確定		害を含むものは純粋な善ではない	未判定
+PartIV/HostilityAndUncertainty.lean:68#b47FearIsSadAspectOfHope	IV	IV-B47b	1	構造体の証明フィールド	類型未確定		同じ不確実性に属する悲しみ	未判定
+PartIV/HostilityAndUncertainty.lean:70#b47FearIsOwnSadAspect	IV	IV-B47b	1	構造体の証明フィールド	類型未確定		同じ不確実性に属する悲しみ	未判定
+PartIV/JudgmentAndAction.lean:101#joy	IV	IV-B58a	1	定理の引数	類型未確定		誉められる見込みをもつ善い行いの喜び	未判定
+PartIV/JudgmentAndAction.lean:117#b59RationalRouteFromAvailability	IV	IV-B59ab;IV-B59b	2	構造体の証明フィールド	存在・網羅／原因・評価から意図や行為へ		同じ行いの実行可能性と目的から理性的な動機へ	未判定
+PartIV/JudgmentAndAction.lean:119#b59SadnessNotSourceOfOperativePower	IV	IV-B59a	1	構造体の証明フィールド	存在・網羅		場合別の実行可能性	未判定
+PartIV/JudgmentAndAction.lean:121#b59NarrowingJoyNotSourceOfOperativePower	IV	IV-B59a	1	構造体の証明フィールド	存在・網羅		場合別の実行可能性	未判定
+PartIV/JudgmentAndAction.lean:123#b59AdequateJoyPreservesSameOperation	IV	IV-B59a	1	構造体の証明フィールド	存在・網羅		場合別の実行可能性	未判定
+PartIV/JudgmentAndAction.lean:125#b59RationalAppetiteMayRetainSameOperation	IV	IV-B59a	1	構造体の証明フィールド	存在・網羅		場合別の実行可能性	未判定
+PartIV/JudgmentAndAction.lean:129#endOK	IV	IV-B59b	1	定理の引数	存在・網羅／原因・評価から意図や行為へ		同じ行いの実行可能性と目的から理性的な動機へ	未判定
+PartIV/JudgmentAndAction.lean:141#fit	IV	IV-B59aa	1	定理の引数	原因・評価から意図や行為へ		同じ動作と理性的な目的を結ぶ	未判定
+PartIV/JudgmentAndAction.lean:142#available	IV	IV-B59ab	1	定理の引数	存在・網羅		別証明の実行可能性を受けて理性的な動機へ	未判定
+PartIV/JudgmentAndAction.lean:15#b56MaximallyMistakenMissesPracticalBasis	IV	IV-B56a	1	構造体の証明フィールド	類型未確定		自己の誤認から反省知の欠如へ	未判定
+PartIV/JudgmentAndAction.lean:20#b56LackOfBasisBlocksReflexiveKnowledge	IV	IV-B56a	1	構造体の証明フィールド	類型未確定		自己の誤認から反省知の欠如へ	未判定
+PartIV/JudgmentAndAction.lean:50#maximal	IV	IV-B56b	1	定理の引数	類型未確定		徳の欠如から最大の無力へ	未判定
+PartIV/JudgmentAndAction.lean:63#preservesOrder	IV	IV-B56ca	1	定理の引数	尺度・順序		感情に左右されやすさの順位を保存	未判定
+PartIV/JudgmentAndAction.lean:70#correction	IV	IV-B56sa	1	定理の引数	尺度・順序		感情の強さから訂正しやすさへ	未判定
+PartIV/JudgmentAndAction.lean:91#positive	IV	IV-B57a	1	定理の引数	類型未確定		追従を快く思う条件	未判定
+PartIV/JudgmentAndAction.lean:93#negative	IV	IV-B57b	1	定理の引数	類型未確定		訂正を拒む場合	未判定
+PartIV/JudgmentAndAction.lean:95#resists	IV	IV-B57b	1	定理の引数	類型未確定		訂正を拒む場合	未判定
+PartIV/Presence.lean:101#recallReducesExclusion	IV	IV-B13a	1	定理の引数	類型未確定		記憶により排除量が低い	未判定
+PartIV/Presence.lean:103#fixed	IV	IV-B13a	1	定理の引数	類型未確定		記憶により排除量が低い	未判定
+PartIV/Presence.lean:38#link	IV	IV-B09a	1	定理の引数	類型未確定		現前と排除量を結ぶ条件	未判定
+PartIV/Presence.lean:40#fixed	IV	IV-B09a	1	定理の引数	類型未確定		現前と排除量を結ぶ条件	未判定
+PartIV/Presence.lean:51#fixed	IV	IV-B10a	1	定理の引数	語彙・意味・対象の接続		距離を排除量と対応させる	未判定
+PartIV/Presence.lean:53#nearBias	IV	IV-B10a	1	定理の引数	語彙・意味・対象の接続		距離を排除量と対応させる	未判定
+PartIV/Presence.lean:54#farBias	IV	IV-B10a	1	定理の引数	語彙・意味・対象の接続		距離を排除量と対応させる	未判定
+PartIV/Presence.lean:70#contextToExclusion	IV	IV-B11a	1	定理の引数	類型未確定		必然と見ると排除量が低い	未判定
+PartIV/Presence.lean:74#fixed	IV	IV-B11a	1	定理の引数	類型未確定		必然と見ると排除量が低い	未判定
+PartIV/Presence.lean:82#moreSupport	IV	IV-B12a	1	定理の引数	類型未確定		可能性を支えの増加に結ぶ	未判定
+PartIV/Presence.lean:85#fixedExclusion	IV	IV-B12a	1	定理の引数	類型未確定		可能性を支えの増加に結ぶ	未判定
+PartIV/RationalDesire.lean:18#b60KeepsTheLocalPattern	IV	IV-B60a	1	構造体の証明フィールド	類型未確定		局所状態を保つ	未判定
+PartIV/RationalDesire.lean:20#b60ScopeCanExcludeAvailableWholeGood	IV	IV-B60b	1	構造体の証明フィールド	類型未確定		全体により良い案を取れる	未判定
+PartIV/RationalDesire.lean:46#rationalProfile	IV	IV-B61b	1	定理の引数	類型未確定		理性的由来を自己の力・保存・効用に結ぶ	未判定
+PartIV/RationalDesire.lean:48#fit	IV	IV-B61a	1	定理の引数	原因・評価から意図や行為へ		徳ある作用の要求は同じ目的での力以内	未判定
+PartIV/ReasonAndDesire.lean:14#b15InformedDesireLimitedByOwnPower	IV	IV-B15c	1	構造体の証明フィールド	原因・評価から意図や行為へ		情報に基づく欲望の上限は当人自身の力	未判定
+PartIV/ReasonAndDesire.lean:16#b15PowerfulPassionYieldsEffectiveContraryDesire	IV	IV-B15a	1	構造体の証明フィールド	原因・評価から意図や行為へ／語彙・意味・対象の接続／因果・能動・様相		外因の力を反対欲望へ移す	未判定
+PartIV/ReasonAndDesire.lean:19#b15DominatingContraryDesireRestrains	IV	IV-B15b	1	構造体の証明フィールド	類型未確定		優越から抑制へ	未判定
+PartIV/SelfEvaluation.lean:14#b52RationalSelfStudyCanBeFelt	IV	IV-B52a	1	構造体の証明フィールド	類型未確定		理性的な自己の観察に伴う喜び	未判定
+PartIV/SelfEvaluation.lean:16#b52AllCandidateModesComparable	IV	IV-B52b	1	構造体の証明フィールド	尺度・順序		各候補の判明さが比較でき、候補の判明さは基準以下。同程度なら同順位	未判定
+PartIV/SelfEvaluation.lean:18#b52SameClaritySameRank	IV	IV-B52b	1	構造体の証明フィールド	尺度・順序		各候補の判明さが比較でき、候補の判明さは基準以下。同程度なら同順位	未判定
+PartIV/SelfEvaluation.lean:24#bound	IV	IV-B52b	1	定理の引数	尺度・順序		各候補の判明さが比較でき、候補の判明さは基準以下。同程度なら同順位	未判定
+PartIV/SelfEvaluation.lean:25#strict	IV	IV-B52c	1	定理の引数	類型未確定		理性に由来しない候補の判明さは基準未満	未判定
+PartIV/SelfEvaluation.lean:51#passFromSadness	IV	IV-B53a	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相		悲しみから受動への対応	未判定
+PartIV/SelfEvaluation.lean:53#rationalSourceActs	IV	IV-B53c	1	構造体の証明フィールド	因果・能動・様相		理性的由来なら能動	未判定
+PartIV/SelfEvaluation.lean:54#b53HumilityContemplatesObstruction	IV	IV-B53b	1	構造体の証明フィールド	因果・能動・様相		謙卑は無力を想像する	未判定
+PartIV/SelfEvaluation.lean:55#b54RegretHasEarlierImpulseAndLaterSadness	IV	IV-B54a	1	構造体の証明フィールド	原因・評価から意図や行為へ		欲望への屈服と後の悲しみ	未判定
+PartIV/SocialAgreement.lean:17#b33ResponseDifferenceInScope	IV	IV-B33a	1	構造体の証明フィールド	語彙・意味・対象の接続		反応差を相違する観点へ移す	未判定
+PartIV/SocialAgreement.lean:20#b33TemporalResponseDifferenceInScope	IV	IV-B33a	1	構造体の証明フィールド	語彙・意味・対象の接続		反応差を相違する観点へ移す	未判定
+PartIV/SocialAgreement.lean:22#b34PossessionAndLossFixTheOpposingRespect	IV	IV-B34a	1	構造体の証明フィールド	類型未確定		占有と喪失から害の観点を特定	未判定
+PartIV/SocialAgreement.lean:28#b35RationalLifeIssuesInCommonKindOfGood	IV	IV-B35b	1	構造体の証明フィールド	類型未確定		理性から共通の善を選ぶ	未判定
+PartIV/SocialAgreement.lean:31#b35AgreementTransfersFromSameGoodToItsSource	IV	IV-B35a	1	構造体の証明フィールド	語彙・意味・対象の接続		共通の善から相手へ一致を移す	未判定
+PartIV/SocialAgreement.lean:34#b35c1RationalCounterpartMaximizesAgreement	IV	IV-B35c1a	1	構造体の証明フィールド	類型未確定		理性的な相手が一致を最大化	未判定
+PartIV/SocialAgreement.lean:37#b35c2VirtueExtensionImprovesJointAgreement	IV	IV-B35c2a	1	構造体の証明フィールド	尺度・順序／語彙・意味・対象の接続		徳・力・一致の順位を移す	未判定
+PartIV/TemporalReason.lean:100#b65GreaterValueDecidesInMatchedChoice	IV	IV-B65a	1	構造体の証明フィールド	尺度・順序		比較可能な選択で大きい価値を採る	未判定
+PartIV/TemporalReason.lean:110#bundleDominates	IV	IV-B65ca	1	定理の引数	類型未確定		負担を含む案の優位	未判定
+PartIV/TemporalReason.lean:116#matchedP	IV	IV-B66a	1	定理の引数	類型未確定		同じ案の価値を時点間で一致させる	未判定
+PartIV/TemporalReason.lean:124#additionInvest	IV	IV-B66ca	1	定理の引数	尺度・順序		案ごとの差引価値	未判定
+PartIV/TemporalReason.lean:125#additionOther	IV	IV-B66ca	1	定理の引数	尺度・順序		案ごとの差引価値	未判定
+PartIV/TemporalReason.lean:16#b62MatchedContentHasOneCode	IV	IV-B62b	1	構造体の証明フィールド	類型未確定		同じ内容コード	未判定
+PartIV/TemporalReason.lean:17#b62AdequateViewsHaveOneDegreeOfCertitude	IV	IV-B62c	1	構造体の証明フィールド	尺度・順序		比較条件の下で同じ確実さ	未判定
+PartIV/TemporalReason.lean:21#b62RationalAspectDependsOnContentAndCertitude	IV	IV-B62a	1	構造体の証明フィールド	類型未確定		応答は内容と確実さで決まる	未判定
+PartIV/TemporalReason.lean:44#sameMotive	IV	IV-B63a	1	定理の引数	因果・能動・様相		この恐れが理性的動機とされるなら、その同一作用は能動でなければならない	未判定
+PartIV/TemporalReason.lean:86#b63cGoodIsDirectTarget	IV	IV-B63ca	1	構造体の証明フィールド	原因・評価から意図や行為へ		善が欲望の直接の対象	未判定
+PartIV/TemporalReason.lean:87#b63cAvoidanceFollowsFromSamePursuit	IV	IV-B63cb	1	構造体の証明フィールド	原因・評価から意図や行為へ		その追求が悪を防ぐ条件	未判定
+PartIV/TemporalReason.lean:91#incidental	IV	IV-B63cb	1	定理の引数	原因・評価から意図や行為へ		その追求が悪を防ぐ条件	未判定
+PartIV/TruthAndPassion.lean:12#b01PositiveAspectHasDivineReading	IV	IV-B01a	1	構造体の証明フィールド	語彙・意味・対象の接続		神への帰属	未判定
+PartIV/TruthAndPassion.lean:14#b01TruthAloneWouldSuppressItsOwnBearer	IV	IV-B01b	1	構造体の証明フィールド	類型未確定		消去を自己破壊として読む	未判定
+PartIV/TruthAndPassion.lean:22#b02PartialCausationRequiresOtherNature	IV	IV-B02a	1	構造体の証明フィールド	因果・能動・様相		部分原因から他への依存	未判定
+PartIV/Understanding.lean:17#b25ForeignEndWouldNotIssueFromSameEssence	IV	IV-B25a	1	構造体の証明フィールド	原因・評価から意図や行為へ		外から与えられた目的では説明できない	未判定
+PartIV/Understanding.lean:22#b26RationalUsefulnessBelongsToSomePreservativeEffort	IV	IV-B26a	1	構造体の証明フィールド	類型未確定		有用性を評価した場面を選ぶ	未判定
+PartIV/Understanding.lean:25#b26InThisScopeNotContributingWouldMakeItAnUltimateEnd	IV	IV-B26b	1	構造体の証明フィールド	原因・評価から意図や行為へ		非寄与なら外部の最終目的	未判定
+PartIV/Understanding.lean:28#b27GoodCertifiedByAdequateEvaluation	IV	IV-B27a	1	構造体の証明フィールド	類型未確定		同じ対象の十全な評価	未判定
+PartIV/Understanding.lean:30#b27GoodEvaluationPreservesSameTarget	IV	IV-B27a	1	構造体の証明フィールド	類型未確定		同じ対象の十全な評価	未判定
+PartIV/Understanding.lean:32#b27ObstructionInheritedOnlyForSpecifiedBenefit	IV	IV-B27b	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相		妨げを移す	未判定
+PartIV/Utility.lean:14#b37RationalPartnerBenefitExtendsSameGood	IV	IV-B37a	1	構造体の証明フィールド	類型未確定		同じ善を相手に欲する	未判定
+PartIV/Utility.lean:18#b37StrengthIsSameEpisodesResponse	IV	IV-B37b	1	構造体の証明フィールド	尺度・順序／原因・評価から意図や行為へ／語彙・意味・対象の接続		同じ欲望の強さに対応させる	未判定
+PartIV/Utility.lean:59#sharedAim	IV	IV-B37aa	1	定理の引数	原因・評価から意図や行為へ		共有への意図	未判定
+PartIV/Utility.lean:75#b38ResponseRangeGivesPerceptualRange	IV	IV-B38b	1	構造体の証明フィールド	語彙・意味・対象の接続		身体の応答範囲を知覚へ移す	未判定
+PartIV/Utility.lean:77#b38BetterPerceptionGivesBenefitHere	IV	IV-B38a	1	構造体の証明フィールド	尺度・順序／語彙・意味・対象の接続		知覚の比較を有用性へ移す	未判定
+PartIV/Utility.lean:79#b39PreservedFormHasBroaderRange	IV	IV-B39a;IV-B42a	2	構造体の証明フィールド	類型未確定		形の保存	未判定
+PartIV/Utility.lean:81#b39ReplacedFormHasNarrowerRange	IV	IV-B39b	1	構造体の証明フィールド	類型未確定		形の置換	未判定
+PartIV/Virtue.lean:28#b20VirtueOrderPreservesCapacityOrder	IV	IV-B20a	1	構造体の証明フィールド	尺度・順序／語彙・意味・対象の接続		保存する力の差を徳の順位に移す	未判定
+PartIV/Virtue.lean:30#b20NeglectShowsImpotence	IV	IV-B20b	1	構造体の証明フィールド	類型未確定		自分の保存を怠ることから無力へ	未判定
+PartIV/Virtue.lean:31#b21DesiringWellExpressesActualEssence	IV	IV-B21b	1	構造体の証明フィールド	原因・評価から意図や行為へ		よく生きたいという欲望を現実の本質に結ぶ	未判定
+PartIV/Virtue.lean:33#b21SameEndInPersistentEffort	IV	IV-B21a	1	構造体の証明フィールド	原因・評価から意図や行為へ		よく生きる目的が存続の努力にも現れる	未判定
+PartIV/Virtue.lean:35#b22EssenceCannotPrecedeItself	IV	IV-B22b	1	構造体の証明フィールド	類型未確定		自己に先行しない	未判定
+PartIV/Virtue.lean:36#b22VirtueUsesThisEssence	IV	IV-B22a	1	構造体の証明フィールド	類型未確定		徳の由来	未判定
+PartIV/Virtue.lean:37#b22PriorityWouldTransferToSameEssence	IV	IV-B22c	1	構造体の証明フィールド	類型未確定		先行の移送	未判定
+PartIV/Virtue.lean:39#b22cVirtueIsAnInstanceOfLivingWell	IV	IV-B22ca	1	構造体の証明フィールド	因果・能動・様相		徳をよく生きる働きの一例とする	未判定
+PartIV/Virtue.lean:40#b22cLivingDesireSuppliesUtilityBasis	IV	IV-B22cb	1	構造体の証明フィールド	原因・評価から意図や行為へ		よく生きる欲望が効用の基礎を与える	未判定
+PartIV/Virtue.lean:42#b23PartialEffectNotThroughOwnLaws	IV	IV-B23a	1	構造体の証明フィールド	因果・能動・様相		受動の範囲	未判定
+PartIV/Virtue.lean:43#b23AdequateAgencySatisfiesOwnLaws	IV	IV-B23b;IV-B24b	2	構造体の証明フィールド	因果・能動・様相		十全な原因による作用は自己の法則だけで説明できる	未判定
+PartIV/Virtue.lean:46#b24AdequateProximateOriginIsRational	IV	IV-B24a	1	構造体の証明フィールド	類型未確定		徳から理性・生・保存	未判定
+PartIV/Virtue.lean:47#b24ThisAgencyCountsAsLivingAndPreservation	IV	IV-B24a	1	構造体の証明フィールド	類型未確定		徳から理性・生・保存	未判定
+PartIV/Virtue.lean:49#b24RationalOriginSufficesForThisEffect	IV	IV-B24c	1	構造体の証明フィールド	因果・能動・様相		理性の起源から能動	未判定
+PartIV/Virtue.lean:59#positive	IV	IV-B19b	1	定理の引数	語彙・意味・対象の接続／因果・能動・様相		善と判断することから喜びと原因の帰属へ	未判定
+PartIV/Virtue.lean:61#negative	IV	IV-B19d	1	定理の引数	類型未確定		悪と判断することから憎しみと除去の表象へ	未判定
+PartIV/Virtue.lean:64#seek	IV	IV-B19a	1	定理の引数	原因・評価から意図や行為へ		促そうとする意図を善の追求に結ぶ	未判定
+PartIV/Virtue.lean:65#avoid	IV	IV-B19c	1	定理の引数	原因・評価から意図や行為へ		除こうとする意図を悪の回避に結ぶ	未判定
+PartV/AffectStrength.lean:10#contingentBelowNecessary	V	V-B05a	1	定理の引数	語彙・意味・対象の接続		感情の基準値を正に固定し、必然・可能・偶然・単純像の帰属の重みを比べる	未判定
+PartV/AffectStrength.lean:105#canOrder	V	V-B10a	1	定理の引数	類型未確定		この観念の連結を作れる条件	未判定
+PartV/AffectStrength.lean:21#deconcentrates	V	V-B06a	1	定理の引数	語彙・意味・対象の接続／因果・能動・様相		原因をたどった後は単一原因への帰属の重みが小さい	未判定
+PartV/AffectStrength.lean:34#rationalStable	V	V-B07a	1	定理の引数	類型未確定		理性的な行いは後の時点でも変わらない	未判定
+PartV/AffectStrength.lean:39#combinedForce	V	V-B08a	1	定義・尺度	因果・能動・様相		原因の合力は総和であり、追加の寄与は正である	未判定
+PartV/AffectStrength.lean:41#adds	V	V-B08a	1	定理の引数	因果・能動・様相		原因の合力は総和であり、追加の寄与は正である	未判定
+PartV/AffectStrength.lean:54#response	V	V-B8sa	1	定理の引数	尺度・順序		同じ観点で応答が厳密に増加する	未判定
+PartV/AffectStrength.lean:67#lessHarm	V	V-B09a	1	定理の引数	因果・能動・様相		注意の範囲が広がると害が減り、受動も減る	未判定
+PartV/AffectStrength.lean:68#lessPassivity	V	V-B09a	1	定理の引数	因果・能動・様相		注意の範囲が広がると害が減り、受動も減る	未判定
+PartV/AffectStrength.lean:8#strength	V	V-B05a	1	定理の引数	語彙・意味・対象の接続		感情の基準値を正に固定し、必然・可能・偶然・単純像の帰属の重みを比べる	未判定
+PartV/AffectStrength.lean:9#necessaryBelowPlain	V	V-B05a	1	定理の引数	語彙・意味・対象の接続		感情の基準値を正に固定し、必然・可能・偶然・単純像の帰属の重みを比べる	未判定
+PartV/AffectStrength.lean:9#possibleBelowNecessary	V	V-B05a	1	定理の引数	語彙・意味・対象の接続		感情の基準値を正に固定し、必然・可能・偶然・単純像の帰属の重みを比べる	未判定
+PartV/AffectUnderstanding.lean:12#bodilyLocalizesCause	V	V-B01a	1	構造体の証明フィールド	語彙・意味・対象の接続		局所関係と共通関係の対応	未判定
+PartV/AffectUnderstanding.lean:13#mentalLocalizesConnection	V	V-B01a	1	構造体の証明フィールド	語彙・意味・対象の接続		局所関係と共通関係の対応	未判定
+PartV/AffectUnderstanding.lean:35#sameEffect	V	V-B03a	1	定理の引数	語彙・意味・対象の接続／因果・能動・様相		反省の観念を同じ作用の原因へ移す	未判定
+PartV/AffectUnderstanding.lean:49#relevant	V	V-B04a	1	定理の引数	語彙・意味・対象の接続		当の身体変状が共通の性質を介して生じる	未判定
+PartV/AffectUnderstanding.lean:81#waveringRequiresSameSource	V	V-B02a	1	定理の引数	語彙・意味・対象の接続		その動揺も同じ帰属を要する	未判定
+PartV/AffectUnderstanding.lean:91#up	V	V-B3ca	1	定理の引数	類型未確定		知識の増加を制御力の増加へ	未判定
+PartV/AffectUnderstanding.lean:92#down	V	V-B3cb	1	定理の引数	因果・能動・様相		制御力の増加を受動の減少へ	未判定
+PartV/AssociationAndLove.lean:101#b17JoyOrSadnessRequiresAnAlteration	V	V-B17b	1	構造体の証明フィールド	類型未確定		喜び・悲しみが示す変化は属性の差に現れる	未判定
+PartV/AssociationAndLove.lean:112#divineScope	V	V-B17a	1	定理の引数	語彙・意味・対象の接続／因果・能動・様相		真と十全性の対応、受動には不十全な観念が要る	未判定
+PartV/AssociationAndLove.lean:113#adequacyHere	V	V-B17a	1	定理の引数	語彙・意味・対象の接続／因果・能動・様相		真と十全性の対応、受動には不十全な観念が要る	未判定
+PartV/AssociationAndLove.lean:114#difference	V	V-B17b	1	定理の引数	類型未確定		喜び・悲しみが示す変化は属性の差に現れる	未判定
+PartV/AssociationAndLove.lean:13#b12AddedExposuresGiveJointAttention	V	V-B12b	1	構造体の証明フィールド	類型未確定		より多い想起から共に観じる機会を得る	未判定
+PartV/AssociationAndLove.lean:16#b12JointAttentionCanBindImages	V	V-B12a	1	構造体の証明フィールド	語彙・意味・対象の接続		共に観じた像を結びつける	未判定
+PartV/AssociationAndLove.lean:19#distinctOpportunity	V	V-B11a	1	定理の引数	類型未確定		新しい想起時点を列の先頭に加え、その時点は旧列にない	未判定
+PartV/AssociationAndLove.lean:20#adds	V	V-B11a	1	定理の引数	類型未確定		新しい想起時点を列の先頭に加え、その時点は旧列にない	未判定
+PartV/AssociationAndLove.lean:21#contributes	V	V-B11b	1	定理の引数	因果・能動・様相		新しい原因の寄与は正である	未判定
+PartV/AssociationAndLove.lean:40#recallLaw	V	V-B13a	1	定理の引数	類型未確定		この連結は新しい時点の想起を生む	未判定
+PartV/AssociationAndLove.lean:62#bridge	V	V-B14a	1	定理の引数	類型未確定		当の十全な観念を神の観念に結ぶ	未判定
+PartV/AssociationAndLove.lean:78#fromGodHigh	V	V-B15a	1	定理の引数	類型未確定		どちらの喜びも同じ神に帰す	未判定
+PartV/AssociationAndLove.lean:78#fromGodLow	V	V-B15a	1	定理の引数	類型未確定		どちらの喜びも同じ神に帰す	未判定
+PartV/AssociationAndLove.lean:88#occasions	V	V-B16a	1	定理の引数	尺度・順序		比較相手より新しい想起機会と正の寄与	未判定
+PartV/AssociationAndLove.lean:89#newOccasion	V	V-B16a	1	定理の引数	尺度・順序		比較相手より新しい想起機会と正の寄与	未判定
+PartV/AssociationAndLove.lean:89#positive	V	V-B16a	1	定理の引数	尺度・順序		比較相手より新しい想起機会と正の寄与	未判定
+PartV/AssociationAndLove.lean:99#b17PassionRequiresInadequateIdea	V	V-B17a	1	構造体の証明フィールド	語彙・意味・対象の接続／因果・能動・様相		真と十全性の対応、受動には不十全な観念が要る	未判定
+PartV/Freedom.lean:106#activityStrict	V	V-B40a	1	定理の引数	因果・能動・様相		完全性が増すと能動が増し、受動が減る	未判定
+PartV/Freedom.lean:107#passivityStrict	V	V-B40a	1	定理の引数	因果・能動・様相		完全性が増すと能動が増し、受動が減る	未判定
+PartV/Freedom.lean:108#activitySame	V	V-B40b	1	定理の引数	因果・能動・様相		完全性が同じなら能動も同じ	未判定
+PartV/Freedom.lean:126#intellectMoreActive	V	V-B40ca	1	定理の引数	尺度・順序／因果・能動・様相		知性の能動の順位は想像より高い	未判定
+PartV/Freedom.lean:137#b41UtilityDoesNotConsultAssurance	V	V-B41b	1	構造体の証明フィールド	因果・能動・様相		永遠性の知識に依存しない根拠	未判定
+PartV/Freedom.lean:138#b41PriorityDependsOnReasonedGround	V	V-B41a	1	構造体の証明フィールド	尺度・順序		根拠の同一性は優先順位を保つ	未判定
+PartV/Freedom.lean:14#b37EternalFormalGroundMakesExpressionNecessary	V	V-B37a	1	構造体の証明フィールド	類型未確定		必然的な表現への反対は真を偽にする	未判定
+PartV/Freedom.lean:140#b41FourthPartPriority	V	V-B41c	1	構造体の証明フィールド	類型未確定		敬虔・剛毅を優先する	未判定
+PartV/Freedom.lean:153#b42BlessednessIsThisIntellectualLove	V	V-B42a	1	構造体の証明フィールド	因果・能動・様相		能動の愛は徳であり、至福に当たる	未判定
+PartV/Freedom.lean:154#b42IntuitiveLoveIsActive	V	V-B42b	1	構造体の証明フィールド	因果・能動・様相		その愛は能動	未判定
+PartV/Freedom.lean:155#b42AdequateActivityIsVirtue	V	V-B42a	1	構造体の証明フィールド	因果・能動・様相		能動の愛は徳であり、至福に当たる	未判定
+PartV/Freedom.lean:156#b42AdequateActivityEnablesRestraint	V	V-B42c	1	構造体の証明フィールド	因果・能動・様相		知的な能動が自制の力を与える	未判定
+PartV/Freedom.lean:157#b42ActiveFulfillmentNotReceivedAsReward	V	V-B42d	1	構造体の証明フィールド	因果・能動・様相		能動としての知的充足は先行する自制の報いでない	未判定
+PartV/Freedom.lean:16#b37RemovalOpposesThisLove	V	V-B37b	1	構造体の証明フィールド	類型未確定		消去には同じ愛への反対を要する	未判定
+PartV/Freedom.lean:17#b37OppositionToNecessaryExpressionWouldFalsifyIt	V	V-B37a	1	構造体の証明フィールド	類型未確定		必然的な表現への反対は真を偽にする	未判定
+PartV/Freedom.lean:178#loveIsUnderstanding	V	V-B42xa	1	定理の引数	類型未確定		喜びの増加を理解・制御力の増加に結ぶ	未判定
+PartV/Freedom.lean:180#controlViaKnowledge	V	V-B42xa	1	定理の引数	類型未確定		喜びの増加を理解・制御力の増加に結ぶ	未判定
+PartV/Freedom.lean:181#controlReducesThisPassivity	V	V-B42xa	1	定理の引数	類型未確定		喜びの増加を理解・制御力の増加に結ぶ	未判定
+PartV/Freedom.lean:19#b37TruthCannotBeMadeFalse	V	V-B37a	1	構造体の証明フィールド	類型未確定		必然的な表現への反対は真を偽にする	未判定
+PartV/Freedom.lean:44#b38KnowledgeIncreasesEternalShare	V	V-B38b	1	構造体の証明フィールド	類型未確定		認識の増加から永遠の側面の増加へ	未判定
+PartV/Freedom.lean:46#b38EternalShareIncreasesUnharmedShare	V	V-B38a	1	構造体の証明フィールド	類型未確定		永遠の側面が増せば損なわれない側面も増す	未判定
+PartV/Freedom.lean:48#b38UnharmedShareDecreasesBadPassivity	V	V-B38c	1	構造体の証明フィールド	因果・能動・様相		損なわれない側面が増すと受動・死の恐れが減る	未判定
+PartV/Freedom.lean:50#b38SecureIntellectDecreasesFearOfDeath	V	V-B38c	1	構造体の証明フィールド	因果・能動・様相		損なわれない側面が増すと受動・死の恐れが減る	未判定
+PartV/Freedom.lean:76#b39UtilityOfRangeDiminishesBadPassion	V	V-B39a	1	構造体の証明フィールド	因果・能動・様相		妨げの減少・身体変状の秩序・神への参照を結ぶ	未判定
+PartV/Freedom.lean:79#b39ReducedInterferenceAllowsOrdering	V	V-B39a	1	構造体の証明フィールド	因果・能動・様相		妨げの減少・身体変状の秩序・神への参照を結ぶ	未判定
+PartV/Freedom.lean:81#b39OrderingSuppliesReference	V	V-B39a	1	構造体の証明フィールド	因果・能動・様相		妨げの減少・身体変状の秩序・神への参照を結ぶ	未判定
+PartV/Freedom.lean:83#b39GodReferenceMakesThisLovePrincipal	V	V-B39a	1	構造体の証明フィールド	因果・能動・様相		妨げの減少・身体変状の秩序・神への参照を結ぶ	未判定
+PartV/Freedom.lean:85#b39EternalAspectRetainsPrincipality	V	V-B39b	1	構造体の証明フィールド	類型未確定		永遠の側面にも主要性が保たれる	未判定
+PartV/Freedom.lean:91#corresponds	V	V-B39c	1	定理の引数	語彙・意味・対象の接続		主要な愛の作用に対応する知的・永遠の側面がある	未判定
+PartV/GodAndDuration.lean:17#locatesSameAdequateOrigin	V	V-B18a	1	定理の引数	類型未確定		当の悲しみと同じ作用が十全な観念から生じる	未判定
+PartV/GodAndDuration.lean:44#rationalFeasibility	V	V-B19a	1	定理の引数	類型未確定		努力から実際の返愛への移行	未判定
+PartV/GodAndDuration.lean:51#distinct	V	V-B20b	1	定理の引数	類型未確定		独立した新しい想起と正の寄与	未判定
+PartV/GodAndDuration.lean:52#adds	V	V-B20b	1	定理の引数	類型未確定		独立した新しい想起と正の寄与	未判定
+PartV/GodAndDuration.lean:53#shared	V	V-B20a	1	定理の引数	類型未確定		妬みと嫉妬は競合を要し、当の善は非競合	未判定
+PartV/GodAndDuration.lean:54#envyRequiresRivalHolding	V	V-B20a	1	定理の引数	類型未確定		妬みと嫉妬は競合を要し、当の善は非競合	未判定
+PartV/GodAndDuration.lean:55#jealousRequiresRivalHolding	V	V-B20a	1	定理の引数	類型未確定		妬みと嫉妬は競合を要し、当の善は非競合	未判定
+PartV/GodAndDuration.lean:56#positive	V	V-B20b	1	定理の引数	類型未確定		独立した新しい想起と正の寄与	未判定
+PartV/GodAndDuration.lean:66#b21ImaginationRequiresActualAffection	V	V-B21b	1	構造体の証明フィールド	類型未確定		現実の身体変状を要する	未判定
+PartV/GodAndDuration.lean:68#b21RecallRequiresActualAffection	V	V-B21b	1	構造体の証明フィールド	類型未確定		現実の身体変状を要する	未判定
+PartV/GodAndDuration.lean:70#b21ActualBodilyAffectionRequiresSameDuration	V	V-B21a	1	構造体の証明フィールド	類型未確定		同時点の身体の持続	未判定
+PartV/GodAndDuration.lean:88#b22ProjectBodilyEssenceFromWhole	V	V-B22a	1	構造体の証明フィールド	類型未確定		包括的な観念から身体本質の観念へ	未判定
+PartV/GodAndDuration.lean:94#b23SameDirectBodySuppliesEssentialAspect	V	V-B23a	1	構造体の証明フィールド	類型未確定		同じ身体の永遠の観念から精神の本質へ	未判定
+PartV/IntellectualLove.lean:102#perfect	V	V-B35b	1	定理の引数	類型未確定		無限な完全性と変化のない充足	未判定
+PartV/IntellectualLove.lean:103#selfSource	V	V-B35a	1	定理の引数	因果・能動・様相		自己の観念と永遠の原因へ	未判定
+PartV/IntellectualLove.lean:106#stableFulfillment	V	V-B35b	1	定理の引数	類型未確定		無限な完全性と変化のない充足	未判定
+PartV/IntellectualLove.lean:123#reifiesModeIntoAspect	V	V-B36a	1	定理の引数	因果・能動・様相		同じ神の能動を人間精神の側面に限定する	未判定
+PartV/IntellectualLove.lean:124#asPart	V	V-B36a	1	定理の引数	因果・能動・様相		同じ神の能動を人間精神の側面に限定する	未判定
+PartV/IntellectualLove.lean:142#directedReading	V	V-B36ca	1	定理の引数	因果・能動・様相		同じ能動の限定された側面を人への愛と読む	未判定
+PartV/IntellectualLove.lean:40#formal	V	V-B31a	1	定理の引数	類型未確定		第三種の起点と精神の形式因を特定	未判定
+PartV/IntellectualLove.lean:56#acquiescence	V	V-B32a	1	定理の引数	類型未確定		第三種の認識を自己観察と充足に結ぶ	未判定
+PartV/IntellectualLove.lean:57#knowsCause	V	V-B32b	1	定理の引数	因果・能動・様相		自己観察から永遠の原因の認識へ	未判定
+PartV/IntellectualLove.lean:67#realityNotImage	V	V-B32ca	1	定理の引数	類型未確定		現前の想像だけに基づくのではない	未判定
+PartV/IntellectualLove.lean:76#sameGround	V	V-B33a	1	定理の引数	類型未確定		認識と形式因が永遠の根拠を与える	未判定
+PartV/IntellectualLove.lean:77#inheritsAspect	V	V-B33b	1	定理の引数	因果・能動・様相		永遠性が当の愛に継承される	未判定
+PartV/IntellectualLove.lean:88#marksPresent	V	V-B34a	1	定理の引数	因果・能動・様相		当の受動には現在を示す想像が伴う	未判定
+PartV/IntellectualLove.lean:93#noOtherClass	V	V-B34ca	1	定理の引数	因果・能動・様相		永遠な愛は知的な愛か有限な受動的な愛	未判定
+PartV/IntellectualLove.lean:94#finiteNotEternal	V	V-B34cb	1	定理の引数	因果・能動・様相		有限な受動的な愛は永遠でない	未判定
+PartV/IntuitiveKnowledge.lean:109#b29TemporalGroundAloneCannotExplainThisNecessity	V	V-B29b	1	構造体の証明フィールド	類型未確定		持続だけではこの必然性を説明できない	未判定
+PartV/IntuitiveKnowledge.lean:111#b29ExhaustiveConstitutiveRoutes	V	V-B29a	1	構造体の証明フィールド	存在・網羅		説明経路は持続と本質で尽きる	未判定
+PartV/IntuitiveKnowledge.lean:115#b30RecognizingDivineDependenceInSameIdea	V	V-B30a	1	構造体の証明フィールド	類型未確定		同じ観念で神への依存を認識する	未判定
+PartV/IntuitiveKnowledge.lean:12#b24NewCognitiveAspect	V	V-B24a	1	構造体の証明フィールド	類型未確定		新しい認識上の側面が神の理解を増す	未判定
+PartV/IntuitiveKnowledge.lean:16#b26DeterminationCarriesAptitudeOrder	V	V-B26a	1	構造体の証明フィールド	尺度・順序／語彙・意味・対象の接続		適性の厳密な順位を努力へ移す	未判定
+PartV/IntuitiveKnowledge.lean:20#b28AnIntuitiveGroundMustBeAdequate	V	V-B28a	1	構造体の証明フィールド	類型未確定		第一種は不十全、第三種を求める根拠は十全	未判定
+PartV/IntuitiveKnowledge.lean:29#recognizesNewInThisCase	V	V-B24b	1	定理の引数	類型未確定		表現された属性を本人が新しく認識する	未判定
+PartV/IntuitiveKnowledge.lean:45#covers	V	V-B25a	1	定理の引数	類型未確定		十全な神認識を第三種に分類する	未判定
+PartV/IntuitiveKnowledge.lean:57#contrasts	V	V-B28a	1	定理の引数	類型未確定		第一種は不十全、第三種を求める根拠は十全	未判定
+PartV/IntuitiveKnowledge.lean:61#recognized	V	V-B28b	1	定理の引数	原因・評価から意図や行為へ		第三種とその欲望を同じ起点に結ぶ	未判定
+PartV/IntuitiveKnowledge.lean:89#adequateReflects	V	V-B27a	1	定理の引数	語彙・意味・対象の接続／因果・能動・様相		当の作用は自己の力を表す	未判定

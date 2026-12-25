@@ -1,0 +1,7 @@
+name = "ethica_unified"
+version = "0.1.0"
+defaultTargets = ["Ethica"]
+
+[[lean_lib]]
+name = "Ethica"
+leanOptions = { warningAsError = true }

@@ -1,0 +1,149 @@
+import Ethica.Closed.FeatureAttributeSeparation
+import Ethica.Closed.FeatureFreedomModel
+import Ethica.Closed.DivineFeatureOccurrenceModel
+import Ethica.Closed.AlignedOccurrenceModel
+import Ethica.Closed.ParallelChainModel
+import Ethica.Closed.SplitAttributeModel
+import Ethica.Closed.CounterPassionScopeAudit
+import Ethica.Closed.ReflectionScopeAudit
+import Ethica
+import Ethica.PartV.AffectStrength
+import Ethica.PartV.IntellectualLove
+import Ethica.Closed.ComprehensiveContentAudit
+import Ethica.Closed.PassionOpposition
+import Ethica.Closed.RationalAgreement
+import Ethica.Closed.CommonHighestGood
+import Ethica.Closed.RationalConcern
+import Ethica.Closed.SharedGoodConcern
+import Ethica.Closed.BodilyAptitude
+import Ethica.Closed.OrganizationalContinuity
+import Ethica.Closed.CivicUsefulness
+import Ethica.Closed.DirectValence
+import Ethica.Closed.WholeBodyValence
+import Ethica.Closed.LocalPleasure
+import Ethica.Closed.ExcessiveLoveDesire
+import Ethica.Closed.HostileAim
+import Ethica.Closed.GenerousReply
+import Ethica.Closed.MixedUncertainty
+import Ethica.Closed.BiasedEsteem
+import Ethica.Closed.AidWithoutPity
+import Ethica.Closed.ActiveFavor
+import Ethica.Closed.RationalSelfSatisfaction
+import Ethica.Closed.SelfLimitationAffects
+import Ethica.Closed.DistortedSelfKnowledge
+import Ethica.Closed.PraiseAndCompany
+import Ethica.Closed.ReasonForSameOperation
+import Ethica.Closed.ScopeOfDesire
+import Ethica.Closed.RationalTimeAndFear
+import Ethica.Closed.AwarenessAndChoice
+import Ethica.Closed.ChoiceAcrossTime
+import Ethica.Closed.FreeLifeAndAdequacy
+import Ethica.Closed.CourageAndGifts
+import Ethica.Closed.FriendshipAndFidelity
+import Ethica.Closed.FreedomWithOthers
+import Ethica.Closed.AffectOrderAndDetachment
+import Ethica.Closed.CausalUnderstandingOfAffects
+import Ethica.Closed.SharedUsefulness
+import Ethica.Closed.HighestCognition
+import Ethica.Closed.ReasonedEnds
+import Ethica.Closed.PracticalJudgments
+import Ethica.Closed.DesireByValence
+import Ethica.Closed.ComparativeDesire
+import Ethica.Closed.CompetingDesire
+import Ethica.Closed.EvaluativeRestraint
+import Ethica.Closed.RememberedComparison
+import Ethica.Closed.ModalComparativePresence
+import Ethica.Closed.ComparativePresence
+import Ethica.Closed.ConsciousEvaluation
+import Ethica.Closed.CounterPassion
+import Ethica.Closed.PassionStrength
+import Ethica.Closed.FinitePassivity
+import Ethica.Closed.PassivityFoundations
+import Ethica.Closed.ActiveAffectAudit
+import Ethica.Closed.SelfContemplation
+import Ethica.Closed.AttributionAndVariation
+import Ethica.Closed.TransferredAffects
+import Ethica.Closed.GratitudeAndConflict
+import Ethica.Closed.AffectiveReversals
+import Ethica.Closed.AffectiveComparisons
+import Ethica.Closed.ReciprocalImages
+import Ethica.Closed.PracticalImages
+import Ethica.Closed.ImitatedAffects
+import Ethica.Closed.SocialResponses
+import Ethica.Closed.TemporalImages
+import Ethica.Closed.AssociatedAffects
+import Ethica.Closed.EmbodiedEffort
+import Ethica.Closed.DivineKnowledgeAndVolition
+import Ethica.Closed.RationalCertainty
+import Ethica.Closed.CommonUnderstanding
+import Ethica.Closed.TruthAndError
+import Ethica.Closed.DurationKnowledge
+import Ethica.Closed.AffectionPerception
+import Ethica.Closed.ReflexiveThought
+import Ethica.Closed.ReflectivePerception
+import Ethica.Closed.FiniteEpistemicScope
+import Ethica.Closed.PreservedCognition
+import Ethica.Closed.BodilyPrincipalLove
+import Ethica
+import Ethica.PartV.Freedom
+import Ethica.PartII.II03Exclusivity
+import Ethica.Closed.ParallelRepresentation
+import Ethica.Closed.FormalIdeas
+import Ethica.Closed.ConstitutivePerception
+import Ethica.Closed.ScopedAgency
+import Ethica.Closed.PracticalConsequences
+import Ethica.Closed.PracticalAgency
+import Ethica.Closed.EternalMind
+import Ethica.Closed.EternalKnowledge
+import Ethica.Closed.IntuitiveDerivation
+import Ethica.Closed.IntellectualLoveAspects
+import Ethica.Closed.FreedomFromIntuition
+import Ethica.Closed.PracticalIndependence
+import Lean.Elab.Command
+open Lean Elab Command
+
+private partial def namesIn (env : Environment) : Expr → NameSet → NameSet
+  | .const n _, acc => acc.insert n
+  | .app f a, acc => namesIn env f (namesIn env a acc)
+  | .lam _ t b _, acc => namesIn env t (namesIn env b acc)
+  | .forallE _ t b _, acc => namesIn env t (namesIn env b acc)
+  | .letE _ t v b _, acc => namesIn env t (namesIn env v (namesIn env b acc))
+  | .mdata _ b, acc => namesIn env b acc
+  | .proj n ix b, acc =>
+    let r := (namesIn env b acc).insert n
+    match (getStructureFields env n)[ix]? with
+    | some field => r.insert (n ++ field)
+    | none => r
+  | _, acc => acc
+
+private def ours (n : Name) : Bool :=
+  n.toString.startsWith "Ethica" || n.toString.startsWith "_private.Ethica."
+
+private def targets : List Name := [ROOT_NAMES]
+
+run_cmd do
+  let env ← getEnv
+  for n in targets do
+    let some (.thmInfo _) := env.find? n | throwError "Missing audit theorem: {n}"
+    logInfo m!"AUDITROOT|{n}"
+  let mut todo := targets.toArray
+  let mut seen : NameSet := {}
+  let mut pos := 0
+  while pos < todo.size do
+    let n := todo[pos]!
+    pos := pos + 1
+    if seen.contains n then continue
+    seen := seen.insert n
+    let some c := env.find? n | throwError "Missing project dependency: {n}"
+    for d in ((namesIn env c.type {}).toList.filter ours) do
+      logInfo m!"AUDITEDGE|type|{n}|{d}"
+      todo := todo.push d
+    let body := match c with
+      | .thmInfo k => some k.value
+      | .defnInfo k => some k.value
+      | .opaqueInfo k => some k.value
+      | _ => none
+    if let some e := body then
+      for d in ((namesIn env e {}).toList.filter ours) do
+        logInfo m!"AUDITEDGE|body|{n}|{d}"
+        todo := todo.push d

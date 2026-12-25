@@ -1,0 +1,3809 @@
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{amsmath,amssymb,fontspec,geometry,xcolor,hyperref,needspace}
+\geometry{margin=23mm}
+\setmainfont{Noto Serif CJK JP}
+\setsansfont{Noto Sans CJK JP}
+\setmonofont{DejaVu Sans Mono}
+\XeTeXlinebreaklocale "ja"
+\XeTeXlinebreakskip=0pt plus .9pt
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.4em}
+\setlength{\emergencystretch}{3em}
+\definecolor{added}{HTML}{A11220}
+\definecolor{diff}{HTML}{602378}
+\newcommand{\deltaaudit}[1]{\textcolor{diff}{\textbf{［原文とのずれ／範囲の差］}\,#1}}
+\newcommand{\addedcode}[1]{\textcolor{added}{#1}}
+\newcommand{\addarr}[1]{\mathrel{\textcolor{added}{\overset{\hyperlink{#1}{#1}}{\Rightarrow}}}}
+
+\newcommand{\inferrule}[3]{\mathord{\frac{\displaystyle #2}{\displaystyle #3}\mkern3mu{\scriptstyle\mathrm{#1}}}}
+\hypersetup{hidelinks}
+
+
+\begin{document}
+
+{\Large\sffamily 『エチカ』第五部　知性の力、あるいは人間の自由について}\par
+
+日本語訳・証明木・Lean照合版。序・公理と全42主命題、系・備考を収録する。赤いV-B番号は補完前提・局所条件で、巻末の対応表に連動する。証明木は人間向けの再構成であり、既存のLeanコードと照らす。コードは該当行の抜粋で、飛ばした行を「…」で示す。統合版で行ったLean再検証の対象と結果は、論文および同梱の検証ログに示す。
+
+原文行番号は\href{https://www.iliesi.cnr.it/spinoza/ethica/ethica_xhtml.html}{CNR/ILIESI版}。対象・観念・時点・作用は前各部と共通。
+
+\section{序}
+
+\textbf{訳}\quad 最後に、自由へ至る仕方、すなわち道を扱う『エチカ』の残りに移る。この部では理性の力について述べ、理性が感情に対して何をなしうるかを示したのち、精神の自由、すなわち至福が何であるかを示す。そこから、賢者が知らない人にどれほどまさるかが分かるだろう。知性をどのような道で完成させるべきか、また身体がその務めをよく果たすようどんな技術で世話すべきかは、ここでの問題ではない。後者は医学、前者は論理学に属する。したがって、言ったとおり、ここでは精神すなわち理性の力だけを扱い、まず感情を抑え調えるうえで、どの程度、どのような支配力があるかを示す。（CNR 8319–8330行）\par
+
+\textbf{訳}\quad 感情を絶対に支配する力が私たちにはないことは、すでに示した。しかしストア派の人々は、感情が意志に全面的に依存するから、意志によって感情を完全に支配できると考えた。ところが経験がこれに逆らうので、彼らは自分たちの原理からではなく、経験に迫られて、感情を抑え調えるには少なからぬ練習と努力が要ると認めた。記憶が確かなら、ある人は飼い犬と猟犬の例でこれを示そうとした。訓練によってついに飼い犬は狩りを覚え、逆に猟犬は野兎を追わないようになった、というのである。（CNR 8331–8340行）\par
+
+\textbf{訳}\quad デカルトはこの見方を大いに支持する。魂、すなわち精神は、主として脳のある部分、いわゆる松果腺と結びつくと彼は考えた。精神はそれを通して身体に生じるすべての運動と外の対象を感じ、意志するだけで、その腺をさまざまに動かせるという。彼によれば腺は、動物精気のほんのわずかな動きにも動かされるよう、脳の中央につるされている。精気が衝突する仕方の数だけ、腺はさまざまな位置に保たれ、外の対象が精気を腺へ向かわせる仕方の数だけ、そこにさまざまな痕跡が刻まれる。そこで、ある動きをした精気によって腺が以前ある位置に置かれたことがあり、その後、魂の意志が腺を動かして同じ位置に置くなら、腺は精気を以前と同じ仕方で押し出し、同じ方向へ定める。（CNR 8340–8356行）\par
+
+\textbf{訳}\quad さらに彼は、精神の意志の一つひとつが、生まれつき腺のある特定の運動と結びつくとした。たとえば遠い対象を見ようとすれば、その意志は瞳孔を開かせる。だが、瞳孔を開こうとだけ考えても、その意志は役に立たない。視神経の方に精気を押しやって瞳孔を開閉させる腺の運動を、自然は瞳孔を開閉しようとする意志ではなく、遠くや近くの対象を見ようとする意志と結びつけたからである。最後に、腺の各運動は当初から私たちの思考の一つひとつに自然に結びついているように見えるが、習慣によって別の思考にも結びつけられるとした。彼はこれを『情念論』第一部第50節で証明しようとする。（CNR 8356–8369行）\par
+
+\textbf{訳}\quad そこから彼は、どれほど弱い魂でも、正しく導かれれば情念を絶対に支配する力を得られると結論する。彼の定義では、情念は魂にとくに関係づけられる知覚、感覚または動揺であり、しかも精気のある運動によって生み出され、維持され、強められる（『情念論』第一部第27節）。どの意志にも腺と精気の任意の運動を結びつけられ、意志を定めることが私たち自身の力だけにかかっているなら、生涯の行いを導きたい確かで堅固な判断によって意志を定め、持ちたい情念の運動をその判断と結びつければ、情念を絶対に支配できることになる。私がその言葉から推し量るかぎり、これがこの著名な人の説である。あまりに巧妙な説でなければ、これほどの人物が述べたとは信じがたかっただろう。（CNR 8369–8384行）\par
+
+\textbf{訳}\quad 自明な原理以外から何も導かず、明晰判明に知覚したこと以外は何も肯定しないと固く決め、隠れた性質で不明なことを説明しようとしたスコラ学者を幾度も非難した哲学者が、どんな隠れた性質よりも隠れた仮説を採るとは、まったく驚きに堪えない。精神と身体の結合とは、いったい何を意味するのか。思惟が、ごく小さな量の一片に固く結びつくことについて、どんな明晰判明な概念を持っているのだろう。せめてその結合を直接の原因から説明してほしかった。だが彼は精神と身体をあまりに異なるものと捉えたため、結合にも精神自体にも固有の原因を示せず、宇宙全体の原因、すなわち神に頼らざるをえなかった。（CNR 8385–8398行）\par
+
+\textbf{訳}\quad 次に知りたいのは、精神が松果腺にどれほどの運動を与え、どれほどの力で腺をある位置に保てるかである。腺が精神によって動く方が動物精気によって動くより速いか遅いか、また確かな判断に固く結びつけた情念の運動が、身体的原因によって再びそこから切り離されないか、私には分からない。もし切り離されるなら、危険に向かおうと固く決意し、それに大胆さの運動を結びつけていても、危険を目にした途端に腺が別の位置に移り、逃げることしか考えられなくなりうる。実際、意志と運動のあいだに比はないのだから、精神の力と身体の力に比較はなく、一方の力で他方の力を定めることはできない。しかも、この腺は、そうたやすくさまざまな仕方で回されるほど脳の中央にあるわけではなく、すべての神経が脳の空洞まで伸びているわけでもない。最後に、意志とその自由について彼が唱えることは、誤っているとすでに十分以上に示したので、省略する。（CNR 8398–8415行）\par
+
+\textbf{訳}\quad 以上から、前に示したとおり、精神の力は理解だけによって定まる。だから、誰もが経験しながら、注意して観察も判明に認識もしていないと思われる感情への手立てを、精神の認識だけから定める。そして同じ認識から、精神の至福に関わるすべてを導こう。（CNR 8416–8421行）\par
+
+\section{公理}
+
+$T_t(h,p)$ は時点 $t$ で主体 $h$ に行い $p$ が生じること、$C_t(h,p,q)$ は二つの行いの対立。$L(t,u)$ は時点の先後、$\Delta$ は行いの変化。$E_r(e,c)$ は観点 $r$ のもとで結果 $e$ が原因 $c$ によって説明されること。$K_r$ は原因の力、$P_r$ は結果の力、$F_r$ はその観点における対応。
+
+\Needspace{8\baselineskip}\subsection*{公理1}
+
+\textbf{訳}\quad 同じ主体に二つの相反する行為が起こるなら、互いに相反しなくなるまで、両方または一方には必ず変化が起こる。（CNR 8423–8427行）\par
+
+\begin{equation*}\begin{gathered}\forall h,p,q,t,\;T_t(h,p)\land T_t(h,q)\land C_t(h,p,q)\to\\ \exists u\,[L(t,u)\land(\Delta_{tu}(h,p)\lor\Delta_{tu}(h,q))\land\neg C_u(h,p,q)]\end{gathered}\end{equation*}
+
+\textbf{論証の判定}\quad 同じ主体のうちで対立が解けるまで、少なくとも一方の行いが変化すると置く。両方の行いの消滅までは要求しない。\par
+
+\Needspace{6\baselineskip}\textbf{照合用Leanコード}\quad\texttt{Core.lean / Ax1}\par
+
+\begingroup\raggedright\footnotesize\noindent 行22：\texttt{def Ax1 : Prop}\par\endgroup
+
+\Needspace{8\baselineskip}\subsection*{公理2}
+
+\textbf{訳}\quad 結果の力は、その結果の本質が原因の本質によって説明または定義されるかぎり、その原因の力で定まる。この公理は第三部命題7から明らかである。（CNR 8428–8431行）\par
+
+\begin{equation*}\forall e,c,r,\;E_r(e,c)\to P_r(e)=F_r(K_r(c))\end{equation*}
+
+\textbf{論証の判定}\quad 原因の力が定めるのは、その原因で説明される観点における結果の力である。別の観点の強さや、その原因以外に由来する部分を同じ値とはしない。\par
+
+\Needspace{6\baselineskip}\textbf{照合用Leanコード}\quad\texttt{Core.lean / Ax2}\par
+
+\begingroup\raggedright\footnotesize\noindent 行26：\texttt{def Ax2 : Prop}\par\endgroup
+
+\Needspace{18\baselineskip}\section{命題と証明}
+
+\textbf{命題1〜10の記号}\quad $A_t(h,c,e)$ は感情 $e$ を外の原因 $c$ に帰すこと。$\mathcal{W}$ は命題2の当の帰属から来る動揺、命題5の $a,n,p,c$ は単純・必然・可能・偶然の四つの想像の場合。命題6の $q_{\mathrm{initial}},q_{\mathrm{traced}}$ は、対象へ初めに帰す度合いと原因を辿ったときの帰属の度合い。$\Gamma_{V3}$ は精神の同じ面での感情とその因果的説明、当人が人間で現に存在すること、および十全な観念の知覚を指す。$\Gamma_{V4}$ は当人の現実存在、神、当の身体が精神の対象であること、その身体の有限な現実性と主要観念の対象、そこでの変状、および共通の性質に関する補完前提を指す。$\Gamma_{V5}$ は同じ対象・感情と、比較可能な四つの想像の場合を定める。$\Gamma_{V6}$ は同じ対象の有限状態と許容事例、当の感情、対象の決定の理解、および帰属に関する補完前提を定める。$\Gamma_{V7}$ は同じ人の理性的な感情と不在の対象に関わる感情の対立と、その観念・身体変状の条件。$\Gamma_{V8}$ は二つの感情を同じ面で説明する原因の組 $S,T$ と、新たに加わる有限な原因 $c$ の条件。$\Gamma_{8s}$ は同じ観点での説明、原因の力の増加と応答の単調性。$\Gamma_{V9}$ は同じ大きさの感情 $b,n$ に対し、前者が多くの原因に結びつく条件。$\Gamma_{V10}$ は理性を妨げる当の感情がないこと、使える観念の基礎、および同じ身体と精神内での連結の条件。
+
+\Needspace{8\baselineskip}\subsection*{命題1}
+
+\textbf{訳}\quad 精神の中で思考と事物の観念が秩序づけられ結びつくのと寸分違わず、身体においても身体の変状、すなわち事物の像は秩序づけられ結びつく。（CNR 8433–8446行）\par
+
+% Current-checked V.1
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-01a}{SB-V-01a}・\hyperlink{SB-V-01b}{SB-V-01b}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V1}(h,b,x,y,i,j,o)\to\mathrm{DirectBody}(h,b)\\[-.25em]
+{}\land(\mathrm{ThoughtOrder}(h,i,j)\leftrightarrow\mathrm{BodilyOrder}(b,x,y))\\[-.25em]
+{}\land\neg\mathrm{BodyDeterminesThought}(b,i)
+ \land\neg\mathrm{ThoughtDeterminesBody}(i,b,o).
+\end{gathered}\tag{V.1}\end{equation*}
+
+\textbf{論証の判定}\quad 第二部命題7のタグ付きの形を使い、同じ身体の二つの変状と、その対象をそれぞれ表す二つの観念を照合する。身体内・精神内の各連結を、その対象の因果・観念の連結とみなす条件は明示する。第三部命題2を通じて第二部命題6を使い、対応が属性をまたぐ因果ではないことを確認する。第二部命題18の記憶・連想の経路はこの定理で再現せず、この対応を恣意的な連想のすべてに広げない。 両方の系列の順序を同じ対応で比べれば、一方の順序を他方で読み戻せる。これは精神の操作が身体の操作を作用因として外から生じさせることを意味しない。 共通モデルでは、存在を対象とする実際の因果辺と対応する観念の連結を確認した。ただし先行する観念を本人が知覚せず、異なる身体作用に同じ知覚の観念が対応する。この事例はそのままでは、本人の二つの思考の順序を与えない。 第二の人についても、身体の存在に関する因果、対応する観念の形式的な因果、当の変状の知覚を、同じ記録上で区別して得た。本人は後の観念を知覚するが、先行する身体の現実存在を表す観念は知覚しない。身体の本質の観念を知覚する条件を加えても、この二つの観念は別である。したがって当の人物がこの二つの観念を考える順序までは示さない。\par
+
+\textbf{証明の訳}\quad 観念の秩序と連結は事物のそれと同じであり（第二部命題7）、逆に事物の秩序と連結は観念のそれと同じである（第二部命題6・7の系）。したがって精神の観念が身体の変状の連結に沿って秩序づけられるのと同じように（第二部命題18）、その逆も成り立つ（第三部命題2）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{第二部命題7と}\ \color{added}\hyperlink{SB-V-01b}{\text{SB-V-01b}}}
+ {\operatorname{obj}(i)=\operatorname{ex}(x)\quad
+  \operatorname{obj}(j)=\operatorname{ex}(y)}
+ {\mathrm{ThoughtOrder}(h,i,j)\leftrightarrow\mathrm{BodilyOrder}(b,x,y)}\\[.45em]
+\inferrule{\text{第三部命題2（第二部命題6）}}
+ {\text{同じ身体と観念が現実にある}}
+ {\text{身体と観念は相互に因果的に決定しない}}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/AffectOrderAndDetachment.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughII.V01}}}\par
+
+\Needspace{9\baselineskip}\textbf{二つの観念を実際に捉えているか}
+\par
+第二部命題7によって存在についての因果順序を対応づける。その対応を、ある人が実際に捉える二つの観念の順序として読むには、両方の観念がその人に捉えられていることが別に必要である。共通モデルの第二の人物にも身体についての因果の辺はあるが、その両端の観念をともに捉えてはいない。\par
+{\footnotesize\texttt{\detokenize{AffectOrderAndDetachment.lean / V01ScopedOrderTransport}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題2}
+
+\textbf{訳}\quad 心の動き、すなわち感情を外的な原因についての思考から離して他の思考と結びつければ、外的な原因への愛や憎しみと、そこから生じる心の動揺は消える。（CNR 8448–8459行）\par
+
+% Current-checked V.2
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-02a}{SB-V-02a}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V2}(h,s,e,i,u,t)\to u\preceq t\land u\ne t
+ \land\mathrm{Attributed}_u(h,s,e)\land\mathrm{Rejoined}_t(h,e,i)\\[-.25em]
+ {}\land\neg\mathrm{Love}_t(h,s,e)\land\neg\mathrm{Hate}_t(h,s,e)
+ \land\neg\mathrm{DependentVacillation}_t(h,s,e).
+\end{gathered}\tag{V.2}\end{equation*}
+
+\textbf{論証の判定}\quad 感情定義6・7では、ただ喜びや悲しみを覚えるだけでなく、外因としてその相手の観念が伴うことが愛・憎しみの条件である。当の感情が同じ外因に帰されなくなり、別の思考と結ばれた時点では、それに向けられたこの愛憎と、その愛憎に依存する動揺が成立しない。以前の帰属があったこと、喜びや悲しみの感情そのもの、別の感情から続く同じ相手への愛憎は消したことにしない。 別経路では、外因への帰属が記録として残ることと、それにいま注意を向けることを区別する。同じ喜びと帰属が残りながら、別の思考と結び、旧外因を考えることに依存する動揺だけが止まる事例を検証した。\par
+
+\textbf{証明の訳}\quad 外的原因の観念を伴う喜びや悲しみが、愛または憎しみの形をなす（感情定義6・7）。よってその観念を取り除いたとき、愛や憎しみの形も失われ、その二つの感情とそれらから生じる感情が消える。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{感情定義6・7と否定導入}}
+ {\neg\mathrm{Attributed}_t(h,s,e)}
+ {\neg\mathrm{Love}_t(h,s,e)\land\neg\mathrm{Hate}_t(h,s,e)}\\[.45em]
+\inferrule{\color{added}\hyperlink{SB-V-02a}{\text{SB-V-02a}}}
+ {\neg\mathrm{Love}_t(h,s,e)\land\neg\mathrm{Hate}_t(h,s,e)}
+ {\neg\mathrm{DependentVacillation}_t(h,s,e)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/AffectOrderAndDetachment.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V02}}}\par
+
+\Needspace{7\baselineskip}\textbf{原因から注意をそらしても、喜びは残りうる}
+\par
+共通モデルでは時点と外的原因への帰属を固定し、当の原因を考えているかだけを切り替えた。その原因についての動揺を表す条件は変わるが、喜びも、当の原因に喜びを帰しているという記録も残る。原因を考えないことは、帰属そのものを解消するという命題2の主経路とは異なる。\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題3}
+
+\textbf{訳}\quad 受動である感情は、それについて明晰判明な観念をつくるとただちに受動ではなくなる。（CNR 8461–8472行）\par
+
+% Current-checked V.3
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-03a}{SB-V-03a}\par
+% end-formula-fields
+
+\begin{equation*}\Gamma_{V3}(h,e,i,j)\to\mathrm{Acts}(h,e)\land\neg\mathrm{Suffers}(h,e).\tag{V.3}\end{equation*}
+
+\textbf{論証の判定}\quad 感情を精神だけに関係づけた面を扱う。当の感情を正確に捉えた観念が、当の結果の因果的な説明に入ることを補う。別の結果を説明する十全な観念を得ただけでは足りない。第二部命題21備考の「考察上の区別」を観念同士の数的同一性とは読まない。原文が引く第三部命題3に対応する分類には、第三部命題1を直接用いる。以前の受動を同時に仮定した証明ではなく、新しい説明における分類を示す。 同じ精神の受動を残すなら、その同じ結果を、そこで知覚される別の十全な観念が原因として説明することはできない。共通モデルでは、もとの受動と、十全な観念から生じる別の能動をともに確認した。その能動が受動の強さを抑えるのは、両者を結びつける条件を明示した場合である。同じ観念と作用を保ったまま、その条件を外すと強さは下がらない。\par
+
+\textbf{証明の訳}\quad 受動としての感情は混乱した観念である（感情の一般定義）。よってその感情について明晰判明な観念をつくるなら、その観念は、感情を精神だけに関係づけて考えたものと、考察上しか区別されない（第二部命題21および備考）。したがって感情はもはや受動ではない（第三部命題3）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\text{第三部命題1と能動・受動の排他性}}
+ {\inferrule{\color{added}\hyperlink{SB-V-03a}{\text{SB-V-03a}}}
+  {\text{当の感情の混乱した観念}\quad\text{同じ精神の面を捉える十全な観念}}
+  {\text{同じ結果がこの十全な観念を通じて生じる}}}
+ {\mathrm{Acts}(h,e)\land\neg\mathrm{Suffers}(h,e)}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/AffectOrderAndDetachment.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIAgency.V03}}}\par
+
+\Needspace{9\baselineskip}\textbf{同じ作用の原因を取り替えることはできるか}
+\par
+第三部命題1の範囲を固定するなら、すでに受動とされた作用に、同じ作用の原因として十全な観念を割り当て直すことはできない。その作用が能動でもあることになり、矛盾するからである。原文の「感情を精神だけに関係づけるかぎり」という限定と、後の別の能動が受動を抑える場合を区別する。\par
+{\footnotesize\texttt{\detokenize{ScopedAffectRegulation.lean / V03SameEffectConversionExcludesRetainedPassivity}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題3の系}
+
+\textbf{訳}\quad 感情についてよく知るほど、その感情は私たちの力のうちにあり、精神がその感情から受ける作用は小さい。（CNR 8474–8477行）\par
+
+% Current-checked V.3c
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-03ca}{SB-V-03ca}・\hyperlink{SB-V-03cb}{SB-V-03cb}\par
+% end-formula-fields
+
+\begin{equation*}\mathrm{Matched}_{s,t}(h,e)\land\mathrm{KnownMore}_{s,t}(h,e)
+ \to\mathrm{GovernedMore}_{s,t}(h,e)\land\mathrm{PassiveLess}_{s,t}(h,e).\tag{V.3c}\end{equation*}
+
+\textbf{論証の判定}\quad 命題3は能動か受動かの区別を与えるが、それだけでは受動の程度を比較できない。当の人・感情・側面を揃え、知り方と支配の比較、支配と受動の比較をそれぞれ明示する。数値尺度や比例関係は仮定しない。\par
+
+
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\color{added}\hyperlink{SB-V-03cb}{\text{SB-V-03cb}}}
+ {\inferrule{\color{added}\hyperlink{SB-V-03ca}{\text{SB-V-03ca}}}
+  {\mathrm{Matched}_{s,t}(h,e)\quad\mathrm{KnownMore}_{s,t}(h,e)}
+  {\mathrm{GovernedMore}_{s,t}(h,e)}}
+ {\mathrm{GovernedMore}_{s,t}(h,e)\land\mathrm{PassiveLess}_{s,t}(h,e)}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/AffectOrderAndDetachment.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIAgency.V03c}}}\par
+
+\Needspace{8\baselineskip}\subsection*{命題4}
+
+\textbf{訳}\quad 何らかの明晰判明な概念をつくれないような身体の変状は一つもない。（CNR 8479–8489行）\par
+
+% Current-checked V.4
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-04a}{SB-V-04a}\par
+% end-formula-fields
+
+\begin{equation*}\Gamma_{V4}(g,h,b,j,o)\to\exists a,q\,[
+ \mathrm{Common}(a)\land\mathrm{Aspect}(q,b,o,a)\land
+ \mathrm{Perceives}(h,q)\land\mathrm{Adequate}(q)].\tag{V.4}\end{equation*}
+
+\textbf{論証の判定}\quad 第二部命題12で、自分の身体の当の変状を表す観念が知覚されることを得る。補助定理2に基づく第二部命題38で、共通の性質を捉える観念の十全性を得る。この二つをつなぐには、当の変状のうちに、その共通の性質を捉えられることが要る。十全なのはその側面の観念であり、個別の変状全体を明晰判明に理解できるとはしない。 選んだ変状に限る別経路では、共通の性質がその変状の共同の原因に現れる条件を使い、第二部命題16と38の射影からその側面を得る。共通モデルでは同じ身体の二つの作用について、もとの知覚とは別の十全な観念が得られた。\par
+
+\textbf{証明の訳}\quad すべてに共通するものは十全にしか考えられない（第二部命題38）。ゆえに身体のすべての変状について何らかの明晰判明な概念をつくれる（第二部命題12および命題13備考後の補助定理2）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\text{第二部命題38（補助定理2）と存在導入}}
+ {\inferrule{\color{added}\hyperlink{SB-V-04a}{\text{SB-V-04a}}}
+  {\text{第二部命題12：同じ身体の当の変状を知覚}\quad\mathrm{Common}(a)}
+  {\mathrm{Aspect}(q,b,o,a)\land\mathrm{Perceives}(h,q)}}
+ {\begin{gathered}\exists a,q\,[\mathrm{Common}(a)\land\mathrm{Aspect}(q,b,o,a)\\[-.25em]{}\land\mathrm{Perceives}(h,q)\land\mathrm{Adequate}(q)]\end{gathered}}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/AffectOrderAndDetachment.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIConstitution.V04}}}\par
+
+\Needspace{7\baselineskip}\textbf{共通する面を知ることと、変状全体を知ること}
+\par
+共通モデルの二つの動作で、同じ共通部分については十全な観念が得られる。その観念は別の能動106を生むが、先の受動5を生む観念ではない。共通部分についての十全性から、もとの変状全体の十全な認識や、受動の弱まりは従わない。\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題4の系}
+
+\textbf{訳}\quad 何らかの明晰判明な概念をつくれない感情はない。感情は身体の変状の観念だから（感情の一般定義）、前命題により何らかの明晰判明な概念を含まなければならない。（CNR 8491–8496行）\par
+
+% Current-checked V.4c
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-04ca}{SB-V-04ca}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V4}\land\mathrm{Affect}(b,e,i,t,u)\land\mathrm{Represents}(i,b,o)\\
+ \to\exists a,q\,[\mathrm{Common}(a)\land\mathrm{Aspect}(q,b,o,a)\\[-.25em]{}
+ \land\mathrm{Involves}(i,q)\land\mathrm{Perceives}(h,q)\land\mathrm{Adequate}(q)].
+\end{gathered}\tag{V.4c}\end{equation*}
+
+\textbf{論証の判定}\quad 感情の観念と命題4の変状が同じ変状を指す場合を扱う。その変状の十全な側面を感情の観念も含むことを明示する。感情を伴う観念がそれ自体ですべて十全だという主張ではない。\par
+
+
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\color{added}\hyperlink{SB-V-04ca}{\text{SB-V-04ca}}}
+ {\text{本部命題4：当の変状の十全な側面 }q\quad
+  \text{感情の観念 }i\text{ は同じ変状を表す}}
+ {\mathrm{Involves}(i,q)\land\mathrm{Adequate}(q)}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/AffectOrderAndDetachment.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIConstitution.V04c}}}\par
+
+\Needspace{7\baselineskip}\subsubsection*{命題4の備考（訳）}
+
+\textbf{訳}\quad 結果を何も生じないものはなく（第一部命題36）、私たちの中にある十全な観念から従うものは明晰判明に理解される（第二部命題40）。したがって誰でも自分と自分の感情を、全面的でなくとも少なくとも部分的に、明晰判明に理解し、その感情によって受動する度合いを減らせる。ゆえに、できるかぎり各感情を明晰判明に理解することへ力を注ぐべきである。そうすれば感情に動かされながら、明晰判明に見て心を落ち着けられることを考え、その感情を外的原因の思考から切り離し、真なる思考に結びつけられる。これによって愛や憎しみなどは消え（本部命題2）、そこから生まれる欲求や欲望も過剰にならなくなる（第四部命題61）。同じ欲求を通じて人は能動とも受動とも言われる。たとえば、人は他人が自分の気質に従って生きることを欲する（ラテン本文は第三部命題31系を参照）。理性に導かれない人ではこれは名誉欲と呼ばれる受動で、傲慢によく似る。他方、理性の教えに従う人では、それは敬虔と呼ばれる能動、すなわち徳である（第四部命題37第一備考と別証明）。こうして欲望が受動なのは不十全な観念から生じるかぎりであり、十全な観念から起きるかぎりで徳に数えられる。私たちを行為に定める欲望は十全な観念からも不十全な観念からも出うる（第四部命題59）。感情についての真の認識ほど、私たち自身の力で用いられる優れた手立てはない。精神の力は、思惟し十全な観念を形成することにあるからである。（CNR 8498–8532行）\par
+
+\Needspace{8\baselineskip}\subsection*{命題5}
+
+\textbf{訳}\quad 他の条件が等しければ、事物を単純に想像し、必然的、可能、偶然的とは見なさないとき、その事物への感情がもっとも大きい。（CNR 8533–8549行）\par
+
+% Current-checked V.5
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-05a}{SB-V-05a}・\hyperlink{SB-V-05b}{SB-V-05b}・\hyperlink{SB-V-05c}{SB-V-05c}・\hyperlink{SB-V-05d}{SB-V-05d}・\hyperlink{SB-V-05e}{SB-V-05e}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V5}(h,b,e,x,o,i,t,k,a,n,p,c)\to
+ k\in\{\mathrm{Joy},\mathrm{Sadness}\}\land \mathrm{Stronger}_t(h,i;a,n)\\[-.2em]
+ {}\land\mathrm{Stronger}_t(h,i;a,p)\land \mathrm{Stronger}_t(h,i;a,c).
+\end{gathered}\tag{V.5}\end{equation*}
+
+\textbf{論証の判定}\quad 「単純に想像する」とは、対象が自ら決めたように見え、その行為を決めた原因を知らない場合である。対象に実際に自由な意志があるという主張ではない。第三部命題49で同じ愛憎の帰属を比較し、第四部命題11で必然と見なす場合を可能・偶然と見なす場合と比べる。両命題の比較対象を揃える補完を明示した。原文の「他の条件が等しければ」の下で、この三種に対する優越を示す。 共通モデルでは同じ喜び、身体作用、観念を固定し、原因を問わない場合と、必然・可能・偶然として捉える場合を比較した。差の大きさを与える値はモデルの設定であり、対象の自由意志を実在させる条件ではない。\par
+
+\textbf{証明の訳}\quad 自由だと想像するものへの感情は、必然と見なすものへの感情より大きく（第三部命題49）、したがって可能または偶然的と想像するものへの感情よりも大きい（第四部命題11）。あるものを自由と想像するとは、それに行為を決定した原因を知らずにそのものだけを想像することにほかならない（第二部命題35備考）。ゆえに他の条件が等しければ、単純に想像するものへの感情が最大である。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{第三部命題49と}\ \color{added}\hyperlink{SB-V-05c}{\text{SB-V-05c}}}
+ {\begin{gathered}\color{added}\hyperlink{SB-V-05a}{\text{SB-V-05a}}
+  \\ \color{added}\hyperlink{SB-V-05b}{\text{SB-V-05b}}\end{gathered}}
+ {\mathrm{Stronger}_t(h,i;a,n)}\\[.5em]
+\inferrule{\text{第四部命題11}}
+ {\begin{gathered}\color{added}\hyperlink{SB-V-05d}{\text{SB-V-05d}}
+  \\ \color{added}\hyperlink{SB-V-05e}{\text{SB-V-05e}}\end{gathered}}
+ {\mathrm{Stronger}_t(h,i;n,p)\land\mathrm{Stronger}_t(h,i;n,c)}\\[.5em]
+\inferrule{\text{比較の推移}}
+ {\mathrm{Stronger}_t(h,i;a,n)\quad
+ \mathrm{Stronger}_t(h,i;n,p)\quad\mathrm{Stronger}_t(h,i;n,c)}
+ {\mathrm{Stronger}_t(h,i;a,p)\land\mathrm{Stronger}_t(h,i;a,c)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V05}}}\par
+
+\Needspace{7\baselineskip}\textbf{同じ喜びについて原因の捉え方を比べる}
+\par
+共通モデルでは喜び51とその対象120を固定し、単に思い浮かべる場合と、必然的・可能的・偶然的と捉える場合を比べる。ここでの比較は同じ感情についてのものであり、対象そのものの必然性や偶然性をこの比較から判定するわけではない。\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題6}
+
+\textbf{訳}\quad 精神はものごとを必然的なものとして理解するかぎり、感情を扱う力が大きくなり、すなわちそれらから受ける作用が小さくなる。（CNR 8550–8561行）\par
+
+% Current-checked V.6
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-06a}{SB-V-06a}・\hyperlink{SB-V-06b}{SB-V-06b}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V6}(h,e,x,t,k,w,n)\to\mathrm{Felt}_t(h,x,k)\\[-.2em]
+ {}\land\mathrm{Toward}_t(h,e,x;q_{\mathrm{traced}})
+     <\mathrm{Toward}_t(h,e,x;q_{\mathrm{initial}})
+ \land\mathrm{LessPassive}_t(h,e,x).
+\end{gathered}\tag{V.6}\end{equation*}
+
+\textbf{論証の判定}\quad 対象を同じ因果の秩序のもとで捉え、その有限な状態に先行する原因の連鎖を第一部命題28・29から得る。因果連鎖があるだけでは精神がそれを理解するとは限らず、理解するだけで当の感情が弱まるとも限らない。そこで、当の対象の理解が当の感情をその対象に帰す度合いを下げるときに限り、第三部命題48の順序比較で対象への感情が弱まることを示す。受動性の減少には別の接続を置く。原文の第五部命題5に即した比較を経る代わりに、帰属の変化を直接明記した再構成である。 共通モデルでは、当の対象に至る因果連鎖が実際に構成できても、それを想像する本人の観念に外的原因の説明が揃わない。因果連鎖は、理解や受動性の減少を直接には与えない。\par
+
+\textbf{証明の訳}\quad 精神はものごとが必然であり（第一部命題29）、無限の因果の連鎖によって存在と作用が定まると理解する（第一部命題28）。ゆえに前命題によって、それらから起こる感情に、以前ほど受動的ではなくなる。またそれらのものに対して以前ほど強い感情を抱かなくなる（第三部命題48）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\color{added}\hyperlink{SB-V-06a}{\text{SB-V-06a}}}
+ {\begin{gathered}\text{第一部命題28：有限状態の因果連鎖}\\ \text{第一部命題29：同じ秩序での決定}\end{gathered}}
+ {q_{\mathrm{traced}}<q_{\mathrm{initial}}}\\[.5em]
+\inferrule{\text{第三部命題48と}\ \color{added}\hyperlink{SB-V-06b}{\text{SB-V-06b}}}
+ {q_{\mathrm{traced}}<q_{\mathrm{initial}}\quad\mathrm{Felt}_t(h,x,k)}
+ {\begin{gathered}
+ \mathrm{Felt}_t(h,x,k)\land\mathrm{LessPassive}_t(h,e,x)\\
+ {}\land\mathrm{Toward}_t(h,e,x;q_{\mathrm{traced}})
+ <\mathrm{Toward}_t(h,e,x;q_{\mathrm{initial}})
+ \end{gathered}}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V06}}}\par
+
+\Needspace{9\baselineskip}\textbf{原因の系列があることと、その系列を知っていること}
+\par
+第一部命題28・29は当の対象の原因の系列と決定を与える。その決定を本人が理解すること、そしてその理解が当の受動を弱めることは別条件である。モデルでは対象120の系列をたどれるが、人物3の知覚にはその一部が含まれず、当の外物の説明は完全ではない。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V06LowerChargeAtSameTarget}}}\par
+
+
+\Needspace{7\baselineskip}\subsubsection*{命題6の備考（訳）}
+
+\textbf{訳}\quad ものごとの必然性についての認識が、私たちがより鮮明に想像する個物に及ぶほど、精神の感情を扱う力は大きくなる。経験もこれを示す。愛着のあるものを失っても、それを保つ手段がなかったと知ったとき、悲しみが軽くなることがある。子どもが話せず、歩けず、推論できず、長いあいだ自分のことをあまり知らないからといって、誰もそのことを同情の理由にはしない。しかし大半が成人として生まれ、一人か二人だけ乳児として生まれるのなら、乳児に同情するだろう。乳児期を必然な自然の事柄ではなく、自然の欠陥と見るからである。同じようなことはほかにもある。（CNR 8563–8576行）\par
+
+\Needspace{8\baselineskip}\subsection*{命題7}
+
+\textbf{訳}\quad 理性から生じるか、理性によって呼び起こされる感情は、時間を考慮すれば、不在と考える個物に関わる感情より強い。（CNR 8577–8601行）\par
+
+% Current-checked V.7
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-07a}{SB-V-07a}・\hyperlink{SB-V-07b}{SB-V-07b}・\hyperlink{SB-V-07c}{SB-V-07c}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V7}\to \mathrm{BlocksPresence}_t(h,e)\land \exists u\,
+ [\,t\prec u\land\neg\Delta_{t,u}(h,p)\\[-.2em]
+ {}\land\Delta_{t,u}(h,q)\land\neg\mathrm{Contrary}_u(h,p,q)\,].
+\end{gathered}\tag{V.7}\end{equation*}
+
+\textbf{論証の判定}\quad 第二部命題17で、対象を現前するものとして表すことを妨げる身体変状を確かめる。第二部命題38で、理性的な感情に関わる共通の性質の観念の十全性を確かめる。十全性だけから時間的な安定は従わない。外部から支えられない当の対立に絞り、理性的な応答の安定を明示して第五部公理1を適用する。この定理でいう優位とは、その対立が終わるときに変化するのが相手側だということであり、数値的な強度比較、あらゆる場面への一般化、後者の消滅は示さない。第四部命題6・9の経路は直接には使わない。 共通モデルでは、思い出した対象は現在に存在しないが、現前するかのように表される。その不在だけでは、この証明が要する「現前として表すことが妨げられる」は出ない。\par
+
+\textbf{証明の訳}\quad 不在だと考えるのは、その事物を想像させる感情によるのではなく、身体がその事物の存在を排除する別の変状を受けるためである（第二部命題17）。だから、そのものを不在と考えるときの感情は、他の行為や力に勝つ性質ではなく（第四部命題6参照）、その外因が現にないと示す変状によって抑えられうる（第四部命題9）。理性から生じる感情は共通の性質に関わる（第二部命題40第二備考）。共通の性質は、いまないと排除するものがないので、常に現前と考えられ、同じ仕方でとらえられる（第二部命題38）。したがってその感情は変わらず、対立する感情は、外的な原因に支えられないかぎり、それと相反しなくなるまで変化する（本部公理1）。この点で理性から生じる感情の方が強い。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{第二部命題17・背理法}}
+ {\text{当の像は対象を現前するものとして表さない}}
+ {\mathrm{BlocksPresence}_t(h,e)}\\[.5em]
+\inferrule{\color{added}\hyperlink{SB-V-07c}{\text{SB-V-07c}}}
+ {\begin{gathered}
+ \text{第二部命題38・}\color{added}\hyperlink{SB-V-07a}{\text{SB-V-07a}}\\
+ \color{added}\hyperlink{SB-V-07b}{\text{SB-V-07b}}
+ \end{gathered}}
+ {\forall u\,(t\prec u\to\neg\Delta_{t,u}(h,p))}\\[.5em]
+\inferrule{\text{第五部公理1と選言の除去}}
+ {\mathrm{Contrary}_t(h,p,q)\quad\text{理性的な }p\text{ は変化しない}}
+ {\exists u\,[\,t\prec u\land\Delta_{t,u}(h,q)\land\neg\mathrm{Contrary}_u(h,p,q)\,]}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V07}}}\par
+
+\Needspace{8\baselineskip}\textbf{外にないものも、そこにあるように思い浮かぶ}
+\par
+第二部命題17でいう妨げがなければ、身体の痕跡からその対象を現前するものとして思い浮かべられる。ここでは、そのような現前をもたらす同じ痕跡について、対象が思い浮かべられないことを用いる。対象が外にないという事実だけでは足りない。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V07BlockedPresenceFromRepresentedTrace}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題8}
+
+\textbf{訳}\quad 一つの感情が、同時に働くより多くの原因で生じるほど、その感情は大きい。（CNR 8602–8611行）\par
+
+% Current-checked V.8
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-08a}{SB-V-08a}・\hyperlink{SB-V-08b}{SB-V-08b}\par
+% end-formula-fields
+
+\begin{equation*}\Gamma_{V8}(e,f,o,S,T,c)\to\mathrm{JointPowerGrows}_o(S,T)\land\mathrm{Stronger}_o(f,e).\tag{V.8}\end{equation*}
+
+\textbf{論証の判定}\quad 第三部命題7は各有限な原因の現実的本質と自己保存の働きの一致を示すが、原因を増やせば合力が必ず増すとはいわない。もとの原因を保ったまま新しい原因が同じ面に加わり、共同作用の力が増す場合を区別する。その増加がその面での感情の強さに反映される条件も示す。第四部命題5は受動への外因の寄与を扱うが、この厳密な増加はそのままでは出ない。原因の数だけで大小を決めず、足し算も仮定しない。 共通モデルでは、同じ身体作用に有限な二つの原因が寄与することを確認した。二つの原因があるという事実からは、それらが同じ面の合力を増すことも、そこからある喜びが強まることも出ない。\par
+
+\textbf{証明の訳}\quad より多くの原因が一緒に働けば、少数の場合より多くのことができる（第三部命題7）。したがって同時により多くの原因に起こされる感情ほど強い（第四部命題5）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\color{added}\hyperlink{SB-V-08a}{\text{SB-V-08a}}}
+ {\text{第三部命題7：各有限原因の働き}\quad S\subseteq T\quad c\in T\setminus S}
+ {\mathrm{JointPowerGrows}_o(S,T)}\\[.5em]
+\inferrule{\color{added}\hyperlink{SB-V-08b}{\text{SB-V-08b}}}
+ {\mathrm{JointPowerGrows}_o(S,T)\quad\text{同じ説明の面 }o}
+ {\mathrm{Stronger}_o(f,e)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V08}}}\par
+
+\Needspace{12\baselineskip}\textbf{共同原因を実際に確認した比較}\par
+身体4の同じ作用について、外物120と外物108はいずれも実際に作用する原因である。外物120だけを記録した比較と、外物108を含む比較を、第五部命題8に渡す。強さをここで指定した二つの原因の数とする場合は、外物108を加えた側が優る。実際の二つの感情を測定したわけではなく、愛の強さが人数に比例するという結論でもない。\par
+{\footnotesize\texttt{\detokenize{compositeV08ActualContributorCanEnterThePositiveComparison}}}\par
+
+この数の比較を、原因ごとに非負の重みを付けて足し合わせる場合に広げた。もとの重みを保つなら、増加するのは加わった原因の中に、その比較で正の重みを持つものがある場合に限る。同じ外物108が身体に実際に作用しても、感情の強さを比べる尺度での重みがゼロなら、加算値は増えない。加算で表せること自体も解釈上の条件である。\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V08AdditiveNewCauseExactlyPositive}}}\\
+{\footnotesize\texttt{\detokenize{compositeV08SameContributorNeedsPositiveWeightInTheComparison}}}\par
+
+
+
+\Needspace{7\baselineskip}\textbf{同じ動作の原因と、当の喜びの原因}
+\par
+共通モデルでは108と120が同じ身体動作の原因に数えられる。それでも108を喜び51の作用因とはいえない。原因が一つ増えたという比較が当の感情の強さに届くには、それが当の感情の共同原因であり、増した力がその感情に及ぶという条件が要る。\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題8の備考}
+
+\textbf{訳}\quad この命題は本部公理2からも明らかである。（CNR 8613–8615行）\par
+
+\begin{equation*}\Gamma_{8s}(e,f,c,d,r)\to P_r(e)<P_r(f)\tag{V.8s}\end{equation*}
+
+\textbf{論証の判定}\quad 公理2は結果の力が原因の力で定まることを述べる。掲載した式では原因力から結果力への写像を一般の関数としている。その場合は厳密な増加が別条件になる。両方の結果力が同じ説明面の原因力にそのまま等しいと読むなら、その別条件は不要だが、原因が増えたときその面の原因力が厳密に増すことは、なお要る。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\color{added}\text{\hyperlink{V-B8sa}{V-B8sa}}}{\inferrule{\text{公理2}}{E_r(e,c)\quad E_r(f,d)}{P_r(e)=F_r(K_r(c))\quad P_r(f)=F_r(K_r(d))}\quad K_r(c)<K_r(d)}{P_r(e)<P_r(f)}\end{equation*}
+
+\Needspace{6\baselineskip}\textbf{照合用Leanコード}\par{\footnotesize\texttt{AffectStrength.lean / V08ByAxiom}}\par
+
+\begingroup\raggedright\footnotesize\noindent 行56：\texttt{rw [ax earlierEffect earlierCause aspect small,ax enlargedEffect enlargedCause aspect large,fine,added]}\par\endgroup
+
+\begingroup\raggedright\footnotesize\noindent 行57：\texttt{exact response earlier current growth}\par\endgroup
+
+\Needspace{8\baselineskip}\subsection*{命題9}
+
+\textbf{訳}\quad 同じ大きさの二つの感情でも、一方が精神によって同時に考えられる多数の異なる原因に結びつき、他方が単一か少数の原因に結びつくなら、前者の方が有害でなく、私たちを受動にすることが少なく、各原因に向かう感情も小さい。（CNR 8617–8638行）\par
+
+% Current-checked V.9
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-09a}{SB-V-09a}・\hyperlink{SB-V-09b}{SB-V-09b}・\hyperlink{SB-V-09c}{SB-V-09c}・\hyperlink{SB-V-09d}{SB-V-09d}・\hyperlink{SB-V-09e}{SB-V-09e}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V9}(h,b,n,t,k)\to\mathrm{LessHarm}_t(h,b,n)\land\mathrm{LessPassive}_t(h,b,n)\\[-.2em]
+ {}\land\forall e\,(\mathrm{MatchedCause}_t(h,e,b,n)\to
+ \mathrm{Toward}_t(h,e,b;q_b)<\mathrm{Toward}_t(h,e,n;q_n)).
+\end{gathered}\tag{V.9}\end{equation*}
+
+\textbf{論証の判定}\quad 同じ大きさの二つの感情を比較する。思考が一つの対象に拘束される度合いと、有害さ・受動性への影響は、それぞれ区別する。第四部命題26・27の考え方に沿うが、それらの命題だけでは二つの感情の害の大小は決まらない。また、原因の数が増えても、どの原因への帰属も弱まるとは限らない。第三部命題48の強度比較は、個々の原因について帰属が下がり、その比較をもう一方の感情にも移せる場合に適用する。平均値の低下から各原因への感情の低下を結論しない。 別経路では、同じ人の同じ喜びの総量を4に固定し、同じ原因への帰属を4から2に下げ、残り2を新たに考える原因へ配分した。数は検査用のモデル値である。思考の拘束、害、受動性がこの比較で一緒に減るのは、補完として置いた関係の範囲に限る。\par
+
+\textbf{証明の訳}\quad 感情が有害なのは思考を妨げるかぎりである（第四部命題26・27）。ゆえに多くのものを一緒に考えさせる感情は、一つか少数のものに考えを釘づけにする同じ大きさの感情より害が少ない。精神の本質、すなわち力（第三部命題7）は思考に存するので（第二部命題11）、多くの対象を一緒に考えさせる前者によって、精神は後者ほど受動しない。最後に、多くの外的原因に結びつけるかぎり、各原因に向かう感情はより小さい（第三部命題48）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\color{added}\hyperlink{SB-V-09a}{\text{SB-V-09a}}}
+ {\text{同じ大きさ}\quad\text{多くの原因を一緒に考える}}
+ {\mathrm{LessRestriction}_t(h,b,n)}\\[.4em]
+\inferrule{\text{第三部命題7・連言導入}}
+ {\begin{gathered}
+ \color{added}\hyperlink{SB-V-09b}{\text{SB-V-09b}}\\
+ \color{added}\hyperlink{SB-V-09c}{\text{SB-V-09c}}
+ \end{gathered}}
+ {\mathrm{LessHarm}_t(h,b,n)\land\mathrm{LessPassive}_t(h,b,n)}\\[.4em]
+\inferrule{\text{第三部命題48}}
+ {\begin{gathered}
+ \color{added}\hyperlink{SB-V-09d}{\text{SB-V-09d}}\\
+ \color{added}\hyperlink{SB-V-09e}{\text{SB-V-09e}}
+ \end{gathered}}
+ {\mathrm{Toward}_t(h,e,b;q_b)<\mathrm{Toward}_t(h,e,n;q_n)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V09}}}\par
+
+\Needspace{7\baselineskip}\textbf{一つの感情の向け先を増やすこと}
+\par
+共通モデルでは喜びの総量を保ち、注意を向ける対象を増やす。新たに注意を向ける108は、もとの喜び51の作用因ではない。これは、命題8のように感情の共同原因が増す場合とは異なる。\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題10}
+
+\textbf{訳}\quad 私たちの本性に反する感情に揺さぶられていないあいだ、知性に即した秩序に従って、身体の変状を並べ、結びつけられる。（CNR 8639–8655行）\par
+
+% Current-checked V.10
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-10a}{SB-V-10a}・\hyperlink{SB-V-10b}{SB-V-10b}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V10}(h,b,x,y,i,j,o,t,ps)\to \mathrm{Adequate}(j)
+ \land\mathrm{BodilyOrder}(b,x,y)\\[-.2em]
+ {}\land\neg\mathrm{ThoughtDeterminesBody}(i,b,o).
+\end{gathered}\tag{V.10}\end{equation*}
+
+\textbf{論証の判定}\quad 妨げがないことだけで明晰判明な観念を形成できるとは限らない。すでに使える足場があり、指定した観念から当の観念が従う場合に、第二部命題40で結論の十全性を得る。同じ精神におけるこの導出を観念の連結とみなす条件を置くと、第五部命題1で、その観念がそれぞれ表す同じ身体の二つの変状の連結が従う。意志や精神が身体を因果的に動かすとは結論しない。第四部命題26・27・30の障害の説明は原文の経路であり、この定理では障害がないことを入力にする。 当の反対の感情に妨げられていないことだけでは、必要な観念を形成し実際に別の観念を導く能力があるとは限らない。第五部命題1は既に成立した秩序の対応を与えるが、秩序を作る力が当の精神にあることは別の条件である。 共通モデルでは十全な観念から別の十全な観念を導き、当の人の理解への寄与を確認したが、同じ身体の二つの作用は知覚上同じ観念で表される。身体変状の配列替えはこの証拠からは出ない。\par
+
+\textbf{証明の訳}\quad 本性に反する感情、すなわち悪い感情は（第四部命題30）、精神の理解を妨げるかぎり悪い（第四部命題27）。ゆえに相反する感情に揺さぶられないあいだは、精神が理解しようとする力（第四部命題26）は妨げられない。よって明晰判明な観念をつくって他の観念を導ける（第二部命題40第二備考・命題47備考）。したがってそのあいだ、知性に即した秩序で身体の変状を並べて結びつけられる（本部命題1）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{第二部命題40}}
+ {\color{added}\hyperlink{SB-V-10a}{\text{SB-V-10a}}
+  \quad\text{当の観念導出}}
+ {\mathrm{Adequate}(j)}\\[.5em]
+\inferrule{\text{第五部命題1}}
+ {\color{added}\hyperlink{SB-V-10b}{\text{SB-V-10b}}
+  \quad\text{対象となる二つの変状}}
+ {\mathrm{BodilyOrder}(b,x,y)\land\neg\mathrm{ThoughtDeterminesBody}(i,b,o)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIConstitution.V10}}}\par
+
+\Needspace{9\baselineskip}\textbf{十全な導出と、身体の動作の区別}
+\par
+第二部命題40を使って、指定された前提から十全な結論の観念を得る。同じ前提と結論が思惟の順序を実現すること、そしてその順序に対応する身体の因果順序を特定することは、別々の段階である。共通モデルでは十全な導出が成立しても、身体で異なる二つの動作は同じ観念で捉えられる。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V10AdequateDerivationWithNamedMentalOrder}}}\par
+
+
+\Needspace{7\baselineskip}\subsubsection*{命題10の備考（生活の指針）（訳）}
+
+\textbf{訳}\quad この身体の変状を正しく秩序づけて結びつける力によって、悪い感情に容易には動かされないようにできる。知性に従って秩序づけられた感情を抑えるには、秩序のない感情を抑えるより大きな力が要る（本部命題7）。感情を完全に知らないあいだにできる最善のことは、正しい生き方、すなわち一定の生活上の指針を考え、記憶に託し、生活でよく出会う個々の場合に繰り返し適用することである。その結果、想像がその指針に広く結びつき、必要なとき呼び出せる。たとえば、憎しみに憎しみで返すのでなく、愛あるいは寛大さで応じるという方針がある（第四部命題46と備考）。これを必要な時に思い出すため、日常の侮辱などを思い起こして、寛大に応じるにはどうするかを考えておく。そうすれば実際に侮辱を受けたとき、その像と指針が記憶によって一緒に呼び起こされる（第二部命題18）。本当の利益や友情・共同生活による善、正しい生き方がもたらす深い満足（第四部命題52）、人が他の事物と同じく自然の必然性に従って行うことまで思い出せば、憎しみが想像を占める部分は小さくなる。激しい怒りに苦戦しても、前もって考えておかなかった場合より短い時間で収まる（本部命題6〜8）。（CNR 8656–8684行）\par
+
+\Needspace{7\baselineskip}\subsubsection*{命題10の備考（勇気と名誉欲）（訳）}
+
+\textbf{訳}\quad 恐れを取り除くための勇気についても同じように考えるべきである。日常の危険を挙げ、繰り返し思い浮かべ、落ち着きと勇気をもって、それをどう避け、乗り越えるのがよいかを考えておく。ただし、考えや像を秩序づけるときには、いつも一つひとつの事物の善いところに目を向ける必要がある（第四部命題63の系、第三部命題59）。いつも喜びに動かされて行えるようにするためである。たとえば栄誉を追いすぎていると気づいた人は、その正しい用い方、求める目的、得る手段を考えよ。誤用や空しさ、人々の移り気などを考えてはいけない。そのようなことを考えるのは精神が苦しんでいるときであり、名誉欲の強い人ほど、望んでいる名誉に手が届かないと絶望して、そのような思考で自分を苦しめる。怒りを吐きながら賢者に見られたがる。栄誉の誤用や世の空しさを最も騒ぎ立てる人々こそ、最も栄誉を欲している。それは名誉欲に限らず、運に逆らわれて精神の力を失った人に共通する。貧しい守銭奴は金の誤用や富裕者の悪徳を語り続け、自分を苦しめるばかりか、自分の貧しさにも他人の富にも耐えられないことをさらけ出す。恋人に冷たくされた人も、女性の移り気や不実など、常套句になった非難ばかり考え、再び恋人に迎えられると、たちまちすべてを忘れる。（CNR 8685–8709行）\par
+
+\Needspace{7\baselineskip}\subsubsection*{命題10の備考（自由への愛）（訳）}
+
+\textbf{訳}\quad そこで、自由への愛だけから自分の感情や欲求を調えようとする人は、できるかぎり徳とその原因を知り、その真の認識から生じる喜びで精神を満たすように努める。人々の欠点を眺め、人を中傷し、見せかけの自由を楽しもうとはしない。これらを注意して守り、実践するなら、難しいことではないから、やがて多くの場合に自分の行いを理性の導きに従わせられるだろう。（CNR 8709–8716行）\par
+
+\textbf{命題11〜20の記号}\quad $R_o,R_f,R_r,R_y$ は古い状態、新しい状態、比較相手、神への愛における想起時点の列。$|R|$ はその長さ、$F(s)$ は寄与の総和、$d::s$ は先頭に寄与 $d$ を加えた列。$q_t$ は感情の寄与。$L$ は同じ観察範囲の確認済みの想起時点（重複なし）。$\Gamma_{V11},\Gamma_{V13}$ は同じ像の想起を、観察範囲内で時点を重ねずに追加する条件。$\Gamma_{V12}$ は明晰な像 $c$ と通常の像 $d$ の同じ事物 $x$ への結びつきの比較条件。$\Gamma_{V14}$ は同じ身体の主要観念と変状を捉える条件。$\Gamma_{V15}$ は二つの比較可能な自己観察を同じ神に関係づける条件。$\Gamma_{V16}$ は同じ観察範囲 $W$ と同じ身体の条件で、$C_W,F_W$ は想起回数と寄与の和、$\ell$ は当の神への愛。$\Gamma_{V17}$ は神であることと、不十全な観念・感情の移行に関する補完前提。$\Gamma_{V18}$ は当人の人間性と現実存在、神の十全な観念を得る条件、および当の感情を同じ原因の範囲に入れる条件。$\Gamma_{V19}$ は神であることと、通常の返愛を実現可能な目的として求める場合の条件。$\Gamma_{V20}$ は同じ善の非競合的な共有、他者の享受を望むこと、他者の像を当の同じ愛の支えに結ぶ条件。$\Gamma_{V21}$ は当人・神および現在の身体的な支えに関する条件。$E_t(b)$ は身体がその時に実在すること、$\mathrm{Hist}_{\le t}$ は同じ像を支える変状と対象の履歴。
+
+\Needspace{8\baselineskip}\subsection*{命題11}
+
+\textbf{訳}\quad 一つの像がより多くの事物に結びつくほど、それが力を持って現れる頻度は高く、精神をより多く占める。（CNR 8717–8728行）\par
+
+% Current-checked V.11
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-08a}{SB-V-08a}・\hyperlink{SB-V-08b}{SB-V-08b}・\hyperlink{SB-V-11a}{SB-V-11a}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V11}\to \mathrm{RecallWindow}_d(t::L)\land |L|<|t::L|\\
+ {}\land \mathrm{Stronger}_o(f,e)\land\mathrm{MoreOccupying}(h,f,e).
+\end{gathered}\tag{V.11}\end{equation*}
+
+\textbf{論証の判定}\quad 多くの事物に結びつくことと、同じ像が実際に呼び戻される回数とは別である。新しい手掛かりが実際に働き、同じ観察範囲でまだ数えていない時点に同じ像を想い起こすとき、第二部命題18で一回増える。第五部命題8は同じ面での作用の力を比較するもので、回数を直接証明しない。回数の増加と力の増加が精神をより占めることへの接続も明示した。\par
+
+\textbf{証明の訳}\quad 像や感情が多くの事物に結びつくほど、それを引き起こし支える原因が多い。仮定により精神はそれらを感情と一緒に観じる。ゆえに感情が起こる頻度は高くなり、精神をより多く占める（本部命題8）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{第二部命題18と重複しない想起時点の追加}}
+ {t\notin L\quad\text{手掛かりが実際に働き、妨げがない}}
+ {\mathrm{RecallWindow}_d(t::L)\land |L|<|t::L|}\\[.4em]
+\inferrule{\color{added}\hyperlink{SB-V-11a}{\text{SB-V-11a}}}
+ {|L|<|t::L|\quad\text{第五部命題8：}\;\mathrm{Stronger}_o(f,e)}
+ {\mathrm{MoreOccupying}(h,f,e)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V11}}}\par
+
+\Needspace{7\baselineskip}\textbf{手がかりの数と、実際の想起の回数}
+\par
+数えるのは同じ範囲内で、互いに異なる時点に実際に生じた想起である。共通モデルでは対象108の想起が一時点に記録され、二時点の記録は作れない。手がかりが増えることだけでは、想起回数の増加を示せない。\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題12}
+
+\textbf{訳}\quad 事物の像は、明晰判明に理解する事物と結びついた像に、他の像よりも容易に結びつく。（CNR 8730–8741行）\par
+
+% Current-checked V.12
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-12a}{SB-V-12a}・\hyperlink{SB-V-12b}{SB-V-12b}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V12}\to \mathrm{LearnedTogether}(b,c,x)\land
+ \exists u\,[\,\mathrm{Together}_u(h,x,c)\land\neg\mathrm{Together}_u(h,x,d)\,].
+\end{gathered}\tag{V.12}\end{equation*}
+
+\textbf{論証の判定}\quad 明晰判明に理解された事物のうち、十全な前提から導く場合を第二部命題40で扱う。その理解と同じ手掛かりの想起を照合する。想起が増えても別の事物を同時に考えるとは限らないので、当の事物を一緒に考える機会と、その経験から結びつきができる条件を明示する。「より容易」は、この比較で通常の像にはない結びつきの機会が得られる範囲で示す。確率や学習速度の一般比較ではない。 ある観念が単独で何度も現れても、結びつけたい他の像と一緒に現れる機会が増えるとは限らない。第二部命題18を適用するには、同じ主体と時間に両方の像が現れる条件が必要である。 共通モデルで想起と十全な導出が両立しても、十全な結論の観念はその身体作用を表す当の観念ではない。想起の経路と十全な結論を同じ連合に数えない。\par
+
+\textbf{証明の訳}\quad 明晰判明に理解するものは、物に共通する性質か、そこから導かれるものなので（第二部命題40第二備考）、私たちのうちでよりしばしば呼び起こされる（前命題）。よって他のものをそれらと一緒に観じる機会が多く、したがってその像と結びつけやすい（第二部命題18）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\color{added}\hyperlink{SB-V-12a}{\text{SB-V-12a}}}
+ {\text{第二部命題40：十全な帰結}\quad\text{第二部命題18：同じ手掛かりの想起}}
+ {\exists u\,\mathrm{Together}_u(h,x,c)}\\[.4em]
+\inferrule{\color{added}\hyperlink{SB-V-12b}{\text{SB-V-12b}}}
+ {\mathrm{Together}_u(h,x,c)\quad\neg\mathrm{Together}_u(h,x,d)}
+ {\mathrm{LearnedTogether}(b,c,x)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIConstitution.V12}}}\par
+
+\Needspace{8\baselineskip}\textbf{十全に知ることと、同時に思い浮かべること}
+\par
+手がかりを実際に想起し、同じ手がかりについての観念が十全だとしても、別の像と同時に思い浮かべることや、両者の結びつきが成立することは別の条件である。共通モデルでは想起と十全な観念が同じ人に成立するが、その観念は当の身体動作の像ではない。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V12BindingFromRecalledAdequateCue}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題13}
+
+\textbf{訳}\quad 一つの像がより多くの別の像と結びつくほど、その像はよりしばしば力を持つ。（CNR 8743–8749行）\par
+
+% Current-checked V.13
+
+\begin{equation*}\Gamma_{V13}\to\mathrm{RecallWindow}_d(t::L)\land |L|<|t::L|.\tag{V.13}\end{equation*}
+
+\textbf{論証の判定}\quad 連合が増えることは手掛かりの候補が増えることであり、それだけでは実際の想起回数は増えない。第二部命題18により、新たな手掛かりが働き、妨げなく同じ像を想い起こすことを得る。以前の想起を保ち、同じ観察範囲にある重複しない時点を一つ加えて比較する。 共通モデルでは、対象108を時点一つで思い出し、記録を0件から1件に増やした。同じ対象については他に異なる想起時点がなく、手がかりを数え直して2件とはできない。\par
+
+\textbf{証明の訳}\quad より多くの像と結びつくほど、その像を呼び起こせる原因が増える（第二部命題18）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\text{第二部命題18・重複のない時点を追加}}
+ {\text{新しい手掛かりを再現}\quad\text{学習済みの連合}\quad
+  \text{妨げなし}\quad t\notin L}
+ {\mathrm{RecallWindow}_d(t::L)\land |L|<|t::L|}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIConstitution.V13}}}\par
+
+\Needspace{7\baselineskip}\textbf{同じ時点をもう一度数えない}\par
+第二部命題18により、実際に戻った手がかりから想起を得る。観察期間内でも、記録済みの時点は追加できない。共通モデルでは対象108を思い出した時点を一つ記録できるが、同じ時点を二度並べた記録は作れない。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V13RepeatedDateDoesNotExtend}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題14}
+
+\textbf{訳}\quad 精神は、身体のすべての変状すなわち事物の像を、神の観念に関係づけることができる。（CNR 8751–8761行）\par
+
+% Current-checked V.14
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-14a}{SB-V-14a}・\hyperlink{SB-V-04a}{SB-V-04a}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V14}(h,b,j)\to\exists g\,\bigl[\mathrm{God}(g)\land
+ \forall o,e\,(\mathrm{Occurs}(b,o)\land\mathrm{Term}(b,o,e)\land E(e)\\
+ \to\exists a,q\,[\mathrm{Aspect}(q,b,o,a)\land\mathrm{Perceives}(h,q)
+ \land\mathrm{Adequate}(q)\land\mathrm{Refers}(h,o,q,g)])\bigr].
+\end{gathered}\tag{V.14}\end{equation*}
+
+\textbf{論証の判定}\quad 第五部命題4で同じ身体の各変状の共通の側面を十全に捉える。第一部命題15は同じ神について対象が神を通して考えられることを与えるが、そのことと、その人が当の変状を神の観念に結びつけられることは別である。その接続を補うと、実在する対象を指定できる各変状について、一つの神を固定して結論を得る。個々の変状全体の十全性、すべての観念の同時の形成、数的に同じ一個の観念は主張しない。 身体変状の明晰な概念が可能であり、その対象が神に依存していても、精神がその当の変状を神の観念に結びつけられることまでは従わない。依存の事実と、その事実を認識する作用が実行可能であることを分ける。 選んだ変状に限る別経路で、同じ身体の二つの作用について、共通の性質の十全な観念と、各作用の有限な寄与者が神を通じて捉えられ神のうちにあることを確認した。前者の観念を持つだけで、人がその変状を神に関係づけて考えるとはいわない。\par
+
+\textbf{証明の訳}\quad 何らかの明晰判明な概念を形成できない身体の変状はない（本部命題4）。したがって、そのすべてを神の観念に関係づけられる（第一部命題15）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\color{added}\hyperlink{SB-V-14a}{\text{SB-V-14a}}}
+ {\begin{gathered}\text{第五部命題4：当の変状の十全な側面 }q\\
+  \text{第一部命題15：その対象は同じ神を通して考えられる}\end{gathered}}
+ {\mathrm{Refers}(h,o,q,g)}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIConstitution.V14}}}\par
+
+\Needspace{8\baselineskip}\textbf{神を通じて捉えられることと、神へ関連づけること}\par
+第一部命題15は現実に存在する項が神を通じて捉えられることを与え、第五部命題4は当の身体変状の側面について十全な観念を与える。その項がこの変状に属することを特定し、当人がこの観念によって変状を神へ関連づける一歩に補完前提を使う。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V14AdequateAspectAndDependence}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題15}
+
+\textbf{訳}\quad 自分と自分の感情を明晰判明に理解する者は神を愛し、その理解が深いほど、神を強く愛する。（CNR 8763–8773行）\par
+
+% Current-checked V.15
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-14a}{SB-V-14a}・\hyperlink{SB-V-15a}{SB-V-15a}・\hyperlink{SB-V-15b}{SB-V-15b}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V15}\to\exists g,x,y\,[\mathrm{God}(g)\land
+ \mathrm{Love}_t(h,g,x)\land\mathrm{Love}_t(h,g,y)\\
+ {}\land\mathrm{LoveStronger}_t(h,g,y,x)].
+\end{gathered}\tag{V.15}\end{equation*}
+
+\textbf{論証の判定}\quad 同じ当人の二つの比較可能な自己観察について、第三部命題53が喜びとその比較を与える。第五部命題14は同じ神への関係を与えるが、単に神が観念に現れるだけではその喜びの原因と考えたことにはならない。当の喜びの原因を神として捉える条件の下で感情定義6を用いる。同じ原因への愛が喜びの増加とともに強まる条件も分けた。神の側が喜ぶことや、すべての自己理解が同じ一つの感情を強めることは主張しない。 神を原因として伴う喜びなら定義上神への愛に属するが、二つの段階の自己理解の差が愛の強さの差になるかは別である。理解が一層明晰になっても同じ強さの愛が続く場合は、これらの条件だけでは排除できない。 共通モデルでは、二つの身体作用に関わる刺激が108と120に分かれ、旧式のように同じ外的対象を二つの作用へ入れられない。第三部命題53と本命題の別経路では、同じ人・身体・時点の条件を保って、二つの作用にそれぞれの寄与者を割り当てられるようにした。また、神が内在因であることを、感情の向く外的手がかりだという記述に置き換えられない。\par
+
+\textbf{証明の訳}\quad 自分と感情を明晰判明に理解する者は喜ぶ（第三部命題53）。その喜びは神の観念を伴う（前命題）。それゆえ神を愛し（感情定義6）、同じ理由によって、自分と感情への理解が深まるほどその愛も増す。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{感情定義6と}\ \color{added}\hyperlink{SB-V-15a}{\text{SB-V-15a}}}
+ {\begin{gathered}\text{第三部命題53：自己の力を捉える喜び}\\
+    \text{第五部命題14：当の変状を同じ神に関係づける}\end{gathered}}
+ {\mathrm{Love}_t(h,g,x)\land\mathrm{Love}_t(h,g,y)}\\[.5em]
+\inferrule{\color{added}\hyperlink{SB-V-15b}{\text{SB-V-15b}}}
+ {\text{第三部命題53：喜びの比較}\quad\text{原因としての同じ }g}
+ {\mathrm{LoveStronger}_t(h,g,y,x)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V15}}}\par
+
+\Needspace{12\baselineskip}\textbf{理解された作用・喜び・その原因を区別する}\par
+二つの身体作用のそれぞれに十全な共通側面と神への依存が認められても、同じ時点の喜びの記録は51だけである。喜びの強さが厳密な順序なら、同じ反応を二度数えて強弱をつけることはできない。\par
+別の比較では、十全な観念に由来する能動106をそのままに、当人がそれを喜びとして経験することと、その原因を神として表象することを、別々に登録した。当の作用を感情定義6の意味で神へ向かう愛と判定できるのは、両方がそろう場合に限る。これは神が外からその感情を生起させたことや、その喜びが実際に自己理解から生まれたこと、第五部命題32の系の知的愛までは示さない。\par
+{\footnotesize\texttt{\detokenize{compositeV15AdequateAspectsDoNotGiveTwoStrictlyOrderedJoys}}}\\
+{\footnotesize\texttt{\detokenize{compositeV15RealizedAdequateEffectStillNeedsJoyAndCauseReports}}}\par
+
+\Needspace{11\baselineskip}\textbf{「理解が深いほど」の比較に要るもの}\par
+共通モデルでは、身体の二つの作用とそれぞれに関与する外物108・120は区別できる。しかし第二部命題22の経路で得た反省の観念はどちらも219であり、その観念だけを採点して二つの理解に異なる明晰さを与えることはできない。作用や時点に関する情報を別に使う比較は、ここでは排除しない。\par
+また、二つの経験された喜びを同じ尺度で比べる際、全体の増分を $\Delta_x,\Delta_y$、それぞれ他の作用の寄与を $r_x,r_y$ とする。増分が当の喜びの寄与 $c_x,c_y$ と他の寄与とに分かれるなら、次が成り立つ。
+\begin{equation*}
+ c_x<c_y\quad\Longleftrightarrow\quad r_y-r_x<\Delta_y-\Delta_x .
+\end{equation*}
+全体の増分が大きいだけでは足りない。両方を同じ神に帰して得た愛の強さを比べるには、喜びの強さを愛の強さへ移す条件も別に要る。\par
+{\footnotesize\texttt{\detokenize{compositeV15OneReflectedTokenCannotRankBothOperations}}}\\
+{\footnotesize\texttt{\detokenize{EthicaPartIII.AssociatedPower.III53StrictContributionOrderAfterOtherEffects}}}\par
+
+
+\Needspace{7\baselineskip}\textbf{同じ人に理解と喜びがあっても、喜びの向かう先は別}\par
+共通モデルの同一人物について、変状の側面を捉える十全な観念と喜び51が成立する。だが、その喜びを神へ向けた普通の感情としては記録できない。理解と喜びの併存だけでは、理解からその喜びが生まれたことも示さない。\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題16}
+
+\textbf{訳}\quad 神へのこの愛は精神をもっとも多く占めるはずである。（CNR 8775–8783行）\par
+
+% Current-checked V.16
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-16a}{SB-V-16a}・\hyperlink{SB-V-16b}{SB-V-16b}・\hyperlink{SB-V-16c}{SB-V-16c}・\hyperlink{SB-V-16d}{SB-V-16d}・\hyperlink{SB-V-14a}{SB-V-14a}・\hyperlink{SB-V-15a}{SB-V-15a}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V16}\to\exists g\,[\mathrm{God}(g)\land
+ \forall Q,r\,(\mathrm{Eligible}_Q(r)\to C_W(r)\le C_W(\ell)\\[-.2em]
+ {}\land F_W(r)\le F_W(\ell)\land\mathrm{OccupiesAtLeast}_Q(\ell,r))].
+\end{gathered}\tag{V.16}\end{equation*}
+
+\textbf{論証の判定}\quad 同じ観察範囲の各比較相手を扱う。相手の想起時点に、第五部命題14で同じ神に関係づけられる身体変状と自己理解の喜びがある場合、命題15の定義に沿って神への愛を得る。その機会がこの愛を支え、同じ時点で愛への寄与が相手に劣らないという二条件を分けると、想起回数と寄与の和の両方で劣らない。精神の占有についても別の対応が要る。有限の共通範囲と条件を満たす相手の比較であり、同率を排除せず、無条件の最大性は示さない。 多くの変状が同じ愛を呼び起こしても、他の感情より精神を長く、強く占めるとは限らない。結合する変状の数や想起の機会と、精神の中で比較する占有の程度は別である。 共通モデルでは同じ喜びについて注意の配分による違いを確認した。しかし神を外的な手がかりとして帰属させる経路はなく、神への愛が他の感情より占有するという比較ではない。\par
+
+\textbf{証明の訳}\quad この愛は身体のすべての変状と結びつき（本部命題14）、それらすべてによって支えられる（本部命題15）。ゆえに精神をもっとも多く占める（本部命題11）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{命題14と命題15の喜びの経路}}
+ {\color{added}\hyperlink{SB-V-16a}{\text{SB-V-16a}}}
+ {\text{その機会に神を原因と考える喜び}}\\[.4em]
+\inferrule{\text{有限和の単調性}}
+ {\begin{gathered}\color{added}\hyperlink{SB-V-16b}{\text{SB-V-16b}}\\
+ \color{added}\hyperlink{SB-V-16c}{\text{SB-V-16c}}\end{gathered}}
+ {C_W(r)\le C_W(\ell)\land F_W(r)\le F_W(\ell)}\\[.4em]
+\inferrule{\color{added}\hyperlink{SB-V-16d}{\text{SB-V-16d}}}
+ {C_W(r)\le C_W(\ell)\land F_W(r)\le F_W(\ell)}
+ {\mathrm{OccupiesAtLeast}_Q(\ell,r)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V16}}}\par
+\Needspace{7\baselineskip}\textbf{愛が生じる機会と、精神を占める程度}\par
+命題14・15を使い、比較相手の感情が生じた時点が愛の機会でもあることを導く。この段階では寄与の大きさを比べない。それぞれの時点での寄与と、合計を精神の占有に結びつける条件を、後の推論で別々に用いる。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V16OccasionCoverage}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題17}
+
+\textbf{訳}\quad 神は受動を持たず、喜びの感情にも悲しみの感情にも動かされない。（CNR 8785–8796行）\par
+
+% Current-checked V.17
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-17a}{SB-V-17a}・\hyperlink{SB-V-17b}{SB-V-17b}・\hyperlink{SB-V-17c}{SB-V-17c}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V17}(g)\to(\forall e\,\neg\mathrm{Suffers}(g,e))\\[-.2em]
+ {}\land(\forall e,t\, [\neg\mathrm{Joy}_t(g,e)\land\neg\mathrm{Sadness}_t(g,e)]).
+\end{gathered}\tag{V.17}\end{equation*}
+
+\textbf{論証の判定}\quad 受動の排除と喜び・悲しみの排除は別の論証である。受動が神の側に不十全な観念を要するとし、第二部命題32でその観念が真であることを得る。真と十全をこの範囲でつなぐ条件は明示する。喜びと悲しみのような移行が、神の同じ属性の現れに差を生じるとするなら、第一部命題20の系2の不変性に反する。人間の側に現れる感情や永遠な知的愛とは区別する。 神がより完全にも不完全にもならないなら、移行としての喜び・悲しみは生じない。他方、すべての観念が真であることを、すべてが十全であることへ移すには第二部定義4の内的性質を満たすと示す必要がある。真という条件だけにはその向きがない。 共通モデルの観念8は真だが、人間の当の知覚としては不十全であり、真から十全へ無条件に移す補完は成立しない。一方、このモデルの神には受動と喜び・悲しみを認めないことを、有限な人間とは異なる因果と感情の範囲を使って直接確かめた。 二人の拡張例にも同じ因果の規則を適用した。神に帰す限り十分な原因であることと、有限な人間に受動や身体の変化があることは両立する。第一の人の知的愛も同じ記録に残り、神が喜びや悲しみを受けるという意味ではない。第二の人の自己認識と身体の認識を加えても、神の非受動性も、第一の人の受動と第二の人の身体の変化も保たれる。\par
+
+\textbf{証明の訳}\quad 神に関係づけるかぎり、すべての観念は真であり（第二部命題32）、すなわち十全である（第二部定義4）。ゆえに神は受動を持たない（感情の一般定義）。また神はより大きい完全性にもより小さい完全性にも移らないので（第一部命題20系2）、喜びにも悲しみにも動かされない（感情定義2・3）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{第二部命題32と矛盾}}
+ {\color{added}\hyperlink{SB-V-17a}{\text{SB-V-17a}}
+   \quad\color{added}\hyperlink{SB-V-17b}{\text{SB-V-17b}}}
+ {\forall e\,\neg\mathrm{Suffers}(g,e)}\\[.5em]
+\inferrule{\text{第一部命題20の系2と矛盾}}
+ {\color{added}\hyperlink{SB-V-17c}{\text{SB-V-17c}}}
+ {\forall e,t\, [\neg\mathrm{Joy}_t(g,e)\land\neg\mathrm{Sadness}_t(g,e)]}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V17}}}\par
+\Needspace{7\baselineskip}\textbf{神の属性が不変であることと、有限な観念の十全性}\par
+第一部命題20の系2は、神の同じ属性がある場合に表現され、別の場合には表現されないという変化を排除する。この推論は、有限な人にとって真である観念をすべて十全とする推論とは別である。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V17NoDivineExpressionChange}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題17の系}
+
+\textbf{訳}\quad 厳密に言えば、神は誰をも愛さず、誰をも憎まない。神は喜びにも悲しみにも動かされないので（前命題）、愛したり憎んだりすることもない（感情定義6・7）。（CNR 8798–8802行）\par
+
+% Current-checked V.17c
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-17a}{SB-V-17a}・\hyperlink{SB-V-17b}{SB-V-17b}・\hyperlink{SB-V-17c}{SB-V-17c}\par
+% end-formula-fields
+
+\begin{equation*}\Gamma_{V17}(g)\to\forall x,e,t\, [\neg\mathrm{Love}_t(g,x,e)\land\neg\mathrm{Hate}_t(g,x,e)].\tag{V.17c}\end{equation*}
+
+\textbf{論証の判定}\quad 感情定義6・7の意味で愛と憎しみを捉える。神の側に喜びも悲しみもないことを命題17から受け取り、当の相手に向けられたこの意味での愛と憎しみを排除する。永遠な知的愛を同じ定義に押し込めない。\par
+
+
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\text{第五部命題17・感情定義6と7}}
+ {\neg\mathrm{Joy}_t(g,e)\quad\neg\mathrm{Sadness}_t(g,e)}
+ {\neg\mathrm{Love}_t(g,x,e)\land\neg\mathrm{Hate}_t(g,x,e)}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V17c}}}\par
+
+\Needspace{8\baselineskip}\subsection*{命題18}
+
+\textbf{訳}\quad 誰も神を憎むことはできない。（CNR 8804–8813行）\par
+
+% Current-checked V.18
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-18a}{SB-V-18a}・\hyperlink{SB-V-18b}{SB-V-18b}\par
+% end-formula-fields
+
+\begin{equation*}\Gamma_{V18}(h,g,t)\to\forall e\,(\mathrm{AdequatelyRegards}(h,g,e,t)\to
+ \neg\mathrm{Hate}_t(h,g,e)).\tag{V.18}\end{equation*}
+
+\textbf{論証の判定}\quad 第二部命題47（命題46を使用）で、神の本質についての十全な観念を得る。その観念を持つことと、仮定した憎しみのこの結果がまさにその観念から生じることは別である。接続を置いた同じ結果について第三部命題1で能動と判定し、第三部命題59で悲しみの分類を排除する。ここで否定するのは神を十全に捉えるかぎりでの神への憎しみであり、別の結果としての悲しみや、不十全に考えた神についての感情まで除かない。 当の十全な観念が原因となる能動に悲しみは属さない。同じ神を名指す不明瞭な別の像による感情の可能性までは、この経路だけでは排除しない。ただし原文がその場合を本当に神への憎しみと認めるかは、対象の同定の問題である。 共通モデルでは、神の本質に関する十全な観念と、有限な人間の悲しみが同じ時点に成り立つ。この観念が原因として働く別の能動を得ても、この悲しみの原因をその観念に取り替えることはできない。\par
+
+\textbf{証明の訳}\quad 私たちのうちにある神の観念は十全で完全である（第二部命題46・47）。したがって神を観じるかぎり、私たちは能動する（第三部命題3）。ゆえに神の観念を伴う悲しみはありえず（第三部命題59）、誰も神を憎めない（感情定義7）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{第三部命題1}}
+ {\begin{gathered}\text{第二部命題46・47：神の本質の十全な観念}\\
+ \color{added}\hyperlink{SB-V-18a}{\text{SB-V-18a}}\end{gathered}}
+ {\mathrm{Acts}(h,e)}\\[.4em]
+\inferrule{\text{第三部命題59と感情定義7}}
+ {\mathrm{Acts}(h,e)\quad
+ \color{added}\hyperlink{SB-V-18b}{\text{SB-V-18b}}}
+ {\neg\mathrm{Hate}_t(h,g,e)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V18}}}\par
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\Needspace{10\baselineskip}\textbf{補完を弱めた経路}\par
+第三部命題59の結論と命題1から、十全な観念で説明される同じ作用は悲しみではない。その悲しみをあらかじめ受動と分類する必要はない。共通モデルでは神の共通性を捉える観念に由来する能動106でこの推論が通るが、別の悲しみ52は同じ人に残る。神についての十全な理解があるだけでは、当の悲しみがその理解に由来するとは言えない。\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V18FromIII59Conclusion}}}\\
+{\footnotesize\texttt{\detokenize{compositeV18SameOriginExcludesOnlyThatSadnessWithoutPassiveBridge}}}\par
+
+比較のため、同じ悲しみ52を神に帰すという表象上の記録だけを加える。神についての十全な観念はそのまま成立するが、その観念が悲しみ52の原因を十全に説明するという条件は成立しない。この比較は、単なる帰属と十全な因果説明を区別するものであり、神が新しく作用したとは仮定しない。\par
+{\footnotesize\texttt{\detokenize{compositeV18GeneralAcquaintanceDoesNotAdequatelyExplainThisAttribution}}}\par
+
+
+
+
+
+\Needspace{8\baselineskip}\subsection*{命題18の系}
+
+\textbf{訳}\quad 神への愛は憎しみに変わることができない。（CNR 8815–8817行）\par
+
+% Current-checked V.18c
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-18a}{SB-V-18a}・\hyperlink{SB-V-18b}{SB-V-18b}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}\Gamma_{V18}(h,g,u)\land t\preceq u\land\mathrm{Love}_t(h,g,e)
+ \land\mathrm{AdequatelyRegards}(h,g,e,u)\\[-.2em]{}\to t\preceq u\land \mathrm{Love}_t(h,g,e)\land\neg\mathrm{Hate}_u(h,g,e).\end{gathered}\tag{V.18c}\end{equation*}
+
+\textbf{論証の判定}\quad 同じ人・神・感情を二時点で照合する。後の時点にも神を十全に捉える範囲が保たれているなら、命題18から当の感情は憎しみとしては成立しない。愛の事実を過去のものとして保ったまま述べる。時間が経っても認識の条件が常に維持されることや、別の感情が生じないことは示さない。\par
+
+
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\text{第五部命題18を後の時点に適用}}
+ {\text{同じ当人・神・感情}\quad\mathrm{AdequatelyRegards}(h,g,e,u)}
+ {\neg\mathrm{Hate}_u(h,g,e)}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V18c}}}\par
+
+\Needspace{7\baselineskip}\subsubsection*{命題18の備考（訳）}
+
+\textbf{訳}\quad 神を万物の原因と理解するとき、悲しみの原因でもあると認めることになる、という異論がありうる。しかし悲しみの原因を理解するかぎり、その感情は受動ではなくなる（本部命題3）。すなわちそのかぎりで悲しみではなくなる（第三部命題59）。ゆえに神が悲しみの原因であると理解するかぎり、私たちは喜ぶ。（CNR 8819–8825行）\par
+
+\Needspace{8\baselineskip}\subsection*{命題19}
+
+\textbf{訳}\quad 神を愛する者は、神も自分を愛するよう努めることはできない。（CNR 8827–8836行）\par
+
+% Current-checked V.19
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-17a}{SB-V-17a}・\hyperlink{SB-V-17b}{SB-V-17b}・\hyperlink{SB-V-17c}{SB-V-17c}・\hyperlink{SB-V-19a}{SB-V-19a}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V19}\land\mathrm{Love}_t(h,g,e)\to
+ \bigl[\neg\exists y,u\,\mathrm{Love}_u(g,h,y)\bigr]\\[-.25em]
+ {}\land\neg\mathrm{RationalReciprocity}_t(h,g).
+\end{gathered}\tag{V.19}\end{equation*}
+
+\textbf{論証の判定}\quad 命題17の系で、神から通常の感情としての返礼がないことは導ける。主式の第二の結論を得るために置いた補完前提は、ここでは結論と同値になる。原文に沿う第三部命題19・28の経路では、返礼を求める結果を同じ愛する対象の喪失として表象するなら、さらにその結果を避けようとする意図が導ける。そこから返礼を求める意図自体を排除する条件を、以下に分けて示す。どの経路も知的愛の不在を意味しない。\par
+
+\textbf{証明の訳}\quad 仮にそれを求めるなら、愛している神が神でないことを望むことになる（本部命題17系）。したがって悲しむことを欲することになる（第三部命題19）。だがこれは不合理である（第三部命題28）。\par
+
+\textbf{補完前提を置くLean経路の証明木}\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{第五部命題17の系}}
+ {\mathrm{God}(g)}
+ {\neg\exists y,u\,\mathrm{Love}_u(g,h,y)}\\[.45em]
+\inferrule{\color{added}\hyperlink{SB-V-19a}{\text{SB-V-19a}}}
+ {\neg\exists y,u\,\mathrm{Love}_u(g,h,y)\quad\mathrm{Love}_t(h,g,e)}
+ {\neg\mathrm{RationalReciprocity}_t(h,g)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V19}}}\par
+\Needspace{7\baselineskip}\textbf{愛が返らないことと、返礼を求めること}\par
+命題17の系から、神が通常の感情として愛を返すことを除く。有限な人が返礼を何としても求めない、という結論をここから直接には出さない。合理的な目的として求めるなら実現可能でなければならない、という一歩を別に置く。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V19NoOrdinaryReturn}}}\par
+
+\Needspace{13\baselineskip}\textbf{原文の三つの引用でどこまで導けるか}\par
+第五部命題17の系で、神が通常の感情として返礼することは除かれる。それでも返礼を求める人が、求める結果を「同じ愛する対象の喪失」として表象するなら、第三部命題19から悲しみが導かれる。その悲しみを同じ結果に帰し、それを取り除く手段が表象されるなら、第三部命題28から、今度はその結果を取り除こうとする意図が導かれる。\par
+\begin{equation*}
+\frac{\text{返礼を求める}\quad\text{同じ結果を喪失として表象する}\quad\text{悲しみと除去手段の対応}}
+     {\text{その結果を生じさせる意図}\quad\land\quad\text{その結果を取り除く意図}}
+\;\scriptstyle\text{第三部命題19・28}
+\end{equation*}
+この両立そのものは論理的矛盾ではない。有限な例では、同じ対象への相反する二つの感情から、働きかけと除去の両方の意図が成り立つ。その二つを同じ一貫した目的のもとでは両立させない、という局所条件を置く場合に、返礼を求めないという結論が出る。\par
+{\footnotesize\texttt{\detokenize{EthicaPartV.Extended.V19OpposingAimsFromRepresentedLoss}}}\\
+{\footnotesize\texttt{\detokenize{compositeIII28OppositeAimsCanCoexistAtOneTarget}}}\par
+\Needspace{9\baselineskip}\textbf{第三部命題5で二つの意図を排除できるか}\par
+二つの意図が同じ担い手の二つの作用として現れ、一方の作用が他方を破壊するなら、第三部命題5でその同時の成立を排除できる。これは原文が挙げていない補助経路である。有限な比較では、二つの意図は併存し、確認した二つの感情のどちらも他方の破壊因ではなかった。また、第四部命題7は感情が抑えられたときに必要となる、より強い反対の感情を示す。二つの意図が反対だというだけで、一方が他方を抑えたとは言えない。\par
+{\footnotesize\texttt{\detokenize{EthicaPartV.Extended.V19LocalCoherenceThroughIII05}}}\\
+{\footnotesize\texttt{\detokenize{compositeIII28OppositeAimsDoNotWitnessDestruction}}}\par
+
+
+\Needspace{10\baselineskip}\textbf{補完前提は独立した根拠になるか}\par
+命題17の系により通常の返礼が成立しないとき、「返礼を求めるなら返礼が実現する」は「返礼を求めない」と同値である。この補完で条件付き証明は書けるが、原文の結論を独立に裏づける前提にはならない。有限な相手については、第三部命題33で返礼を求める意図が生まれても、相手による返礼が実現しない事例を、同じ共通モデルで確認した。この事例は神に対する意図を実証するものではない。原文が命題19と命題28を引いて論じるのは、返礼を求めることが、同じ愛する対象を失うことまで求めると言えるかである。\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V19FeasibilityPremiseIffNoAim}}}\\
+{\footnotesize\texttt{\detokenize{compositeIII33ReciprocalAimDoesNotEntailActualReturn}}}\par
+
+
+
+\Needspace{8\baselineskip}\subsection*{命題20}
+
+\textbf{訳}\quad 神へのこの愛は、妬みにも嫉妬にも汚されない。むしろ、より多くの人が同じ愛の絆で神と結ばれていると想像するほど強くなる。（CNR 8838–8853行）\par
+
+% Current-checked V.20
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-20a}{SB-V-20a}・\hyperlink{SB-V-20b}{SB-V-20b}・\hyperlink{SB-V-20c}{SB-V-20c}・\hyperlink{SB-V-08a}{SB-V-08a}・\hyperlink{SB-V-08b}{SB-V-08b}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V20}\to\neg\mathrm{Envy}_t(h,k,g)\land\neg\mathrm{Jealous}_t(h,k,g)\\[-.2em]
+ {}\land\mathrm{HoldsLove}_t(h,g)\land\mathrm{Stronger}_p(f,e).
+\end{gathered}\tag{V.20}\end{equation*}
+
+\textbf{論証の判定}\quad 原文では最高善を共有でき、他者もそれを享受することを望む点を第四部命題28・36・37から得る。この再構成では、同じ善を非競合的に共有し、相手の享受を望むことを比較の条件にする。妬みと嫉妬については、その二条件との衝突を別々に示す。第三部命題31で同じ対象を喜ぶ相手の像が実際の支えを作る場合を得て、第五部命題8で当の愛が強まると示す。参加者の人数だけで愛の強さを決めず、別の対象への妬みや嫉妬は否定しない。 同じ善の共有を想像することで愛が強まることと、一人増すごとに愛が必ず強まることを分ける。他者が愛していると一度認めれば支えが生じ、それ以上は同じ強さを保つ場合でも、第三部命題31の比較は成り立つ。 共通モデルにある外因への帰属だけでは、すでにある神への愛という入力を満たせない。また、旧式の像と身体変状を同一視する条件はこのモデルに適用できない。「共有されている認識」と「他者の喜びにより強められた同じ愛」を区別する。\par
+
+\textbf{証明の訳}\quad 神へのこの愛は理性の教えに従って望みうる最高の善で（第四部命題28）、すべての人に共通し（第四部命題36）、私たちは誰もがそれを享受するよう望む（第四部命題37）。したがって妬みを伴わず（感情定義23）、嫉妬も伴わない（本部命題18、第三部命題35備考の嫉妬の定義）。反対に、より多くの人が一緒に喜ぶと想像するほど強く支えられるはずである（第三部命題31）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{同じ善と同じ愛に関する否定導入}}
+ {\begin{gathered}\color{added}\hyperlink{SB-V-20a}{\text{SB-V-20a}}\\
+ \color{added}\hyperlink{SB-V-20b}{\text{SB-V-20b}}\end{gathered}}
+ {\neg\mathrm{Envy}_t(h,k,g)\land\neg\mathrm{Jealous}_t(h,k,g)}\\[.5em]
+\inferrule{\text{第五部命題8}}
+ {\text{第三部命題31の新しい支え}\quad
+  \color{added}\hyperlink{SB-V-20c}{\text{SB-V-20c}}}
+ {\mathrm{Stronger}_p(f,e)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V20}}}\par
+
+\Needspace{12\baselineskip}\textbf{原文の経路：想像された同じ絆}\par
+第五部命題20がこの箇所で引くのは第三部命題31であり、第五部命題8ではない。命題31では、すでに愛しているものを他者も愛すると思い浮かべると、同じ愛を支える理由が加わる。共通モデルでは、同じ相手の楽しそうな像と自分の喜びを保ち、相手が楽しんでいるものを同じ対象だと捉える条件だけを比較した。その条件があれば、同じ対象への愛を支える記録が加わる。なければ、相手が喜んでいると想像することだけでは、当の愛を支える記録にはならない。これは感情の数や強さを測る証明ではない。\par
+{\footnotesize\texttt{\detokenize{compositeV20SameObjectDepictionSuppliesAdditionalSupportOnly}}}\par
+
+\begin{equation*}\footnotesize
+\inferrule{\text{第三部命題31}}
+ {\substack{\text{既存の同じ善への愛とその支え}\\
+  \text{他者の喜びを描き、その喜びが同じ善に向く}}}
+ {\substack{\text{同じ愛を保ち、従来の支えを保つ}\\
+  \text{想像した他者から、その同じ愛への支えが加わる}}}
+\end{equation*}
+{\footnotesize 第三部命題31を直接呼ぶ経路：\texttt{\detokenize{ThroughIIIEmbodied.V20SameGoodImaginedSupport}}}\par
+
+\Needspace{9\baselineskip}\textbf{中立性が必要なのはどこか}\par
+第三部命題27から模倣反応を導く経路では、想像する相手に対して中立であることを使う。一方、同一の像・対象に結びつく模倣反応がすでに喜びとして確認できているなら、その喜びが先の愛を支える段階では中立性を使わない。中立でない人にも模倣の喜びが必ず生じる、という意味ではない。\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V20SupportAtMatchedImitatedEpisode}}}\par
+
+
+\Needspace{11\baselineskip}\textbf{原文の経路：嫉妬を排除する根拠}\par
+第三部命題35の備考によれば、嫉妬には、愛する対象への憎しみと相手への妬みが必要である。第五部命題18を適用すると、同じ十全な理解に由来する作用について、当の対象への憎しみを排除できる。この経路では、非競合性を別に仮定しない。別の対象への嫉妬や、当の十全な理解に由来しない感情までは排除しない。\par
+\begin{equation*}\footnotesize
+\inferrule{\text{第三部命題35備考と第五部命題18}}
+ {\text{嫉妬には同じ愛する対象への憎しみが要る}\quad
+  \text{その憎しみが当の十全な理解に由来することはない}}
+ {\text{この範囲での嫉妬は成立しない}}
+\end{equation*}
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V20NoJealousyThroughV18}}}\par
+
+\Needspace{12\baselineskip}\textbf{妬みを排除できる範囲}\par
+感情定義23によれば、妬みには他者の幸福から生じる悲しみが含まれる。同じ反応が喜びなら、その反応は妬みの悲しみではない。ただし第四部命題37の「他者にも善を望む」は、それだけで当の反応が喜びだという条件にはならない。共通モデルでは、同じ人の別々の反応51と52が、相手の喜びを描きながら、それぞれ喜びと悲しみになる。二例を同じ善のラベルで比較するが、その善の同一性は追加のラベル付けであって、元の像から導いたものではない。反証するのは、ある反応で妬みの悲しみを排除すれば、別の反応でもそれが排除されるという拡張である。\par
+{\footnotesize\texttt{\detokenize{ThroughIIIEmbodied.V20NoEnvyInThisEnjoyedResponse}}}\\
+{\footnotesize\texttt{\detokenize{compositeV20NoEnvyInThisJoyDoesNotExcludeTheOtherSadResponse}}}\par
+
+
+
+
+
+\Needspace{12\baselineskip}\textbf{共有と原因の追加を区別する}\par
+第四部命題36の経路で二人が同じ最高の認識対象を得る。命題37を検査した二人の事例には、相手の善を目指す行為と、相手自身の理性的な働きもある。それでも相手や相手の働きが、この人物の作用106の原因になるわけではない。認識対象を共有することと、ある感情の作用に新しい原因が加わることは別であり、命題8による強さの比較には後者を示す必要がある。\par
+{\footnotesize\texttt{\detokenize{dualV20SharedGoodAndConcernDoNotSupplyThisJointContribution}}}\par
+
+\Needspace{7\baselineskip}\textbf{すでにある愛を支える原因だけを比べる}\par
+第三部命題31で既存の愛と新たな支持を結びつける。そこで同じ作用に実際に加わった原因を特定してから、第五部命題8で強さを比較する。共通モデルでは神へ向く通常の喜びはないが、命題36の知的愛は成立する。前者の不在を後者の不在とは読まない。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V20StrengthFromNewJointCause}}}\par
+
+
+\Needspace{7\baselineskip}\subsubsection*{命題20の備考（感情への五つの手立て）（訳）}
+
+\textbf{訳}\quad 同じ方法で、この愛を壊すような直接に相反する感情がないことも示せる。この愛はもっとも揺るぎなく、身体に関係するものとしては身体とともにでしか消えない。精神だけに関係する場合の本性はのちに見る。これまでで精神自体が感情に対してできることを説明した。第一は感情そのものを知ること（命題4備考）。第二は、混乱して想像している外的な原因への思考から感情を切り離すこと（命題2と命題4備考）。第三は、理解された事物に結びつく感情が、混乱し断片的にとらえた事物に結びつく感情に、時間のうえで勝ること（命題7）。第四は、共通性や神に関わる感情を支える原因が多数あること（命題9・11）。第五は、精神が感情を適切に並べて結びつけられること（命題10備考、命題12〜14）。（CNR 8854–8874行）\par
+
+\Needspace{7\baselineskip}\subsubsection*{命題20の備考（強さと受動）（訳）}
+
+\textbf{訳}\quad 精神が感情に対して持つ力をよく理解するには、まず、何をもって感情が大きいと言うかを押さえなければならない。ある人の感情と別の人の同じ感情を比べ、一方がより強く揺さぶられる場合、あるいは同じ人の二つの感情を比べ、一方により強く動かされる場合である。どの感情の強さも、外的な原因の力を私たちの力と比べて定まる（第四部命題5）。一方、精神の力は認識だけで定まり、無力すなわち受動は認識の欠如によって、つまり観念が不十全と呼ばれる点によって測られる。だから大部分が不十全な観念でできた精神は最も受動し、することよりも受けることによって特徴づけられる。それに対して、大部分が十全な観念でできた精神は最も能動する。前者と同じ数の不十全な観念を含んでいたとしても、人間の無力を示すそれらの観念より、徳に帰せられる十全な観念の方によって特徴づけられる。（CNR 8875–8892行）\par
+
+\Needspace{7\baselineskip}\subsubsection*{命題20の備考（第三種の認識と愛）（訳）}
+
+\textbf{訳}\quad また、精神の病みや不幸は、変わりやすく、決して自分のものにできない事物への過度の愛から主に生じる。人が気をもんだり思い悩んだりするのは愛する事物についてだけであり、侮辱、疑い、敵意などは、誰も本当には自分のものにできない事物への愛からしか生じない。こう考えれば、明晰判明な認識、とりわけ神の認識に基礎をもつ第三種の認識（第二部命題47の備考）が、感情に何をなしうるかが分かる。受動である感情を完全には除かなくても（本部命題3と命題4の備考）、少なくともそれが精神に占める割合を小さくできる（命題14）。さらに、不変で永遠な事物への愛を生む（命題15）。私たちはその事物を本当に自分のものにできる（第二部命題45）。それゆえ、その愛は普通の愛にある欠点に汚されず、ますます強くなり（命題15）、精神の最も大きな部分を占め（命題16）、広く精神を動かしうる。（CNR 8892–8909行）\par
+
+\Needspace{7\baselineskip}\subsubsection*{命題20の備考（精神の持続へ）（訳）}
+
+\textbf{訳}\quad これで、現在の生に関わることはすべて述べ終えた。この備考の初めで、わずかな項目で感情への手立てをすべて取り上げたと言ったことは、ここで述べたことに加え、精神と感情の定義、および第三部命題1・3に注意すれば、誰にも容易に分かるだろう。そろそろ、身体との関係を離れた精神の持続に関することへ進もう。（CNR 8909–8916行）\par
+
+\textbf{命題21〜31の記号}\quad RepEssenceは観念が身体の本質を対象に取ること。BodyEssenceIdeaは、その観念が神のうちにあることも表す。$\Gamma_{22}$ は身体の現実存在と神でないこと、$\Gamma_{23}$ は主体が現実に存在する人間で、神と身体を同一視しないこと。$D(h,\ell)$ は既に捉えた属性列 $\ell$ に対応する神認識の尺度。$\Gamma_{24}$ は現実の個物を神と区別し、その属性表現を新しい側面として捉える条件。$\Gamma_{25}$ は人間・現実存在・神との区別および最高の神認識を第三種とする条件。$A,E$ はそれぞれ第三種の認識への適性と努力。$\Gamma_{27}$ は二つの別の判明さでの自己観察、後者の理性的由来・自己の力への関係および最大順位の比較条件。$\Gamma_{28}$ は第一種との対比、第二種の起点を含む十全な導出と、それを第三種・欲望へ結ぶ条件。$\Gamma_{29}$ は永遠性の相での理解、直接の身体と精神の本質に寄与する永遠の観念。$\Gamma_{30}$ はそれに自己理解と精神・身体の現実存在を加える。$\Gamma_{31}$ は命題30の条件、同じ起点を含む十全な観念の導出と、第三種の認識と形式因へ結ぶ条件。
+
+\Needspace{8\baselineskip}\subsection*{命題21}
+
+\textbf{訳}\quad 身体が持続していないなら、精神は何も想像できず、過去のことを思い出せない。（CNR 8917–8929行）\par
+
+% Current-checked V.21
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-21a}{SB-V-21a}・\hyperlink{SB-V-21b}{SB-V-21b}・\hyperlink{SB-V-21c}{SB-V-21c}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V21}(h,g)\to\exists b\,[\mathrm{DirectBody}(h,b)\\[-.2em]{}
+\land\forall e,t\,\bigl((e\ne b\land\mathrm{Imagines}_t(h,e)\to E_t(b)\land
+ \exists i,s,o\,\mathrm{Hist}_{\le t}(h,b,e,i,s,o))\\
+ {}\land(\mathrm{Imagines}_t(h,e)\to E_t(b))\land
+ (\mathrm{Remembers}_t(h,e)\to E_t(b))\bigr)].
+\end{gathered}\tag{V.21}\end{equation*}
+
+\textbf{論証の判定}\quad 思い浮かべる対象を実在するものとして表すことと、その対象が今実在することは別である。第二部命題26で、同じ身体に生じた以前の変状へのつながりを確認する。これとは別に、現在の想像や想起が現にある同じ身体の変状に支えられることを補う。したがって当の身体は想像・想起の時点に存続する。原文には第二部命題8の系を経る説明があるが、実装は本質の観念から時間的存続を導かず、現在の身体的な支えから存続を確かめる。 現実の身体変状と、同じ身体での痕跡の再現として想像と記憶を扱うなら、身体の持続が必要である。永遠の相で身体の本質を了解することは、後の記憶と同じ働きではない。 同じ二人の記録に時点を付けると、第一の人は存続する身体によって、もはやその時点に存在しない対象を思い出す。第二の人については早い時点に身体の変状と像の知覚を認めるが、同じ身体が実在しない後の時点には、この条件を満たす想像や想起はない。変状を識別する番号は時点を表さない。\par
+
+\textbf{証明の訳}\quad 精神は身体が持続するあいだしか、身体の現実存在を表さず、その変状を現に生じるものとして考えない（第二部命題8系）。よって自分の身体が持続しなければ、他の身体を現に存在するものとして考えられない（第二部命題26）。したがって想像も（第二部命題17備考の定義）、過去の想起もできない（第二部命題18備考の定義）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{第二部命題26：同じ身体の変状の履歴}}
+ {\color{added}\hyperlink{SB-V-21a}{\text{SB-V-21a}}}
+ {\exists i,s,o\,\mathrm{Hist}_{\le t}(h,b,e,i,s,o)}\\[.5em]
+\inferrule{\color{added}\hyperlink{SB-V-21c}{\text{SB-V-21c}}}
+ {\begin{gathered}\text{想像、または想起}\\
+ \color{added}\hyperlink{SB-V-21b}{\text{SB-V-21b}}\end{gathered}}
+ {E_t(b)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIConstitution.V21}}}\par
+\Needspace{7\baselineskip}\textbf{存続する身体と、その身体が思い出す対象}\par
+想起には当人自身の身体に現時点の担い手が要る。共通モデルでは人物3の身体4が存続し、対象108を思い出すが、対象108はその時点には存在しない。想起が成立しても対象の現存は出ない。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V21RecallNeedsOwnCarrier}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題22}
+
+\textbf{訳}\quad それでも神のうちには、一人ひとりの人間の身体の本質を永遠性の相のもとで表す観念が、必然的に存在する。（CNR 8931–8942行）\par
+
+% Current-checked V.22
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-1}{SB-V-1}\par
+% end-formula-fields
+
+\begin{equation*}\begin{aligned}\mathrm{FiniteDeterminate}(b)\to\exists g,i\,[&\mathrm{God}(g)\land\mathrm{RepEssence}(i,b)\land\mathrm{InGod}(g,\mu(i))\\&{}\land\mathrm{NecessaryAspect}(i,b)\land\mathrm{Eternal}(i)\land E_{\Box}(\mu(i))]\end{aligned}\tag{V.22}\end{equation*}
+
+\textbf{論証の判定}\quad 身体の本質が神に依存することと、それを表す観念が必然的に存在することは別である。包括観念から取り出したこの同じ本質観念を神の思惟の力に属するものとする補完を置き、第一部命題35を適用する。 神の永遠の必然性から当の身体の本質が理解され、その同じ本質に神の観念が対応するとき命題は導ける。第一部命題16の一般的な産出を、この個別の身体の本質の永遠な概念へ移す条件を区別する。\par
+
+\textbf{証明の訳}\quad 神はこの、またあの人間の身体の存在だけでなく本質の原因でもある（第一部命題25）。よってその本質は神自身の本質を通じて（第一部公理4）、永遠の必然性のもとに考えられなければならない（第一部命題16）。この概念は必ず神のうちにある（第二部命題3）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}\inferrule{\color{added}\text{本質観念の射影}}{\text{第一部命題25・公理4}\quad\text{第二部命題3}}{\mathrm{RepEssence}(i,b)\land\mathrm{InGod}(g,\mu(i))\land\mathrm{Eternal}(i)}\\[.6em]
+\inferrule{\text{第一部命題35}}{\inferrule{\color{added}\hyperlink{SB-V-1}{\text{SB-V-1}}}{\text{同じ本質観念 }i}{\mathrm{InPower}(\mu(i),g)}}{E_\Box(\mu(i))}\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/EternalMind.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternal.V22}}}\par
+\Needspace{7\baselineskip}\textbf{本質の観念を得ることと、その必然的存在}\par
+第一部命題25・公理4と第二部命題3を使う段階で、神の思惟から同じ身体4の本質を捉える観念を取り出す。第一部命題35で観念の必然的存在に進むには、その観念が神の力に含まれるという補完が別に要る。身体4の時間内の存続をこの観念の必然性とは同一視しない。\par
+{\footnotesize\texttt{\detokenize{EternalMind.lean / V22ProjectedEssenceIdea}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題23}
+
+\textbf{訳}\quad 人間の精神は身体とともにすっかり滅びることはできない。そのうちで永遠にあるものが残る。（CNR 8944–8959行）\par
+
+% Current-checked V.23
+
+\begin{equation*}\begin{aligned}H(h)\land E(h)\land\mathrm{God}(g)\to\exists b,i\,[&\mathrm{DirectBody}(h,b)\land\mathrm{RepEssence}(i,b)\\&{}\land\mathrm{NecessaryAspect}(i,b)\land\mathrm{Eternal}(i)\\&{}\land\mathrm{MindEssence}(i,h)\land E_\Box(\mu(i))]\end{aligned}\tag{V.23}\end{equation*}
+
+\textbf{論証の判定}\quad 同じ身体を直接の対象として特定し、その本質の観念を精神の本質へ結びつける。必然的に存在するものはこの観念の形式的様態であり、死後の時点に記憶が残ることは含めない。 神のうちに当の身体の本質を表す観念があることと、その観念がこの有限な精神の本質を構成することは別である。第二部命題13の現実に存在する直接対象の経路を、同じ主体の本質の永遠の相へ移すには根拠が要る。 二人を含む例では、同じ定理を各人に適用し、各人に属する別々の身体からその本質を表す観念を得た。相手の身体を自分の身体として代入しておらず、個人の記憶が時間の中で残ることも導いていない。 第二の人の身体の本質の観念が必然的にあることと、同じ身体が実在しない時点に個人的な想起がないことは、一つの記録で両立する。\par
+
+\textbf{証明の訳}\quad 神のうちには、人間の身体の本質を表す観念が必ずある（前命題）。ゆえにその観念は必然的に人間精神の本質に属する何かである（第二部命題13）。精神に時間で定められる持続を認めるのは、持続で説明され時間で定まる身体の現実存在を表すかぎりである（第二部命題8系）。つまり精神に持続を認めるのは身体が持続するあいだだけである。しかし神の本質を通して永遠の必然性のもとで考えられるものはある（前命題）。したがって精神の本質に属するこの何かは必然的に永遠である。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}\inferrule{\text{第二部命題13・本部命題22}}{H(h)\land E(h)\land\mathrm{God}(g)}{\mathrm{DirectBody}(h,b)\quad\mathrm{RepEssence}(i,b)\quad E_\Box(\mu(i))}\\[.6em]
+\inferrule{\color{added}\text{同じ身体の本質が精神の本質に関与}}{\mathrm{DirectBody}(h,b)\quad\mathrm{RepEssence}(i,b)\quad\mathrm{NecessaryAspect}(i,b)}{\mathrm{MindEssence}(i,h)}\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/EternalMind.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternal.V23}}}\par
+\Needspace{7\baselineskip}\textbf{自分の身体の本質と、精神の本質}\par
+第二部命題13で当人の直接の対象である身体を特定し、第五部命題22で同じ身体の本質について必然的に存在する観念を得る。それを当の精神の本質に含める一歩には別の補完を使う。身体が失われた後の記憶の存続を意味しない。\par
+{\footnotesize\texttt{\detokenize{EternalMind.lean / V23NecessaryIdeaOfDirectBody}}}\par
+
+
+\Needspace{7\baselineskip}\subsubsection*{命題23の備考（訳）}
+
+\textbf{訳}\quad 身体の本質を永遠性の相で表すこの観念は、精神の本質に属する一定の思考の様態で、必然的に永遠である。だからといって身体に先立って存在したことを思い出せるわけではない。そのような痕跡は身体にないし、永遠性は時間で定まらず時間との関係を持たないからだ。しかし私たちは自分が永遠であると感じ、経験する。精神は記憶にあることだけでなく、理解して考えることも感じる。その目は論証そのものだ。したがって身体以前を思い出さなくても、身体の本質を永遠性の相で含むかぎり私たちの精神が永遠で、時間や持続で説明できないと感じる。精神が持続し、時間で定まるといえるのは、身体の現実存在を含むかぎりである。そのかぎりでのみ、事物が存在する時を定め、持続のもとで考えられる。（CNR 8960–8978行）\par
+
+\Needspace{8\baselineskip}\subsection*{命題24}
+
+\textbf{訳}\quad 個々の事物をよりよく理解するほど、私たちは神をよりよく理解する。（CNR 8979–8986行）\par
+
+% Current-checked V.24
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-24a}{SB-V-24a}・\hyperlink{SB-V-24b}{SB-V-24b}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V24}(h,x,s,t)\to\exists g,a\,[\mathrm{God}(g)\land\mathrm{AttributeOf}(a,g)\\
+ {}\land\mathrm{GraspsExpressionBetter}_{s,t}(h,x,a)
+ \land\mathrm{UnderstandsGodBetter}_{s,t}(h,g)].
+\end{gathered}\tag{V.24}\end{equation*}
+
+\textbf{論証の判定}\quad 第一部命題25の系によって、当の有限な個物が神の属性を一定の仕方で表すことを得る。その個物をよく理解することが当の表現の理解を深め、さらに神の理解を深めるという二つの接続を示す。個物の理解が増えたというだけで、どの面でも神をよく理解したことにはならない。個物や属性の個数を数えず、同じ関係についての理解を比較する。 同じ属性の表現をより多く理解しても、神について捉えた内容が必ず増えるとは限らない。個物を多く理解することと神を深く理解することの程度を結ぶ条件が要る。 共通モデルでは、直観の前提を表す印が属性1を指す一方、結論が対象とする個物6は属性2を表現する。適用に同一属性を要求する読みではこの事例をそのまま使えない。また、存在が属性に属するだけでその人の理解が増したことにはならない。\par
+
+\textbf{証明の訳}\quad 第一部命題25系から明らかである。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\color{added}\hyperlink{SB-V-24a}{\text{SB-V-24a}}}
+ {\text{第一部命題25の系：当の個物は神の属性を表す}}
+ {\mathrm{GraspsExpressionBetter}_{s,t}(h,x,a)}\\[.4em]
+\inferrule{\color{added}\hyperlink{SB-V-24b}{\text{SB-V-24b}}}
+ {\mathrm{GraspsExpressionBetter}_{s,t}(h,x,a)}
+ {\mathrm{UnderstandsGodBetter}_{s,t}(h,g)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughII.V24}}}\par
+\Needspace{7\baselineskip}\textbf{個物の表す属性と、直観の出発点の属性}\par
+第一部命題25の系で個物の表す属性を特定し、その属性の表現をよりよく捉えることと、神をよりよく理解することを分ける。共通モデルでは個物6が表すのは属性2であり、身体の本質についての出発点の観念が属する属性1とは一致しない。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V24ImprovedGraspOfExpression}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題25}
+
+\textbf{訳}\quad 精神の最高の努力と最高の徳は、第三種の認識によって事物を理解することである。（CNR 8988–9001行）\par
+
+% Current-checked V.25
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-25a}{SB-V-25a}・\hyperlink{SB-V-25b}{SB-V-25b}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V25}(h)\to\exists g,a,e,q\,[\mathrm{God}(g)\land\mathrm{AttributeOf}(a,g)
+  \land\mathrm{Virtue}(h,e)\land\mathrm{Effort}(h,e)\\[-.2em]
+ {}\land\mathrm{ThroughAttribute}(h,e,a,q)\land\mathrm{Third}_h(q)
+ \land\mathrm{Perceives}(h,q)\land\mathrm{Adequate}(q)\\[-.2em]
+ {}\land\forall x\,(\mathrm{CognitiveVirtue}(h,x)\to
+  \mathrm{VirtueAtMost}_h(x,e)\land\mathrm{EffortAtMost}_h(x,e))].
+\end{gathered}\tag{V.25}\end{equation*}
+
+\textbf{論証の判定}\quad 第四部命題28で、神の認識を対象とする候補が、比較対象となる認識上の徳に劣らないことを得る。その同じ行為に、神の属性から第三種の認識が成立する接続を要する。神について何かを知るだけで第三種の認識になるわけではない。第四部命題22の系でその徳が自己保存の努力に属することを確認し、同じ行為について徳の比較を努力の比較に移す。原文が参照する第五部命題24の漸増比較を直接用いる代わりに、第四部命題28の上界を使う。 神が最高の認識対象であることから、神に関わる認識の方法のうち第三種だけが最高の力を行使するとは従わない。対象の順位と対象に達する仕方の順位を区別する。 共通モデルで第三種の認識に結びつけた行為106は、第三部命題7と第四部命題22の系によって同じ人の自己保存の努力と効用に結びつく。他のすべての認識を比較し、この行為が上界だと示したわけではない。\par
+
+\textbf{証明の訳}\quad 第三種の認識は、神のある属性の十全な観念から、事物の本質の十全な認識に進む（第二部命題40第二備考の定義）。この種類の認識を通じて個物を理解するほど、神を理解する（前命題）。ゆえに精神の最高の徳（第四部命題28）、すなわち精神の力または本性（第四部定義8）、つまり最高の努力（第三部命題7）は、第三種の認識で事物を理解することである。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{第二部命題41の認識の分類}}
+ {\begin{gathered}\text{第四部命題28：認識上の徳の上界}\\
+ \color{added}\hyperlink{SB-V-25a}{\text{SB-V-25a}}\end{gathered}}
+ {\mathrm{Third}_h(q)\land\mathrm{Adequate}(q)}\\[.5em]
+\inferrule{\color{added}\hyperlink{SB-V-25b}{\text{SB-V-25b}}}
+ {\text{第四部命題22の系：}\;\mathrm{Effort}(h,e)\quad
+   \mathrm{VirtueAtMost}_h(x,e)}
+ {\mathrm{EffortAtMost}_h(x,e)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIVAgency.V25}}}\par
+\Needspace{7\baselineskip}\textbf{努力の帰属と、努力の順位}\par
+第四部命題22の系は、その徳ある作用が当人の努力に属することを与える。第二部命題41は、第三種の観念が十全で当人に利用できることを与える。ここまでは順位を使わない。第四部命題28による比較と、徳の順位を努力に移す条件は別である。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V25EffortAndAdequacyBeforeRanking}}}\par
+
+\Needspace{10\baselineskip}\textbf{同じ行為に至っても、直観の前提は同じとは限らない}\par
+実際に第三種の結論を導いたときは、第二部命題40、第三部命題1、第四部命題23と命題22の系を使い、その結論に由来する徳ある作用と努力を得る。この経路に実践的な善や最高位の仮定は要らない。共通モデルでは、神の存在を表す上位の観念と第三種の結論が同じ作用106に関わるが、第三種の結論を導く前提は前者ではない。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V25EffortFromActuallyDerivedThirdKind}}}\par
+
+
+
+\Needspace{8\baselineskip}\subsection*{命題26}
+
+\textbf{訳}\quad 精神が第三種の認識によって事物を理解するのに適しているほど、同じ種類の認識によって理解することを強く欲する。（CNR 9004–9014行）\par
+
+% Current-checked V.26
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-26a}{SB-V-26a}・\hyperlink{SB-V-26b}{SB-V-26b}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\mathrm{SameIntuitiveEnd}_{s,t}(h,x)\land\mathrm{BetterDisposed}_{s,t}(h,x)\\
+ {}\to\mathrm{MoreDetermined}_{s,t}(h,x)\land\mathrm{DesiresMore}_{s,t}(h,x).
+\end{gathered}\tag{V.26}\end{equation*}
+
+\textbf{論証の判定}\quad 原文は第三種の認識に適していることをその認識へ決定されることへ移し、感情定義1で欲望に結ぶ。今できることが増えるだけで、それをより強く欲するとは限らない。同じ第三種の認識を目指す二つの場合でのみ、適性の差が決定の差になる条件と、決定の差が欲望の差になる条件を分ける。いずれも数値尺度や一般的な能力と動機の一致を仮定しない。 ある仕方で理解する能力が高まっても、その対象を現に知ろうとする欲望が強まるとは限らない。適性から当の行為への現実の決定へ、さらに欲望の強さへ移るには条件が要る。 比較の添字を可能世界とする必要はない。この検査では同じ人・同じ理解の目標のもとで、十全な前提が使える段階と使えない段階を比べた。測定された欲望の大小ではなく、同じ導出に向かう決定を対応させる解釈である。\par
+
+\textbf{証明の訳}\quad 明らかである。この種類で理解するのに適した精神を考えるかぎり、その理解へ決定されている精神を考える。したがって精神がそこへより適するほど、それをより強く欲する（感情定義1）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\color{added}\hyperlink{SB-V-26b}{\text{SB-V-26b}}}
+ {\inferrule{\color{added}\hyperlink{SB-V-26a}{\text{SB-V-26a}}}
+  {\mathrm{SameIntuitiveEnd}_{s,t}(h,x)\quad\mathrm{BetterDisposed}_{s,t}(h,x)}
+  {\mathrm{MoreDetermined}_{s,t}(h,x)}}
+ {\mathrm{MoreDetermined}_{s,t}(h,x)\land\mathrm{DesiresMore}_{s,t}(h,x)}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughII.V26}}}\par
+\Needspace{7\baselineskip}\textbf{同じ目的について、前提を利用できる段階を比べる}\par
+共通モデルでは、同じ人が同じ個物を理解するという目的を変えず、十全な前提を使える段階への移行を検査した。適性と欲望の大小はこの事例では同じ条件で表した。実際にその前提から第三種の認識を得ることと、欲望の強さを独立に測ることは別である。\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題27}
+
+\textbf{訳}\quad この第三種の認識から、精神に可能な最高の満足が生じる。（CNR 9016–9029行）\par
+
+% Current-checked V.27
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-27a}{SB-V-27a}・\hyperlink{SB-V-27b}{SB-V-27b}・\hyperlink{SB-V-27c}{SB-V-27c}・\hyperlink{SB-V-27d}{SB-V-27d}\par
+% end-formula-fields
+
+\begin{equation*}\Gamma_{V27}(h,g,q)\to\mathrm{GreatestJoy}(h,q)\land
+ \exists k\,[\mathrm{OwnPowerSeen}(h,q,k)\land\mathrm{GreatestSatisfaction}(h,q)].\tag{V.27}\end{equation*}
+
+\textbf{論証の判定}\quad 第三種の認識から最高の満足が出るという原文を、認識上の上界に達した当の認識について照合する。第二部命題43からその同じ観念の反省を得るが、反省が自己の力の認識になることと、認識上の充足が喜びとなることは区別する。第五部命題25・24を引く原文に対し、この定理は認識上の上界に達する条件を明示する。任意の第三種の認識が直ちに最高の喜びを生むとはいわない。 より高い完全性に達することと、そこへの移行の喜びが最大であることは別である。出発点が違えば、到達点が高い場合にも完全性の増加は小さくなりうる。 共通モデルで反省の観念は、第三種の認識の結論と数的に異なり、その形式的様態を表す。反省の観念も十全だが、この事例だけで満足の強さが最大であるとはいえない。\par
+
+\textbf{証明の訳}\quad 精神の最高の徳は神を知ること（第四部命題28）、すなわち第三種の認識で事物を理解することである（本部命題25）。この認識が深いほど、その徳は大きい（本部命題24）。よってこの認識を持つ人は人間の最高の完全性へ移り、最高の喜びを受ける（感情定義2）。その喜びには自分と自分の徳の観念が伴うから（第二部命題43）、第三種の認識から最高の満足が生じる（感情定義25）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\color{added}\hyperlink{SB-V-27b}{\text{SB-V-27b}}}
+ {\color{added}\hyperlink{SB-V-27a}{\text{SB-V-27a}}}
+ {\mathrm{GreatestJoy}(h,q)}\\[.4em]
+\inferrule{\color{added}\hyperlink{SB-V-27d}{\text{SB-V-27d}}}
+ {\mathrm{GreatestJoy}(h,q)\quad\text{第二部命題43：反省}\quad
+   \color{added}\hyperlink{SB-V-27c}{\text{SB-V-27c}}}
+ {\exists k\,[\mathrm{OwnPowerSeen}(h,q,k)\land\mathrm{GreatestSatisfaction}(h,q)]}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIConstitution.V27}}}\par
+\Needspace{7\baselineskip}\textbf{反省によって捉える観念と、最大の自己満足}\par
+第二部命題43によって、当の直観の結論について別の十全な反省の観念を得る。それを自らの力の理解として捉える一歩に補完を使う。この段階は、喜びの最大性や自己満足の最大性を使わない。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V27OwnPowerBeforeMaximalSatisfaction}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題28}
+
+\textbf{訳}\quad 第三種の認識によって事物を知ろうという努力、すなわち欲望は、第一種からは生じず、第二種からは生じうる。（CNR 9030–9046行）\par
+
+% Current-checked V.28
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-28a}{SB-V-28a}・\hyperlink{SB-V-28b}{SB-V-28b}・\hyperlink{SB-V-28c}{SB-V-28c}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_{V28}\to (\forall j\,[\mathrm{FirstOnly}_h(j)\to\neg\mathrm{DesiresVia}(h,j)])\\
+ {}\land\mathrm{ThirdFrom}(h,i,q)\land\mathrm{DesiresVia}(h,i).
+\end{gathered}\tag{V.28}\end{equation*}
+
+\textbf{論証の判定}\quad 第一種だけに由来する観念は、第二部命題42の補完が与える条件では十全でない。その観念が第三種の認識への欲望の十全な根拠になることを排除する。他方、第二種の観念を実際に前提の一つとして第三種の認識が導かれる場合、第二部命題40でその帰結が十全だと確かめる。特定のこの経路が欲望を生むという接続を分ける。第一種の経験が偶然に動機になる場合や、第二種の観念が常に第三種を生むという主張は対象外である。 認識を得るための十全な導出と、それを知ろうとする努力のきっかけは別である。第一種の表象が探索のきっかけとなることは、その表象から第三種の認識を導出できることを意味しない。 共通モデルで、共通の性質を捉える十全な観念を理性の前提として用い、同じ人のうちで、属性の本質から個物の本質へ至る実際の一つの導出を確かめた。感覚だけから得た観念にはその生産的な役割を与えなかった。ここでの欲望は理解の導出に即したもので、単に知りたいと願う心理とは区別する。\par
+
+\textbf{証明の訳}\quad 明晰判明に理解する事物は、それ自体によって、またはそれ自体から考えられる別のものによって理解する。私たちの中で明晰判明な観念、すなわち第三種の認識に関わる観念は（第二部命題40第二備考）、第一種に属する断片的で混乱した観念からは出ない。同じ備考にあるように、それは十全な観念、すなわち第二種と第三種の認識から出る。それゆえ第三種で知ろうとする欲望は（感情定義1）、第一種から生じず、第二種から生じうる。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{第二部命題42の第一種だけの場合}}
+ {\color{added}\hyperlink{SB-V-28a}{\text{SB-V-28a}}}
+ {\forall j\,[\mathrm{FirstOnly}_h(j)\to\neg\mathrm{DesiresVia}(h,j)]}\\[.5em]
+\inferrule{\color{added}\hyperlink{SB-V-28c}{\text{SB-V-28c}}}
+ {\inferrule{\color{added}\hyperlink{SB-V-28b}{\text{SB-V-28b}}}
+ {\text{第二部命題40：十全な帰結}\quad i\in ps}
+ {\mathrm{ThirdFrom}(h,i,q)}}
+ {\mathrm{ThirdFrom}(h,i,q)\land\mathrm{DesiresVia}(h,i)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIIConstitution.V28}}}\par
+\Needspace{7\baselineskip}\textbf{実際に使った第二種の前提}\par
+共通モデルの実際の導出では、第二種の観念を前提として使い、第二部命題40から当の人に利用できる十全な第三種の結論を得る。第一種の認識だけではこの知識への欲望に至らないという排除とは、別の推論である。前の命題で反省するのは、この同じ結論の観念である。\par
+{\footnotesize\texttt{\detokenize{CausalUnderstandingOfAffects.lean / V28FromActualRationalPremise}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題29}
+
+\textbf{訳}\quad 精神が永遠性の相のもとで理解することは、身体の現にある存在を考えることによるのではなく、身体の本質を永遠性の相のもとで考えることによる。（CNR 9047–9068行）\par
+
+% Current-checked V.29
+
+\begin{equation*}\begin{aligned}H(h)\land E(h)\land\mathrm{EternalRecognition}(h,x,i)\to{}&
+ \neg\mathrm{ThroughDuration}(h,x,i)\\&{}\land\mathrm{ThroughEssence}(h,x,i)\end{aligned}\tag{V.29}\end{equation*}
+
+\textbf{論証の判定}\quad 命題23で同じ精神と身体について永遠の側面を得る。身体の持続による説明と身体の本質による説明で尽くされることは補完である。 時間に関わる身体の現実存在だけでは永遠の相を説明できない。そこからこの種の理解がすべて当の身体の本質を認識することだけを根拠とするには、本文が挙げる二つで経路が尽くされると示す必要がある。\par
+
+\textbf{証明の訳}\quad 自分の身体の現在の存在を考えるかぎり、精神は時間で定まる持続を考え、時間との関係で事物を考える力を持つ（本部命題21、第二部命題26）。だが永遠性は持続によって説明できない（第一部定義8と説明）。したがってそのかぎりで精神には永遠性の相のもとに事物を考える力はない。理性にはその相のもとで事物を考える性質があり（第二部命題44系2）、身体の本質をその相のもとに考えることは精神の本性に属する（本部命題23）。この二つの側面のほかのものは精神の本質に属さない（第二部命題13）。よって精神は、身体の本質を永遠性の相のもとで考えるかぎりでのみ、その相のもとで事物を考える。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}\inferrule{\color{added}\text{二つの説明経路で尽くす}}{\text{本部命題23}\quad\mathrm{EternalRecognition}(h,x,i)}{\mathrm{ThroughDuration}(h,x,i)\lor\mathrm{ThroughEssence}(h,x,i)}\\[.6em]
+\inferrule{\text{選言消去}}{\mathrm{ThroughDuration}(h,x,i)\lor\mathrm{ThroughEssence}(h,x,i)\quad\textcolor{added}{\neg\mathrm{ThroughDuration}(h,x,i)}}{\neg\mathrm{ThroughDuration}(h,x,i)\land\mathrm{ThroughEssence}(h,x,i)}\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/EternalKnowledge.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternalKnowledge.V29}}}\par
+\Needspace{7\baselineskip}\textbf{認識の根拠の候補と、時間的な持続の排除}\par
+命題23から当人の身体の永遠な側面を得る。そこから認識の根拠の候補を身体の持続と本質の二つに絞るには、ほかに根拠がないという補完が要る。持続を排除する補完も別に必要であり、後者で初めて本質が残る。\par
+{\footnotesize\texttt{\detokenize{EternalKnowledge.lean / V29RoutesFromOwnEssentialBody}}}\par
+
+
+\Needspace{7\baselineskip}\subsubsection*{命題29の備考（訳）}
+
+\textbf{訳}\quad ものを現実的なものとして考える仕方は二つある。特定の時と場所との関係で存在すると考えるか、神のうちに含まれ神の本性の必然性から従うと考えるかである。第二の仕方で真なるもの、実在するものと考えるとき、私たちは永遠性の相のもとで考える。それらの観念は、神の永遠で無限の本質を含む（第二部命題45と備考）。（CNR 9069–9077行）\par
+
+\Needspace{8\baselineskip}\subsection*{命題30}
+
+\textbf{訳}\quad 私たちの精神は、自分自身と身体を永遠性の相のもとで知るかぎり、必然的に神を認識し、自分が神のうちにあり、神によって考えられると知る。（CNR 9079–9091行）\par
+
+% Current-checked V.30
+
+\begin{equation*}\begin{aligned}H(h)\land E(h)\land\mathrm{DirectBody}(h,b)&\land \mathrm{EternalRecognition}(h,h,j) \\
+{}\land\mathrm{EternalRecognition}(h,b,i)\to\exists g\,[&\mathrm{God}(g)\land\mathrm{KnowsGod}(h,g,i)\\&{}\land\mathrm{KnowsInAndThrough}(h,g,i)]\end{aligned}\tag{V.30}\end{equation*}
+
+\textbf{論証の判定}\quad 本人自身とその直接の身体の認識が入力である。身体の現実存在は第二部命題13から得る。実際の神への依存と、本人がその観念のうちで依存を知ることの間には補完が要る。 観念やその対象が神に依存することと、精神がその観念のうちで自分の神への依存を知ることは別である。「神を通して」を依存の明示的な認識と読むなら、その意味を型の入力として明示する。\par
+
+\textbf{証明の訳}\quad 永遠性とは、必然的な存在を含むかぎりでの神の本質そのものである（第一部定義8）。ゆえに事物を永遠性の相のもとで考えるというのは、実在するものとして神の本質を通じて考えられ、その本質を通じて存在を含むものとして考えることだ。したがって精神は自分と身体をこのように考えるかぎり、神を認識し、自分が神のうちにあり神によって考えられると知る。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}\inferrule{\text{第二部命題13・第一部命題15}}{E(h)\quad\mathrm{DirectBody}(h,b)}{\mathrm{InGod}(g,h)\land\mathrm{ThroughGod}(g,h)\land\mathrm{ThroughGod}(g,b)}\\[.6em]
+\inferrule{\color{added}\text{その同じ観念における依存の自覚}}{\mathrm{ThroughEssence}(h,b,i)\text{（命題29）}\quad\text{神への依存}}{\mathrm{KnowsGod}(h,g,i)\land\mathrm{KnowsInAndThrough}(h,g,i)}\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/EternalKnowledge.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternalKnowledge.V30}}}\par
+\Needspace{7\baselineskip}\textbf{神への依存と、その依存を認識すること}\par
+第一部命題15と第二部命題13により、精神とその直接の対象である身体が同じ神に依存することを得る。本人が自己と身体を認識し、その依存を理解する段階は別である。共通モデルでは自己の観念と当の身体の本質の観念を区別したうえで、後者を通して神を認識する。\par
+{\footnotesize\texttt{\detokenize{EternalKnowledge.lean / V30DependenceOfMindAndItsBody}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題31}
+
+\textbf{訳}\quad 第三種の認識は、精神自身が永遠であるかぎり、その精神に形式的原因として依存する。（CNR 9093–9108行）\par
+
+% Current-checked V.31
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-2}{SB-V-2}・\hyperlink{SB-V-3}{SB-V-3}・\hyperlink{SB-V-4}{SB-V-4}\par
+% end-formula-fields
+
+\begin{equation*}\begin{aligned}\Gamma_E(h,b,j,i)\to\exists g,a,k\,[&\mathrm{God}(g)\land H(a,g)\land\mathrm{Adeq}(k)\land\mathrm{AttributeSeed}(g,a,k)\\
+&{}\land\mathrm{KnowsGod}(h,g,i)\\
+&{}\land\forall q,x\,(\Delta(h,k,q,x)\to
+  [\mathrm{Adeq}(q)\land\mathrm{AdequateCause}(h,\mu(q))])].
+\end{aligned}\tag{V.31}\end{equation*}
+
+\textbf{論証の判定}\quad $\Gamma_E$ は現実の人間・その直接の身体・自己と身体の永遠の相における認識。$\Delta$ は十全な属性観念 $k$ から観念 $q$ が精神内で導出され、個物 $x$ の本質を説明すること。神を知った観念 $i$ と属性の観念 $k$ を同一視しない。因果への寄与とその精神だけでの説明は別の補完である。 精神が永遠の相で神を十全に知り、理解に適することと、その精神が当の個物の認識を生む十全な形相原因となることを分ける。同じ観念から実際に導出した例では原因関係を検査できるが、適性だけで特定の導出を主張しない。 二人を含む例では、第一の人の身体の本質の観念を出発点とし、同じ精神で導出された十全な観念と、第三部で確認した当の能動を結んだ。第二の人については、その身体の本質を表す観念が必然的に存在しても、その人が知覚するとは限らない。第二の人について、自分の身体と自分自身を永遠の相で捉える条件を別々に置いた。同じモデルの命題23・29・30と第四部命題23・24を用いて、神への依存の認識と、既に確かめた当の能動が徳として働くことを両立させた。身体の本質の観念があるだけでは、これらの認識条件は出ない。また、第一の人に使った導出関係には第二の人の導出が一つもない。第二の人についても、原文が直接引用する第二部命題46の別経路に、共通の特徴を延長属性として読む接続を明示すれば、出発点となる十全な観念を得る。その観念は、身体の変状を表す観念とも、自分の身体の本質を永遠の相で捉える観念とも異なる。ただし、出発点があっても、そこから個物の本質について当の結論を導いたことにはならない。 このモデルで第二の人の本性から生じる能動は、観念の形式的な担い手とは別の作用である。第二の人は登録されたどの観念の形式的な存在についても十全な原因にならない。したがって導出の関係だけを追加しても、第五部命題31が求める当の観念の十全な原因は得られない。別経路では、実際の導出について第二部命題40が保証する十全性と、同じ人がその観念の原因として寄与し十分であることを、別々の根拠にした。\par
+
+\textbf{証明の訳}\quad 精神が永遠性の相のもとで何かを考えるのは、自分の身体の本質をその相のもとで考えるかぎり（本部命題29）、すなわち精神が永遠であるかぎりだけである（本部命題21・23）。よって永遠であるかぎり、精神は神を認識し（前命題）、その認識は必然的に十全である（第二部命題46）。それゆえその神認識から出ることを認識でき（第二部命題40）、つまり第三種の認識によって事物を認識できる（第二部命題40第二備考の定義）。だから（第三部定義1）精神は永遠であるかぎり、その認識の十全な、すなわち形式的な原因である。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}\inferrule{\text{本部命題30・第二部命題46と47・}\color{added}\hyperlink{SB-V-2}{\text{SB-V-2}}}{\Gamma_E(h,b,j,i)}{\exists g,a,k\, [\mathrm{KnowsGod}(h,g,i)\land\mathrm{AttributeSeed}(g,a,k)\land\mathrm{Adeq}(k)]}\\[.6em]\inferrule{\text{第二部命題40と}\color{added}\hyperlink{SB-V-4}{\text{SB-V-4}}}{\mathrm{Adeq}(k)\quad\Delta(h,k,q,x)\quad\text{本部命題23・29}}{\mathrm{Adeq}(q)\land\mathrm{AdequateCause}(h,\mu(q))}\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntuitiveDerivation.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternalKnowledge.V31}}}\par
+\Needspace{7\baselineskip}\textbf{十全に理解することと、精神が原因として十分であること}\par
+同じ一つの前提から実際に導出した結論について、第二部命題40で十全性と当人への利用可能性を得る。精神がその作用の説明に寄与することと、その精神だけで説明が尽くせることには、別々の補完を使う。\par
+{\footnotesize\texttt{\detokenize{EternalKnowledge.lean / V31AdequacyFromSingletonDerivation}}}\par
+
+
+\Needspace{7\baselineskip}\subsubsection*{命題31の備考（訳）}
+
+\textbf{訳}\quad 第三種の認識により優れる者ほど、自分と神についてよりよく意識し、より完全で幸福である。このことが後ではっきりする。ただし精神が永遠性の相のもとで考えるかぎり永遠であることはすでに確かだが、説明を容易にし理解しやすくするため、これまでと同様、精神が今存在し始め、今その相のもとで理解し始めたかのように考える。明晰な前提からしか結論しないようにすれば、この扱いに誤りの危険はない。（CNR 9110–9120行）\par
+
+\textbf{命題32〜42の記号}\quad $s,i$ は第三種の認識の起点と帰結となる観念。$\Gamma_{32}$ は第三種の起点と、そこから自己観察・充足・永遠の原因へ結ぶ条件。$\Gamma_{32c}$ はそれに現前の像だけに基づかない条件を加える。$\Gamma_{33}$ は第三種の認識、その永遠な形式因、知的な愛、および同じ根拠から永遠性を継承する条件。$\Gamma_{34c}$ は永遠な愛を二分類し、有限な受動的な愛を排除する条件。$\Gamma_{35}$ は神であること、無限の完全性、自己の観念と永遠の原因・充足への対応。$\Gamma_{36}$ はその条件に加え、愛する人の現実存在・神との区別、有限な側面と神の能動を結ぶ条件。$\Gamma_{37}$ は命題33とその愛の必然的表現、反対と消去の条件。$K,E,U,P,D$ は理解、永遠の側面、損なわれない側面、害のある受動、死の恐れの順位。$\Gamma_{39}$ は身体の応答範囲の拡大と、主要な愛の作用に永遠の観念が対応すること。$\Gamma_{40}$ は完全性 $R$ と能動 $A$・受動 $P$ の比較条件。$\Gamma_{42}$ は命題32の系と、至福・能動・徳・自制の力・報いの区別を結ぶ条件。$\Gamma_{42x}$ は二時点で喜び $J$ の増加を理解と制御力 $C$ の増加に結ぶ条件。
+
+\Needspace{8\baselineskip}\subsection*{命題32}
+
+\textbf{訳}\quad 私たちは第三種の認識で理解するすべてに喜びを感じる。その喜びには原因としての神の観念が伴う。（CNR 9121–9132行）\par
+
+% Current-checked V.32
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-5}{SB-V-5}・\hyperlink{SB-V-6}{SB-V-6}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+\Gamma_E\to\exists g,a,k\,[\mathrm{Seed}(g,a,k)\land
+ \forall q,x\,(\Delta(h,k,q,x)\to\\[-.2em]
+ \mathrm{SelfView}(h,q)\land\mathrm{Fulfilled}(h,q)\land\mathrm{EternalCause}(h,g,q))].
+\end{gathered}\tag{V.32}\end{equation*}
+
+\textbf{論証の判定}\quad 同じ属性の観念を起点として第三種の認識が成り立つ場合を命題31で確かめる。そこから自己の認識と喜びが生じること、およびその喜びの原因を神として捉えることは別の接続である。命題31が用いる命題30を通じて同じ神を固定する。原文が命題27でいう最高の満足をそのまま全事例に要求せず、指定された同じ経路での自己認識・充足・永遠の原因を示す。 第三種認識から自己満足が生じることを、ある人の各々の第三種認識に分配するには、そのどの認識と喜びが対応するかを明示する必要がある。段階全体の自己満足から、一つひとつの行使に伴う同じ原因としての神の観念までは出ない。 共通モデルでは永遠の相に関わる知的愛の経路が成り立つが、それに関わる観念の様態106は時間内の喜びとして記録されていない。\par
+
+\textbf{証明の訳}\quad 第三種の認識から可能な最高の自己満足が生じる（本部命題27）。それは自己の観念を伴う喜びであり（感情定義25）、したがって原因としての神の観念も伴う（本部命題30）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{第五部命題31と}\ \color{added}\hyperlink{SB-V-5}{\text{SB-V-5}}}
+ {\mathrm{Seed}(g,a,k)\quad\Delta(h,k,q,x)}
+ {\mathrm{SelfView}(h,q)\land\mathrm{Fulfilled}(h,q)}\\[.5em]
+\inferrule{\color{added}\hyperlink{SB-V-6}{\text{SB-V-6}}}
+ {\text{第五部命題30：同じ神への依存}\quad \mathrm{SelfView}(h,q)}
+ {\mathrm{EternalCause}(h,g,q)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntuitiveDerivation.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternalKnowledge.V32}}}\par
+\Needspace{7\baselineskip}\textbf{知的な充足と、時間内に記録された喜び}\par
+共通モデルでは、実際の導出の結論が十全であり、その結論に対応する知的愛も成立する。しかし当の作用106には時間内の喜びの記録がなく、同じ人の別の作用51にはある。観念の十全性だけを根拠に、ある時点に喜びが生じたとはいえない。\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題32の系}
+
+\textbf{訳}\quad 第三種の認識から、必然的に神への知的な愛が生じる。この認識から、原因としての神の観念を伴う喜びが生じるからである（前命題）。それは神への愛であるが（感情定義6）、神を現にそこにいると想像するためではなく（本部命題29）、神を永遠と理解するかぎりでの愛である。これを神への知的な愛と呼ぶ。（CNR 9134–9140行）\par
+
+
+% Current-checked V.32c
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-5}{SB-V-5}・\hyperlink{SB-V-6}{SB-V-6}・\hyperlink{SB-V-32ca}{SB-V-32ca}\par
+% end-formula-fields
+
+\begin{equation*}\Gamma_E\to\exists g,a,k\,[\mathrm{Seed}(g,a,k)\land\forall q,x\,(\Delta(h,k,q,x)\to[\mathrm{SelfView}(h,q)\land\mathrm{IntellectualLove}(h,g,q)])]\tag{V.32c}\end{equation*}
+
+\textbf{論証の判定}\quad 第五部命題32が与える自己の認識・充足・原因としての神をそのまま用いる。原因としての神を永遠と捉え、この愛は現前する像だけに基づかないとする条件を明示すると、知的な愛の定義を満たす。\par
+
+
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\text{第五部命題32と}\ \color{added}\hyperlink{SB-V-32ca}{\text{SB-V-32ca}}}
+ {\mathrm{SelfView}(h,q)\quad\mathrm{Fulfilled}(h,q)\quad\mathrm{EternalCause}(h,g,q)}
+ {\mathrm{IntellectualLove}(h,g,q)}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntuitiveDerivation.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternalKnowledge.V32c}}}\par
+
+\Needspace{8\baselineskip}\subsection*{命題33}
+
+\textbf{訳}\quad 第三種の認識から生じる神への知的な愛は永遠である。（CNR 9142–9151行）\par
+
+% Current-checked V.33
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-7}{SB-V-7}・\hyperlink{SB-V-8}{SB-V-8}\par
+% end-formula-fields
+
+\begin{equation*}\Gamma_E\to\exists g,a,k\,[\mathrm{Seed}(g,a,k)\land\forall q,x\,(\Delta(h,k,q,x)\to\mathrm{EternalLoveOf}(h,g,q))]\tag{V.33}\end{equation*}
+
+\textbf{論証の判定}\quad $\mathrm{Seed}$ は神であること、属性を示す十全な観念を含む。$\mathrm{EternalLoveOf}$ は自己の観照、神への知的愛、その愛の永遠性を合わせたもの。第一部公理3だけでは根拠の永遠性を効果へ移せない。\par
+
+\textbf{証明の訳}\quad 第三種の認識は永遠であるから（本部命題31、第一部公理3）、そこから出る愛も必然的に永遠である（同じ公理）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}\inferrule{\text{本部命題32の系}}{\Gamma_E\quad \Delta(h,k,q,x)}{\mathrm{IntellectualLove}(h,g,q)}\\[.6em]\inferrule{\color{added}\hyperlink{SB-V-8}{\text{SB-V-8}}}{\mathrm{IntellectualLove}(h,g,q)\quad\mathrm{EternalGround}(q)}{\mathrm{EternalLove}(q)}\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntellectualLoveAspects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternalKnowledge.V33}}}\par
+\Needspace{7\baselineskip}\textbf{永遠の根拠から、知的愛の永遠の相へ}\par
+実際の導出に永遠な根拠があることと、当の結論についての知的愛もその相を持つことは、別の補完を使う。原因から必然的に結果が出るというだけでは、結果が永遠の相を持つとはいえない。\par
+{\footnotesize\texttt{\detokenize{IntellectualLoveAspects.lean / V33EternalAspectFromActualRoute}}}\par
+
+
+\Needspace{7\baselineskip}\subsubsection*{命題33の備考（訳）}
+
+\textbf{訳}\quad この神への愛は始まりを持たないが（前命題）、前命題の系で生じるかのように考えた愛と同じ完全性をすべて持つ。異なるのは、精神に今や加わると見なした完全性を、精神が永遠に持っていたこと、そして永遠の原因としての神の観念がそれに伴うことである。喜びがより大きい完全性への移行であるなら、至福は精神そのものが完全性を備えていることにある。（CNR 9153–9161行）\par
+
+\Needspace{8\baselineskip}\subsection*{命題34}
+% Current-checked V.34
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-9}{SB-V-9}・\hyperlink{SB-V-10}{SB-V-10}\par
+% end-formula-fields
+
+
+\textbf{訳}\quad 精神が受動に属する感情にさらされるのは、身体が持続するあいだだけである。（CNR 9162–9175行）\par
+
+\begin{equation*}
+\mathrm{DirectBody}(h,b)\land\mathrm{PassionAt}(h,e,t)
+\to\mathrm{Passion}(h,e)\land\mathrm{Endures}_{t}(b)\tag{V.34}
+\end{equation*}
+
+\textbf{記号}\quad $\mathrm{PassionAt}(h,e,t)$ は、精神 $h$ に効果 $e$ が時点 $t$ に受動として生じること。式ではこの時点を明示する。\par
+
+\textbf{論証の判定}\quad 時点 $t$ に生じる受動を、その時点で身体の状態を示す想像へ結ぶ。永遠の相を時間内の存続とみなさない。 当の受動が身体の現在の状態を示す想像に属するなら、その受動が現に起こるには同じ身体の持続が必要である。知的愛でないすべての愛までこの範囲に入れるかどうかは、命題34の系で別に扱う。 共通モデルでは身体が持続する時点の悲しみと、別の観念に属する知的愛の永遠の相を区別した。これらを一つの感情の前後の状態とはしない。\par
+
+\textbf{証明の訳}\quad 想像とは精神がものを現にそこにあると観る観念である（第二部命題17備考の定義）。これは外的事物の本性よりも人体の現在の状態を示す（第二部命題16系2）。よって感情とは、その身体の現在の状態を示すかぎりでの想像である（感情の一般定義）。ゆえに精神が受動に属する感情にさらされるのは身体が持続するあいだだけである（本部命題21）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]
+\begin{equation*}
+\footnotesize
+\inferrule{\text{連言導入}}{
+ \inferrule{\color{added}\hyperlink{SB-V-9}{\text{SB-V-9}}}{\mathrm{PassionAt}(h,e,t)}{\mathrm{Passion}(h,e)}
+ \quad
+ \inferrule{\text{命題21}}{
+    \inferrule{\color{added}\hyperlink{SB-V-10}{\text{SB-V-10}}}{\mathrm{PassionAt}(h,e,t)}{\mathrm{Imagines}_t(h,e)}
+    \quad \mathrm{DirectBody}(h,b)
+ }{\mathrm{Endures}_t(b)}
+}{\mathrm{Passion}(h,e)\land\mathrm{Endures}_t(b)}
+\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{Ethica/Closed/IntellectualLoveAspects.lean / V34}}\par
+{\footnotesize\texttt{A.classifiesPassion h e t passion}}\par
+{\footnotesize\texttt{(EthicaPartV.V21 A.temporal h b e t direct).1}}\par
+\Needspace{7\baselineskip}\textbf{時間内の悲しみと、受動の因果的な分類}\par
+この命題が排除するのは、当人の身体が存続しない時点に、当の身体に依存する受動が生じることだ。共通モデルでは時間内の悲しみ52と知的愛が併存するが、因果関係で定義した受動は別の作用5であり、52そのものではない。\par
+{\footnotesize\texttt{\detokenize{IntellectualLoveAspects.lean / V34NoDatedPassionWithoutThisBody}}}\par
+
+\Needspace{8\baselineskip}\subsection*{命題34の系}
+
+\textbf{訳}\quad したがって知的な愛以外に永遠な愛はない。（CNR 9177–9179行）\par
+
+\begin{equation*}\Gamma_{34c}\to(\mathrm{EternalLove}(i)\to\mathrm{IntellectualLove}(h,g,i))\tag{V.34c}\end{equation*}
+
+\textbf{論証の判定}\quad 永遠な愛の分類を二つで尽くすことが必要である。原文では命題34の系に当たるが、既存Leanのこの定理は命題34を直接呼ばない。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\text{選言の片側を排除}}{\color{added}\text{\hyperlink{V-B34ca}{V-B34ca}}\quad\color{added}\text{\hyperlink{V-B34cb}{V-B34cb}}}{\mathrm{EternalLove}(i)\to\mathrm{IntellectualLove}(h,g,i)}\end{equation*}
+
+\Needspace{6\baselineskip}\textbf{照合用Leanコード}\par{\footnotesize\texttt{IntellectualLove.lean / V34c}}\par
+
+\begingroup\raggedright\footnotesize\noindent 行96：\texttt{fun eternal => (noOtherClass eternal).resolve\_right (fun finite => finiteNotEternal finite eternal)}\par\endgroup
+
+\Needspace{7\baselineskip}\subsubsection*{命題34の備考（訳）}
+
+\textbf{訳}\quad 人々の一般的な考えを見ると、自分の精神の永遠性を意識しながら、それを持続と混同し、死後にも残ると信じる想像や記憶に帰属させている。（CNR 9181–9186行）\par
+
+\Needspace{8\baselineskip}\subsection*{命題35}
+
+\textbf{訳}\quad 神は無限の知的な愛によって自分自身を愛する。（CNR 9188–9197行）\par
+
+% Current-checked V.35
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-11}{SB-V-11}・\hyperlink{SB-V-12}{SB-V-12}\par
+% end-formula-fields
+
+\begin{equation*}\mathrm{God}(g)\to\exists j\,[\mathrm{SelfView}(g,j)\land\mathrm{IntellectualLove}(g,g,j)\land\mathrm{Infinite}(j)]\tag{V.35}\end{equation*}
+
+\textbf{論証の判定}\quad 第二部命題3で得る包括観念そのものを使い、神自身が己を原因として認識することと、その充足に伴う無限性を補完する。無限性を自然数の度合いには置き換えない。 無限の完全性は、より完全になる移行ではない。知的愛を移行によらない完全性にも用いるなら、第五部命題33備考に沿いその意味を区別する。神の完全性が無限であることと愛の強度が無限であることも同一視しない。\par
+
+\textbf{証明の訳}\quad 神は絶対的に無限であり（第一部定義6）、すなわち神の本性は無限の完全性を備える（第二部定義6）。それには自己の観念（第二部命題3）、すなわち自己の原因の観念が伴う（第一部命題11・定義1）。これが本部命題32系で知的な愛と呼んだものである。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}\inferrule{\text{第二部命題3・第一部命題7}}{\mathrm{God}(g)}{\exists j\,[\mathrm{Full}(j,g)\land E_\Box(\mu(j))\land \mathrm{InGod}(g,\mu(j))]}\\[.6em]\inferrule{\color{added}\hyperlink{SB-V-11}{\text{SB-V-11}}}{\text{同じ包括観念 }j}{\mathrm{SelfView}(g,j)\land\mathrm{IntellectualLove}(g,g,j)\land\mathrm{Infinite}(j)}\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntellectualLoveAspects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternalKnowledge.V35}}}\par
+\Needspace{7\baselineskip}\textbf{包括的な観念から自己理解へ}\par
+第二部命題3から神の包括的な観念を得る。その同じ観念で神が自己を理解し、自己を永遠な原因として捉えることに補完を用いる。こうして得た自己理解を無限な知的愛に結びつける条件は別である。\par
+{\footnotesize\texttt{\detokenize{IntellectualLoveAspects.lean / V35DivineSelfConceptionBeforeLove}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題36}
+
+\textbf{訳}\quad 精神の神への知的な愛は、神が自己を愛するその愛である。ただし神が無限であるかぎりではなく、永遠性の相で考えられた人間精神の本質を通じて説明されるかぎりでのそれである。すなわち精神の神への知的な愛は、神が自分自身を愛する無限の愛の一部である。（CNR 9199–9214行）\par
+
+% Current-checked V.36
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-13}{SB-V-13}\par
+% end-formula-fields
+
+\begin{equation*}\begin{aligned}
+ \Gamma_E\land\mathrm{FiniteDeterminate}(h)\to{}&\\
+ \exists g,a,k,j\,[&\mathrm{Seed}(g,a,k)\land\mathrm{IntellectualLove}(g,g,j)\\ &{}\land\mathrm{Infinite}(j)\\
+ &{}\land\forall q,x(\Delta(h,k,q,x)\to[\mathrm{IntellectualLove}(h,g,q)\\ &\hspace{12mm}{}\land\mathrm{EternalLove}(q)\\
+ &\hspace{13mm}{}\land\mathrm{RestrictedActivity}(h,g,q,j)])].
+ \end{aligned}\tag{V.36}\end{equation*}
+
+\textbf{論証の判定}\quad 有限な側の愛と神の無限な自己愛を、同じ作用を人間精神に即して限定的に説明する関係で結ぶ。ここで有限側は知的愛とその永遠性を含み、二つの観念を数的に同じ個体とはしない。 有限な精神の作用と神の自己認識が同じ原因・対象から説明されても、一方が他方を有限な側から説明した同じ作用であることは別である。「当の精神を通して」という限定で作用が一致する規約を明示する。系の同一性は別途検査する。 二人を含む同じ記録上で、第一の人の認識と能動を保ち、その認識による有限な知的愛を神の自己愛の限定された現れとして扱う経路を検証した。ここでも二つの観念は異なる。第二の人は神への依存を認識し、徳に基づく行為もする。しかし、このモデルで知的愛を説明する十全な導出は第一の人だけに登録しているため、第二の人の認識と行為だけでは知的愛は成立しない。これは現在の導出規則の範囲であり、第二の人に別の導出を与えられないという結論ではない。\par
+
+\textbf{証明の訳}\quad この愛は精神の能動に数えられる（本部命題32系、第三部命題3）。つまり精神が原因としての神の観念を伴って自分自身を観る行為である（本部命題32と系）。それは神が人間精神を通じて説明されるかぎりで、自己の観念を伴って自己を観る行為である（第一部命題25系、第二部命題11系）。よってこの愛は、神の無限の自己愛の一部である（前命題）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}\inferrule{\text{本部命題33・35、第一部命題14の系1}}{\Gamma_E\quad\Delta(h,k,q,x)}{\mathrm{IntellectualLove}(h,g,q)\quad\mathrm{IntellectualLove}(g,g,j)}\\[.6em]\inferrule{\color{added}\hyperlink{SB-V-13}{\text{SB-V-13}}}{\text{同じ神のもとでの有限な愛と無限な愛}}{\mathrm{RestrictedActivity}(h,g,q,j)}\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntellectualLoveAspects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternalKnowledge.V36}}}\par
+\Needspace{7\baselineskip}\textbf{同じ神への依存と、二つの観念の区別}\par
+第一部命題15と命題14の系1で、有限な精神が依存する神を命題35の神に一致させる。そのうえで、有限な人の知的愛を神の働きの限定された表現とする。共通モデルでは神の包括的な観念に無限性を認めるが、有限な人の観念はそれとは別である。\par
+{\footnotesize\texttt{\detokenize{IntellectualLoveAspects.lean / V36SameGodForFiniteDependence}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題36の系}
+
+\textbf{訳}\quad よって神は、自分を愛するかぎりで人間を愛し、神の人間への愛と、精神の神への知的な愛とは、一つの同じものである。（CNR 9215–9219行）\par
+
+\begin{equation*}\begin{gathered}\mathrm{RestrictedActivity}(h,g,i,j)\land(\mathrm{RestrictedActivity}(h,g,i,j)\\ {}\to\mathrm{DirectedToHuman}(g,h,i))\to\mathrm{DirectedToHuman}(g,h,i)\end{gathered}\tag{V.36c}\end{equation*}
+
+\textbf{論証の判定}\quad このLean宣言は、命題36の限定された作用を受け取り、神から人間への愛という読みを導く。原文の「一つの同じもの」に対応するには、同じ限定のもとで、両方の記述が一つの作用を指すことも示す必要がある。観念の標識が同じで、二つの記述が成り立っても、それぞれが別の作用を指す例をLeanで構成した。有限の観念と無限の観念の同一性を要求するのではない（\texttt{LocalV36cIdentityScope.lean}）。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\color{added}\text{\hyperlink{V-B36ca}{V-B36ca}}}{\mathrm{RestrictedActivity}(h,g,i,j)}{\mathrm{DirectedToHuman}(g,h,i)}\end{equation*}
+
+\Needspace{6\baselineskip}\textbf{照合用Leanコード}\par{\footnotesize\texttt{IntellectualLove.lean / V36c}}\par
+
+\begingroup\raggedright\footnotesize\noindent 行143：\texttt{L.directedToHumanQua g h i := directedReading sameActivityUnderAspect}\par\endgroup
+
+\Needspace{7\baselineskip}\subsubsection*{命題36の備考（救いと至福）（訳）}
+
+\textbf{訳}\quad ここから、私たちの救い、すなわち至福あるいは自由が何にあるかが明らかに理解できる。それは絶えず変わらない永遠の神への愛、いいかえれば神が人間に向ける愛にある。この愛あるいは至福が聖書で栄光と呼ばれるのも、もっともである。この愛を神に関係づけても精神に関係づけても、精神の安らぎと呼ぶのがふさわしく、その安らぎは実際には栄誉と区別されないからである（感情定義25・30）。神に関係づけるかぎり、それは自己の観念を伴う喜びであり（命題35）、ここでもまだ「喜び」という語を使ってよければ、精神に関係づけるかぎりでも同じことが言える（命題27）。（CNR 9222–9232行）\par
+
+\Needspace{7\baselineskip}\subsubsection*{命題36の備考（個物についての認識）（訳）}
+
+\textbf{訳}\quad 私たちの精神の本質は認識だけにあり、その原理と基礎は神である（第一部命題15、第二部命題47の備考）。だから、私たちの精神がその本質と存在において、どのように神の本性から従い、絶えず神に依存しているかが明らかになる。これをここで指摘する価値があると考えたのは、この例によって、私が直観的または第三種と呼んだ個物の認識が、第二種と呼んだ普遍的な認識よりどれほど力を持ち、優れているかを示すためである（第二部命題40の備考2）。第一部では、すべてのもの、したがって人間の精神も、その本質と存在を神に依存することを一般的に示した。その証明は正当で疑う余地がないが、神に依存するその個物自身の本質から同じことを結論するときほど、私たちの精神を動かしはしない。（CNR 9232–9246行）\par
+
+\Needspace{8\baselineskip}\subsection*{命題37}
+
+\textbf{訳}\quad この知的愛に反し、これを消しうるものは自然のうちにない。（CNR 9247–9260行）\par
+
+% Current-checked V.37
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-14}{SB-V-14}・\hyperlink{SB-V-15}{SB-V-15}\par
+% end-formula-fields
+
+\begin{equation*}\Gamma_E\to\exists g,a,k\,[\mathrm{Seed}(g,a,k)\land\forall q,x\,(\Delta(h,k,q,x)\to\forall y\,[\neg\mathrm{Contrary}(y,q)\land\neg\mathrm{Removes}(y,q)])]\tag{V.37}\end{equation*}
+
+\textbf{論証の判定}\quad 命題33が扱う永遠の愛についての結論である。その愛に反することが、同じ真理を偽にすることになるという補完を使う。記憶や時間内の感情を失わないとは言わない。 同じ相で必然に真であるものを偽にする消滅は認められない。時間のある時点で別の働きが妨げられることにもこの比較を適用できるわけではない。備考の、第四部公理は時と場所に関係づけた個物を扱うという限定を保つ。 共通モデルでは知的愛の永遠の相は、同じ人が時間内に別の作用を受動として被ることと両立する。時間内の受動や記憶の不滅は結論しない。\par
+
+\textbf{証明の訳}\quad 本部命題33・29により、この愛は、神の本性を通して永遠の真理として考えられる精神の本性から必然的に従う。これに反するものは真なるものに反する。ゆえにこの愛を消すものは真であることを偽にすることになるが、それは不合理である。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}\inferrule{\text{本部命題33と}\color{added}\text{永遠の根拠は真理}}{\mathrm{EternalLoveOf}(h,g,q)}{\mathrm{TrueUnderAspect}(q)}\\[.6em]\inferrule{\color{added}\hyperlink{SB-V-14}{\text{SB-V-14}}}{\mathrm{TrueUnderAspect}(q)\quad[\mathrm{Contrary}(y,q)]^1}{\bot}\\[.6em]\inferrule{\text{背理法と}\color{added}\hyperlink{SB-V-15}{\text{SB-V-15}}}{\neg\mathrm{Contrary}(y,q)}{\neg\mathrm{Removes}(y,q)}\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntellectualLoveAspects.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternalKnowledge.V37}}}\par
+\Needspace{7\baselineskip}\textbf{永遠の相を失わないことと、想起の有無}\par
+永遠の相で真である内容に反対するものは、その根拠を偽にするという条件を使う。この推論は、同じ人が対象を思い出すかどうかとは別である。共通モデルでは永遠の相は保たれ、対象108の想起は二つの時点のうち片方にだけ成立する。\par
+{\footnotesize\texttt{\detokenize{IntellectualLoveAspects.lean / V37NoRemovalOfTrueAspect}}}\par
+
+
+\Needspace{7\baselineskip}\subsubsection*{命題37の備考（訳）}
+
+\textbf{訳}\quad 第四部の公理は、一定の時と場所との関係で考えられる個物について述べる。（CNR 9262–9265行）\par
+
+\Needspace{8\baselineskip}\subsection*{命題38}
+
+\textbf{訳}\quad 第二種・第三種の認識でより多くの事物を理解するほど、精神は有害な感情に受動する度合いが小さくなり、死を恐れる度合いも小さくなる。（CNR 9267–9281行）\par
+
+% Current-checked V.38
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-38a}{SB-V-38a}・\hyperlink{SB-V-38b}{SB-V-38b}・\hyperlink{SB-V-38c}{SB-V-38c}・\hyperlink{SB-V-38d}{SB-V-38d}\par
+% end-formula-fields
+
+\begin{equation*}\begin{aligned}
+ \Gamma_E\land K_s\subsetneq K_t\to\exists g,a,k\,[&\mathrm{Seed}(g,a,k)\land (\mathrm{Classified}(h,k,K_t,j)\to{}\\ &\bigl[\forall x\in K_t\,\forall y\,\neg\mathrm{Removes}(y,j(x))\bigr.\\
+ &\bigl.{}\land\mathrm{MoreBadPassivity}(h,s,t)\land\mathrm{MoreFear}(h,s,t)\bigr])].
+ \end{aligned}\tag{V.38}\end{equation*}
+
+\textbf{論証の判定}\quad 同じ精神について、$K_s,K_t$ を比較する認識内容の集合、$j(x)$ を内容 $x$ の照合観念とする。各内容は第二種認識として必然性を理解するか、当の属性観念から第三種認識として導かれる。保たれる内容が増えることだけでは、別の原因で生じる受動や死への恐れの減少は出ない。二つの比較は追加前提に分ける。 害されない部分が増えても、時間的な部分での恐れや苦痛が同じ強度で生じうる。害されない側の大きさから、恐れを含む精神全体の経験の程度へ移す比較が要る。 共通モデルでは十全な認識と身体の持続に伴う想起を別々に確認した。記憶された外物自体はその時点では存在しない。これで認識の全体に占める不滅の部分の大小が分かるわけではない。\par
+
+\textbf{証明の訳}\quad 精神の本質は認識にある（第二部命題11）。これらの認識が多いほど、精神のより大きな部分が残る（本部命題23・29）。その部分は前命題により、私たちの本性に反する、すなわち有害な感情（第四部命題30）に触れられない。よって損なわれない部分が増し、有害な感情による受苦が減る。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+ \inferrule{\text{第二部命題44・本部命題29と}\color{added}\hyperlink{SB-V-38a}{\text{SB-V-38a}}}
+ {\text{第二種認識}}{\text{身体の持続に依存しない認識}}\\[.7em]
+ \inferrule{\color{added}\hyperlink{SB-V-38b}{\text{SB-V-38b}}}{\text{同じ第二種認識が身体の持続に依存しない}}{\forall y\,\neg\mathrm{Removes}(y,j(x))}\\[.7em]
+ \inferrule{\text{本部命題37}}
+ {\text{第三種認識}}{\forall y\,\neg\mathrm{Removes}(y,j(x))}\\[.7em]
+ \inferrule{\color{added}\hyperlink{SB-V-38c}{\text{SB-V-38c}}\quad\hyperlink{SB-V-38d}{\text{SB-V-38d}}}
+ {\text{全 }x\in K_t\text{ の非除去}\quad K_s\subsetneq K_t}
+ {\mathrm{MoreBadPassivity}(h,s,t)\land\mathrm{MoreFear}(h,s,t)}
+ \end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/PreservedCognition.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternalKnowledge.V38}}}\par
+\Needspace{7\baselineskip}\textbf{理性による保存と、恐れの減少}\par
+第二部命題44と第五部命題29を使う理性の経路は、命題37による直観の経路と異なる。どちらの経路からも、内容の集合が広がれば受動が弱まるとは直ちにいえない。さらに、弱まった受動を死への恐れの減少に結びつけるには別の補完を使う。\par
+{\footnotesize\texttt{\detokenize{PreservedCognition.lean / V38ReasonedContentProtection}}}\par
+
+
+\Needspace{7\baselineskip}\subsubsection*{命題38の備考（訳）}
+
+\textbf{訳}\quad ここから、第四部命題39の備考で触れ、この部で説明すると約束したことが分かる。精神の明晰判明な認識が大きいほど、したがって神を強く愛するほど、死による害は小さい。さらに第三種の認識から、ありうる最高の安らぎが生じる（本部命題27）。ゆえに人間の精神は、身体とともに滅びると示したもの（本部命題21）が、残るものに比べてまったく重みを持たないような本性でありうる。これについては、すぐ後に詳しく述べる。（CNR 9282–9291行）\par
+
+\Needspace{8\baselineskip}\subsection*{命題39}
+
+\textbf{訳}\quad 多くのことができる身体をもつ者は、その精神の最大の部分が永遠である。（CNR 9292–9309行）\par
+
+% Current-checked V.39
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-39a}{SB-V-39a}\par
+% end-formula-fields
+
+\begin{equation*}\begin{aligned}
+ \Gamma_E\land r(b,x)<r(b,y)\to{}&\mathrm{PrincipalPartEternal}(h)\land\exists g,e,q\,[\mathrm{God}(g)\\
+ &{}\land\mathrm{PrincipalLoveEpisode}(h,g,e)\land\mathrm{IntellectualAspectOf}(e,q)\\
+ &{}\land\mathrm{IntellectualLove}(h,g,q)\land\mathrm{EternalLoveAspect}(q)].
+ \end{aligned}\tag{V.39}\end{equation*}
+
+\textbf{論証の判定}\quad $r(b,x)<r(b,y)$ は同じ身体 $b$ の二状態における応答範囲の比較。身体の能力と主要な愛から、第三種認識はそのままでは出ない。主要な愛 $e$ の知的な側面 $q$ が、本部命題33の導出に実際に含まれるとする補完を置く。自己と身体を永遠の相のもとに理解することは $\Gamma_E$ に明示される。「最大」をここでは主要性として読み、量的な最大を証明するわけではない。 神への愛が精神の注意を最も強く占めることと、それが精神の構成のうち最大の部分であることは別である。注意上の卓越と構成上の大きさを結ぶ条件、身体の能力の広さから当の受動の減少へ移る条件を分ける。 共通モデルでは身体の二つの働きを同じ観念が表し、知的愛への経路もある。しかし働きの数と永遠の認識内容の数や、その愛が占める割合を同一視しない。\par
+
+\textbf{証明の訳}\quad その身体をもつ者は有害な、つまり本性に反する感情に妨げられにくい（第四部命題38・第四部命題30）。そこで身体の変状を知性の秩序に従って結び（本部命題10）、すべてを神の観念に関係づけ（本部命題14）、神への愛を生じさせることができる（本部命題15）。この愛が精神の主要部分を占め（本部命題16）、本部命題33によれば、その主要部分は永遠である。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+ \inferrule{\text{第四部命題38と}\color{added}\text{配列・関係づけ・主要性の接続}}
+ {r(b,x)<r(b,y)\quad\Gamma_E}{\mathrm{PrincipalLoveEpisode}(h,g,e)}\\[.7em]
+ \inferrule{\color{added}\hyperlink{SB-V-39a}{\text{SB-V-39a}}}
+ {\mathrm{PrincipalLoveEpisode}(h,g,e)\quad\mathrm{Seed}(g,a,k)}{\mathrm{IntellectualAspectOf}(e,q)\quad\Delta(h,k,q,z)}\\[.7em]
+ \inferrule{\text{本部命題33と}\color{added}\text{主要な部分への移行}}
+ {\Delta(h,k,q,z)\quad\mathrm{IntellectualAspectOf}(e,q)}
+ {\mathrm{PrincipalPartEternal}(h)}
+ \end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/BodilyPrincipalLove.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternalKnowledge.V39}}}\par
+\Needspace{7\baselineskip}\textbf{身体の働きの広さと、主たる愛の認識経路}\par
+第四部命題38を使う段階では、補完を通じて身体の変状を整える力を得る。どの直観がその人の主たる愛に対応するかは、この段階では決まらない。共通モデルの身体4では、二つの働きが同じ観念で捉えられる。\par
+{\footnotesize\texttt{\detokenize{BodilyPrincipalLove.lean / V39OrderingBeforePrincipalEpisode}}}\par
+
+\textbf{論理式の射程}\quad 原文は「多くのことに適した身体」と述べる。照合式では同じ身体の二状態間の能力増加を入力としており、能力が高いまま増加しない場合を拾わず、低い範囲内で能力が増す場合を含みうる。両者は同値ではない。\par
+
+
+\Needspace{7\baselineskip}\subsubsection*{命題39の備考（訳）}
+
+\textbf{訳}\quad 人間の身体は多くのことに適しているから、自己と神をよく認識し、主要な部分が永遠であるような精神に対応する本性を持ちうる。そうした精神は死をほとんど恐れない。これをよく理解するには、私たちが絶えず変わり続け、よりよく、あるいはより悪くなるに応じて幸福あるいは不幸だと呼ばれることに注意しよう。幼児や子どもから死体へ移った者は不幸と言われ、健やかな身体に健やかな精神を保って生涯を過ごせたことは幸福とされる。幼児や子どものように、できることがごく少なく、外的な原因に大きく依存する身体を持つ人の精神は、それだけを考えれば、自分、神、事物のほとんど何も意識していない。逆に、多くのことができる身体に対応する精神は、自分も神も事物もよく意識する。そこでこの生で何より努めるのは、身体の本性が許し、身体のためになるかぎり、幼児の身体を、多くのことに適した身体へ変えることである。それに対応する精神が、自分、神、事物をできるだけ深く意識し、その知性に比べて記憶や想像に属するものがほとんど重要でなくなるようにするのである。前命題の備考ですでに述べたとおりである。（CNR 9310–9331行）\par
+
+\Needspace{8\baselineskip}\subsection*{命題40}
+
+\textbf{訳}\quad 完全であるほど能動的で受動が少ない。逆に、能動的であるほど完全である。（CNR 9333–9344行）\par
+
+% Current-checked V.40
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-40a}{SB-V-40a}・\hyperlink{SB-V-40b}{SB-V-40b}・\hyperlink{SB-V-40c}{SB-V-40c}\par
+% end-formula-fields
+
+\begin{equation*}\begin{aligned}
+ x<_{P}y &\to (x<_{A}y\land y<_{D}x),\\
+ x<_{A}y &\to x<_{P}y.
+ \end{aligned}\tag{V.40}\end{equation*}
+
+\textbf{論証の判定}\quad $P,A,D$ は完全性、能動、受動を比較する関係。数値に限らない。完全性の二方向の厳密順序と同程度の場合で尽くすことを補完し、同程度なら能動は増えず、逆順なら能動も逆順とする。 完全性と能動が同じ範囲で全順序をなし、完全性が等しいとき能動も等しいなら、厳密な順序の保存から逆向きも言える。能動と受動の分類だけではこの比較条件や両方の量の関係は出ない。 共通モデルで能動106には十全な観念、受動5には不十全な観念の由来を使って、別々に位置づけた。人の完全性を比較する総合尺度は置いていない。\par
+
+\textbf{証明の訳}\quad 完全性が大きいほど実在性が大きい（第二部定義6）。そこから作用が多く受動が少ないとする（第三部命題3および備考）。この論証は逆の順序でも同じように進む。したがって、反対に、より能動的であるほど完全であると従う。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\text{三場合の排除}}{x<_{A}y\quad\textcolor{added}{x<_{P}y\lor x\sim_P y\lor y<_{P}x}}{x<_{P}y}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/PracticalIndependence.lean}}}\par
+{\footnotesize\texttt{\detokenize{ComparisonOfPerfection.V40}}}\par
+
+% V40-LocatedEffects
+\Needspace{8\baselineskip}
+\textbf{第三部の能動・受動の判定につないだ補証}\quad
+\(x,y\) は現に存在する人間で、\(A_C(h),D_C(h)\) は比較対象 \(C\) に入る \(h\) の能動・受動の効果の集合を表す。
+\(Q_C^+(h),Q_C^-(h)\) は、それぞれ十全な観念と非十全な観念を由来とする、同じ範囲の効果の集合である。
+\(\subsetneq\) は真部分集合であって、個数や強さの大小ではない。
+\begin{equation*}
+x<_{P}y\ \Longleftrightarrow\ A_C(x)\subsetneq A_C(y),
+\qquad
+x<_{P}y\ \Longrightarrow\ D_C(y)\subsetneq D_C(x).
+\end{equation*}
+\begin{equation*}\footnotesize
+\begin{gathered}
+\inferrule{\text{第三部命題1・命題3の由来を特定する場合}}
+ {\color{added}\hyperlink{SB-V-40a}{\text{比較対象の各効果について観念による由来を特定}}}
+ {A_C(h)=Q_C^+(h)\quad D_C(h)=Q_C^-(h)}\\[.6em]
+\inferrule{\text{同じ効果について集合の所属を置換}}
+ {A_C(h)=Q_C^+(h)\quad D_C(h)=Q_C^-(h)\quad
+ \color{added}\text{\hyperlink{SB-V-40b}{SB-V-40b}・\hyperlink{SB-V-40c}{SB-V-40c}}}
+ {(x<_{P}y\leftrightarrow A_C(x)\subsetneq A_C(y))\quad
+ (x<_{P}y\to D_C(y)\subsetneq D_C(x))}
+\end{gathered}
+\end{equation*}
+\textbf{論証の判定}\quad 第三部命題3が与えるのは、同じ作用がどの観念に由来するかの分類であり、完全性の大小と分類された作用の包含までではない。その比較則は補完である。十全な由来を持つ効果が増えても、新たな非十全な効果が生じないことにはならないため、受動側の条件も分けて置く。精神の部分を比較する系は、この人間同士の補証からは導かない。\par
+\Needspace{4\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{PracticalIndependence.lean / ThroughIIIAgency.V40WithLocatedEffects}}\par
+\Needspace{7\baselineskip}\textbf{同じ人の作用の分類と、人どうしの比較}\par
+共通モデルでは、同じ人の作用106は能動、作用5は受動であり、それぞれに逆の分類はつかない。この分類と、二人の完全性をそれぞれの作用の集合で比較することは別である。\par
+{\footnotesize\texttt{\detokenize{PracticalIndependence.lean / V40LocatedOriginsDisjoint}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題40の系}
+
+\textbf{訳}\quad 精神の残る部分は、その量にかかわらず、他の部分より完全である。永遠の部分は、私たちを能動たらしめる知性である（本部命題23・29・第三部命題3）。滅びる部分は、私たちが受動するときの想像である（本部命題21・第三部命題3・感情の一般定義）。ゆえに前命題によって前者が後者より完全である。（CNR 9346–9353行）\par
+
+\begin{equation*}\Gamma_{40}\land A(m)<A(i)\to R(m)<R(i)\tag{V.40c}\end{equation*}
+
+\textbf{論証の判定}\quad ここで比べているのは能動の順位で、永遠な部分がどれだけの量を占めるかではない。知性が想像より能動的だという比較は入力として与える。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \inferrule{\text{命題40の逆向き}}{\color{added}\text{\hyperlink{V-B40ca}{V-B40ca}}\,\text{知性 }i\text{ の能動が想像 }m\text{ より大きい}}{R(m)<R(i)}\end{equation*}
+
+\Needspace{6\baselineskip}\textbf{照合用Leanコード}\par{\footnotesize\texttt{Freedom.lean / V40c}}\par
+
+\begingroup\raggedright\footnotesize\noindent 行128：\texttt{(V40 perfection activity passivity activityStrict passivityStrict activitySame imagining intellectual).2}\par\endgroup
+
+% V40c-PartEffects
+\Needspace{8\baselineskip}
+\textbf{同じ精神の二側面を比較する補証}\quad
+\(\mathrm{Im}_h\) と \(\mathrm{Int}_h\) は、現に存在する同じ人 \(h\) の想像と知性に属する、今回の比較に入る効果の範囲である。\(\mathrm{Act}_h\) は同じ精神の能動的な効果を集めた集合である。
+\begin{equation*}\footnotesize
+\begin{gathered}
+\inferrule{\text{第三部命題1と同じ作用での能動・受動の排他性}}
+ {\color{added}\hyperlink{SB-V-40ca}{\text{比較する想像の各効果には非十全な由来がある}}}
+ {\mathrm{Im}_h\cap\mathrm{Act}_h=\varnothing}
+ \\[.55em]
+\inferrule{\text{第三部命題1}}
+ {\color{added}\hyperlink{SB-V-40cb}{\text{比較する知性に十全な由来をもつ効果がある}}}
+ {\mathrm{Int}_h\cap\mathrm{Act}_h\ne\varnothing}
+ \\[.55em]
+\inferrule{\text{本部命題40の逆向きと}\ \color{added}\hyperlink{SB-V-40cc}{\text{比較則}}}
+ {\mathrm{Im}_h\cap\mathrm{Act}_h\subsetneq\mathrm{Int}_h\cap\mathrm{Act}_h}
+ {\mathrm{Im}_h<_{P}\mathrm{Int}_h}
+\end{gathered}
+\end{equation*}
+\textbf{論証の判定}\quad 比較に入った同じ効果の由来から能動の差を導く。人間同士ではなく、同じ精神の範囲を比較する。この区分の入力自体が命題21・23・29から出ることや、想像する際に精神の他の側面がいっさい能動でないことは結論しない。\par
+\Needspace{4\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{PracticalIndependence.lean / ThroughIIIAgency.V40cFromPartEffects}}\par
+
+\Needspace{7\baselineskip}\subsubsection*{命題40の備考（訳）}
+
+\textbf{訳}\quad 以上が、身体の存在との関係を離れて考えた精神について、私が示そうとしたことである。ここまでの議論と第一部命題21などから明らかなとおり、私たちの精神は理解するかぎり永遠の思惟の様態であり、別の永遠の思惟の様態によって定められる。その様態もまた別の様態に定められ、このように無限に続く。これらがすべて共に、神の永遠で無限の知性を構成する。（CNR 9355–9361行）\par
+
+\Needspace{8\baselineskip}\subsection*{命題41}
+
+\textbf{訳}\quad 私たちの精神が永遠と知らなくても、敬虔、宗教、そして第四部で勇気と寛大さに関わると示したものを第一に置くだろう。（CNR 9363–9378行）\par
+
+
+% Current-checked V.41
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-41a}{SB-V-41a}\par
+% end-formula-fields
+
+\begin{equation*}\begin{gathered}
+ \Gamma(h,e)\land\neg K_c(h)\land K_d(h)\land
+ \mathrm{HasReason}_c(h,e)\land\mathrm{HasReason}_d(h,e)\\
+ {}\Longrightarrow c\ne d\land\mathrm{PersistenceEffect}(h,e)
+ \land\mathrm{UtilityBasis}(h,e)\\[-.2em]
+ {}\land\mathrm{Priority}_c(h,e)\land\mathrm{Priority}_d(h,e).
+ \end{gathered}\tag{V.41}\end{equation*}
+
+\textbf{論証の判定}\quad $\Gamma(h,e)$ は $h$ が有限な人間で、作用 $e$ がその人の徳の行使であること。$K_c(h)$ は場面 $c$ における精神の永遠性の知識を表す。知識のない場面とある場面を分け、両方で同じ実践的根拠を利用できるとき、同じ行為は両方で優先される。実践的根拠へのアクセスは永遠性を知らないだけでは得られない。精神が実際に滅びると仮定したときの結論でもない。 第四部の経路は、精神が永遠だという知識を入力としていない。同じ実践的な根拠を保ったまま永遠性についての知識だけを変えても、当の徳に優先を与える経路は使える。 共通モデルの同じ徳ある行為106に対し、永遠性を知る場合と知らない場合を区別し、同じ実践的な根拠を保っているときに両方で優先する経路を得た。根拠が失われても優先が続くという結果ではない。\par
+
+\textbf{証明の訳}\quad 徳、すなわち正しく生きる仕方の唯一で第一の根拠は、自分に役立つものを求めることである（第四部命題22の系・第四部命題24）。理性が有益とするものを定めたとき、第五部で初めて知った永遠性を根拠にしなかった。だから今なおそれを知らなくても、同じ理性の指針を第一に置く。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{第四部命題22の系・命題24}}
+ {\Gamma(h,e)}
+ {\mathrm{PersistenceEffect}(h,e)\land\mathrm{UtilityBasis}(h,e)
+ \land\mathrm{FromReason}(h,e)\land\mathrm{Preserves}(h,e)}\\[.6em]
+\inferrule{\color{added}\hyperlink{SB-V-41a}{\text{同じ実践的根拠で優先する}}}
+ {\text{上の作用の根拠}\quad \mathrm{HasReason}_c(h,e)\quad\mathrm{HasReason}_d(h,e)}
+ {\mathrm{Priority}_c(h,e)\land\mathrm{Priority}_d(h,e)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/PracticalIndependence.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughIVVirtue.V41FromRetainedGrounds}}}\par
+\Needspace{7\baselineskip}\textbf{永遠性の知識を使わずに残る実践的な理由}\par
+第四部命題22の系と命題24から、同じ行為が本人の努力に属し、本人に何の益があるかを得る。その根拠が両方の場面で使える場合に、どちらでも行為を優先する。永遠性を知らないというだけで根拠が得られるわけではない。\par
+{\footnotesize\texttt{\detokenize{PracticalIndependence.lean / V41PriorityFromAvailableUtility}}}\par
+
+
+\Needspace{7\baselineskip}\subsubsection*{命題41の備考（訳）}
+
+\textbf{訳}\quad 世間一般の考えは違うように見える。多くの人は、欲情に従えるかぎり自由で、神の法の教えに従って生きなければならないかぎり、自分の権利を譲っていると思っている。敬虔や宗教、そして精神の剛毅に属するものはすべて重荷であり、死後にそれを下ろして、この奉仕、すなわち敬虔と宗教の代価を受け取ることを望む。そうした希望だけでなく、何よりも死後に恐ろしい刑罰を受ける恐れから、自分たちの乏しい力と弱い精神の許すかぎり神の法に従って暮らすようになる。もし希望や恐れがなく、逆に精神は身体とともに滅び、敬虔の負担に苦しんだ不幸な人にはそれ以上の生は残らないと信じるなら、彼らは元の気質に戻り、欲情に任せてすべてを運び、自分よりも運に従うことを選ぶだろう。私にはこれは、よい食物で身体を永遠に養えると信じないからという理由で、むしろ毒や致死的なものを腹いっぱい食べようとするのと同じくらい不合理に見える。あるいは、精神は永遠でも不死でもないと思って、それなら正気を失い理性なしに生きた方がよいと決めるようなものだ。これらは取り上げる値打ちもほとんどないほど不合理である。（CNR 9379–9398行）\par
+
+\Needspace{8\baselineskip}\subsection*{命題42}
+
+\textbf{訳}\quad 至福は徳への報いではなく、徳そのものである。欲望を抑えたから至福を享受するのではなく、至福を享受するから欲望を抑えることができる。（CNR 9399–9419行）\par
+
+% Current-checked V.42
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-16}{SB-V-16}・\hyperlink{SB-V-17}{SB-V-17}・\hyperlink{SB-V-42a}{SB-V-42a}・\hyperlink{SB-V-42c}{SB-V-42c}・\hyperlink{SB-V-42d}{SB-V-42d}・\hyperlink{SB-V-42e}{SB-V-42e}\par
+% end-formula-fields
+
+\begin{equation*}\begin{aligned}
+ \Gamma_E\to\exists g,a,k\,[&\mathrm{Seed}(g,a,k)\\
+ &{}\land\forall q,x\,(\Delta(h,k,q,x)\to[
+  \mathrm{Blessed}(h,g,q)\land\mathrm{VirtueInAct}(h,q)\\
+ &\hspace{12mm}{}\land\mathrm{CanRestrain}(h,q)\land\neg\mathrm{RewardForRestraint}(h,q)])].
+ \end{aligned}\tag{V.42}\end{equation*}
+
+\textbf{論証の判定}\quad 命題32の系により得た同じ知的愛を使う。至福が徳の報いではないことと、至福における能動が感情を抑える能力を与えることは別の接続である。後者は完全な制御を主張しない。 第三種認識から知的な愛が生じるという第五部命題32を認めても、愛が強いほど理解が増すという逆向きの比較は出ない。理解が至福と抑制する能力を支えることと、実際の抑制と至福との因果の向きも別に確認する。\par
+
+\textbf{証明の訳}\quad 至福は神への愛にあり（本部命題36および備考）、この愛は第三種の認識から生じる（本部命題32の系）。ゆえにこれは精神が能動する限りの愛であり（第三部命題59・第三部命題3）、徳そのものである（第四部定義8）。神への愛を享受するほど理解が増し（本部命題32）、感情を制御する力が増す（本部命題3の系）とともに有害な感情への受苦が減る（本部命題38）。ゆえに、精神はこの神への愛、すなわち至福を享受することから、欲情を抑える力を持つ。そして、人間が感情を抑える力は知性だけにあるのだから、感情を抑えたために至福を享受する者は誰もいない。反対に、欲情を抑える力が、至福そのものから生じるのである。\par
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}\inferrule{\text{本部命題32の系・}\color{added}\hyperlink{SB-V-42c}{\text{至福}}\text{・}\hyperlink{SB-V-42d}{\text{知的愛の能動}}}{\Gamma_E\quad\Delta(h,k,q,x)}{\mathrm{Blessed}(h,g,q)\land\mathrm{ActiveLove}(h,q)}\\[.6em]\inferrule{\color{added}\hyperlink{SB-V-42e}{\text{徳}}\text{・}\hyperlink{SB-V-16}{\text{抑制能力}}\text{・}\hyperlink{SB-V-17}{\text{報いの排除}}}{\mathrm{ActiveLove}(h,q)\quad\mathrm{Fulfillment}(h,q)}{\mathrm{VirtueInAct}(h,q)\land\mathrm{CanRestrain}(h,q)\land\neg\mathrm{RewardForRestraint}(h,q)}\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/FreedomFromIntuition.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternalKnowledge.V42}}}\par
+\Needspace{7\baselineskip}\textbf{徳ある行為が実現することと、別の情念を抑えること}\par
+第三部命題1と第四部命題23・24で、同じ知的愛を実現する行為が能動であり、理性に従うことを確かめる。共通モデルでは行為106と、その行為を選ぶ理由が同じでも、別の受動5に作用が及ぶ条件の有無で、実際に抑制できるかが変わる。\par
+{\footnotesize\texttt{\detokenize{FreedomFromIntuition.lean / V42RealizedVirtuousAct}}}\par
+
+
+% V42-VirtuousEffect
+\Needspace{8\baselineskip}
+\textbf{同じ知的愛から具体的な徳の作用を得る補証}\quad
+\(\Gamma_E\) は、現に存在する有限の人間 \(h\) と、その身体を直接の対象として、自己と身体を永遠の相のもとで理解する条件である。\(\mathrm{Seed}(g,a,k)\) は神 \(g\) の属性 \(a\) を表す十全な観念 \(k\) を、\(\Delta(h,k,q,x)\) はその \(k\) から個物 \(x\) の本質を説明する同じ観念 \(q\) が導かれることを表す。
+\begin{equation*}
+\begin{aligned}
+\Gamma_E\to\exists g,a,k\,\bigl[&\mathrm{Seed}(g,a,k)\land \forall q,x\,
+ (\Delta(h,k,q,x)\to [\mathrm{Blessed}(h,g,q)\\
+ &{}\land\exists e\,(\mathrm{RealizesLove}(h,g,q,e)\land \mathrm{Act}(h,e)
+        \land \mathrm{Virtue}(h,e)\land \mathrm{FromReason}(h,e))\\
+ &{}\land \mathrm{CanRestrain}(h,q)\land\neg \mathrm{RewardForRestraint}(h,q)])\bigr].
+\end{aligned}
+\end{equation*}
+\begin{equation*}\footnotesize
+\begin{gathered}
+\inferrule{\text{本部命題31・32と32の系の共通補題}}
+ {\Gamma_E\quad \Delta(h,k,q,x)}
+ {\text{同じ観念 }q\text{ の十全性、充足、知的愛}}\\[.6em]
+\inferrule{\color{added}\hyperlink{SB-V-42a}{\text{当の知的愛を実現する作用を特定}}}
+ {\text{十全な }q\text{ における知的愛}}
+ {\mathrm{RealizesLove}(h,g,q,e)\quad\text{知覚された }q\text{ に由来する }e}\\[.6em]
+\inferrule{\text{第三部命題1と第四部命題23・24}}
+ {\text{十全な }q\text{ に由来する同じ作用 }e}
+ {\mathrm{Act}(h,e)\land\mathrm{Virtue}(h,e)\land\mathrm{FromReason}(h,e)}\\[.6em]
+\inferrule{\color{added}\hyperlink{SB-V-42d}{\text{同じ知的愛を能動として扱う}}}
+ {\text{同じ }q\text{ における知的愛}}{\mathrm{ActiveLove}(h,q)}\\[.6em]
+\inferrule{\color{added}\text{\hyperlink{SB-V-16}{当の知的愛の能動から抑制能力}・\hyperlink{SB-V-17}{報いの排除}}}
+ {\mathrm{ActiveLove}(h,q)\quad\text{同じ }q\text{ の充足}}
+ {\mathrm{CanRestrain}(h,q)\land\neg \mathrm{RewardForRestraint}(h,q)}
+\end{gathered}
+\end{equation*}
+\textbf{論証の判定}\quad 具体的な作用の徳は、知的愛の語義に置くのではなく、同じ精神の十全な観念から第四部命題23によって導く。知的愛による喜びの度合いを増すと受動がさらに減るという比較経路は、この作用の存在証明とは別である。抑制能力は、具体的な作用の存在から別に仮定するのではなく、命題42本論と同じ知的愛の能動から導く。これはすべての欲望の現実の抑制を意味しない。\par
+\Needspace{4\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{FreedomFromIntuition.lean / ThroughVEternalKnowledge.V42WithVirtuousEffect}}\par
+\textbf{命題39との接続}\quad 命題39の証明で得た属性の観念を起点とし、同じ主要な愛の十全な知的側面に、命題42の至福・徳・抑制能力の証明を適用する。別の愛の存在や起点の唯一性は仮定しない。\par
+{\footnotesize\texttt{\detokenize{V39AndV42OnSameIntellectualLove}}}\par
+
+
+\Needspace{8\baselineskip}\subsection*{命題42の比較経路（Lean補足）}
+
+\textbf{訳}\quad 命題42後半の比較を、別のLean定理で照合する。これは原文の別証明ではない。（CNR 9410–9419行）\par
+
+% Current-checked V.42x
+% begin-formula-fields
+\textbf{共通補完の参照}\quad \hyperlink{SB-V-42xa}{SB-V-42xa}\par
+% end-formula-fields
+
+\begin{equation*}\begin{aligned}
+ &\Gamma_{\mathrm{stage}}(h,b,e,s,t)\to
+ \exists g,a,k\,\bigl[\mathrm{Seed}(g,a,k)\land\\[-.3em]
+ &\quad\bigl(\mathrm{Classified}_t(h,k)\to\forall q\,
+   (\mathrm{Love}(h,g,q)\land\mathrm{MoreJoy}_{s,t}(h,g,q)\to\\
+ &\hspace{34mm}
+   \mathrm{MoreGoverned}_{s,t}(h,e)\land
+   \mathrm{LessPassive}_{s,t}(h,e)\land\mathrm{LessBadPassivity}_{s,t}(h))\bigr)\bigr].
+\end{aligned}\tag{V.42x}\end{equation*}
+
+\textbf{論証の判定}\quad $\Gamma_{\mathrm{stage}}$ は、現に存在する人間とその身体についての基本条件 $\Gamma_E$ に加え、同じ感情の側面を二時点で比較し、保持される内容の集合が真に増えたことを含む。$\mathrm{Classified}_t$ は後の集合の各内容が、第二種で捉えられる現実の事物か、選んだ種 $k$ から第三種で実際に導出された本質のいずれかであること。命題3の系は特定の感情について、命題38は精神が受ける有害な受動について働く。より深い享受だけから保持内容の増加は導かない。\par
+
+
+
+\Needspace{5\baselineskip}\textbf{Lean経路の証明木}\nopagebreak[4]\begin{equation*}\footnotesize \begin{gathered}
+\inferrule{\text{本部命題3の系}}
+ {\inferrule{\color{added}\hyperlink{SB-V-42xa}{\text{享受と同じ側面についての知識}}}
+ {\mathrm{Love}(h,g,q)\quad\mathrm{MoreJoy}_{s,t}(h,g,q)\quad
+ \mathrm{SameAspect}(h,e,s,t)}
+ {\mathrm{MoreKnown}_{s,t}(h,e)}}
+ {\mathrm{MoreGoverned}_{s,t}(h,e)\land\mathrm{LessPassive}_{s,t}(h,e)}\\[.6em]
+\inferrule{\text{本部命題38}}
+ {\mathrm{Retained}_s(h)\subsetneq\mathrm{Retained}_t(h)\quad\mathrm{Classified}_t(h,k)}
+ {\mathrm{LessBadPassivity}_{s,t}(h)}
+\end{gathered}\end{equation*}
+
+\Needspace{5\baselineskip}\textbf{照合用Leanコード}\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/FreedomFromIntuition.lean}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternalKnowledge.V42CompareSameStages}}}\par
+
+\Needspace{7\baselineskip}\subsubsection*{命題42の備考（訳）}
+
+\textbf{訳}\quad 以上で、感情に対する精神の力と、精神の自由について示そうとしたことをすべて述べた。そこから、賢者がどれほど力を持ち、欲情だけに動かされる無知な者にどれほどまさるかが分かる。無知な者は外的な原因によってさまざまに揺さぶられ、精神の真の安らぎを決して得ないだけでなく、自分、神、事物をほとんど知らずに生き、受動することをやめるやいなや存在することもやめる。これに反し賢者は、賢者と考えられるかぎり、精神をほとんどかき乱されず、ある永遠の必然性のもとで自分、神、事物を意識し、決して存在することをやめず、いつも精神の真の安らぎを享受する。ここに至ると示した道はひどく険しく見えても、見つけることはできる。これほど見いだすことがまれなものは、確かに険しくなくてはならない。救いがすぐ手近にあり、大きな労苦を払わず見つけられるなら、ほとんどすべての人がそれを顧みないことがどうしてありえようか。すぐれたものはすべて、まれであるのと同じくらい難しい。（CNR 9420–9435行）\par
+
+\clearpage\section{証明木に示した補完前提と局所条件}
+
+赤い番号は、その推論で使う補完前提・解釈規約・局所条件と対応する。同じ条件が別の命題に現れることがあるため、この一覧の件数は独立した追加公理の総数ではない。
+
+\Needspace{4\baselineskip}\hypertarget{V-B01a}{}\textbf{V-B01a}\quad 局所関係と共通関係の対応\par
+
+\begingroup\raggedright\footnotesize\texttt{AffectUnderstanding.lean:13 / mentalLocalizesConnection}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{AffectUnderstanding.lean:12 / bodilyLocalizesCause}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B02a}{}\textbf{V-B02a}\quad その動揺も同じ帰属を要する\par
+
+\begingroup\raggedright\footnotesize\texttt{AffectUnderstanding.lean:81 / waveringRequiresSameSource}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B03a}{}\textbf{V-B03a}\quad 反省の観念を同じ作用の原因へ移す\par
+
+\begingroup\raggedright\footnotesize\texttt{AffectUnderstanding.lean:35 / sameEffect}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B3ca}{}\textbf{V-B3ca}\quad 知識の増加を制御力の増加へ\par
+
+\begingroup\raggedright\footnotesize\texttt{AffectUnderstanding.lean:91 / up}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B3cb}{}\textbf{V-B3cb}\quad 制御力の増加を受動の減少へ\par
+
+\begingroup\raggedright\footnotesize\texttt{AffectUnderstanding.lean:92 / down}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B04a}{}\textbf{V-B04a}\quad 当の身体変状が共通の性質を介して生じる\par
+
+\begingroup\raggedright\footnotesize\texttt{AffectUnderstanding.lean:49 / relevant}\par\endgroup
+
+\Needspace{6\baselineskip}\hypertarget{V-B05a}{}\textbf{V-B05a}\quad 感情の基準値を正に固定し、必然・可能・偶然・単純像の帰属の重みを比べる\par
+
+\begingroup\raggedright\footnotesize\texttt{AffectStrength.lean:8 / strength}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{AffectStrength.lean:9 / necessaryBelowPlain}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{AffectStrength.lean:9 / possibleBelowNecessary}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{AffectStrength.lean:10 / contingentBelowNecessary}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B06a}{}\textbf{V-B06a}\quad 原因をたどった後は単一原因への帰属の重みが小さい\par
+
+\begingroup\raggedright\footnotesize\texttt{AffectStrength.lean:21 / deconcentrates}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B07a}{}\textbf{V-B07a}\quad 理性的な行いは後の時点でも変わらない\par
+
+\begingroup\raggedright\footnotesize\texttt{AffectStrength.lean:34 / rationalStable}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B08a}{}\textbf{V-B08a}\quad 原因の合力は総和であり、追加の寄与は正である\par
+
+\begingroup\raggedright\footnotesize\texttt{AffectStrength.lean:39 / combinedForce}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{AffectStrength.lean:41 / adds}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B8sa}{}\textbf{V-B8sa}\quad 同じ観点で応答が厳密に増加する\par
+
+\begingroup\raggedright\footnotesize\texttt{AffectStrength.lean:54 / response}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B09a}{}\textbf{V-B09a}\quad 注意の範囲が広がると害が減り、受動も減る\par
+
+\begingroup\raggedright\footnotesize\texttt{AffectStrength.lean:67 / lessHarm}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{AffectStrength.lean:68 / lessPassivity}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B10a}{}\textbf{V-B10a}\quad この観念の連結を作れる条件\par
+
+\begingroup\raggedright\footnotesize\texttt{AffectStrength.lean:105 / canOrder}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B11a}{}\textbf{V-B11a}\quad 新しい想起時点を列の先頭に加え、その時点は旧列にない\par
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:20 / adds}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:19 / distinctOpportunity}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B11b}{}\textbf{V-B11b}\quad 新しい原因の寄与は正である\par
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:21 / contributes}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B12a}{}\textbf{V-B12a}\quad 共に観じた像を結びつける\par
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:16 / b12JointAttentionCanBindImages}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B12b}{}\textbf{V-B12b}\quad より多い想起から共に観じる機会を得る\par
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:13 / b12AddedExposuresGiveJointAttention}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B13a}{}\textbf{V-B13a}\quad この連結は新しい時点の想起を生む\par
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:40 / recallLaw}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B14a}{}\textbf{V-B14a}\quad 当の十全な観念を神の観念に結ぶ\par
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:62 / bridge}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B15a}{}\textbf{V-B15a}\quad どちらの喜びも同じ神に帰す\par
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:78 / fromGodLow}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:78 / fromGodHigh}\par\endgroup
+
+\Needspace{5\baselineskip}\hypertarget{V-B16a}{}\textbf{V-B16a}\quad 比較相手より新しい想起機会と正の寄与\par
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:88 / occasions}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:89 / newOccasion}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:89 / positive}\par\endgroup
+
+\Needspace{5\baselineskip}\hypertarget{V-B17a}{}\textbf{V-B17a}\quad 真と十全性の対応、受動には不十全な観念が要る\par
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:112 / divineScope}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:113 / adequacyHere}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:99 / b17PassionRequiresInadequateIdea}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B17b}{}\textbf{V-B17b}\quad 喜び・悲しみが示す変化は属性の差に現れる\par
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:114 / difference}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{AssociationAndLove.lean:101 / b17JoyOrSadnessRequiresAnAlteration}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B18a}{}\textbf{V-B18a}\quad 当の悲しみと同じ作用が十全な観念から生じる\par
+
+\begingroup\raggedright\footnotesize\texttt{GodAndDuration.lean:17 / locatesSameAdequateOrigin}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B19a}{}\textbf{V-B19a}\quad 努力から実際の返愛への移行\par
+
+\begingroup\raggedright\footnotesize\texttt{GodAndDuration.lean:44 / rationalFeasibility}\par\endgroup
+
+\Needspace{5\baselineskip}\hypertarget{V-B20a}{}\textbf{V-B20a}\quad 妬みと嫉妬は競合を要し、当の善は非競合\par
+
+\begingroup\raggedright\footnotesize\texttt{GodAndDuration.lean:53 / shared}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{GodAndDuration.lean:54 / envyRequiresRivalHolding}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{GodAndDuration.lean:55 / jealousRequiresRivalHolding}\par\endgroup
+
+\Needspace{5\baselineskip}\hypertarget{V-B20b}{}\textbf{V-B20b}\quad 独立した新しい想起と正の寄与\par
+
+\begingroup\raggedright\footnotesize\texttt{GodAndDuration.lean:51 / distinct}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{GodAndDuration.lean:52 / adds}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{GodAndDuration.lean:56 / positive}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B21a}{}\textbf{V-B21a}\quad 同時点の身体の持続\par
+
+\begingroup\raggedright\footnotesize\texttt{GodAndDuration.lean:70 / b21ActualBodilyAffectionRequiresSameDuration}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B21b}{}\textbf{V-B21b}\quad 現実の身体変状を要する\par
+
+\begingroup\raggedright\footnotesize\texttt{GodAndDuration.lean:66 / b21ImaginationRequiresActualAffection}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{GodAndDuration.lean:68 / b21RecallRequiresActualAffection}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B22a}{}\textbf{V-B22a}\quad 包括的な観念から身体本質の観念へ\par
+
+\begingroup\raggedright\footnotesize\texttt{GodAndDuration.lean:88 / b22ProjectBodilyEssenceFromWhole}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B23a}{}\textbf{V-B23a}\quad 同じ身体の永遠の観念から精神の本質へ\par
+
+\begingroup\raggedright\footnotesize\texttt{GodAndDuration.lean:94 / b23SameDirectBodySuppliesEssentialAspect}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B24a}{}\textbf{V-B24a}\quad 新しい認識上の側面が神の理解を増す\par
+
+\begingroup\raggedright\footnotesize\texttt{IntuitiveKnowledge.lean:12 / b24NewCognitiveAspect}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B24b}{}\textbf{V-B24b}\quad 表現された属性を本人が新しく認識する\par
+
+\begingroup\raggedright\footnotesize\texttt{IntuitiveKnowledge.lean:29 / recognizesNewInThisCase}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B25a}{}\textbf{V-B25a}\quad 十全な神認識を第三種に分類する\par
+
+\begingroup\raggedright\footnotesize\texttt{IntuitiveKnowledge.lean:45 / covers}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B26a}{}\textbf{V-B26a}\quad 適性の厳密な順位を努力へ移す\par
+
+\begingroup\raggedright\footnotesize\texttt{IntuitiveKnowledge.lean:16 / b26DeterminationCarriesAptitudeOrder}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B27a}{}\textbf{V-B27a}\quad 当の作用は自己の力を表す\par
+
+\begingroup\raggedright\footnotesize\texttt{IntuitiveKnowledge.lean:89 / adequateReflects}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B28a}{}\textbf{V-B28a}\quad 第一種は不十全、第三種を求める根拠は十全\par
+
+\begingroup\raggedright\footnotesize\texttt{IntuitiveKnowledge.lean:57 / contrasts}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{IntuitiveKnowledge.lean:20 / b28AnIntuitiveGroundMustBeAdequate}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B28b}{}\textbf{V-B28b}\quad 第三種とその欲望を同じ起点に結ぶ\par
+
+\begingroup\raggedright\footnotesize\texttt{IntuitiveKnowledge.lean:61 / recognized}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B29a}{}\textbf{V-B29a}\quad 説明経路は持続と本質で尽きる\par
+
+\begingroup\raggedright\footnotesize\texttt{IntuitiveKnowledge.lean:111 / b29ExhaustiveConstitutiveRoutes}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B29b}{}\textbf{V-B29b}\quad 持続だけではこの必然性を説明できない\par
+
+\begingroup\raggedright\footnotesize\texttt{IntuitiveKnowledge.lean:109 / b29TemporalGroundAloneCannotExplainThisNecessity}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B30a}{}\textbf{V-B30a}\quad 同じ観念で神への依存を認識する\par
+
+\begingroup\raggedright\footnotesize\texttt{IntuitiveKnowledge.lean:115 / b30RecognizingDivineDependenceInSameIdea}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B31a}{}\textbf{V-B31a}\quad 第三種の起点と精神の形式因を特定\par
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:40 / formal}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B32a}{}\textbf{V-B32a}\quad 第三種の認識を自己観察と充足に結ぶ\par
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:56 / acquiescence}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B32b}{}\textbf{V-B32b}\quad 自己観察から永遠の原因の認識へ\par
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:57 / knowsCause}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B32ca}{}\textbf{V-B32ca}\quad 現前の想像だけに基づくのではない\par
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:67 / realityNotImage}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B33a}{}\textbf{V-B33a}\quad 認識と形式因が永遠の根拠を与える\par
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:76 / sameGround}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B33b}{}\textbf{V-B33b}\quad 永遠性が当の愛に継承される\par
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:77 / inheritsAspect}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B34a}{}\textbf{V-B34a}\quad 当の受動には現在を示す想像が伴う\par
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:88 / marksPresent}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B34ca}{}\textbf{V-B34ca}\quad 永遠な愛は知的な愛か有限な受動的な愛\par
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:93 / noOtherClass}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B34cb}{}\textbf{V-B34cb}\quad 有限な受動的な愛は永遠でない\par
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:94 / finiteNotEternal}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B35a}{}\textbf{V-B35a}\quad 自己の観念と永遠の原因へ\par
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:103 / selfSource}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B35b}{}\textbf{V-B35b}\quad 無限な完全性と変化のない充足\par
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:102 / perfect}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:106 / stableFulfillment}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B36a}{}\textbf{V-B36a}\quad 同じ神の能動を人間精神の側面に限定する\par
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:123 / reifiesModeIntoAspect}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:124 / asPart}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B36ca}{}\textbf{V-B36ca}\quad 同じ能動の限定された側面を人への愛と読む\par
+
+\begingroup\raggedright\footnotesize\texttt{IntellectualLove.lean:142 / directedReading}\par\endgroup
+
+\Needspace{5\baselineskip}\hypertarget{V-B37a}{}\textbf{V-B37a}\quad 必然的な表現への反対は真を偽にする\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:14 / b37EternalFormalGroundMakesExpressionNecessary}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:17 / b37OppositionToNecessaryExpressionWouldFalsifyIt}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:19 / b37TruthCannotBeMadeFalse}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B37b}{}\textbf{V-B37b}\quad 消去には同じ愛への反対を要する\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:16 / b37RemovalOpposesThisLove}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B38a}{}\textbf{V-B38a}\quad 永遠の側面が増せば損なわれない側面も増す\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:46 / b38EternalShareIncreasesUnharmedShare}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B38b}{}\textbf{V-B38b}\quad 認識の増加から永遠の側面の増加へ\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:44 / b38KnowledgeIncreasesEternalShare}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B38c}{}\textbf{V-B38c}\quad 損なわれない側面が増すと受動・死の恐れが減る\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:48 / b38UnharmedShareDecreasesBadPassivity}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:50 / b38SecureIntellectDecreasesFearOfDeath}\par\endgroup
+
+\Needspace{6\baselineskip}\hypertarget{V-B39a}{}\textbf{V-B39a}\quad 妨げの減少・身体変状の秩序・神への参照を結ぶ\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:76 / b39UtilityOfRangeDiminishesBadPassion}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:79 / b39ReducedInterferenceAllowsOrdering}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:81 / b39OrderingSuppliesReference}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:83 / b39GodReferenceMakesThisLovePrincipal}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B39b}{}\textbf{V-B39b}\quad 永遠の側面にも主要性が保たれる\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:85 / b39EternalAspectRetainsPrincipality}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B39c}{}\textbf{V-B39c}\quad 主要な愛の作用に対応する知的・永遠の側面がある\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:91 / corresponds}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B40a}{}\textbf{V-B40a}\quad 完全性が増すと能動が増し、受動が減る\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:106 / activityStrict}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:107 / passivityStrict}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B40b}{}\textbf{V-B40b}\quad 完全性が同じなら能動も同じ\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:108 / activitySame}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B40ca}{}\textbf{V-B40ca}\quad 知性の能動の順位は想像より高い\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:126 / intellectMoreActive}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B41a}{}\textbf{V-B41a}\quad 根拠の同一性は優先順位を保つ\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:138 / b41PriorityDependsOnReasonedGround}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B41b}{}\textbf{V-B41b}\quad 永遠性の知識に依存しない根拠\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:137 / b41UtilityDoesNotConsultAssurance}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B41c}{}\textbf{V-B41c}\quad 敬虔・剛毅を優先する\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:140 / b41FourthPartPriority}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B42a}{}\textbf{V-B42a}\quad 能動の愛は徳であり、至福に当たる\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:153 / b42BlessednessIsThisIntellectualLove}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:155 / b42AdequateActivityIsVirtue}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B42b}{}\textbf{V-B42b}\quad その愛は能動\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:154 / b42IntuitiveLoveIsActive}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B42c}{}\textbf{V-B42c}\quad 知的な能動が自制の力を与える\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:156 / b42AdequateActivityEnablesRestraint}\par\endgroup
+
+\Needspace{4\baselineskip}\hypertarget{V-B42d}{}\textbf{V-B42d}\quad 能動としての知的充足は先行する自制の報いでない\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:157 / b42ActiveFulfillmentNotReceivedAsReward}\par\endgroup
+
+\Needspace{5\baselineskip}\hypertarget{V-B42xa}{}\textbf{V-B42xa}\quad 喜びの増加を理解・制御力の増加に結ぶ\par
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:178 / loveIsUnderstanding}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:180 / controlViaKnowledge}\par\endgroup
+
+\begingroup\raggedright\footnotesize\texttt{Freedom.lean:181 / controlReducesThisPassivity}\par\endgroup
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+% SHARED-PREMISES-BEGIN
+\clearpage\section{本部の共通補完条件}
+赤字の番号は補完条件への参照である。一行を一個の独立な公理とは数えない。複数の命題で同じ条件を使う場合は、同じ番号で参照する。
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-1}{}\textbf{SB-V-1　様相・存在}\par
+神のうちにある永遠な身体本質の観念を、同じ神の思惟の力に含める。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/EternalMind.lean:16}}}\par
+{\footnotesize\texttt{\detokenize{ThroughVEternal.eternalEssenceInPower}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-2}{}\textbf{SB-V-2　内容の接続}\par
+十全な神的本質の特徴観念を、神のある属性の本質の観念として確定する。認識の最初の観念とは同一視しない。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntuitiveDerivation.lean:28}}}\par
+{\footnotesize\texttt{\detokenize{IntuitiveCausalLaws.seedUnderAttribute}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-3}{}\textbf{SB-V-3　形相因}\par
+永遠の相における身体本質への関係のもとで、精神が導出結果の形式的様態に因果的に寄与する。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntuitiveDerivation.lean:32}}}\par
+{\footnotesize\texttt{\detokenize{IntuitiveCausalLaws.formalContribution}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-4}{}\textbf{SB-V-4　形相因}\par
+適切な十全観念から導いた個物本質の観念を、その精神だけで明晰に説明できる。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntuitiveDerivation.lean:37}}}\par
+{\footnotesize\texttt{\detokenize{IntuitiveCausalLaws.finiteMindSufficesUnderThisAspect}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-5}{}\textbf{SB-V-5　認識と感情}\par
+十全な理解は指定の経路において自己認識と充足を伴う。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntuitiveDerivation.lean:114}}}\par
+{\footnotesize\texttt{\detokenize{IntuitiveJoyLaws.fulfilment}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-6}{}\textbf{SB-V-6　認識と感情}\par
+神への依存の認識を、充足の永遠の原因の認識へ結ぶ。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntuitiveDerivation.lean:119}}}\par
+{\footnotesize\texttt{\detokenize{IntuitiveJoyLaws.graspsEternalCause}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-7}{}\textbf{SB-V-7　永遠の根拠}\par
+特定の属性観念からの個物の本質の導出は永遠の根拠に立つ。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntellectualLoveAspects.lean:12}}}\par
+{\footnotesize\texttt{\detokenize{LoveAspectLaws.derivationHasEternalGround}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-8}{}\textbf{SB-V-8　永遠の根拠}\par
+その導出に由来する知的愛は永遠の相を持つ。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntellectualLoveAspects.lean:16}}}\par
+{\footnotesize\texttt{\detokenize{LoveAspectLaws.loveInheritsEternalGround}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-9}{}\textbf{SB-V-9　時点と感情}\par
+ある時点で受動として生じた作用は受動に属する。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntellectualLoveAspects.lean:148}}}\par
+{\footnotesize\texttt{\detokenize{TemporalPassionScope.classifiesPassion}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-10}{}\textbf{SB-V-10　時点と感情}\par
+ある受動が生じるのと同じ時点に、その身体の現在状態を示す像がある。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntellectualLoveAspects.lean:150}}}\par
+{\footnotesize\texttt{\detokenize{TemporalPassionScope.presentImage}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-11}{}\textbf{SB-V-11　神の自己理解}\par
+包括観念を通じ、神は己を観照し、己を永遠の原因として認識する。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntellectualLoveAspects.lean:19}}}\par
+{\footnotesize\texttt{\detokenize{LoveAspectLaws.divineSelfConception}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-12}{}\textbf{SB-V-12　神の自己理解}\par
+神の無限の完全性と自己観照を無限な知的愛の充足に結ぶ。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntellectualLoveAspects.lean:23}}}\par
+{\footnotesize\texttt{\detokenize{LoveAspectLaws.fulfilmentOfDivineSelfConception}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-13}{}\textbf{SB-V-13　作用の制限}\par
+有限な精神を通じて説明された自己観照は、神の無限な自己観照を限定したものになる。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntellectualLoveAspects.lean:26}}}\par
+{\footnotesize\texttt{\detokenize{LoveAspectLaws.restrictedSelfConception}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-14}{}\textbf{SB-V-14　永遠の真理}\par
+永遠な愛への反対が、その相のもとでの真理を偽にするという接続。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntellectualLoveAspects.lean:176}}}\par
+{\footnotesize\texttt{\detokenize{IrremovabilityReading.oppositionWouldFalsify}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-15}{}\textbf{SB-V-15　永遠の真理}\par
+愛を取り除くことはその愛に反対することを含む。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntellectualLoveAspects.lean:180}}}\par
+{\footnotesize\texttt{\detokenize{IrremovabilityReading.removalOpposes}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-16}{}\textbf{SB-V-16　至福と抑制}\par
+知的愛の能動は抑制する能力を与える。全面的に抑えられることは含まない。\par
+{\footnotesize\texttt{\detokenize{Ethica/PartV/Freedom.lean:156}}}\par
+{\footnotesize\texttt{\detokenize{Freedom.b42AdequateActivityEnablesRestraint}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-17}{}\textbf{SB-V-17　至福と報い}\par
+この能動の充足は先行する抑制への報いではない。\par
+{\footnotesize\texttt{\detokenize{Ethica/PartV/Freedom.lean:157}}}\par
+{\footnotesize\texttt{\detokenize{Freedom.b42ActiveFulfillmentNotReceivedAsReward}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-38a}{}\textbf{SB-V-38a　認識の資格}\par
+第二種認識で真に必然と捉えた当の内容を、永遠の相のもとに把握する。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/PreservedCognition.lean:19}}}\par
+{\footnotesize\texttt{\detokenize{RationalPreservationLaws.sameNecessaryContentUnderEternity}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-38b}{}\textbf{SB-V-38b　認識の保持}\par
+身体の持続ではなく本質に即した第二種認識の内容は、受動によって除去されない。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/PreservedCognition.lean:22}}}\par
+{\footnotesize\texttt{\detokenize{RationalPreservationLaws.atemporalContentNotRemoved}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-38c}{}\textbf{SB-V-38c　比較の接続}\par
+同じ精神について、除去されない認識内容が真に増える場合に有害な受動が減ると置く。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/PreservedCognition.lean:42}}}\par
+{\footnotesize\texttt{\detokenize{RetainedContentComparison.protectedGrowthReducesBadPassivity}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-38d}{}\textbf{SB-V-38d　比較の接続}\par
+比較する二状態において、有害な受動の減少が死への恐れの減少につながると置く。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/PreservedCognition.lean:45}}}\par
+{\footnotesize\texttt{\detokenize{RetainedContentComparison.diminishedPassivityReducesFear}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-39a}{}\textbf{SB-V-39a　同一の愛の根拠}\par
+精神を主に占める愛の知的側面が、同じ精神・神についての第三種認識の導出に現れる。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/BodilyPrincipalLove.lean:15}}}\par
+{\footnotesize\texttt{\detokenize{PrincipalLoveGrounds.locatesIntuitiveDerivation}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-01a}{}\textbf{SB-V-01a　身体内の連結と同じ対象の因果}\par
+同じ身体に属する二つの変状の連結を、当の対象同士の因果に対応させる。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/AffectOrderAndDetachment.lean:13}}}\par
+{\footnotesize\texttt{\detokenize{LocalAffectParallelism.scopedBodyChainIsTaggedCausalOrder}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-01b}{}\textbf{SB-V-01b　同じ身体と精神に範囲を固定する}\par
+当の精神に現れる二つの観念の連結を、同じタグの観念の連結に対応させる。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/AffectOrderAndDetachment.lean:16}}}\par
+{\footnotesize\texttt{\detokenize{LocalAffectParallelism.scopedThoughtChainIsThisIdeaOrder}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-02a}{}\textbf{SB-V-02a　動揺がこの愛憎に依存する}\par
+ここで消える動揺を、この同じ外因に向けられた当の愛または憎しみに依存するものに限る。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/AffectOrderAndDetachment.lean:58}}}\par
+{\footnotesize\texttt{\detokenize{AttributionDetachment.derivativeVacillationNeedsDirectedJoyOrSadness}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-03a}{}\textbf{SB-V-03a　当の感情を十全な観念によって説明する}\par
+感情の混乱した観念に即した説明から、同じ精神の面を捉える十全な観念に即した同じ結果の説明へ移す。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/AffectOrderAndDetachment.lean:114}}}\par
+{\footnotesize\texttt{\detokenize{AdequateAffectUnderstanding.convertsOperativeExplanation}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-03ca}{}\textbf{SB-V-03ca　認識と支配の比較}\par
+同じ側面を比較し、よりよく知る場合は同じ感情をより支配する。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/AffectOrderAndDetachment.lean:134}}}\par
+{\footnotesize\texttt{\detokenize{ComparativeAffectUnderstanding.greaterKnowledgeYieldsGreaterGovernment}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-03cb}{}\textbf{SB-V-03cb　支配と受動の比較}\par
+同じ側面を比較し、支配が増した場合には受動の度合いが減る。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/AffectOrderAndDetachment.lean:136}}}\par
+{\footnotesize\texttt{\detokenize{ComparativeAffectUnderstanding.greaterGovernmentYieldsLessPassivity}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-04a}{}\textbf{SB-V-04a　当の身体変状に共通の性質を捉える}\par
+当の身体変状の知覚から、これを共通の性質のもとで捉える観念を得る。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/AffectOrderAndDetachment.lean:153}}}\par
+{\footnotesize\texttt{\detokenize{CommonAspectOfModification.exposesUniversalAspect}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-04ca}{}\textbf{SB-V-04ca　共通の側面を感情の観念にも保持する}\par
+感情の観念が同じ変状を表すとき、その変状の側面を認識する観念を含む。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/AffectOrderAndDetachment.lean:191}}}\par
+{\footnotesize\texttt{\detokenize{ReflectingOnAnAffect.sameChangeCarriesTheAspect}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-05a}{}\textbf{SB-V-05a　原因を知らない単純な想像}\par
+行為を決めた原因を知らず単純に想像するとき、その対象を自由なものとして想像する。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:18}}}\par
+{\footnotesize\texttt{\detokenize{ComparedCausalImages.simpleWithoutKnownCauseIsImaginedFree}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-05b}{}\textbf{SB-V-05b　必然と見なす像を帰属の仕方に結ぶ}\par
+必然と見なす場合を、同じ感情の対象が他によって決定されたと見なす帰属に対応させる。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:21}}}\par
+{\footnotesize\texttt{\detokenize{ComparedCausalImages.necessaryViewGivesDeterminedAttribution}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-05c}{}\textbf{SB-V-05c　帰属と感情の強さの比較を整列させる}\par
+同じ感情と対象について、第三部命題49の帰属の比較を第四部の像の比較に結ぶ。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:23}}}\par
+{\footnotesize\texttt{\detokenize{ComparedCausalImages.sameEpisodeComparisonTransfersToImage}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-05d}{}\textbf{SB-V-05d　可能と見なす場合の比較範囲}\par
+可能と想像する場合を第四部命題11の非必然の比較に入れる。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:28}}}\par
+{\footnotesize\texttt{\detokenize{ComparedCausalImages.possibleViewIsNonnecessary}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-05e}{}\textbf{SB-V-05e　偶然と見なす場合の比較範囲}\par
+偶然と想像する場合を第四部命題11の非必然の比較に入れる。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:30}}}\par
+{\footnotesize\texttt{\detokenize{ComparedCausalImages.contingentViewIsNonnecessary}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-06a}{}\textbf{SB-V-06a　対象の必然的な決定の理解と帰属}\par
+当の対象を決める因果を理解し、その対象に感情を帰す度合いを下げる場合を指定する。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:57}}}\par
+{\footnotesize\texttt{\detokenize{TracingCausalNecessity.tracesTheCauseOfTheSameTarget}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-06b}{}\textbf{SB-V-06b　同じ感情の帰属と受動性}\par
+同じ対象の必然性を理解して帰属が弱まるとき、その感情の受動性を減らすとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:65}}}\par
+{\footnotesize\texttt{\detokenize{TracingCausalNecessity.sameReattributionReducesPassiveDependence}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-07a}{}\textbf{SB-V-07a　理性的感情が共通の性質を捉える}\par
+当の感情が理性に由来するとき、当人が知覚する共通の性質の観念に結ぶ。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:109}}}\par
+{\footnotesize\texttt{\detokenize{UnreinforcedOpposition.rationalAffectTakesUpCommonConcept}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-07b}{}\textbf{SB-V-07b　不在の対象への感情の外的支持}\par
+現前を妨げる身体の変状がある当の比較で、その不在の対象への感情が外から支えられないとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:114}}}\par
+{\footnotesize\texttt{\detokenize{UnreinforcedOpposition.absentTargetPermitsRestraint}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-07c}{}\textbf{SB-V-07c　対立における理性的感情の安定}\par
+共通の性質の観念が十全であり、対立する感情に外からの支持がない場合に、理性的な側が変わらないとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:117}}}\par
+{\footnotesize\texttt{\detokenize{UnreinforcedOpposition.rationalAspectStaysStableInThisContest}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-08a}{}\textbf{SB-V-08a　原因の有効な追加と共同の力}\par
+もとの原因を保ち、同じ作用の面に新たな一因が加わると、共同して働く力が増すとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:163}}}\par
+{\footnotesize\texttt{\detokenize{ConcurrentAffectCauses.strictEffectiveAddition}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-08b}{}\textbf{SB-V-08b　共同の力と感情の強度の整列}\par
+両感情を同じ面から説明したとき、共同作用の力の増加が当の感情の強さの増加として現れる。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:168}}}\par
+{\footnotesize\texttt{\detokenize{ConcurrentAffectCauses.increaseReachesThisAffect}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-09a}{}\textbf{SB-V-09a　広く考えることと拘束の緩和}\par
+同じ大きさの感情の比較で、より多くの原因を一緒に考えるとき、思考の拘束は弱いとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:233}}}\par
+{\footnotesize\texttt{\detokenize{DistributedAffectiveAttention.broadAttentionIsLessRestrictive}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-09b}{}\textbf{SB-V-09b　思考の拘束と害の比較}\par
+同じ思考への拘束が弱ければ、その面での害は小さいとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:236}}}\par
+{\footnotesize\texttt{\detokenize{DistributedAffectiveAttention.lesserRestrictionIsLessHarmInThisRespect}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-09c}{}\textbf{SB-V-09c　思考の拘束と受動性の比較}\par
+同じ当人の自己保存の働きを固定して、思考への拘束が弱ければ受動性も小さいとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:238}}}\par
+{\footnotesize\texttt{\detokenize{DistributedAffectiveAttention.lesserRestrictionLessensPassiveDependence}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-09d}{}\textbf{SB-V-09d　照合した各原因への帰属}\par
+比較が揃う外的原因一つずつについて、広く配分されたときの帰属が元の基準より弱いとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:241}}}\par
+{\footnotesize\texttt{\detokenize{DistributedAffectiveAttention.narrowsEachComparableAttribution}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-09e}{}\textbf{SB-V-09e　二つの感情で比較の基準を揃える}\par
+同じ原因に対する比較の基準を、前者の感情から後者の感情に移しても保存する。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:244}}}\par
+{\footnotesize\texttt{\detokenize{DistributedAffectiveAttention.matchedNarrowAttributionPreservesComparison}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-10a}{}\textbf{SB-V-10a　妨げのない場合の十全な観念の基礎}\par
+当の妨げがなく、理性が働く足場があるとき、指定した前提観念を実際に知覚し十全に持つとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:315}}}\par
+{\footnotesize\texttt{\detokenize{RationalOrderingOfAffections.freeToUseReasonWithoutThisObstacle}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-10b}{}\textbf{SB-V-10b　実際の導出を観念の連結として捉える}\par
+同じ精神における実際の導出を、指定した二つの観念の連結に移す。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:318}}}\par
+{\footnotesize\texttt{\detokenize{RationalOrderingOfAffections.realizingThisDerivationGivesMentalOrder}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-11a}{}\textbf{SB-V-11a　同じ像の頻度・作用の強度と精神の占有}\par
+同じ観察範囲で想起時点が増え、同じ面の感情の強さも増えれば、精神をより占めるとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:412}}}\par
+{\footnotesize\texttt{\detokenize{AffectiveEngagement.observedRecurrenceAndPowerIncreaseEngagement}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-12a}{}\textbf{SB-V-12a　十全な観念と同時に考える機会}\par
+同じ手掛かりを十全に知覚し実際に想起したとき、当の事物を一緒に考える機会を得るとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:449}}}\par
+{\footnotesize\texttt{\detokenize{BindingOpportunities.adequateCueCanCoincideWithTarget}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-12b}{}\textbf{SB-V-12b　同時の考察と身体の連合}\par
+同じ当人が二つを一緒に考える機会を、同じ身体に連合を作る機会として扱う。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:453}}}\par
+{\footnotesize\texttt{\detokenize{BindingOpportunities.jointAttentionRealizesBodilyAssociation}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-14a}{}\textbf{SB-V-14a　当の身体変状と神の観念}\par
+同じ対象が神を通して考えられ、当の変状の側面が十全に知覚される場合、その変状を神の観念に関係づける。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:504}}}\par
+{\footnotesize\texttt{\detokenize{ReferringAffectionsToGod.conceptLinksThisAffectionToGod}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-15a}{}\textbf{SB-V-15a　この自己理解の喜びの原因としての神}\par
+同じ自己観察から来る喜びが、当の十全な観念を通じて神に原因として帰されることを明示する。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:581}}}\par
+{\footnotesize\texttt{\detokenize{DivineAttributionOfSelfUnderstanding.godIsTheConceivedCauseOfThisJoy}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-15b}{}\textbf{SB-V-15b　同じ原因をもつ二つの愛の比較}\par
+同じ原因の下で比較できる二つの自己観察の喜びについて、喜びの増加を愛の増加に移す。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:584}}}\par
+{\footnotesize\texttt{\detokenize{DivineAttributionOfSelfUnderstanding.strongerJoyWithSameCauseMakesStrongerLove}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-16a}{}\textbf{SB-V-16a　比較相手の想起に対応する当の変状と喜び}\par
+観察範囲内で比較相手が想起される各時点に、同じ身体の関連する変状および自己理解の喜びを確かめる。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:707}}}\par
+{\footnotesize\texttt{\detokenize{OccupationWithinWindow.eachRivalOccasionHasRelevantSelfJoy}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-16b}{}\textbf{SB-V-16b　同じ愛への支持}\par
+各機会に生じる神への喜びが、一つの比較対象としての同じ愛をその時点で支える。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:711}}}\par
+{\footnotesize\texttt{\detokenize{OccupationWithinWindow.recognizedJoySustainsThisSameLove}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-16c}{}\textbf{SB-V-16c　同じ時点の寄与の比較}\par
+相手の想起がある時点ごとに、その時点での神への愛の寄与が相手に劣らない。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:714}}}\par
+{\footnotesize\texttt{\detokenize{OccupationWithinWindow.contributionNoSmallerAtMatchedOccasions}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-16d}{}\textbf{SB-V-16d　頻度と寄与から精神の占有への対応}\par
+想起回数と寄与の和で劣らないとき、同じ範囲の精神の占有でも劣らないとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:717}}}\par
+{\footnotesize\texttt{\detokenize{OccupationWithinWindow.occupationOrderRespectsBothComparisons}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-17a}{}\textbf{SB-V-17a　神の受動と不十全な観念}\par
+受動が神の側にあるなら、神の完全な範囲に関係づける不十全な観念があるとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:784}}}\par
+{\footnotesize\texttt{\detokenize{DivinePassivityScope.passionNeedsInadequacyInThisDivineScope}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-17b}{}\textbf{SB-V-17b　神の完全な範囲の真と十全}\par
+神の完全な範囲に限定して、真である観念を十全とする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:787}}}\par
+{\footnotesize\texttt{\detokenize{DivinePassivityScope.truthIsAdequacyInCompleteDivineScope}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-17c}{}\textbf{SB-V-17c　感情の移行と神の属性の現れ}\par
+神の側の喜びや悲しみを、同じ属性の現れの変化を含む移行として扱う。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:789}}}\par
+{\footnotesize\texttt{\detokenize{DivinePassivityScope.transitionRequiresChangeInDivineExpression}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-18a}{}\textbf{SB-V-18a　この十全な神認識が同じ結果の原因である}\par
+神を十全に捉える範囲に限り、当の感情とされる結果を同じ十全な観念に因果的に結ぶ。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:831}}}\par
+{\footnotesize\texttt{\detokenize{AdequateDivineContemplation.sameEffectFollowsFromThisDivineIdea}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-18b}{}\textbf{SB-V-18b　同じ悲しみの分類の整列}\par
+当の悲しみを、能動と受動の分類を適用する同じ結果として捉える。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:835}}}\par
+{\footnotesize\texttt{\detokenize{AdequateDivineContemplation.sameSadEpisodeFitsActiveAffectClassification}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-19a}{}\textbf{SB-V-19a　神を神として愛し続ける返愛の目的}\par
+同じ神をそのまま愛して普通の感情としての返愛を理性的な目的にするなら、その返愛は実現可能でなければならない。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:961}}}\par
+{\footnotesize\texttt{\detokenize{RationalReciprocation.thisRationalEndRequiresPossibleOrdinaryReturn}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-20a}{}\textbf{SB-V-20a　当の善の享受をめぐる妬み}\par
+当の善について相手の享受を妬むなら、その享受を望んではいないとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1045}}}\par
+{\footnotesize\texttt{\detokenize{SharedSupportOfDivineLove.envyOpposesTheOthersEnjoyment}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-20b}{}\textbf{SB-V-20b　同じ愛をめぐる嫉妬と競合}\par
+この愛に関する嫉妬には、当の相手と同じ愛をめぐる競合が要る。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1047}}}\par
+{\footnotesize\texttt{\detokenize{SharedSupportOfDivineLove.jealousyRequiresRivalryHere}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-20c}{}\textbf{SB-V-20c　他者の像を同じ愛の共同作用に結ぶ}\par
+当の対象に向いた従来の支えと新たな像による支えを、同じ愛の共同作用への参加として捉える。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1049}}}\par
+{\footnotesize\texttt{\detokenize{SharedSupportOfDivineLove.freshImageSupportAddsToThisSameLove}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-21a}{}\textbf{SB-V-21a　想像における現在の身体的な支え}\par
+対象を今思い浮かべることが、同じ身体にある現在の変状に支えられるとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1104}}}\par
+{\footnotesize\texttt{\detokenize{BodilyDurationOfImagination.imaginationUsesPresentBodilyCarrier}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-21b}{}\textbf{SB-V-21b　想起における現在の身体的な支え}\par
+過去のものを想起することが、同じ身体にある現在の変状に支えられるとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1107}}}\par
+{\footnotesize\texttt{\detokenize{BodilyDurationOfImagination.recollectionUsesPresentBodilyCarrier}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-21c}{}\textbf{SB-V-21c　現在の身体変状と同じ身体の存続}\par
+当の現在の変状が働くとき、その人の精神が対象とする同じ身体がその時に実在する。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1110}}}\par
+{\footnotesize\texttt{\detokenize{BodilyDurationOfImagination.presentCarrierRequiresOwnBodyDuration}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-24a}{}\textbf{SB-V-24a　個物の理解と当の表現の理解}\par
+個物の理解の増加が、当の個物が属性を表す仕方の理解に現れること。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1154}}}\par
+{\footnotesize\texttt{\detokenize{IncreasingSingularUnderstanding.improvementReachesDeterminateExpression}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-24b}{}\textbf{SB-V-24b　当の表現と神の理解の比較}\par
+同じ属性の表現の理解が深くなることを、同じ神の理解に移す。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1157}}}\par
+{\footnotesize\texttt{\detokenize{IncreasingSingularUnderstanding.greaterUnderstandingOfSameExpressionRevealsGod}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-25a}{}\textbf{SB-V-25a　認識上の徳を第三種の認識に結ぶ}\par
+神を対象とするその認識上の行為が、神の属性を通じて第三種の認識を実現すること。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1193}}}\par
+{\footnotesize\texttt{\detokenize{HighestIntuitiveEffort.highestVirtueCanProceedThroughDivineAttribute}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-25b}{}\textbf{SB-V-25b　同じ行為の徳と努力の比較}\par
+いずれも自己保存の努力に属する行為について、徳の比較を努力の比較に移す。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1198}}}\par
+{\footnotesize\texttt{\detokenize{HighestIntuitiveEffort.rankOfVirtuousEffectTransfersToSameEffort}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-26a}{}\textbf{SB-V-26a　同じ目的での適性と決定の差}\par
+同じ第三種の認識へのより大きな適性が、その認識へより強く決定されることを含むとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1264}}}\par
+{\footnotesize\texttt{\detokenize{AptitudeForIntuition.largerAptitudeIsMoreDeterminationInSameRespect}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-26b}{}\textbf{SB-V-26b　同じ認識への決定と欲望の差}\par
+同じ認識への決定の差が、その認識への欲望の差にも現れるとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1267}}}\par
+{\footnotesize\texttt{\detokenize{AptitudeForIntuition.determinationForSameOperationOrdersDesire}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-27a}{}\textbf{SB-V-27a　第三種の認識による完全性}\par
+同じ範囲の認識上の上界に達した第三種の認識から、当の認識での完全性を得る。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1291}}}\par
+{\footnotesize\texttt{\detokenize{IntuitiveSatisfaction.thirdKindAtUpperBoundRealizesPerfection}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-27b}{}\textbf{SB-V-27b　認識の完全性と最高の喜び}\par
+当の認識がその範囲で完全性に達したことが、同じ比較範囲の最高の喜びとなるとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1293}}}\par
+{\footnotesize\texttt{\detokenize{IntuitiveSatisfaction.realizedPerfectionGivesGreatestJoy}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-27c}{}\textbf{SB-V-27c　知の反省と自己の力の理解}\par
+知を確実にする同じ反省が、自己の力についての認識になることを明示する。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1295}}}\par
+{\footnotesize\texttt{\detokenize{IntuitiveSatisfaction.certifiedReflectionShowsOwnPower}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-27d}{}\textbf{SB-V-27d　反省を伴う最高の喜びと最高の満足}\par
+自己の力を捉える反省を伴った、その範囲で最高の喜びを最高の満足に結ぶ。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1298}}}\par
+{\footnotesize\texttt{\detokenize{IntuitiveSatisfaction.greatestJoyWithSelfReflectionIsGreatestSatisfaction}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-28a}{}\textbf{SB-V-28a　第三種の理解への欲望と十全な根拠}\par
+第三種の認識を生産する意味での欲望には十全な根拠が要るとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1333}}}\par
+{\footnotesize\texttt{\detokenize{DesireForIntuitiveDerivation.productiveIntuitiveDesireNeedsAdequateSource}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-28b}{}\textbf{SB-V-28b　特定の第二種の前提と第三種の帰結}\par
+実際に指定された導出で、当の第二種の前提を当の第三種の帰結の由来と認める。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1335}}}\par
+{\footnotesize\texttt{\detokenize{DesireForIntuitiveDerivation.carriedThroughThisSecondKindPremise}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-28c}{}\textbf{SB-V-28c　認識への道筋を欲望に結ぶ}\par
+第三種の認識を実現する当の道筋に、その同じ認識への欲望を結ぶ。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/CausalUnderstandingOfAffects.lean:1339}}}\par
+{\footnotesize\texttt{\detokenize{DesireForIntuitiveDerivation.realizesDesireForThisKnowledge}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-32ca}{}\textbf{SB-V-32ca　永遠の原因と現前像の区別}\par
+原因を永遠に理解する場合、この愛が現前する像だけには基づかないとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/IntuitiveDerivation.lean:122}}}\par
+{\footnotesize\texttt{\detokenize{IntuitiveJoyLaws.notPresentImageAlone}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-40a}{}\textbf{SB-V-40a　作用の由来}\par
+比較対象に入る各効果について、それを生じさせた知覚済みの観念を同じ精神で特定できる。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/PracticalIndependence.lean:57}}}\par
+{\footnotesize\texttt{\detokenize{ComparedMentalEffects.locates}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-40b}{}\textbf{SB-V-40b　完全性と十全性}\par
+完全性が厳密に増すことを、由来を明らかにした十全な効果の集合の真包含と対応づける。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/PracticalIndependence.lean:119}}}\par
+{\footnotesize\texttt{\detokenize{PerfectionFromLocatedIdeas.adequacyComparison}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-40c}{}\textbf{SB-V-40c　完全性と受動}\par
+完全性が厳密に増すとき、非十全な観念に由来する効果の集合が真に縮小するとする。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/PracticalIndependence.lean:121}}}\par
+{\footnotesize\texttt{\detokenize{PerfectionFromLocatedIdeas.lessInadequate}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-40ca}{}\textbf{SB-V-40ca　想像の範囲}\par
+比較対象の想像の各効果に、その同じ精神が知覚する非十全な由来を与える。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/PracticalIndependence.lean:156}}}\par
+{\footnotesize\texttt{\detokenize{ComparedPartsOfMind.imaginedHasInadequateOrigin}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-40cb}{}\textbf{SB-V-40cb　知性の範囲}\par
+比較対象の知性に、その同じ精神が知覚する十全な由来を持つ効果が少なくとも一つある。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/PracticalIndependence.lean:159}}}\par
+{\footnotesize\texttt{\detokenize{ComparedPartsOfMind.intellectualHasAdequateEffect}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-40cc}{}\textbf{SB-V-40cc　精神の部分の比較}\par
+選んだ能動の集合の真包含から、この同じ精神の部分の能動の比較に移る。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/PracticalIndependence.lean:152}}}\par
+{\footnotesize\texttt{\detokenize{ComparedPartsOfMind.lowerActiveByProfile}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-41a}{}\textbf{SB-V-41a　実践的優先}\par
+その場面で利用できる実践上の理由を、同じ徳ある行為の理性・自己保存・利益の根拠と照合して優先を認める。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/PracticalIndependence.lean:195}}}\par
+{\footnotesize\texttt{\detokenize{PracticalEvidenceContext.prioritizesFromRetainedGround}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-42a}{}\textbf{SB-V-42a　愛の作用}\par
+実際に導かれた十全な知的愛の観念に由来し、その愛を具体化する同じ精神の作用を特定する。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/FreedomFromIntuition.lean:43}}}\par
+{\footnotesize\texttt{\detokenize{IntuitiveActRealization.locatesRealizedAct}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-42c}{}\textbf{SB-V-42c　至福の同定}\par
+至福を、同じ精神・神・観念における知的愛と同定する。\par
+{\footnotesize\texttt{\detokenize{Ethica/PartV/Freedom.lean:153}}}\par
+{\footnotesize\texttt{\detokenize{Freedom.b42BlessednessIsThisIntellectualLove}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-42d}{}\textbf{SB-V-42d　知的愛の能動}\par
+同じ知的愛を能動とみなす。個別の作用が十全な観念から生じることは別に検査する。\par
+{\footnotesize\texttt{\detokenize{Ethica/PartV/Freedom.lean:154}}}\par
+{\footnotesize\texttt{\detokenize{Freedom.b42IntuitiveLoveIsActive}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-42e}{}\textbf{SB-V-42e　能動する知的愛と徳}\par
+知的愛の能動を観念の水準で徳そのものと扱う。具体的作用の徳は第三部命題1・第四部命題23・24から別に検証する。\par
+{\footnotesize\texttt{\detokenize{Ethica/PartV/Freedom.lean:155}}}\par
+{\footnotesize\texttt{\detokenize{Freedom.b42AdequateActivityIsVirtue}}}\par
+
+\Needspace{4\baselineskip}\hypertarget{SB-V-42xa}{}\textbf{SB-V-42xa　比較の接続}\par
+同じ知的愛をより享受することを、同じ感情の側面についてのより多い知識へ結ぶ。保持内容の真増加はこの条件とは別に確かめる。\par
+{\footnotesize\texttt{\detokenize{Ethica/Closed/FreedomFromIntuition.lean:145}}}\par
+{\footnotesize\texttt{\detokenize{ComparativeIntuitiveJoy.joyTracksKnowledgeOfThisAspect}}}\par
+
+% SHARED-PREMISES-END
+\end{document}

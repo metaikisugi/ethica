@@ -1,0 +1,2070 @@
+'EthicaClosed.Audit.CompositeRecall.compositeIII11SameActualOperationPermitsOppositePowerDirection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII17SameOrientationsDoNotForceEqualMagnitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII28OppositeAimsDoNotWitnessDestruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.featureFullIBridges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.featureJointThroughII13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.featureJointII13ActualDistinctIdea' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualBodyIdeaII15' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualDualOperationCoverageII14' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII14DoesNotIndividuateTwoPercepts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualPresenceMediated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII21DistinctReflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII22ProperReflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII23MediatedSelf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualDelayedTraceAndAssociation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeTwoDistinctExternalContributorsSamePercept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeUnrestrictedII16cDiversityExceedsActualScope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII24II25Histories' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII27II28LimitedExplanation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII26DatedSpliceRequiresExtraExistenceEdge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII29ReflectionDoesNotSupplyMissingBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeDatedOperationStillDoesNotGiveCompleteExternalExplanation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII30II31DurationLimits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII32ToII36TruthAndError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII39II40CommonNotion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII37BodySeparabilityIsAbsent' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeII49ScholiumThreeContexts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII41II42DistinctRoutes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII44ActualReasonedIdeaHasEssenceTarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII45ToII47DivineAspect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII49UnrestrictedVolitionBridgeImpossible' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeII48ConstitutiveOperationChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII43ScopedRationalReflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII49ScopedConceptIndividuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII49TwoDistinctActsInSameSubject' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII40AndIII01Scope' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeIII01DirectAgencyBridgeImpossible' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII04ToIII08PersistentBodyAndTerminatedStimulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII01III03ScopedOrigins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII02NoCrossDetermination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII09EffortAcrossIdeaKinds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII10UnrestrictedCooccurrenceImpossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII11OccurrenceIsNotOwnBodyExistenceCause' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII14III15RecalledJoy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualRecalled108IsAnImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII16SharedFeatureIsNotCause' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII07OperationHasNoOrdinaryIdeaTag' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeIII18SameOperationForIsolatedViews' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII18ImageStableAcrossDatesDespiteDoubt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII18OldIsolationDisallowsActualDate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII11OperationDirection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII12AttractionToAbsentImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII13NoActualBlockingCounterimage' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV01TrueIdeaPreservesPositiveContent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV08ConsciousGoodDoesNotEndPassivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV03NoAdequateOriginOfOldPassiveEffect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV03SameEffectTransferMustBeRestricted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV04FiniteMindIsExposed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV22cReasonedActionHasUtilityBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV22V23SameBodyEssence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV21RecallRequiresEnduringBody' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV29ToV31SameAdequateSeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV35V36SameDerivationDifferentIdeas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV36cRestrictedToThisMind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV42WithAndWithoutCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV05TwoNaturesNotOwnCauseAlone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV06NotEveryStrongerCauseIsBodilyContributor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV03RegulationWithDistinctEffects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV07ScopedCountermeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII17SameObjectOpposedOrientations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII15MereCooccurrenceDoesNotTransfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV08IdeaOnlyValenceCannotSeparateOperations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII17OppositionDoesNotGiveIV07Restraint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV08ScopedObstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV07IndependentOrders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV07SameIdeaNoStrictComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI04' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI05' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI06' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI07' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI08' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI09' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositePartI36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII01II02DistinctAttributes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.featureJointII03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII04UniqueComprehensiveIdea' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII05II06FormalAndBodilyCauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII07AlignedExistenceTargets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII09II12SameCausalAndPerceptualAnchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII10II11SubstanceAndPrimaryIdeaDistinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII09FormalChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII09SameIdeaHasThoughtCauseAndFormalChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII20ReflectsPrimaryFormalMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualII38IndependentCommonFeatureAccess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII19III20OrientationNotBodilyExercise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.featureJointII08ActualBody' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII19LovedAbsentImageStillSupportsEffort' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeOldImageEffortIdentityImpossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII19PreservationOnly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII19III20NoSameDestructionAffect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII19III20OneImageTwoResponseTokens' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeComparisonAttends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV09IV10ViewpointComparisons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV11IV12FourViewpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV12cSameEpisodeAcrossFourViews' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualAbsenceDoesNotGiveMetaphysicalContingency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV09ImageAndAffectOrdersIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV13RecalledPastAndContingency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV18RecalledJoyDoesNotSupplyEfficientSource' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV16IV17CurrentImageNotYetConsciousEvaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV01NotAnOrderOfTwoContemplatedOperations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV02DetachedAttentionKeepsJoy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV04SharedAspectOfBothOperations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV05SameJoyFourCausalReadings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV07AbsenceIsNotBlockedPresence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV06ChainDoesNotCompleteThePercept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV08JointContributorsOfOneOperation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV08V09AdditionAndRedistributionDiffer' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeActualV09SameJoyUnderRedistributedAttention' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV13OneRecallNotTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV14AdequateAspectAndImmanentDependence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV15TwoComparabilityObstructions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV17TruthOfPerceptNotAdequacy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV17ImpassiveWithoutGlobalTruthBridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV18AdequateConceptionDoesNotReclassifySadness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV19OrdinaryReciprocationExcluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV20OrdinaryExistingLoveNotGiven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeJoinedKnowledgeBridges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV28OneRationalSeedAndOneIntuitiveConclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV24AttributeOfTargetAndOfSeedAreNotIdentical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV25IntuitiveActKeepsOwnEffort' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV26EpistemicStagesShareOneIntuitiveEnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV27ThirdKindAndItsOwnAdequateReflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII21III23SocialDirectionInOneImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII22III24SameAttributedThirdParty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII25III26ResponseTokensNotPresentedExternalBodies' depends on axioms: [propext,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII25III26ResponseAndContentSeparate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV49SelfPredicationOfSamePraise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV14SameTruthAndEvaluationNeedNotRestrain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV15TrueAdequateEvaluationDoesNotIdentifyDesire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII27EarlierNeutralityWithCurrentJoy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII28AimNotLaterExistence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII29AimForReviewedActNotAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII30PriorDeedKeepsSelfAttributionScoped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII31SocialReasonNoNewCase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII33SamePromotionWithoutOrWithReciprocalAim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII32EarlierRivalBookingNotSameWindow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII34ReciprocalAimDoesNotProvideStrictJoyPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII35JointPresenceNoSecondHatred' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV20IV21OneCapacityOrderAndDesire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV23IV24DistinctPracticalOrigins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV25IV26ExternalMeansAndSameReasonedEffort' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV27KnownObstructionDoesNotEraseAllUnderstanding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV28DependenceWithoutGoodOfGodTaggedIdea' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV29HumanLevelAgreementInterfaceObstructed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV30CommonFeatureWithoutInternalHarm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV32SamePersonPassiveNotSameGround' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII36RecursWithPracticalAimNotRestoration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII37SameGriefAnchorEitherStrictOrSaturated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII38SameCauseAllowsDifferentCombinationLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII39RankedWithholdingNotActualAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII40CannotInferOtherAsRemainingCause' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII41FavorAscribedToItsDepictedSubject' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII42ExpectedResponseNotRecipientOrGift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII43TwoDistinctSadnessTokensUnavailable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII44NoOrderedHateToLoveTransition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII45CopiedSadnessDoesNotIdentifyRival' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII46LabelTransfersAttributionNotCause' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII47TwoDirectionsDistinctNotProofOfImitation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII48ReallocationKeepsSameJoy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII49TwoDescriptionsOneJoy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII50SameCueNotNecessarilyHope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII51CarrierHasNoDistinctHumanPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIII52RecallAllowsEqualAttention' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII53SelfKnowledgeNoStrictJoyTokenPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII54OwnEffortNotAnImaginedObject' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII55RepresentedDisappointmentNotOwnAct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII56TwoTargetsShareAResponse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII57OpposedFeelingsNeedNotHaveDistinctBearers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII58AdequateActNotExistingJoyOrDesire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII59CannotIdentifySadnessAndPassiveWitness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV33PassiveAndSharedFeatureWithoutSecondHuman' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV34OppositionInOneOrientationEpisode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeAgreementOperativeBearerHasFormalExtension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV35ActualReasonNotHumanAgreement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV36CommonNotionOfBodyNotJointHighestGood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV37OwnLivingDesireIsNotSecondBeneficiary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV38TwoBodilyInputsSameIdea' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV29BodilyEffectSharedWithoutAgreement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV39ComponentReplacementKeepsItsForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV40ExternalMeansIsNotCertifiedCivicBenefit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV41ValenceScopesKeepOwnBodyAndOccurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV42ActualOperationsPermitNonreversibleRoster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV43SadnessAndRestraintAreNotIdentified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV44DesireWithLoveNotAComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV45HatedBodilyCauseNotHumanTarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV46PositiveOrientationCoexistsWithSameSadness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV47FutureImageDoesNotFixDoubtOrGriefTarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV48BiasedEsteemAndUnderstandingAtDistinctTargets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV50AttestedGiftDoesNotIdentifyPity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeNeitherJoyNorGriefIsARealizedIdeaEffect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV51BorrowedFavorHasNoRealizedIdeaOrigin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV52ReflectedUnderstandingNotRankedSelfSatisfaction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV53UnderstandingAndSadnessAreNotTheSameEffect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV54EarlierAimAndLaterGriefNotOneDeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV55SelfEstimateDoesNotEraseSelfRecognition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV56ExcessiveSelfEstimateCoexistsWithVirtue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV57PraiseSourceAndContentNeedNotShareValence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV58PraiseResponseIsNotSameRationalEffect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV59SameSubjectDifferentActAndPassion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV60PartOperationAndWholeBodilyGood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualIV19FavorableAppraisalAndSameAim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV61ReasonedEffortNotWitnessedAppetitiveTarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV62ReasonAboutEssenceNotDatedExistenceProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV63SameSelectionAllowsDifferentGrounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV64ActualObstructionAndDifferentIdeaScopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV65OrderedOptionsBothPerceived' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV66DatePreservedOrderDoesNotFixMotive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV31FormalCommonalityDoesNotCertifyGood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV67LifeAndReasonedEffortNotFearEpisode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV68AdequateAndInadequateNotBornFreeAntecedent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV69RestraintComparisonDependsOnActualCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV70LoveGiftDoesNotPrecludeExpectingThanks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV71GiftAndReasonNotTwoHumanReciprocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV72TruePremiseIsNotSharedFaithfulness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV73ExternalMeansDoesNotAddASecondAdmissibleCase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV10ReasonedDerivationDoesNotSeparateBodilyPercepts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV11RecalledJoyAndAtMostOneRecallTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV12AdequateConclusionNotOperationImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV16MoreAttributionIsNotDominanceOfDivineLove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV32IntellectualFulfillmentNotARecordedTemporalJoy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV33IntellectualLoveWithEternalAspectAtEssenceTag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV34TemporalRecordBodyEnduresAndIntellectualLove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV37EternalAspectAndTemporalDisturbanceCoexist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV38SameAdequateReasonAndTemporalRecall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV39BodilyRangeDoesNotCountEternalContents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV40LocatedActiveAndPassiveEffects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV41SameActWithRetainedPracticalReasons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeBodilyAgreementRepairHasBothEvaluationBranches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeJointFivePartBackbone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeUnrepairedBoundaryInterfacesUninhabited' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV17CausalScopeAndDifferentTruthBearers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualConstitutionVocabularyCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualConstitutionSeparatesBothActualMindsAndBodies' depends on axioms: [propext,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualConstitutionNeedsNewOccurrenceInterface' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.dualCausalOccurrenceBridges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualOccurrenceBothMindsReceiveOwnCausalImages' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.dualCausalOccurrenceCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualCausalMindBodyBridges' depends on axioms: [propext, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualCausalFiniteIdeaBridges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualCausalInitialBridges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualCausalHumanOrigin' depends on axioms: [propext]
+'EthicaClosed.Audit.CompositeRecall.dualCausalConstitution' depends on axioms: [propext, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualCausalMindPart' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.dualII13ForEachActualHuman' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualII13ReturnsDifferentBodies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualII13NoSameDirectNondivineStimulus' depends on axioms: [propext, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIII51SharedDistalStimulusAtCommonOperation' depends on axioms: [propext,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIII51ContrastIsNotDeterminedByTheCausalPath' depends on axioms: [propext,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualDivineAccessPreservesBodilyPerception' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.dualDivineMindBodyBridges' depends on axioms: [propext, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualDivineMindPart' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.dualDivineCoreStillGivesUniqueBodilyObject' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIV36SameDivineReferentDistinctAdequateAspects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualExistenceIdeaUniquenessIsAnEncodingChoice' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.dualDivineCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIV36SharedGreatestCognitiveGood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIV36JointWarrantDoesNotEqualizeCognitiveBreadth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIV37ConcernDoesNotRequireRecipientActingFromReason' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIV37KnowledgeAndEnjoymentOrdersStaySeparate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIV35FiniteThoughtProductOnSharedCognitiveProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIV35ThoughtProductCannotServeAsDirectBodilyOperationSource' depends on axioms: [propext,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIV35NoBodilyEvaluationWitnessForThisProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIV35BothTypedWarrantsAreInhabitedWithoutIdentification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualConatusLaws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIII01FirstActionAndPassionWithSecondAction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualRetainsII40AndSharedIII07' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualPracticalLaws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIIIIVExactOriginAndUtilityBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIV29BothBranchEvaluationsOnTheSameAgency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualV23NecessityOfEachBodilyEssenceWithoutTokenIdentity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualFivePartBackboneWithExactPracticalActs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualV31ExactSeedOnSharedFivePartStructure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualV23DoesNotAlreadyGiveSecondPersonsIntuitiveSeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualV36SameActAndVirtueWithDistinctLoveTokens' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualWholeCauseOfDivineContributions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualV17DivineImpassivityOnTheSameActAndLoveModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualII15Body112HasUniqueFiniteConstitutiveSource' depends on axioms: [propext,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualII15TwoFiniteConstitutivePartsBlocked' depends on axioms: [propext, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualStructuralContainment' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.dualII15TwoRegisteredPartsWithoutAddedDirectCauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIII03SecondActualOriginWithIndependentComposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualEssencePerceptionNoninterference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualOwnEssenceAccessIffGuard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualEssenceMindPart' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.dualEssenceMindBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualEssenceConatusLaws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedOwnEssenceWithSameActualOperation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedPracticalLaws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedV30AndIV24SameSecondActor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedV31NoSecondStepInRetainedDerivation' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.dualGuardedBodilyRecognitionDoesNotSupplySelf' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.dualGuardedV31RetainsFirstDerivation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedV36SameActAndVirtueWithDistinctLoveTokens' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedV17DivineImpassivityOnTheSameActAndLoveModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedKnowledgeDoesNotEntailSecondLimitedLove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.jointAffectionRequiresOwnOperativeCause' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.dualSecondBodyCannotCauseItsOwnOperation' depends on axioms: [propext]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedII45ForEachActualPrimaryIdea' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedLegacyII47ContextImpossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualScopedDivineFeatures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualScopedII47ForBothActualMinds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualSecondScopedII16NoSelfProduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualScopedExtensionSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualSecondV31AttributeSeedUsesSeparateEpisode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualRegisteredIdeaModeNever111' depends on axioms: [propext, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualSecondFormalModesNotAdequatelyCaused' depends on axioms: [propext, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualSecondSeedAndActDoNotSupplyFormalModeCause' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedCommonIdeaTwoDistinctActs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualIV35ThoughtProductNotCounterpartPredecessor' depends on axioms: [propext,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV37SharedReasonStillNeedsActualPlan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedHighestGoodAccess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV36SharedCognitiveMaximumOnSameScope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV36CognitiveMaximumNotTokenUnique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV36SameMaximumDespiteDifferentAvailableIdeas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedLegacyAgreementImpossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV29BothBodilyBranches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedSecondBodyEssenceIsANewAccessIffGuard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedCommonPlanAndDistinctAccessGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedRegulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedNoAdequateRetroactiveOriginOfPassion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedV03WithAndWithoutRegulationOnSameEffects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedAffectOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedAttribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedV01FormalEdgeButNotTwoContemplatedIdeas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedTemporalMind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedV21DifferentDurationsAcrossTheSameTwoMinds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedV23EternalEssenceDoesNotGiveLateRecollection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIII18TwoExactEpisodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeTarget108IV12cFromAssociatedFuture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeTarget108IV13UsesSameComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV16IV17AppraisedTarget108ButNoEvaluationDesire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV17SameImageRankingDoesNotGiveTwoActualDesires' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV16PresentDesireSettingForCompared108' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV15EvaluationBridgeCannotAgreeWithActualDesire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV15RegisteredAvoidanceKeepsActualAgency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV19AppraisedHarmAndAvoidanceAreSeparate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV15IV19SameAimDoesNotFixActSpecificConsciousDesire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV15OneStrongRivalNeedsSourceOppositionAndIntervention' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV16IV17LowerThresholdSameRival' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV18NoJoyWithRegisteredEfficientSource' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV18AlternativeJoyAndSadnessShareBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV20ToIV22cBothActualActors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV24PracticalProxyDoesNotSupplyIdeaOrigin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV26SharesActualPremiseNotEveryVirtuousEffect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV27KeepsDerivedIdeaAndExactTarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV28DependenceAndAccessDoNotFixOrdering' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV28DivineKnowledgeFieldFalse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV28HighestCognitionContextImpossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV28ScopedGreatestIdeaTwoVirtuousEffects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedSharedUsefulnessIndexedContextImpossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV29BodyOperationSourceNeedNotBePredecessor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV30ObstructionAndDestructionHaveDifferentBearers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV31SameOperationDoesNotTransferSourceGood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV31cGoodSelectsButDoesNotReplaceOperation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV32PassiveEffectDoesNotEraseCommonReason' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedPassiveAgreementIndexedContextImpossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV33TwoPassionsWithoutTwoLinkedOrigins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV33NoSecondLocatedPassiveEpisode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV34SharedStimulusAndPassionsWithoutPairedDestruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV35SharedReasonAndActualProductWithoutCounterpartGood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV36ExactSharedGreatestTokens' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV37SameGreatestIdeasDifferentPlans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV38StrictInputGainWithoutNewIdeaOrCertifiedBenefit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV39ReplacementWithRetainedFormWithoutStrictGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV40ScopedMemberBenefitAndObstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV41ActualSadnessDoesNotFixPracticalEvaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV42MixedActualOperationRostersAreIncomparable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV43LowerPressureWithoutNamedInputRecovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV44OpposedOrientationsWithoutCompetingDesire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV45StipulatedAimDoesNotSupplyDirectOperation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV46StipulatedReplyDoesNotSupplyAlignedRelief' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV47UnresolvedJoyWithoutSameTargetSadness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV48PraiseProxyNotSameObjectMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV49SameJoyAndAcceptanceAtEitherThreshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV50NamedConcernDoesNotEntailNewAccess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV51ExactFavorDoesNotIdentifyReasonOrigin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV52SoleJoyIsNotAnIdeaEffect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV53IV54ExactActsAndSadnessStayDistinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV55IV56EvaluationThresholdDoesNotEraseVirtue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV57IV58PraiseContentDoesNotNameReasonedDeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV59SharedRepresentationDoesNotIdentifyOperation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV60LocalScopeCanOmitSecondProperPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV62EqualGenuineMarksDoNotIdentifyIdeas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV63IV64BadAwarenessDoesNotEraseOtherAgency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV65IV66SameOptionsDoNotFixDateOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV67IV68RationalDeedWithFiniteExposure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV69EqualForceKeepsSameSignsAcrossCoupling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV70ExpectedThanksDoesNotIdentifyHumanRecipient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV71IV72TwoRationalActsDoNotRecordReciprocalGift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV73WiderOperationRosterIsNotNewAdmissibleCase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV02FixedAttributionAndJoyUnderAttentionSwitch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV03V04SharedAspectDoesNotReplacePassiveOrigin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV05V06ComparedJoyDoesNotCertifyCompleteCausalKnowledge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV07V08AbsentOperativeContributorNeedNotCauseJoy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV09V10WiderAttentionDoesNotAddJoyCause' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV11V12ActualRecallAndAdequacyRemainDistinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeActualV13NoDuplicateDate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV15JoyAndRecognitionWithoutDivineDirectedEpisode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV17V18DivineSubjectAndFiniteSadnessStayDistinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV19V20OrdinaryLoveAndV36IntellectualRelationDistinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV21V22EnduringBodyAndEssenceHaveDifferentScopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV23V24SameEssentialSeedNotTargetsExpression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV25V26SameEndEffortAndConstructiveReadiness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV27V28SameIntuitiveConclusionReflected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV29V30WithDistinctSelfAndOwnBodyIdeas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV31V32AdequateIntuitionAndDatedJoyStayDistinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV33V34EternalLoveAndDatedSadnessNotSameClassification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV35V36FixedGodAndDistinctIntellectualIdeas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV37V38EternalAspectDoesNotFixTemporalRecall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV39V40SameMindBodilyScopeAndDistinctClassifiedEffects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV41V42SameActKeepsReasonWithoutForcedRestraint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedIV28BothGoodReadingsFailButIntrinsicEffortHolds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualGuardedV25ThirdKindEffortDoesNotIdentifyRankedIdeaAndSeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII49D2AgreementDoesNotSupplyI04Agreement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII48WithoutII49Bridges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeI07II10DistinctExistenceCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII10SeparateIntrinsicCaseTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeI24IIA1ProductionAndIntrinsicAbsence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartI.Audit.i24GapEvenWhenI06cI07I11I14I15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Audit.i24ModeNecessaryInCasesButNotSelfCaused' does not depend on any axioms
+'EthicaPartI.Audit.i24EquivalentToProducedClassification' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeI24cI25SameObjectDistinctTargets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartI.Audit.i25GapEvenWithConservationAndNaturalConsequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartI.Audit.i24cI25SeparateTargetsInPairedModels' does not depend on any axioms
+'EthicaPartI.Audit.i25TwoBridgesAgreeAtSharedPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeI27ActualDeterminerIsOperative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartI.Audit.i27HoldsWithDifferentOperativeAgent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Audit.i27EquivalentToSomeCauseAtAttempt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Audit.i29OperationInvariantWhenBothCasesAttempt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPure.Audit.i29AndI33FailEvenWithI26I27OneActualAttempt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPure.Audit.i29AndI33HoldWhileFixedTargetsCauseChanges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPure.Audit.i29OperationIffCauseTransport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeI33EqualOrderAtActualPair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartI.Audit.i33DifferentLabelsWithUniqueGodAndSameEffects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaPartI.Audit.i33B100AtPairIffSameOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaPartI.Audit.i33UnderI29IffAllOrdersSame' does not depend on any axioms
+'EthicaPartI.Audit.i18CanHoldWithoutB57Coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeI18AndIntellectScopeDoNotForceII03Candidate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII03II04ActualModeInComprehensiveContent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.featureTwoComprehensiveCandidatesOriginalExistenceBridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII04FixedContentAllowsTwoActualCandidates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII04IdentityBridgeFailsDespiteContentLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.CandidateNeutralIdeaLaws.II05ForActualIdea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII05TwoCandidatesSameThoughtRole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughII.II07LiftAlongTagSection' does not depend on any axioms
+'EthicaClosed.ThroughII.II07ProjectTypedIdeaPath' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeII07CoherentPathNotFormalPredecessorPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughII.II09ProjectAlignedFormalPath' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeII09FormalPredecessorNotII07Edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII09AlignedStepProjectsToActualBodyEdge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II13PrimaryBodyNecessaryYetNotStable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II11DeterminationIfFiniteKind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII11II13BodyNecessityDoesNotSetHumanIntrinsicExistence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.narrowedPrimaryCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.narrowedPrimaryPartIICore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.narrowedPrimaryPreservesSourceConsequences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII11AttributeRouteNeedsMoreThanCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.unqualifiedBodyOccurrenceCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.unqualifiedBodyOccurrenceII11AndII11c' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.unqualifiedBodyOccurrenceII09c' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII12SameObjectCausalityDoesNotGivePerception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII13DirectUniquenessViaFixedPrimary' depends on axioms: [propext,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.twoDirectBodiesCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.twoDirectBodiesII12Witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII13ExtraDirectBodyNeedsPrimaryLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.withoutHumanCompositionCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.withoutHumanCompositionII13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII13cSensedPairDoesNotGiveIndependentComposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII15OrderedDistinctIdeasBeforePartRelation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII15All108InputsBeforeMereology' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII15OrderedFamilyWithOnlyOneProperPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII16c1TwoActualContributorsWithoutGlobalDiversity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII16c1ActualOperationsDoNotIndexDistinctPercepts' depends on axioms: [propext]
+'EthicaClosed.Audit.CompositeRecall.compositeII16c2ExactJointEpisodeFiberForIdea8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII16c2OwnCoordinateIdentifiedNotDirectlyKnown' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.markedBlockingSatisfiesII17Bridges' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.excludingBlockingSatisfiesII17Bridges' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeII17SameBlockMarkDifferentCessation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII17TraceAndAbsenceUnchangedAtBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII18PresentationAloneDoesNotIdentifyRecallStage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII18SameLaterPerceptDoesNotReverseRecall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.primaryIdeaAlsoPerceivedCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII19RenewalAndQualificationCanCoexist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII19ExactRenewalExclusionFailsForLinked108' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII19MediatedObservationSurvivesPrimaryPerception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII20ExactReflectiveFormalCause' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII20RepresentedModeIsNotImmediateReflectiveCause' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII20SameAttributeButDistinctFiniteCauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.bodilyOnlyUnionSupportsFirst' depends on axioms: [propext, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII21BodilyFirstUnionNeedNotExtendToReflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII21TagActualUnionNeedsNoTransferFromFirst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.withoutMetaPerceptCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.withoutMetaPerceptReflection' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeII22FormalReflectionStillExistsWithoutMetaPercept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII22SameSubjectScopeNeedsBridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.withoutMetaPerceptHasActualReflectionForEveryPercept' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeII23BothActualOperationsHaveReflectedSelfWitness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII23SamePairForEitherOperation' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeII23NoOperationDecoderFromPerceptAndReflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII24SelectiveRepairOfPartHistory' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII24BodyReplacementSurvivesSelectiveHistoryRepair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII24NoMissing108CauseAfterSelectiveRepair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII24ActualPartPredecessorAndRepairCoexist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII25SamePerceptOneExternalExplanationRepaired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII25NoMissing120CauseAfterSelectiveRepair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII25ExternalCauseUnchangedInSelectiveRepair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII26ExactSourceForAbsent120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII26DatedOperationHasNoWholeExistenceCause' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII26cSameHistoricalPerceptBeforeAndAfterAccessRepair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII27SamePerceptOwnExplanationRepairedNotDirect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII27FormalPredecessorDoesNotForceExplanatoryGap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII28DistinctPartStillLacksPremiseAfterOwnAndExternalRepair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII29FixedPerceptAndReflectionSelectiveAccess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII29SameTrueReflectionNeedsAccessTransfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII29cIsolationFlagNotNeededForFixedEncounter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II29cWithoutIsolationFlag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII30OrdinaryBodyExplanationDoesNotDecideDuration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII30ActualChainReaches112WithoutFixingEndpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII31OrdinaryExternalExplanationLeaves124Missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII31cMissingDurationAndSameOrderInvarianceCoexist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII31cTemporalAbsenceDoesNotRequireDifferentOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.featureSameAgreementWithoutTruth8Core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII32SameAgreementAndCauseDifferentTruth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII32ComparatorRetainsExactCausalMatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII33FalsePresentationCandidateFailsOnlyDisagreement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII33RemovingTruthLabelDoesNotMakePositiveMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.completeScopeWithoutCommonSeedAgreement' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeII34ActualAdequateSeedNeedsAdmissionToRestrictedScope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.completeScopeWithoutCommonSeedStillConvertsAgreement' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeII35SameFalsePresentationWithPerceivedCorrection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII35FalsityPartitionNeedsPerceivedCorrectionExclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.markedFalsePresentationStillUsesGodScope' depends on axioms: [propext]
+'EthicaClosed.Audit.CompositeRecall.compositeII36SameCausalModesWithConflictingCompleteJudgmentMark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII36CausalInvarianceDoesNotExcludeMarkedFalsity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII37EvenDistinctSharedCoordinateCanBeIntrinsicallyInseparable' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeII38SameSharedFeatureDoesNotGiveEveryReadoutItsMarks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII38ExactMarkTransferFailsIfAffectionIsNewReadout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.ThroughIIConstitution.II38cWithoutReadoutTransfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII39LocalFamilyRetainsTheSharedPartWholeFeature' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeII39LocalProjectionSurvivesSelectiveExternalExplanationRepair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII39cTwoAdequateIdeasButNoSecondOperativeFeature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.ii40WithoutOutputMarksPreservesCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII40ActualScopedDerivationDoesNotDetermineOutputMarks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII40ExactMarkPreservationFailsInComparingVocabulary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII41RationalRouteNeedsAdequacyAdmission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII41ExactAdequacyBridgeFailsDespiteTruthInComparingVocabulary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.ii42AlsoSignRouteAdmitsAllKnowledgeKindBridges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII42CoexistingSignRouteDoesNotCancelIndependentDiscrimination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.ii43RationalReflectionWithoutAccessCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII43TrueAdequateReflectionNeedNotBeAccessibleToSameMind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII44SameExistenceBridgeDoesNotFixTheEssenceCase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII44c1DelayedPresentationIsNotItsExistenceTarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII44c1ScholiumJointPresenceDoesNotSupplyTwoRecallDates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII44c2SameSeedDoesNotDischargeCommonNonessentiality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII45QualifiedCauseAloneDoesNotDeterminePrimaryAttributeContent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII45ExactAttributeBridgeFailsInRestrictedConceptReading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII46WholeAndPartInvolvementDoesNotGiveOneSharedFeature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII46ExactPartWholeBridgeFailsInRestrictedCommonVocabulary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII47ActualAffectionPerceptSuppliesItsOwnII45Input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII48SameFormalDeterminerDoesNotSelectOneOperation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.ii49RestrictedConstitutiveJudgmentIsUnique' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeII49ScopedConstitutiveJudgmentDoesNotTransferThroughD2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.ii49cScopedModeCollectionsAgree' depends on axioms: [propext, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII49cUnperceivedPrimaryModeIsOutsideScopedEquality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeII49ScholiumCorrectiveAccessDoesNotFixTheResponse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII01SameActionAdmitsTwoAdequateConceptualOrigins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII02DirectOwnBodyIsNotCrossAttributeDetermination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.iii03AgreementOnSameEffectAmongActualOrigins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII03TwoAdequateOriginsButNoFragmentaryOriginForSameAct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII04ExternalDestructionIsWithinOneAttribute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV31D1DoesNotExcludeUncertifiedPreservation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII05TwoPartsAndDestructionDoNotDestroyWhole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII06OppositionDoesNotPreventActualLaterAbsence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII08SameUnlimitedEndRuleDifferentActualSurvival' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII07PairedMindBodyDoNotShareEffectProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII09EffortAwarenessDoesNotFixExternalOrigin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII10CoreWithPerceivedExternalDestroyer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII10ActualDestroyerCanBePerceivedWithoutCooccurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII12III13BlockingAndSeekingAreSeparate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII14LearnedPairDoesNotMakeAffectRecallSymmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII15To17OneObjectHasTwoCauseRoles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII15AccidentalJoyDoesNotSupplyDesireForItsCue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII18SameFutureImageJoyWithHopeOrSecurity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII18OneUnresolvedViewMaySupportHopeAndFear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII20DestructionRouteDoesNotFixReversePreservation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII23PreservationOppositionIsAnExtraBridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII22III24AttributionWithoutActualOtherAffect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII25III26BothEffortsWithoutActualContent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII27CorollaryChangesPriorNeutralityAtNextStage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII28EffortSurvivesWhenPracticalAvailabilityDoesNot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII30SelfAttributionDoesNotSupplyEfficientSource' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII29III30ReviewedProjectIsNotThePerformedDeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII31AddedAttributionCanUseOneJoy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII32RemovalNeedsTheOutcomeLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII34TwoOrderedAidsStillNeedStrictJoyTransfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII35RivalBondBridgeCannotBeAddedUnchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII36cRememberedJoyAndGriefWithExplicitLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII37NonStrictFirstLinkCannotBeCuredByStrictEffort' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII38MaximumStrictExactlyAboveSharedAnchor' depends on axioms: [propext]
+'EthicaClosed.Audit.CompositeRecall.compositeIII38SameCauseHasExactMaximumThreshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII40ThirdSourceRemainsAfterSelfCreditIsExcluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII42DisappointmentDoesNotAttributeGriefToRecipient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII43CountereffortEndsInfluenceOnlyInRegisteredConflict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.iii44CueIsNotSadness' depends on axioms: [propext, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.iii44ExperiencedAtCue' depends on axioms: [propext, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.iii44ActualEarlierHatred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.iii44ActualLaterJoy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII44IIIIV46ReplacedStanceRequiresCessation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII45DepictedRivalTransfersSadnessWithoutEfficientCause' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.iii46OnlyOriginalCueCanBeExperienced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.iii46AddedMemberNotPresented' does not depend on any axioms
+'EthicaClosed.Audit.CompositeRecall.compositeIII46MembershipWithoutAnImageDoesNotExtendOrientation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.iii47EarlierNeutralityForTarget120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII47EarlierNeutralityGivesDistinctImitatedGrief' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII48DetachmentKeepsSadnessAndOtherAttribution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII50DatedDoubtIsNotInstability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII52SwitchRecordStillNeedsShorteningRule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII55RecordedBlockCanBeUsedThroughIII54' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII55KeepOwnEffortAndSadnessWithoutBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII55ImageNotEnoughForSpecificBlockedEffort' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII56NoKindRecoveryFromUnmarkedPercept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII56SourceRetainingCorrespondenceCannotFactorThroughSharedIdea' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeFromSelf3EffectTargets' depends on axioms: [propext, Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII59ExcludesActiveSadnessWithoutPassiveBridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII59ConclusionDoesNotSupplyV34PassionAtThisSadness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII58ActualAdequateReflectionStillNeedsAffectLink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV53IV54NegativeEthicalClaimsNeedNotInferPassion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIV63RegisteredFearNotThisRationalMotive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV18SameOriginExcludesOnlyThatSadnessWithoutPassiveBridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV18GeneralAcquaintanceDoesNotAdequatelyExplainThisAttribution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.dualV20SharedGoodAndConcernDoNotSupplyThisJointContribution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV08ActualContributorCanEnterThePositiveComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV08SameContributorNeedsPositiveWeightInTheComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV20SameObjectDepictionSuppliesAdditionalSupportOnly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV20NoEnvyInThisJoyDoesNotExcludeTheOtherSadResponse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII33ReciprocalAimDoesNotEntailActualReturn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII28OppositeAimsCanCoexistAtOneTarget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV15AdequateAspectsDoNotGiveTwoStrictlyOrderedJoys' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV15RealizedAdequateEffectStillNeedsJoyAndCauseReports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeIII53MediatedSelfActCanBeExperiencedWithoutItsJoy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EthicaClosed.Audit.CompositeRecall.compositeV15OneReflectedTokenCannotRankBothOperations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+dualGuardedLegacyAgreementImpossible : ∀ (enabled : Prop),
+  ¬Nonempty (EthicaPartIV.Agreement (dualGuardedEvaluation enabled) (dualEssenceConatus enabled))
+"ETHICA-CONTEXT|Agreement"
+dualGuardedLegacyII47ContextImpossible : ∀ (body self : Prop),
+  ¬Nonempty (dualGuardedThroughVKnowledge body self).DivineFeatureContext
+"ETHICA-CONTEXT|IntuitiveCausalLaws"
+dualGuardedSharedUsefulnessIndexedContextImpossible : ∀ (enabled : Prop),
+  let F := dualGuardedThroughIV enabled;
+  ¬∃ A, Nonempty (F.SharedUsefulnessLaws A)
+"ETHICA-CONTEXT|SharedUsefulnessLaws"
+dualGuardedPassiveAgreementIndexedContextImpossible : ∀ (enabled : Prop),
+  let F := dualGuardedThroughIV enabled;
+  ¬∃ A, Nonempty (F.PassiveAgreementLaws A)
+"ETHICA-CONTEXT|PassiveAgreementLaws"
+dualGuardedIV28HighestCognitionContextImpossible : ∀ (enabled : Prop)
+  (U :
+    EthicaPartIV.Understanding (dualGuardedThroughIV enabled).V.evaluation (dualGuardedThroughIV enabled).V.effort
+      (dualGuardedThroughIV enabled).V.practical),
+  ¬Nonempty ((dualGuardedThroughIV enabled).HighestCognitionLaws U)
+"ETHICA-CONTEXT|HighestCognitionLaws"
+dualGuardedIV28DivineKnowledgeFieldFalse : ∀ (enabled : Prop) (target : Nat → Nat → Nat → Prop),
+  let F := dualGuardedThroughIV enabled;
+  ¬∀ (h : F.V.core.I.val.val.Thing) (g : F.M.Thing),
+      F.N.human h →
+        F.M.FiniteDeterminate h →
+          F.M.God g →
+            ∃ i,
+              F.M.ideatum i = EthicaTarget.existence g ∧
+                F.N.perceivesOccurrenceIdea h i ∧
+                  F.N.AdequateIdea i ∧ F.V.evaluation.Good h (F.N.ideaMode i) ∧ target h (F.N.ideaMode i) g
+"ETHICA-REFUTATION|HighestCognitionLaws.divineKnowledgeHere"
+(jointE body
+        self).rootII.inherence.selfLocusIsSubstance : ∀ (x : (jointE body self).rootII.I.val.val.Thing),
+  (jointE body self).rootII.I.val.val.inItself x → (jointE body self).rootII.I.val.val.Substance x
+"ETHICA-JOINT|SB-II-1"
+(jointE body
+        self).rootII.inherence.otherLocusIsSubstance : ∀ (x d : (jointE body self).rootII.I.val.val.Thing),
+  (jointE body self).rootII.I.val.val.inThing x d → (jointE body self).rootII.I.val.val.Substance d
+"ETHICA-JOINT|SB-II-1b"
+(jointE body
+        self).rootII.explanation.mediated : ∀ (d : (jointE body self).rootII.I.val.val.Thing)
+  (r :
+    FormalReason (jointE body self).rootII.I.val.val.Attribute
+      (EthicaTarget (jointE body self).rootII.I.val.val.Thing (jointE body self).rootII.I.val.val.Operation))
+  (x : (jointE body self).rootII.I.val.val.Thing),
+  (jointE body self).rootII.I.val.val.Mode x →
+    (jointE body self).rootII.explanation.explains d r x →
+      ∃ a,
+        r = FormalReason.asAttribute a ∧
+          (jointE body self).rootII.II.val.val.formalCauseAsAttribute d a (EthicaTarget.existence x)
+"ETHICA-JOINT|SB-II-2"
+(jointE body
+        self).rootII.explanation.realize : ∀ (d : (jointE body self).rootII.I.val.val.Thing)
+  (a : (jointE body self).rootII.I.val.val.Attribute) (x : (jointE body self).rootII.I.val.val.Thing),
+  (jointE body self).rootII.I.val.val.Mode x →
+    (jointE body self).rootII.II.val.val.formalCauseAsAttribute d a (EthicaTarget.existence x) →
+      (jointE body self).rootII.explanation.explains d (FormalReason.asAttribute a) x
+"ETHICA-JOINT|SB-II-3"
+(jointE body
+        self).rootII.representation.representsActual : ∀ (x : (jointE body self).rootII.I.val.val.Thing),
+  (jointE body self).rootII.I.val.val.Exists x →
+    ∃ i, (jointE body self).rootII.I.val.val.ideatum i = EthicaTarget.existence x
+"ETHICA-JOINT|SB-II-4"
+(jointIV body
+      self).agency.realizeFormalEffect : ∀ (h : (jointIV body self).core.I.val.val.Thing)
+  (i : (jointIV body self).core.I.val.val.Idea) (f : (jointIV body self).core.I.val.val.Thing),
+  (jointIV body self).core.II.val.val.divineIdeaQuaMind i h →
+    (jointIV body self).core.I.val.val.EffectFollowsFromNature ((jointIV body self).core.II.val.val.ideaMode i) f →
+      ∃ e, (jointIV body self).agency.mentalRealization h i f e
+"ETHICA-JOINT|SB-III-1"
+(jointIV body
+      self).agency.sufficientScope : ∀ (h : (jointIV body self).core.I.val.val.Thing)
+  (i : (jointIV body self).core.I.val.val.Idea),
+  (jointIV body self).core.II.val.val.divineIdeaQuaMind i h →
+    (jointIV body self).core.II.val.val.AdequateIdea i → (jointIV body self).agency.adequateScope h i
+"ETHICA-JOINT|SB-III-2"
+(jointIV body
+      self).agency.insufficientScope : ∀ (h : (jointIV body self).core.I.val.val.Thing)
+  (i : (jointIV body self).core.I.val.val.Idea),
+  (jointIV body self).core.II.val.val.divineIdeaQuaMind i h →
+    ¬(jointIV body self).core.II.val.val.AdequateIdea i → (jointIV body self).agency.widenedScope h i
+"ETHICA-JOINT|SB-III-2b"
+(let_fun this := dualGuardedAttribution body;
+  this).b02AttributesDistinct : ∀ (a b : (jointE body self).rootII.I.val.val.Attribute),
+  (jointE body self).rootII.I.val.val.thoughtAttribute a → (jointE body self).rootII.N.extendsAttribute b → a ≠ b
+"ETHICA-JOINT|SB-III-02a"
+(let_fun this := dualGuardedAttribution body;
+  this).b02CrossEffectWouldUseBodyAttribute : ∀ (g d : (jointE body self).rootII.I.val.val.Thing)
+  (a : (jointE body self).rootII.I.val.val.Attribute) (i : (jointE body self).rootII.I.val.val.Idea),
+  (jointE body self).rootII.I.val.val.God g →
+    (jointE body self).rootII.N.Body d →
+      (jointE body self).rootII.I.val.val.AttributeOf a g →
+        (jointE body self).rootII.N.extendsAttribute a →
+          (jointE body self).rootII.I.val.val.ofAttribute d a →
+            (let_fun this := dualGuardedAttribution body;
+                  this).bodyDeterminesThinking
+                d i →
+              (jointE body self).rootII.N.formalCauseAsAttribute g a
+                (EthicaTarget.existence ((jointE body self).rootII.N.ideaMode i))
+"ETHICA-JOINT|SB-III-02b"
+(let_fun this := dualGuardedAttribution body;
+  this).b02ReverseEffectWouldUseThoughtAttribute : ∀ (g d : (jointE body self).rootII.I.val.val.Thing)
+  (a : (jointE body self).rootII.I.val.val.Attribute) (i : (jointE body self).rootII.I.val.val.Idea)
+  (o : (jointE body self).rootII.I.val.val.Operation),
+  (jointE body self).rootII.I.val.val.God g →
+    (jointE body self).rootII.I.val.val.thoughtAttribute a →
+      (jointE body self).rootII.N.formalCauseAsAttribute g a
+          (EthicaTarget.existence ((jointE body self).rootII.N.ideaMode i)) →
+        (let_fun this := dualGuardedAttribution body;
+              this).thinkingDeterminesBody
+            i d o →
+          (jointE body self).rootII.N.formalCauseAsAttribute g a (EthicaTarget.existence d)
+"ETHICA-JOINT|SB-III-02c"
+(jointIV body
+      self).agency.adequateRealization : ∀ (h : (jointIV body self).core.I.val.val.Thing)
+  (i : (jointIV body self).core.I.val.val.Idea) (f e : (jointIV body self).core.I.val.val.Thing),
+  (jointIV body self).agency.mentalRealization h i f e →
+    (jointIV body self).agency.adequateScope h i →
+      (jointIV body self).core.I.val.val.EffectFollowsFromNature h e ∧
+        (jointIV body self).core.affect.causallyContributes h e ∧
+          (jointIV body self).core.affect.clearFromCauseAlone h e
+"ETHICA-JOINT|SB-III-3"
+(jointIV body
+      self).agency.partialRealization : ∀ (h : (jointIV body self).core.I.val.val.Thing)
+  (i : (jointIV body self).core.I.val.val.Idea) (f e : (jointIV body self).core.I.val.val.Thing),
+  (jointIV body self).agency.mentalRealization h i f e →
+    (jointIV body self).agency.widenedScope h i →
+      ((jointIV body self).core.affect.effectIn e h ∨ (jointIV body self).core.I.val.val.EffectFollowsFromNature h e) ∧
+        (jointIV body self).core.affect.causallyContributes h e ∧
+          ¬(jointIV body self).core.affect.clearFromCauseAlone h e
+"ETHICA-JOINT|SB-III-4"
+(jointIV body
+      self).agency.perceptIsActual : ∀ (h : (jointIV body self).core.I.val.val.Thing)
+  (i : (jointIV body self).core.I.val.val.Idea),
+  (jointIV body self).core.II.val.val.perceivesOccurrenceIdea h i →
+    (jointIV body self).core.I.val.val.Exists ((jointIV body self).core.II.val.val.ideaMode i)
+"ETHICA-JOINT|SB-III-6"
+(jointE body
+      self).practicalLaws.b22cLivingDesireSuppliesUtilityBasis : ∀ (h e : (jointE body self).I.val.val.Thing),
+  (jointE body self).evaluation.VirtuousPower h e →
+    (jointE body self).practical.desiresActualLife h → (jointE body self).practical.properUtilityBasis h e
+"ETHICA-JOINT|SB-IV-1"
+(jointE body
+      self).practicalLaws.b23PartialEffectNotThroughOwnLaws : ∀ (h e : (jointE body self).I.val.val.Thing),
+  (jointE body self).affect.Suffers h e → ¬(jointE body self).evaluation.explicableThroughOwnLaws h e
+"ETHICA-JOINT|SB-IV-2"
+(jointE body
+      self).practicalLaws.b23AdequateAgencySatisfiesOwnLaws : ∀ (h e : (jointE body self).I.val.val.Thing),
+  (jointE body self).affect.Acts h e →
+    (jointE body self).I.val.val.EffectFollowsFromNature h e ∧
+      (jointE body self).evaluation.explicableThroughOwnLaws h e
+"ETHICA-JOINT|SB-IV-3"
+(jointE body
+      self).practicalLaws.b24RationalOriginSufficesForThisEffect : ∀ (h e : (jointE body self).I.val.val.Thing),
+  (jointE body self).practical.reasonDirects h e → (jointE body self).affect.Acts h e
+"ETHICA-JOINT|SB-IV-4"
+(jointE body
+    self).eternalEssenceInPower : ∀ (g b : (jointE body self).I.val.val.Thing) (i : (jointE body self).I.val.val.Idea),
+  (jointE body self).I.val.val.God g →
+    (jointE body self).I.val.val.ideatum i = EthicaTarget.essence b →
+      (jointE body self).I.val.val.InGod g ((jointE body self).II.val.val.ideaMode i) →
+        (jointE body self).eternal.necessityAspectOf i b →
+          (jointE body self).eternal.eternallyConceived i →
+            (jointE body self).I.val.val.conceivedInPowerOf ((jointE body self).II.val.val.ideaMode i) g
+"ETHICA-JOINT|SB-V-1"
+(jointE body
+      self).occurrence.b09cComprehensiveIdeaCoversFormallyOperatingOccurrence : ∀
+  (g : (jointE body self).I.val.val.Thing) (root : (jointE body self).I.val.val.Idea)
+  (x : (jointE body self).I.val.val.Thing) (o : (jointE body self).I.val.val.Operation)
+  (j : (jointE body self).I.val.val.Idea),
+  (jointE body self).I.val.val.God g →
+    (jointE body self).II.val.val.comprehensiveIdeaOf root g →
+      (jointE body self).I.val.val.Exists ((jointE body self).II.val.val.ideaMode root) →
+        (jointE body self).I.val.val.ideatum j = EthicaTarget.existence x →
+          (jointE body self).I.val.val.FiniteDeterminate x →
+            (jointE body self).II.val.val.objectOccurrence x o →
+              ∃ i,
+                (jointE body self).II.val.val.occurrenceRepresentedBy i x o ∧
+                  EthicaPartII.ActualSingularIdea i ∧
+                    (jointE body self).I.val.val.DeterminateIn (jointE body self).I.val.val.actualCase
+                      ((jointE body self).II.val.val.ideaMode i) o
+"ETHICA-JOINT|SB-II-5"
+(jointE body
+      self).occurrence.b09cCausalEdgeAndFormalPredecessorAlign : ∀ (x : (jointE body self).I.val.val.Thing)
+  (o : (jointE body self).I.val.val.Operation) (i j p : (jointE body self).I.val.val.Idea),
+  (jointE body self).I.val.val.ideatum j = EthicaTarget.existence x →
+    (jointE body self).II.val.val.occurrenceRepresentedBy i x o →
+      (jointE body self).II.val.val.objectOccurrence x o →
+        (jointE body self).II.val.val.ideaConnection j i →
+          (jointE body self).I.val.val.causes ((jointE body self).II.val.val.ideaMode p)
+              (EthicaTarget.existence ((jointE body self).II.val.val.ideaMode i)) →
+            (jointE body self).I.val.val.ideatum p = EthicaTarget.existence x
+"ETHICA-JOINT|SB-II-6"
+(jointE body
+      self).mindPart.b12SameObjectPredecessorFixesMindQualification : ∀ (h x : (jointE body self).I.val.val.Thing)
+  (o : (jointE body self).I.val.val.Operation) (i j p : (jointE body self).I.val.val.Idea),
+  (jointE body self).II.val.val.primaryIdeaFor j h →
+    (jointE body self).I.val.val.ideatum j = EthicaTarget.existence x →
+      (jointE body self).II.val.val.occurrenceRepresentedBy i x o →
+        (jointE body self).II.val.val.ideaConnection j i →
+          (jointE body self).I.val.val.ideatum p = EthicaTarget.existence x →
+            (jointE body self).I.val.val.causes ((jointE body self).II.val.val.ideaMode p)
+                (EthicaTarget.existence ((jointE body self).II.val.val.ideaMode i)) →
+              (jointE body self).II.val.val.divineIdeaQuaMind i h
+"ETHICA-JOINT|SB-II-7"
+(jointE body
+      self).mindBody.b13DistinctObjectHasPerceptuallyDisallowedEffect : ∀
+  (h b x y : (jointE body self).I.val.val.Thing),
+  (jointE body self).II.val.val.human h →
+    (jointE body self).II.val.val.Body b →
+      (jointE body self).II.val.val.directMindObject h b →
+        (jointE body self).II.val.val.directMindObject h x →
+          x ≠ b →
+            (jointE body self).I.val.val.EffectFollowsFromNature x y →
+              ∃ o,
+                (jointE body self).II.val.val.objectOccurrence x o ∧
+                  (jointE body self).I.val.val.FiniteDeterminate y ∧
+                    (∀ (i : (jointE body self).I.val.val.Idea),
+                        (jointE body self).II.val.val.occurrenceRepresentedBy i x o →
+                          (jointE body self).II.val.val.perceivesOccurrenceIdea h i →
+                            (jointE body self).II.val.val.sensesOrPerceives h y) ∧
+                      ¬(jointE body self).II.val.val.Body y ∧ ¬(jointE body self).II.val.val.particularThought y
+"ETHICA-JOINT|SB-II-8"
+(jointE body
+      self).practicalLaws.b20VirtueOrderPreservesCapacityOrder : ∀ (h k : (jointE body self).I.val.val.Thing),
+  (jointE body self).practical.preservativeCapacity h < (jointE body self).practical.preservativeCapacity k →
+    (jointE body self).practical.virtueDegree h < (jointE body self).practical.virtueDegree k
+"ETHICA-JOINT|SB-IV-20a"
+(jointE body
+      self).practicalLaws.b20NeglectShowsImpotence : ∀ (h : (jointE body self).I.val.val.Thing),
+  (jointE body self).practical.neglectsPreservation h → (jointE body self).practical.impotentInPreservation h
+"ETHICA-JOINT|SB-IV-20b"
+(jointE body
+      self).practicalLaws.b21DesiringWellExpressesActualEssence : ∀ (h : (jointE body self).I.val.val.Thing),
+  (jointE body self).practical.desiresLivingWell h → ∃ e, (jointE body self).conatus.effectOfActualEssence h e
+"ETHICA-JOINT|SB-IV-21a"
+(jointE body
+      self).practicalLaws.b21SameEndInPersistentEffort : ∀ (h e : (jointE body self).I.val.val.Thing),
+  (jointE body self).practical.desiresLivingWell h →
+    (jointE body self).conatus.effectOfPersistence h e → (jointE body self).practical.desiresActualLife h
+"ETHICA-JOINT|SB-IV-21b"
+(jointE body
+      self).practicalLaws.b22VirtueUsesThisEssence : ∀ (h e : (jointE body self).I.val.val.Thing),
+  (jointE body self).evaluation.VirtuousPower h e → (jointE body self).conatus.effectOfActualEssence h e
+"ETHICA-JOINT|SB-IV-22a"
+(jointE body
+      self).practicalLaws.b22PriorityWouldTransferToSameEssence : ∀ (h e k : (jointE body self).I.val.val.Thing),
+  (jointE body self).conatus.effectOfPersistence h e →
+    (jointE body self).conatus.effectOfPersistence h k →
+      (jointE body self).practical.priorInConception h e k → (jointE body self).practical.priorInConception h e e
+"ETHICA-JOINT|SB-IV-22b"
+(jointE body
+      self).practicalLaws.b22EssenceCannotPrecedeItself : ∀ (h e : (jointE body self).I.val.val.Thing),
+  ¬(jointE body self).practical.priorInConception h e e
+"ETHICA-JOINT|SB-IV-22d"
+(let_fun this := dualGuardedAffectOrder body;
+  this).scopedBodyChainIsTaggedCausalOrder : ∀ (b x y : (jointE body self).rootII.I.val.val.Thing),
+  (let_fun this := dualGuardedAffectOrder body;
+        this).belongsToBody
+      b x →
+    (let_fun this := dualGuardedAffectOrder body;
+          this).belongsToBody
+        b y →
+      ((let_fun this := dualGuardedAffectOrder body;
+            this).bodilyOrderHere
+          b x y ↔
+        (jointE body self).rootII.I.val.val.causes x (EthicaTarget.existence y))
+"ETHICA-JOINT|SB-V-01a"
+(let_fun this := dualGuardedAffectOrder body;
+  this).scopedThoughtChainIsThisIdeaOrder : ∀ (h : (jointE body self).rootII.I.val.val.Thing)
+  (i j : (jointE body self).rootII.I.val.val.Idea),
+  (let_fun this := dualGuardedAffectOrder body;
+        this).contemplatedBy
+      h i →
+    (let_fun this := dualGuardedAffectOrder body;
+          this).contemplatedBy
+        h j →
+      ((let_fun this := dualGuardedAffectOrder body;
+            this).thoughtOrderHere
+          h i j ↔
+        (jointE body self).rootII.II.val.val.ideaConnection i j)
+"ETHICA-JOINT|SB-V-01b"

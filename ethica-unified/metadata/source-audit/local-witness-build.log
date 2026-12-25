@@ -1,0 +1,847 @@
+ℹ [6/74] Replayed Ethica.Pure.SourceII
+info: ././././Ethica/Pure/SourceII.lean:118:0: 'EthicaPure.humanIsNotSelfCaused' does not depend on any axioms
+info: ././././Ethica/Pure/SourceII.lean:119:0: 'EthicaPure.humanThinks' does not depend on any axioms
+ℹ [7/74] Replayed Ethica.Pure.AffectCore
+info: ././././Ethica/Pure/AffectCore.lean:55:0: 'EthicaPure.PartIII.Vocabulary.actionAndPassionCannotBeSameEffectInSameScope' does not depend on any axioms
+ℹ [8/74] Replayed Ethica.Pure.CommonSystem
+info: ././././Ethica/Pure/CommonSystem.lean:57:0: 'EthicaPure.System.givenCauseObtains' does not depend on any axioms
+info: ././././Ethica/Pure/CommonSystem.lean:58:0: 'EthicaPure.System.iiiLoveHateSourceRemoval' does not depend on any axioms
+info: ././././Ethica/Pure/CommonSystem.lean:59:0: 'EthicaPure.System.noObstructionOfAnyGoodNotBad' does not depend on any axioms
+info: ././././Ethica/Pure/CommonSystem.lean:60:0: 'EthicaPure.System.v02SameEpisodeFragment' does not depend on any axioms
+ℹ [9/74] Replayed Ethica.Pure.ParallelOrder
+info: ././././Ethica/Pure/ParallelOrder.lean:81:0: 'EthicaPure.System.ii07TaggedCausalOrder' does not depend on any axioms
+info: ././././Ethica/Pure/ParallelOrder.lean:82:0: 'EthicaPure.System.ii07EdgeSuppliesCausalKnowledge' does not depend on any axioms
+info: ././././Ethica/Pure/ParallelOrder.lean:83:0: 'EthicaPure.System.v01MatchedEdge' does not depend on any axioms
+info: ././././Ethica/Pure/ParallelOrder.lean:84:0: 'EthicaPure.System.v01FiniteOrderOnPairedPresentations' does not depend on any axioms
+ℹ [10/74] Replayed Ethica.Pure.ConceptAndProfile
+info: ././././Ethica/Pure/ConceptAndProfile.lean:93:0: 'EthicaPure.i03NoConceptualCauseWithoutSharedFeature' does not depend on any axioms
+info: ././././Ethica/Pure/ConceptAndProfile.lean:94:0: 'EthicaPure.i03ConceptualCauseHasCommonalityAndKnowledge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Pure/ConceptAndProfile.lean:95:0: 'EthicaPure.i04DistinctClassIffDiscriminatingProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Pure/ConceptAndProfile.lean:96:0: 'EthicaPure.System.taggedConceptualCauseKnowledge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [34/74] Replayed Ethica.PartII.Core
+info: ././././Ethica/PartII/Core.lean:107:0: 'EthicaPartII.globalAbsenceConflictsWithI33' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [37/74] Replayed Ethica.PartII.II01To03
+info: ././././Ethica/PartII/II01To03.lean:57:0: 'EthicaPartII.Extended.II03' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [38/74] Replayed Ethica.PartII.II04To07
+info: ././././Ethica/PartII/II04To07.lean:77:0: 'EthicaPartII.Extended.II04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II04To07.lean:78:0: 'EthicaPartII.Extended.II05' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II04To07.lean:79:0: 'EthicaPartII.Extended.II07' does not depend on any axioms
+ℹ [39/74] Replayed Ethica.I16Model
+info: ././././Ethica/I16Model.lean:381:0: 'EthicaPartI.Audit.jointI16Fragment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [40/74] Replayed Ethica.JointFiniteModel
+info: ././././Ethica/JointFiniteModel.lean:558:0: 'EthicaPartI.Audit.mixedBridges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/JointFiniteModel.lean:559:0: 'EthicaPartI.Audit.mixedI28Chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/JointFiniteModel.lean:560:0: 'EthicaPartI.Audit.mixedModelHasActualGodAndBothTiers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [41/74] Replayed Ethica.PartII.InitialModel
+info: ././././Ethica/PartII/InitialModel.lean:94:0: 'EthicaPartII.Audit.localAndGlobalExistenceAreDifferent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/InitialModel.lean:154:0: 'EthicaPartII.Audit.mixedIAndII03Concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [42/74] Replayed Ethica.PartII.II07Corollaries
+info: ././././Ethica/PartII/II07Corollaries.lean:103:0: 'EthicaPartII.qualifiedII04BridgeIffUniqueIdea' does not depend on any axioms
+info: ././././Ethica/PartII/II07Corollaries.lean:104:0: 'EthicaPartII.Audit.ii07A4WithoutTransportIsInsufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [43/74] Replayed Ethica.PartII.II04Audit
+info: ././././Ethica/PartII/II04Audit.lean:44:0: 'EthicaPartII.Audit.ii04SameModeAndObjectDoNotIdentifyIdea' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [44/74] Replayed Ethica.PartII.II08
+info: ././././Ethica/PartII/II08.lean:36:0: 'EthicaPartII.Extended.II08Conditional' does not depend on any axioms
+info: ././././Ethica/PartII/II08.lean:123:0: 'EthicaPartII.Audit.ii08ContainmentWithoutActualTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [45/74] Replayed Ethica.PartII.II09
+info: ././././Ethica/PartII/II09.lean:52:0: 'EthicaPartII.Extended.II09FormalModeChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [46/74] Replayed Ethica.PartII.II09cII10
+info: ././././Ethica/PartII/II09cII10.lean:78:0: 'EthicaPartII.Extended.II09cConditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II09cII10.lean:79:0: 'EthicaPartII.Extended.II10' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II09cII10.lean:80:0: 'EthicaPartII.Extended.II10c' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [47/74] Replayed Ethica.PartII.II11II12
+info: ././././Ethica/PartII/II11II12.lean:72:0: 'EthicaPartII.Extended.II11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II11II12.lean:73:0: 'EthicaPartII.Extended.II11c' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II11II12.lean:74:0: 'EthicaPartII.Extended.II12' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [48/74] Replayed Ethica.PartII.II13
+info: ././././Ethica/PartII/II13.lean:53:0: 'EthicaPartII.Extended.II13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II13.lean:54:0: 'EthicaPartII.Extended.II13c' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [49/74] Replayed Ethica.PartII.BodyOrganization
+info: ././././Ethica/PartII/BodyOrganization.lean:140:0: 'EthicaPartII.BodyAudit.lemma4WeakReplacementCounterexample' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartII/BodyOrganization.lean:141:0: 'EthicaPartII.BodyAudit.lemma7InternalPreservationCounterexample' depends on axioms: [propext]
+ℹ [50/74] Replayed Ethica.PartII.BodyMotion
+info: ././././Ethica/PartII/BodyMotion.lean:158:0: 'EthicaPartII.Extended.bodyLemma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/BodyMotion.lean:159:0: 'EthicaPartII.Extended.bodyLemma2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/BodyMotion.lean:160:0: 'EthicaPartII.Extended.bodyLemma3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [51/74] Replayed Ethica.PartII.BodyPersistence
+info: ././././Ethica/PartII/BodyPersistence.lean:41:0: 'EthicaPartII.bodyLemma3c' does not depend on any axioms
+ℹ [52/74] Replayed Ethica.PartII.BodyPostulates
+info: ././././Ethica/PartII/BodyPostulates.lean:74:0: 'EthicaPartII.bodyPostulatesNeedDistinctOperations' does not depend on any axioms
+ℹ [53/74] Replayed Ethica.PartII.II14
+info: ././././Ethica/PartII/II14.lean:86:0: 'EthicaPartII.Extended.II14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II14.lean:87:0: 'EthicaPartII.perceptionCardinalityRequiresSeparation' depends on axioms: [Classical.choice]
+info: ././././Ethica/PartII/II14.lean:88:0: 'EthicaPartII.coverageByOnePerceptDoesNotGiveTwo' depends on axioms: [propext]
+ℹ [54/74] Replayed Ethica.PartII.II15
+info: ././././Ethica/PartII/II15.lean:70:0: 'EthicaPartII.Extended.II15' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II15.lean:71:0: 'EthicaPartII.ideaOrderIsNotComposition' does not depend on any axioms
+ℹ [55/74] Replayed Ethica.PartII.II16
+info: ././././Ethica/PartII/II16.lean:63:0: 'EthicaPartII.Extended.II16' does not depend on any axioms
+info: ././././Ethica/PartII/II16.lean:64:0: 'EthicaPartII.Extended.II16c1Pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II16.lean:65:0: 'EthicaPartII.involvementDoesNotOrderDiagnosticity' does not depend on any axioms
+ℹ [56/74] Replayed Ethica.PartII.II17II18
+info: ././././Ethica/PartII/II17II18.lean:122:0: 'EthicaPartII.Extended.II17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II17II18.lean:123:0: 'EthicaPartII.Extended.II17cTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II17II18.lean:124:0: 'EthicaPartII.Extended.II18' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II17II18.lean:125:0: 'EthicaPartII.coexistenceDoesNotForceCrossCue' does not depend on any axioms
+ℹ [58/179] Replayed Ethica.PartII.II19
+info: ././././Ethica/PartII/II19.lean:87:0: 'EthicaPartII.Extended.II19' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II19.lean:88:0: 'EthicaPartII.Extended.II19ViaAffection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [59/179] Replayed Ethica.PartII.II20II21
+info: ././././Ethica/PartII/II20II21.lean:102:0: 'EthicaPartII.Extended.II20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II20II21.lean:103:0: 'EthicaPartII.Extended.II20AlignedLocalOrder' does not depend on any axioms
+info: ././././Ethica/PartII/II20II21.lean:104:0: 'EthicaPartII.Extended.II21' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [60/179] Replayed Ethica.PartII.II22II23
+info: ././././Ethica/PartII/II22II23.lean:113:0: 'EthicaPartII.Extended.II22' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II22II23.lean:114:0: 'EthicaPartII.Extended.II23' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II22II23.lean:115:0: 'EthicaPartII.Extended.II23ViaReflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [61/179] Replayed Ethica.PartII.II24II25
+info: ././././Ethica/PartII/II24II25.lean:100:0: 'EthicaPartII.Extended.II24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II24II25.lean:101:0: 'EthicaPartII.Extended.II25' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [62/179] Replayed Ethica.PartII.II26II27
+info: ././././Ethica/PartII/II26II27.lean:92:0: 'EthicaPartII.Extended.II26c' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II26II27.lean:93:0: 'EthicaPartII.Extended.II27' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [63/179] Replayed Ethica.PartII.II28II29
+info: ././././Ethica/PartII/II28II29.lean:147:0: 'EthicaPartII.Extended.II28' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II28II29.lean:148:0: 'EthicaPartII.Extended.II29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II28II29.lean:150:0: 'EthicaPartII.Extended.II29cForEpisode' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [64/179] Replayed Ethica.PartII.II30II31
+info: ././././Ethica/PartII/II30II31.lean:100:0: 'EthicaPartII.Extended.II30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II30II31.lean:101:0: 'EthicaPartII.Extended.II31c' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [65/179] Replayed Ethica.PartII.II32ToII34
+info: ././././Ethica/PartII/II32ToII34.lean:122:0: 'EthicaPartII.Extended.II32' does not depend on any axioms
+info: ././././Ethica/PartII/II32ToII34.lean:123:0: 'EthicaPartII.Extended.II33' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II32ToII34.lean:124:0: 'EthicaPartII.Extended.II34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II32ToII34.lean:125:0: 'EthicaPartII.Audit.A6CannotConvertAgreementToTruth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II32ToII34.lean:127:0: 'EthicaPartII.Extended.II32Agreement' does not depend on any axioms
+info: ././././Ethica/PartII/II32ToII34.lean:128:0: 'EthicaPartII.Extended.II33FromAgreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [66/179] Replayed Ethica.PartII.II35ToII37
+info: ././././Ethica/PartII/II35ToII37.lean:117:0: 'EthicaPartII.Extended.II35' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II35ToII37.lean:118:0: 'EthicaPartII.Extended.II36' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II35ToII37.lean:119:0: 'EthicaPartII.II37' does not depend on any axioms
+ℹ [67/179] Replayed Ethica.PartII.II38ToII40
+info: ././././Ethica/PartII/II38ToII40.lean:157:0: 'EthicaPartII.Extended.II38c' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II38ToII40.lean:158:0: 'EthicaPartII.Extended.II39' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II38ToII40.lean:159:0: 'EthicaPartII.Extended.II40' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [68/179] Replayed Ethica.PartII.II41II42
+info: ././././Ethica/PartII/II41II42.lean:79:0: 'EthicaPartII.Extended.II41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II41II42.lean:80:0: 'EthicaPartII.II42' does not depend on any axioms
+ℹ [69/179] Replayed Ethica.PartII.II43ToII45
+info: ././././Ethica/PartII/II43ToII45.lean:98:0: 'EthicaPartII.Extended.II43' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II43ToII45.lean:99:0: 'EthicaPartII.Extended.II44' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II43ToII45.lean:100:0: 'EthicaPartII.Extended.II45' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [70/179] Replayed Ethica.PartII.II46ToII49
+info: ././././Ethica/PartII/II46ToII49.lean:114:0: 'EthicaPartII.Extended.II46' does not depend on any axioms
+info: ././././Ethica/PartII/II46ToII49.lean:115:0: 'EthicaPartII.Extended.II47' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II46ToII49.lean:116:0: 'EthicaPartII.Extended.II48' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II46ToII49.lean:117:0: 'EthicaPartII.Extended.II49c' does not depend on any axioms
+ℹ [72/179] Replayed Ethica.PartIII.Agency
+info: ././././Ethica/PartIII/Agency.lean:114:0: 'EthicaPartIII.Extended.III01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIII/Agency.lean:115:0: 'EthicaPartIII.Extended.III02' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIII/Agency.lean:116:0: 'EthicaPartIII.Extended.III03' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [73/179] Replayed Ethica.Closed.CrossAttributeScope
+info: ././././Ethica/Closed/CrossAttributeScope.lean:83:0: 'EthicaClosed.crossAttributeExclusion' does not depend on any axioms
+info: ././././Ethica/Closed/CrossAttributeScope.lean:84:0: 'EthicaClosed.CrossAttributeAudit.twoRegistersHaveAPositiveCommonRepresentation' does not depend on any axioms
+info: ././././Ethica/Closed/CrossAttributeScope.lean:85:0: 'EthicaClosed.CrossAttributeAudit.crossTransfersAreSeparatelyNeeded' does not depend on any axioms
+ℹ [75/179] Replayed Ethica.PartII.II03Exclusivity
+info: ././././Ethica/PartII/II03Exclusivity.lean:75:0: 'EthicaPartII.Extended.II03OnlyInGodAsSubstance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/II03Exclusivity.lean:76:0: 'EthicaPartII.Extended.II03OnlyInGodWithSharedInherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [76/179] Replayed Ethica.Closed.PartII
+info: ././././Ethica/Closed/PartII.lean:59:0: 'EthicaClosed.ThroughII.II03' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [77/179] Replayed Ethica.Closed.FormalIdeas
+info: ././././Ethica/Closed/FormalIdeas.lean:64:0: 'EthicaClosed.ThroughII.II05' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FormalIdeas.lean:65:0: 'EthicaClosed.ThroughII.II05Comprehensive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FormalIdeas.lean:66:0: 'EthicaClosed.ThroughII.II09WithFormalRole' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FormalIdeas.lean:167:0: 'EthicaClosed.ThroughII.II04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FormalIdeas.lean:168:0: 'EthicaClosed.ThroughII.II06' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FormalIdeas.lean:170:0: 'EthicaClosed.ThroughII.II04FixedContent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FormalIdeas.lean:171:0: 'EthicaClosed.ThroughII.II04UniqueContent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FormalIdeas.lean:173:0: 'EthicaClosed.ComprehensiveContentLaws.fixedContent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FormalIdeas.lean:174:0: 'EthicaClosed.ComprehensiveContentLaws.uniqueContent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [78/179] Replayed Ethica.Closed.ParallelRepresentation
+info: ././././Ethica/Closed/ParallelRepresentation.lean:60:0: 'EthicaClosed.ThroughII.II07Actual' does not depend on any axioms
+info: ././././Ethica/Closed/ParallelRepresentation.lean:61:0: 'EthicaClosed.ThroughII.II07ActualPaths' does not depend on any axioms
+ℹ [79/179] Replayed Ethica.PartIII.Conatus
+info: ././././Ethica/PartIII/Conatus.lean:105:0: 'EthicaPartIII.Extended.III04' does not depend on any axioms
+info: ././././Ethica/PartIII/Conatus.lean:106:0: 'EthicaPartIII.Extended.III05' does not depend on any axioms
+info: ././././Ethica/PartIII/Conatus.lean:107:0: 'EthicaPartIII.Extended.III06' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIII/Conatus.lean:108:0: 'EthicaPartIII.Extended.III07' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [80/179] Replayed Ethica.PartIII.Persistence
+info: ././././Ethica/PartIII/Persistence.lean:44:0: 'EthicaPartIII.Extended.III08' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [81/179] Replayed Ethica.Closed.Persistence
+info: ././././Ethica/Closed/Persistence.lean:57:0: 'EthicaClosed.ThroughIIIPersistence.III04' does not depend on any axioms
+info: ././././Ethica/Closed/Persistence.lean:58:0: 'EthicaClosed.ThroughIIIPersistence.III05' does not depend on any axioms
+info: ././././Ethica/Closed/Persistence.lean:59:0: 'EthicaClosed.ThroughIIIPersistence.III06' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/Persistence.lean:60:0: 'EthicaClosed.ThroughIIIPersistence.III07' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/Persistence.lean:61:0: 'EthicaClosed.ThroughIIIPersistence.III08' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [82/179] Replayed Ethica.Closed.ConstitutivePerception
+info: ././././Ethica/Closed/ConstitutivePerception.lean:173:0: 'EthicaClosed.ThroughIIConstitution.II09c' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ConstitutivePerception.lean:174:0: 'EthicaClosed.ThroughIIConstitution.II12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ConstitutivePerception.lean:175:0: 'EthicaClosed.ThroughIIConstitution.II13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ConstitutivePerception.lean:176:0: 'EthicaClosed.ThroughIIConstitution.II15' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [83/179] Replayed Ethica.Closed.ScopedAgency
+info: ././././Ethica/Closed/ScopedAgency.lean:204:0: 'EthicaClosed.ThroughIIIAgency.III01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ScopedAgency.lean:205:0: 'EthicaClosed.ThroughIIIAgency.III03Located' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ScopedAgency.lean:206:0: 'EthicaClosed.ThroughIIIAgency.III03' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ScopedAgency.lean:207:0: 'EthicaClosed.ThroughII.III02' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ScopedAgency.lean:209:0: 'EthicaClosed.ThroughII.actualBodyNotAnActOfThoughtOnThisReading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/Closed/ScopedAgency.lean:211:0: 'EthicaClosed.ThroughII.representedBodyAndIdeaModeStayDistinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/Closed/ScopedAgency.lean:213:0: 'EthicaClosed.ThroughIIIAgency.III03AtEachActualOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [84/179] Replayed Ethica.PartII.ManyIdeas
+info: ././././Ethica/PartII/ManyIdeas.lean:204:0: 'EthicaPartII.Audit.manyIdeasBridges' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [85/179] Replayed Ethica.PartII.ManyIdeasPartII
+info: ././././Ethica/PartII/ManyIdeasPartII.lean:197:0: 'EthicaPartII.Audit.richIIFiniteChainConcrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [86/179] Replayed Ethica.PartII.SharedPerceptionModel
+info: ././././Ethica/PartII/SharedPerceptionModel.lean:294:0: 'EthicaPartII.Audit.concreteBodilyOccurrenceIsPerceived' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/SharedPerceptionModel.lean:295:0: 'EthicaPartII.Audit.concreteII13UniqueObject' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/SharedPerceptionModel.lean:297:0: 'EthicaPartII.Audit.concreteTwoBodilyOperationsArePerceived' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [87/179] Replayed Ethica.PartII.SharedBodyPostulateModel
+info: ././././Ethica/PartII/SharedBodyPostulateModel.lean:212:0: 'EthicaPartII.Audit.episodeSixBodyPostulates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/SharedBodyPostulateModel.lean:213:0: 'EthicaPartII.Audit.wholeBodyInputAndOutputPerceived' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/SharedBodyPostulateModel.lean:214:0: 'EthicaPartII.Audit.unrestrictedBodyFinitenessFails' does not depend on any axioms
+info: ././././Ethica/PartII/SharedBodyPostulateModel.lean:216:0: 'EthicaPartII.Audit.concretePost5Trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/SharedBodyPostulateModel.lean:217:0: 'EthicaPartII.Audit.episodeBodyChainFromFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/SharedBodyPostulateModel.lean:218:0: 'EthicaPartII.Audit.notEveryPredecessorOperationAgrees' does not depend on any axioms
+ℹ [88/179] Replayed Ethica.PartII.SharedAffectionModel
+info: ././././Ethica/PartII/SharedAffectionModel.lean:69:0: 'EthicaPartII.Audit.bothExternalBodiesInvolvedInPerception' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/SharedAffectionModel.lean:70:0: 'EthicaPartII.Audit.concreteII15MissingInputs' does not depend on any axioms
+ℹ [89/179] Replayed Ethica.PartII.SharedRecallModel
+info: ././././Ethica/PartII/SharedRecallModel.lean:103:0: 'EthicaPartII.Audit.presentedInAbsenceAfterTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/SharedRecallModel.lean:104:0: 'EthicaPartII.Audit.rememberedOtherWhenFirstTraceReplays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/SharedRecallModel.lean:105:0: 'EthicaPartII.Audit.priorCoOccurrenceWithoutCueGivesNoLaterRecall' does not depend on any axioms
+ℹ [90/179] Replayed Ethica.PartII.SharedBodyKnowledgeModel
+info: ././././Ethica/PartII/SharedBodyKnowledgeModel.lean:64:0: 'EthicaPartII.Audit.actualOwnBodyKnowledgeIsMediated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/SharedBodyKnowledgeModel.lean:65:0: 'EthicaPartII.Audit.renewalCauseIsNotOperativePredecessor' does not depend on any axioms
+ℹ [91/179] Replayed Ethica.PartII.SharedReflectionModel
+info: ././././Ethica/PartII/SharedReflectionModel.lean:141:0: 'EthicaPartII.Audit.primaryAndReflectionAreDistinctAndUnited' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/SharedReflectionModel.lean:142:0: 'EthicaPartII.Audit.actualReflectedPrimaryHasFormalPredecessor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/PartII/SharedReflectionModel.lean:143:0: 'EthicaPartII.Audit.concreteII20AlignsOneEdgeButNotRenewal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/SharedReflectionModel.lean:144:0: 'EthicaPartII.Audit.actualSelfKnowledgeThroughReflectionOnAffection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/PartII/SharedReflectionModel.lean:145:0: 'EthicaPartII.Audit.occurrenceReflectionDoesNotAddConstitutiveReflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [92/179] Replayed Ethica.PartII.TaggedIdeaModel
+info: ././././Ethica/PartII/TaggedIdeaModel.lean:292:0: 'EthicaPartII.Audit.bodyPartHasTaggedExistenceAndEssence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/TaggedIdeaModel.lean:293:0: 'EthicaPartII.Audit.taggedContainmentWithDuration' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/TaggedIdeaModel.lean:294:0: 'EthicaPartII.Audit.taggedPrimaryAndDistinctEssenceFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [93/179] Replayed Ethica.PartII.TaggedCompositionModel
+info: ././././Ethica/PartII/TaggedCompositionModel.lean:183:0: 'EthicaPartII.Audit.taggedActualBodyIdeaIsComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/TaggedCompositionModel.lean:184:0: 'EthicaPartII.Audit.theSamePartIsRepresentedButNotAdequatelyExplained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/PartII/TaggedCompositionModel.lean:185:0: 'EthicaPartII.Audit.samePartRoleDoesNotDetermineIndependentHistory' does not depend on any axioms
+ℹ [94/179] Replayed Ethica.PartII.TaggedExternalScopeModel
+info: ././././Ethica/PartII/TaggedExternalScopeModel.lean:182:0: 'EthicaPartII.Audit.oneAffectionIsPartialButItsCommonNotionAdequate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/PartII/TaggedExternalScopeModel.lean:183:0: 'EthicaPartII.Audit.imaginedExternalObjectWithUnexplainedHistory' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [95/179] Replayed Ethica.PartII.TaggedDurationModel
+info: ././././Ethica/PartII/TaggedDurationModel.lean:93:0: 'EthicaPartII.Audit.concreteOrdinaryReflectionRemainsPartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/TaggedDurationModel.lean:94:0: 'EthicaPartII.Audit.concreteDurationsStillUnexplained' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [96/179] Replayed Ethica.PartII.TaggedTruthModel
+info: ././././Ethica/PartII/TaggedTruthModel.lean:93:0: 'EthicaPartII.Audit.completeIdeaAndIncompleteJudgmentCoexist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartII/TaggedTruthModel.lean:94:0: 'EthicaPartII.Audit.thisErrorIsFirstKindAndTheCommonNotionIsTrue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [97/179] Replayed Ethica.PartIII.AgencyAudit
+info: ././././Ethica/PartIII/AgencyAudit.lean:34:0: 'EthicaPartIII.Audit.taggedAttributesDoNotSeparate' does not depend on any axioms
+info: ././././Ethica/PartIII/AgencyAudit.lean:35:0: 'EthicaPartIII.Audit.taggedFormalEffectDoesNotTransferToPerson' does not depend on any axioms
+ℹ [98/179] Replayed Ethica.Closed.JoinedPersistenceModel
+info: ././././Ethica/Closed/JoinedPersistenceModel.lean:187:0: 'EthicaClosed.Audit.joinedHasFiniteAndExternalTermination' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/JoinedPersistenceModel.lean:188:0: 'EthicaClosed.Audit.joinedPilotDoesNotValidateWholePartIII' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/JoinedPersistenceModel.lean:189:0: 'EthicaClosed.Audit.joinedParallelOrderIsNontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/JoinedPersistenceModel.lean:191:0: 'EthicaClosed.Audit.joinedHasActionAndPassion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [99/179] Replayed Ethica.PartIII.Awareness
+info: ././././Ethica/PartIII/Awareness.lean:110:0: 'EthicaPartIII.Extended.III09' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIII/Awareness.lean:111:0: 'EthicaPartIII.Extended.III10' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIII/Awareness.lean:112:0: 'EthicaPartIII.Extended.III11' does not depend on any axioms
+ℹ [100/179] Replayed Ethica.PartIII.ImaginativeEffort
+info: ././././Ethica/PartIII/ImaginativeEffort.lean:118:0: 'EthicaPartIII.Extended.III12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIII/ImaginativeEffort.lean:119:0: 'EthicaPartIII.Extended.III13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIII/ImaginativeEffort.lean:120:0: 'EthicaPartIII.Extended.III13c' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [101/179] Replayed Ethica.PartIII.AffectiveAssociation
+info: ././././Ethica/PartIII/AffectiveAssociation.lean:252:0: 'EthicaPartIII.Extended.III14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIII/AffectiveAssociation.lean:253:0: 'EthicaPartIII.Extended.III15' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIII/AffectiveAssociation.lean:254:0: 'EthicaPartIII.AssociatedPower.III15c' does not depend on any axioms
+info: ././././Ethica/PartIII/AffectiveAssociation.lean:255:0: 'EthicaPartIII.AssociatedPower.III16' does not depend on any axioms
+info: ././././Ethica/PartIII/AffectiveAssociation.lean:256:0: 'EthicaPartIII.AssociatedPower.III17' does not depend on any axioms
+info: ././././Ethica/PartIII/AffectiveAssociation.lean:258:0: 'EthicaPartIII.AssociatedPower.III53JoyCriterionForAttributedAdvance' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIII/AffectiveAssociation.lean:259:0: 'EthicaPartIII.AssociatedPower.III53JoyFromNetIncreaseWithNonpositiveOtherContributions' depends on axioms: [propext,
+ Quot.sound]
+info: ././././Ethica/PartIII/AffectiveAssociation.lean:261:0: 'EthicaPartIII.AssociatedPower.III53StrictContributionOrderAfterOtherEffects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [102/179] Replayed Ethica.PartIII.TemporalAffect
+info: ././././Ethica/PartIII/TemporalAffect.lean:102:0: 'EthicaPartIII.Extended.III18' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIII/TemporalAffect.lean:103:0: 'EthicaPartIII.PreservationImages.III19' does not depend on any axioms
+info: ././././Ethica/PartIII/TemporalAffect.lean:104:0: 'EthicaPartIII.PreservationImages.III20' does not depend on any axioms
+ℹ [103/179] Replayed Ethica.PartIII.SocialResponse
+info: ././././Ethica/PartIII/SocialResponse.lean:99:0: 'EthicaPartIII.SocialBridges.III21' does not depend on any axioms
+info: ././././Ethica/PartIII/SocialResponse.lean:100:0: 'EthicaPartIII.SocialBridges.III22' does not depend on any axioms
+info: ././././Ethica/PartIII/SocialResponse.lean:101:0: 'EthicaPartIII.SocialBridges.III23' does not depend on any axioms
+info: ././././Ethica/PartIII/SocialResponse.lean:102:0: 'EthicaPartIII.SocialBridges.III24' does not depend on any axioms
+ℹ [104/179] Replayed Ethica.PartIII.Imitation
+info: ././././Ethica/PartIII/Imitation.lean:95:0: 'EthicaPartIII.EvaluationBridges.III25' does not depend on any axioms
+info: ././././Ethica/PartIII/Imitation.lean:96:0: 'EthicaPartIII.EvaluationBridges.III26' does not depend on any axioms
+info: ././././Ethica/PartIII/Imitation.lean:97:0: 'EthicaPartIII.Extended.III27' does not depend on any axioms
+info: ././././Ethica/PartIII/Imitation.lean:98:0: 'EthicaPartIII.III27c2_sameContribution' depends on axioms: [propext, Quot.sound]
+ℹ [105/179] Replayed Ethica.PartIII.Conduct
+info: ././././Ethica/PartIII/Conduct.lean:101:0: 'EthicaPartIII.ConductBridges.III28Promote' does not depend on any axioms
+info: ././././Ethica/PartIII/Conduct.lean:102:0: 'EthicaPartIII.ConductBridges.III28Remove' does not depend on any axioms
+info: ././././Ethica/PartIII/Conduct.lean:103:0: 'EthicaPartIII.Extended.III29' does not depend on any axioms
+info: ././././Ethica/PartIII/Conduct.lean:104:0: 'EthicaPartIII.Extended.III30' does not depend on any axioms
+ℹ [106/179] Replayed Ethica.PartIII.Reciprocity
+info: ././././Ethica/PartIII/Reciprocity.lean:109:0: 'EthicaPartIII.ReciprocityBridges.III31' does not depend on any axioms
+info: ././././Ethica/PartIII/Reciprocity.lean:110:0: 'EthicaPartIII.ReciprocityBridges.III31Conflict' does not depend on any axioms
+info: ././././Ethica/PartIII/Reciprocity.lean:111:0: 'EthicaPartIII.ReciprocityBridges.III32' does not depend on any axioms
+info: ././././Ethica/PartIII/Reciprocity.lean:112:0: 'EthicaPartIII.ReciprocityBridges.III33' does not depend on any axioms
+ℹ [107/179] Replayed Ethica.PartIII.Strength
+info: ././././Ethica/PartIII/Strength.lean:121:0: 'EthicaPartIII.PrideBridges.III34' does not depend on any axioms
+info: ././././Ethica/PartIII/Strength.lean:122:0: 'EthicaPartIII.RivalryBridges.III35' does not depend on any axioms
+info: ././././Ethica/PartIII/Strength.lean:123:0: 'EthicaPartIII.CircumstanceBridges.III36' does not depend on any axioms
+info: ././././Ethica/PartIII/Strength.lean:124:0: 'EthicaPartIII.CircumstanceBridges.III36c' does not depend on any axioms
+info: ././././Ethica/PartIII/Strength.lean:125:0: 'EthicaPartIII.III37' does not depend on any axioms
+ℹ [108/179] Replayed Ethica.PartIII.Reversal
+info: ././././Ethica/PartIII/Reversal.lean:92:0: 'EthicaPartIII.III38' does not depend on any axioms
+info: ././././Ethica/PartIII/Reversal.lean:93:0: 'EthicaPartIII.III39' depends on axioms: [propext]
+info: ././././Ethica/PartIII/Reversal.lean:94:0: 'EthicaPartIII.AttributedReciprocity.III40' does not depend on any axioms
+info: ././././Ethica/PartIII/Reversal.lean:95:0: 'EthicaPartIII.AttributedReciprocity.III41' does not depend on any axioms
+ℹ [109/179] Replayed Ethica.PartIII.Conflict
+info: ././././Ethica/PartIII/Conflict.lean:90:0: 'EthicaPartIII.GratitudeBridges.III42' does not depend on any axioms
+info: ././././Ethica/PartIII/Conflict.lean:91:0: 'EthicaPartIII.III43' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIII/Conflict.lean:92:0: 'EthicaPartIII.III44' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIII/Conflict.lean:93:0: 'EthicaPartIII.ThirdPartyBridges.III45' does not depend on any axioms
+info: ././././Ethica/PartIII/Conflict.lean:94:0: 'EthicaPartIII.III46' does not depend on any axioms
+ℹ [110/179] Replayed Ethica.PartIII.Variation
+info: ././././Ethica/PartIII/Variation.lean:101:0: 'EthicaPartIII.Extended.III47' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIII/Variation.lean:102:0: 'EthicaPartIII.III48' does not depend on any axioms
+info: ././././Ethica/PartIII/Variation.lean:103:0: 'EthicaPartIII.III49' does not depend on any axioms
+info: ././././Ethica/PartIII/Variation.lean:104:0: 'EthicaPartIII.III50' does not depend on any axioms
+info: ././././Ethica/PartIII/Variation.lean:105:0: 'EthicaPartIII.InteractionVariation.III51' does not depend on any axioms
+ℹ [111/179] Replayed Ethica.PartIII.ReflectionAffects
+info: ././././Ethica/PartIII/ReflectionAffects.lean:116:0: 'EthicaPartIII.Extended.III52' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIII/ReflectionAffects.lean:117:0: 'EthicaPartIII.SelfReflection.III53' does not depend on any axioms
+info: ././././Ethica/PartIII/ReflectionAffects.lean:118:0: 'EthicaPartIII.Extended.III54' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIII/ReflectionAffects.lean:119:0: 'EthicaPartIII.Extended.III55' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIII/ReflectionAffects.lean:120:0: 'EthicaPartIII.III56' does not depend on any axioms
+ℹ [112/179] Replayed Ethica.PartIII.ActiveAffects
+info: ././././Ethica/PartIII/ActiveAffects.lean:74:0: 'EthicaPartIII.III57' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIII/ActiveAffects.lean:75:0: 'EthicaPartIII.Extended.III58' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIII/ActiveAffects.lean:76:0: 'EthicaPartIII.Extended.III59' does not depend on any axioms
+ℹ [113/179] Replayed Ethica.PartIV.Core
+info: ././././Ethica/PartIV/Core.lean:72:0: 'EthicaPartIV.Vocabulary.IV03' depends on axioms: [propext, Quot.sound]
+ℹ [114/179] Replayed Ethica.PartIV.TruthAndPassion
+info: ././././Ethica/PartIV/TruthAndPassion.lean:52:0: 'EthicaPartIV.Extended.IV01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/TruthAndPassion.lean:53:0: 'EthicaPartIV.Extended.IV02' does not depend on any axioms
+ℹ [115/179] Replayed Ethica.PartIV.CounterAffect
+info: ././././Ethica/PartIV/CounterAffect.lean:123:0: 'EthicaPartIV.Extended.IV04' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/CounterAffect.lean:124:0: 'EthicaPartIV.Extended.IV05' does not depend on any axioms
+info: ././././Ethica/PartIV/CounterAffect.lean:125:0: 'EthicaPartIV.Extended.IV06' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIV/CounterAffect.lean:126:0: 'EthicaPartIV.Extended.IV07' does not depend on any axioms
+info: ././././Ethica/PartIV/CounterAffect.lean:127:0: 'EthicaPartIV.IV08' does not depend on any axioms
+ℹ [116/179] Replayed Ethica.PartIV.Presence
+info: ././././Ethica/PartIV/Presence.lean:115:0: 'EthicaPartIV.PresentationStrength.IV09' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIV/Presence.lean:116:0: 'EthicaPartIV.PresentationStrength.IV10' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIV/Presence.lean:117:0: 'EthicaPartIV.PresentationStrength.IV11' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIV/Presence.lean:118:0: 'EthicaPartIV.PresentationStrength.IV12' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIV/Presence.lean:119:0: 'EthicaPartIV.PresentationStrength.IV13' depends on axioms: [propext, Quot.sound]
+ℹ [117/179] Replayed Ethica.PartIV.ReasonAndDesire
+info: ././././Ethica/PartIV/ReasonAndDesire.lean:90:0: 'EthicaPartIV.Extended.IV14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/ReasonAndDesire.lean:91:0: 'EthicaPartIV.Extended.IV15' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIV/ReasonAndDesire.lean:92:0: 'EthicaPartIV.IV16' depends on axioms: [propext]
+info: ././././Ethica/PartIV/ReasonAndDesire.lean:93:0: 'EthicaPartIV.IV17' depends on axioms: [propext]
+info: ././././Ethica/PartIV/ReasonAndDesire.lean:94:0: 'EthicaPartIV.IV18' depends on axioms: [propext, Quot.sound]
+ℹ [118/179] Replayed Ethica.PartIV.Virtue
+info: ././././Ethica/PartIV/Virtue.lean:154:0: 'EthicaPartIV.IV19' does not depend on any axioms
+info: ././././Ethica/PartIV/Virtue.lean:155:0: 'EthicaPartIV.Extended.IV20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Virtue.lean:156:0: 'EthicaPartIV.Extended.IV21' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Virtue.lean:157:0: 'EthicaPartIV.Extended.IV22' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Virtue.lean:158:0: 'EthicaPartIV.Extended.IV22c' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Virtue.lean:159:0: 'EthicaPartIV.Extended.IV23' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Virtue.lean:160:0: 'EthicaPartIV.Extended.IV24' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [119/179] Replayed Ethica.Closed.PracticalVirtue
+info: ././././Ethica/Closed/PracticalVirtue.lean:60:0: 'EthicaClosed.ThroughIVVirtue.IV20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/PracticalVirtue.lean:61:0: 'EthicaClosed.ThroughIVVirtue.IV21' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/PracticalVirtue.lean:62:0: 'EthicaClosed.ThroughIVVirtue.IV22' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/PracticalVirtue.lean:63:0: 'EthicaClosed.ThroughIVVirtue.IV22c' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [120/179] Replayed Ethica.PartIV.Understanding
+info: ././././Ethica/PartIV/Understanding.lean:105:0: 'EthicaPartIV.Extended.IV25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Understanding.lean:106:0: 'EthicaPartIV.Extended.IV25FromPriority' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Understanding.lean:107:0: 'EthicaPartIV.Extended.IV26' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Understanding.lean:108:0: 'EthicaPartIV.Extended.IV26FromAdequateDerivation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Understanding.lean:109:0: 'EthicaPartIV.Extended.IV27' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [121/179] Replayed Ethica.Closed.PracticalConsequences
+info: ././././Ethica/Closed/PracticalConsequences.lean:162:0: 'EthicaClosed.ThroughIVVirtue.IV22cProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/PracticalConsequences.lean:163:0: 'EthicaClosed.ThroughIVVirtue.IV22cForVirtue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/PracticalConsequences.lean:164:0: 'EthicaClosed.ThroughIVVirtue.IV24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/PracticalConsequences.lean:165:0: 'EthicaClosed.ThroughIVVirtue.IV25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/PracticalConsequences.lean:166:0: 'EthicaClosed.ThroughIVVirtue.IV26' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/PracticalConsequences.lean:168:0: 'EthicaClosed.ThroughIVVirtue.IV22cFirstIntrinsicBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/PracticalConsequences.lean:170:0: 'EthicaClosed.ThroughIVVirtue.IV22cFirstInConception' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [122/179] Replayed Ethica.Closed.PracticalAgency
+info: ././././Ethica/Closed/PracticalAgency.lean:48:0: 'EthicaClosed.ThroughIVAgency.IV23' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/PracticalAgency.lean:49:0: 'EthicaClosed.ThroughIVAgency.IV24FromIdea' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [123/179] Replayed Ethica.Closed.JoinedPracticalModel
+info: ././././Ethica/Closed/JoinedPracticalModel.lean:108:0: 'EthicaClosed.Audit.joinedHasVirtueAndNonVirtuousPassion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/JoinedPracticalModel.lean:109:0: 'EthicaClosed.Audit.sameMindSatisfiesBothPracticalIdeaCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [124/179] Replayed Ethica.PartIV.HighestGood
+info: ././././Ethica/PartIV/HighestGood.lean:71:0: 'EthicaPartIV.Extended.IV28' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [125/179] Replayed Ethica.PartIV.Agreement
+info: ././././Ethica/PartIV/Agreement.lean:162:0: 'EthicaPartIV.Extended.IV29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Agreement.lean:163:0: 'EthicaPartIV.Extended.IV29FiniteOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Agreement.lean:164:0: 'EthicaPartIV.Extended.IV30' does not depend on any axioms
+info: ././././Ethica/PartIV/Agreement.lean:165:0: 'EthicaPartIV.Extended.IV31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Agreement.lean:166:0: 'EthicaPartIV.Extended.IV31c' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Agreement.lean:167:0: 'EthicaPartIV.Extended.IV31cRanks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Agreement.lean:168:0: 'EthicaPartIV.Extended.IV32' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [126/179] Replayed Ethica.PartIV.SocialAgreement
+info: ././././Ethica/PartIV/SocialAgreement.lean:120:0: 'EthicaPartIV.IV33' does not depend on any axioms
+info: ././././Ethica/PartIV/SocialAgreement.lean:121:0: 'EthicaPartIV.Extended.IV34' does not depend on any axioms
+info: ././././Ethica/PartIV/SocialAgreement.lean:122:0: 'EthicaPartIV.Extended.IV34s' does not depend on any axioms
+info: ././././Ethica/PartIV/SocialAgreement.lean:123:0: 'EthicaPartIV.Extended.IV35' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/SocialAgreement.lean:124:0: 'EthicaPartIV.Extended.IV35c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/SocialAgreement.lean:125:0: 'EthicaPartIV.Extended.IV35c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [127/179] Replayed Ethica.PartIV.CommonGood
+info: ././././Ethica/PartIV/CommonGood.lean:64:0: 'EthicaPartIV.Extended.IV36' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [128/179] Replayed Ethica.PartIV.Utility
+info: ././././Ethica/PartIV/Utility.lean:143:0: 'EthicaPartIV.Extended.IV37' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Utility.lean:144:0: 'EthicaPartIV.IV37Aliter' does not depend on any axioms
+info: ././././Ethica/PartIV/Utility.lean:145:0: 'EthicaPartIV.IV38' does not depend on any axioms
+info: ././././Ethica/PartIV/Utility.lean:146:0: 'EthicaPartIV.IV39' does not depend on any axioms
+info: ././././Ethica/PartIV/Utility.lean:147:0: 'EthicaPartIV.IV40' does not depend on any axioms
+info: ././././Ethica/PartIV/Utility.lean:148:0: 'EthicaPartIV.IV41' does not depend on any axioms
+info: ././././Ethica/PartIV/Utility.lean:149:0: 'EthicaPartIV.Extended.IV38WithPerception' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [129/179] Replayed Ethica.PartIV.Excess
+info: ././././Ethica/PartIV/Excess.lean:99:0: 'EthicaPartIV.IV42' does not depend on any axioms
+info: ././././Ethica/PartIV/Excess.lean:100:0: 'EthicaPartIV.Extended.IV43' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIV/Excess.lean:101:0: 'EthicaPartIV.Extended.IV43DirectAndIndirect' does not depend on any axioms
+info: ././././Ethica/PartIV/Excess.lean:102:0: 'EthicaPartIV.Extended.IV44' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIV/Excess.lean:103:0: 'EthicaPartIV.Extended.IV43Excess' depends on axioms: [propext, Quot.sound]
+ℹ [130/179] Replayed Ethica.PartIV.HostilityAndUncertainty
+info: ././././Ethica/PartIV/HostilityAndUncertainty.lean:86:0: 'EthicaPartIV.IV45' does not depend on any axioms
+info: ././././Ethica/PartIV/HostilityAndUncertainty.lean:87:0: 'EthicaPartIV.IV45c1' does not depend on any axioms
+info: ././././Ethica/PartIV/HostilityAndUncertainty.lean:88:0: 'EthicaPartIV.IV45c2' does not depend on any axioms
+info: ././././Ethica/PartIV/HostilityAndUncertainty.lean:89:0: 'EthicaPartIV.IV46' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIV/HostilityAndUncertainty.lean:90:0: 'EthicaPartIV.IV47' does not depend on any axioms
+ℹ [131/179] Replayed Ethica.PartIV.Evaluation
+info: ././././Ethica/PartIV/Evaluation.lean:140:0: 'EthicaPartIV.IV48' does not depend on any axioms
+info: ././././Ethica/PartIV/Evaluation.lean:141:0: 'EthicaPartIV.IV49' does not depend on any axioms
+info: ././././Ethica/PartIV/Evaluation.lean:142:0: 'EthicaPartIV.IV50' does not depend on any axioms
+info: ././././Ethica/PartIV/Evaluation.lean:143:0: 'EthicaPartIV.IV50c' does not depend on any axioms
+info: ././././Ethica/PartIV/Evaluation.lean:144:0: 'EthicaPartIV.IV51' does not depend on any axioms
+info: ././././Ethica/PartIV/Evaluation.lean:145:0: 'EthicaPartIV.Extended.IV51FromActiveJoy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Evaluation.lean:146:0: 'EthicaPartIV.Extended.IV51Aliter' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [132/179] Replayed Ethica.PartIV.SelfEvaluation
+info: ././././Ethica/PartIV/SelfEvaluation.lean:92:0: 'EthicaPartIV.IV52' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/SelfEvaluation.lean:93:0: 'EthicaPartIV.Extended.IV53' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/SelfEvaluation.lean:94:0: 'EthicaPartIV.Extended.IV54' does not depend on any axioms
+ℹ [133/179] Replayed Ethica.PartIV.JudgmentAndAction
+info: ././././Ethica/PartIV/JudgmentAndAction.lean:151:0: 'EthicaPartIV.IV55' depends on axioms: [propext]
+info: ././././Ethica/PartIV/JudgmentAndAction.lean:152:0: 'EthicaPartIV.Extended.IV56' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/JudgmentAndAction.lean:153:0: 'EthicaPartIV.IV56c' does not depend on any axioms
+info: ././././Ethica/PartIV/JudgmentAndAction.lean:154:0: 'EthicaPartIV.IV56s' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIV/JudgmentAndAction.lean:155:0: 'EthicaPartIV.IV57' does not depend on any axioms
+info: ././././Ethica/PartIV/JudgmentAndAction.lean:156:0: 'EthicaPartIV.IV58' does not depend on any axioms
+info: ././././Ethica/PartIV/JudgmentAndAction.lean:157:0: 'EthicaPartIV.IV58s' does not depend on any axioms
+info: ././././Ethica/PartIV/JudgmentAndAction.lean:158:0: 'EthicaPartIV.IV59' does not depend on any axioms
+info: ././././Ethica/PartIV/JudgmentAndAction.lean:159:0: 'EthicaPartIV.IV59Aliter' does not depend on any axioms
+ℹ [134/179] Replayed Ethica.PartIV.RationalDesire
+info: ././././Ethica/PartIV/RationalDesire.lean:60:0: 'EthicaPartIV.IV60' does not depend on any axioms
+info: ././././Ethica/PartIV/RationalDesire.lean:61:0: 'EthicaPartIV.Extended.IV61' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [135/179] Replayed Ethica.PartIV.TemporalReason
+info: ././././Ethica/PartIV/TemporalReason.lean:154:0: 'EthicaPartIV.IV62' does not depend on any axioms
+info: ././././Ethica/PartIV/TemporalReason.lean:155:0: 'EthicaPartIV.Extended.IV63' does not depend on any axioms
+info: ././././Ethica/PartIV/TemporalReason.lean:156:0: 'EthicaPartIV.IV63c' does not depend on any axioms
+info: ././././Ethica/PartIV/TemporalReason.lean:157:0: 'EthicaPartIV.Extended.IV64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/TemporalReason.lean:158:0: 'EthicaPartIV.Extended.IV64c' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/TemporalReason.lean:159:0: 'EthicaPartIV.IV65' does not depend on any axioms
+info: ././././Ethica/PartIV/TemporalReason.lean:160:0: 'EthicaPartIV.IV65c' does not depend on any axioms
+info: ././././Ethica/PartIV/TemporalReason.lean:161:0: 'EthicaPartIV.IV66' does not depend on any axioms
+info: ././././Ethica/PartIV/TemporalReason.lean:162:0: 'EthicaPartIV.IV66c' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartIV/TemporalReason.lean:163:0: 'EthicaPartIV.Extended.IV67' does not depend on any axioms
+ℹ [136/179] Replayed Ethica.PartIV.Freedom
+info: ././././Ethica/PartIV/Freedom.lean:138:0: 'EthicaPartIV.Extended.IV68' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Freedom.lean:139:0: 'EthicaPartIV.IV69' depends on axioms: [propext]
+info: ././././Ethica/PartIV/Freedom.lean:140:0: 'EthicaPartIV.IV69c' depends on axioms: [propext]
+info: ././././Ethica/PartIV/Freedom.lean:141:0: 'EthicaPartIV.IV70' does not depend on any axioms
+info: ././././Ethica/PartIV/Freedom.lean:142:0: 'EthicaPartIV.IV71' does not depend on any axioms
+info: ././././Ethica/PartIV/Freedom.lean:143:0: 'EthicaPartIV.Extended.IV72' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartIV/Freedom.lean:144:0: 'EthicaPartIV.IV73' does not depend on any axioms
+ℹ [138/179] Replayed Ethica.PartV.AffectUnderstanding
+info: ././././Ethica/PartV/AffectUnderstanding.lean:106:0: 'EthicaPartV.Extended.V01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/AffectUnderstanding.lean:107:0: 'EthicaPartV.V02' does not depend on any axioms
+info: ././././Ethica/PartV/AffectUnderstanding.lean:108:0: 'EthicaPartV.Extended.V03' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/AffectUnderstanding.lean:109:0: 'EthicaPartV.Extended.V04' does not depend on any axioms
+info: ././././Ethica/PartV/AffectUnderstanding.lean:110:0: 'EthicaPartV.V03c' does not depend on any axioms
+info: ././././Ethica/PartV/AffectUnderstanding.lean:111:0: 'EthicaPartV.Extended.V04c' does not depend on any axioms
+ℹ [139/179] Replayed Ethica.PartV.AffectStrength
+info: ././././Ethica/PartV/AffectStrength.lean:112:0: 'EthicaPartV.V05' does not depend on any axioms
+info: ././././Ethica/PartV/AffectStrength.lean:113:0: 'EthicaPartV.V06' does not depend on any axioms
+info: ././././Ethica/PartV/AffectStrength.lean:114:0: 'EthicaPartV.V07' does not depend on any axioms
+info: ././././Ethica/PartV/AffectStrength.lean:115:0: 'EthicaPartV.V08' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartV/AffectStrength.lean:116:0: 'EthicaPartV.V08ByAxiom' does not depend on any axioms
+info: ././././Ethica/PartV/AffectStrength.lean:117:0: 'EthicaPartV.V09' does not depend on any axioms
+info: ././././Ethica/PartV/AffectStrength.lean:118:0: 'EthicaPartV.Extended.V10' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/AffectStrength.lean:119:0: 'EthicaPartV.Extended.V06WithCausalOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [140/179] Replayed Ethica.PartV.AssociationAndLove
+info: ././././Ethica/PartV/AssociationAndLove.lean:141:0: 'EthicaPartV.V11' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartV/AssociationAndLove.lean:142:0: 'EthicaPartV.V12' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartV/AssociationAndLove.lean:143:0: 'EthicaPartV.V13' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartV/AssociationAndLove.lean:144:0: 'EthicaPartV.Extended.V14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/AssociationAndLove.lean:145:0: 'EthicaPartV.V15' does not depend on any axioms
+info: ././././Ethica/PartV/AssociationAndLove.lean:146:0: 'EthicaPartV.V16' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartV/AssociationAndLove.lean:147:0: 'EthicaPartV.Extended.V17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/AssociationAndLove.lean:148:0: 'EthicaPartV.Extended.V17c' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [141/179] Replayed Ethica.PartV.GodAndDuration
+info: ././././Ethica/PartV/GodAndDuration.lean:98:0: 'EthicaPartV.Extended.V19LocalCoherenceThroughIII05' does not depend on any axioms
+info: ././././Ethica/PartV/GodAndDuration.lean:201:0: 'EthicaPartV.Extended.V18' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/GodAndDuration.lean:202:0: 'EthicaPartV.Extended.V18c' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/GodAndDuration.lean:203:0: 'EthicaPartV.Extended.V19' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/GodAndDuration.lean:204:0: 'EthicaPartV.V20' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartV/GodAndDuration.lean:205:0: 'EthicaPartV.V21' does not depend on any axioms
+info: ././././Ethica/PartV/GodAndDuration.lean:206:0: 'EthicaPartV.Extended.V22' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/GodAndDuration.lean:207:0: 'EthicaPartV.Extended.V23' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/GodAndDuration.lean:208:0: 'EthicaPartV.Extended.V21WithDuration' does not depend on any axioms
+info: ././././Ethica/PartV/GodAndDuration.lean:210:0: 'EthicaPartV.Extended.V19OpposingAimsFromRepresentedLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [142/179] Replayed Ethica.Closed.EternalMind
+info: ././././Ethica/Closed/EternalMind.lean:93:0: 'EthicaClosed.ThroughVEternal.V22' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/EternalMind.lean:94:0: 'EthicaClosed.ThroughVEternal.V23' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [143/179] Replayed Ethica.Closed.PracticalIndependence
+info: ././././Ethica/Closed/PracticalIndependence.lean:47:0: 'EthicaClosed.ComparisonOfPerfection.V40' does not depend on any axioms
+info: ././././Ethica/Closed/PracticalIndependence.lean:48:0: 'EthicaClosed.ThroughIVVirtue.V41OnVirtuousAct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/PracticalIndependence.lean:142:0: 'EthicaClosed.ThroughIIIAgency.V40WithLocatedEffects' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/PracticalIndependence.lean:182:0: 'EthicaClosed.ThroughIIIAgency.V40cFromPartEffects' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/PracticalIndependence.lean:248:0: 'EthicaClosed.ThroughIVVirtue.V41FromRetainedGrounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/PracticalIndependence.lean:249:0: 'EthicaClosed.ThroughIVVirtue.practicalAccessIsNotForcedByIgnorance' does not depend on any axioms
+ℹ [144/179] Replayed Ethica.Closed.AffectionPerception
+info: ././././Ethica/Closed/AffectionPerception.lean:167:0: 'EthicaClosed.ThroughIIConstitution.II16Perceived' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/AffectionPerception.lean:168:0: 'EthicaClosed.ThroughIIConstitution.II16c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/AffectionPerception.lean:169:0: 'EthicaClosed.ThroughIIConstitution.II17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/AffectionPerception.lean:170:0: 'EthicaClosed.ThroughIIConstitution.II17cTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/AffectionPerception.lean:171:0: 'EthicaClosed.ThroughIIConstitution.II18' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/AffectionPerception.lean:172:0: 'EthicaClosed.ThroughIIConstitution.manyOperationsMayHaveOnlyOneExternalContributor' does not depend on any axioms
+info: ././././Ethica/Closed/AffectionPerception.lean:173:0: 'EthicaClosed.ThroughIIConstitution.II19' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/AffectionPerception.lean:174:0: 'EthicaClosed.ThroughIIConstitution.II19ViaAffection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [145/179] Replayed Ethica.Closed.ReflexiveThought
+info: ././././Ethica/Closed/ReflexiveThought.lean:73:0: 'EthicaClosed.ThroughIIConstitution.II20ForChosenBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ReflexiveThought.lean:74:0: 'EthicaClosed.ThroughIIConstitution.II20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ReflexiveThought.lean:75:0: 'EthicaClosed.ThroughIIConstitution.II21' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [146/179] Replayed Ethica.Closed.ReflectivePerception
+info: ././././Ethica/Closed/ReflectivePerception.lean:145:0: 'EthicaClosed.ThroughIIConstitution.II22' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ReflectivePerception.lean:146:0: 'EthicaClosed.ThroughIIConstitution.II23' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ReflectivePerception.lean:147:0: 'EthicaClosed.ThroughIIConstitution.II24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ReflectivePerception.lean:148:0: 'EthicaClosed.ThroughIIConstitution.II25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ReflectivePerception.lean:149:0: 'EthicaClosed.ThroughIIConstitution.reflectionOfActualFiniteMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/Closed/ReflectivePerception.lean:150:0: 'EthicaClosed.ThroughIIConstitution.II25ForAnyPercept' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [147/179] Replayed Ethica.Closed.FiniteEpistemicScope
+info: ././././Ethica/Closed/FiniteEpistemicScope.lean:171:0: 'EthicaClosed.ThroughIIConstitution.II26' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FiniteEpistemicScope.lean:172:0: 'EthicaClosed.ThroughIIConstitution.II26c' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FiniteEpistemicScope.lean:173:0: 'EthicaClosed.ThroughIIConstitution.II27' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FiniteEpistemicScope.lean:174:0: 'EthicaClosed.ThroughIIConstitution.II28' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FiniteEpistemicScope.lean:175:0: 'EthicaClosed.ThroughIIConstitution.II29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FiniteEpistemicScope.lean:176:0: 'EthicaClosed.ThroughIIConstitution.historicalPresenceAndPresentImageNeedNotBeCurrentExistence' does not depend on any axioms
+info: ././././Ethica/Closed/FiniteEpistemicScope.lean:177:0: 'EthicaClosed.ThroughIIConstitution.II29c' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [148/179] Replayed Ethica.Closed.DurationKnowledge
+info: ././././Ethica/Closed/DurationKnowledge.lean:111:0: 'EthicaClosed.ThroughIIConstitution.II30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/DurationKnowledge.lean:112:0: 'EthicaClosed.ThroughIIConstitution.II31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/DurationKnowledge.lean:113:0: 'EthicaClosed.ThroughIIConstitution.II31c' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/DurationKnowledge.lean:114:0: 'EthicaClosed.ThroughIIConstitution.unendingCausalStepsMayUseOnlyTwoKnownIndividuals' does not depend on any axioms
+ℹ [149/179] Replayed Ethica.Closed.TruthAndError
+info: ././././Ethica/Closed/TruthAndError.lean:83:0: 'EthicaClosed.ThroughIIConstitution.II32' does not depend on any axioms
+info: ././././Ethica/Closed/TruthAndError.lean:84:0: 'EthicaClosed.ThroughIIConstitution.II33' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/TruthAndError.lean:85:0: 'EthicaClosed.ThroughIIConstitution.II34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/TruthAndError.lean:86:0: 'EthicaClosed.ThroughIIConstitution.II35' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/TruthAndError.lean:87:0: 'EthicaClosed.ThroughIIConstitution.II36' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [150/179] Replayed Ethica.Closed.CommonUnderstanding
+info: ././././Ethica/Closed/CommonUnderstanding.lean:215:0: 'EthicaClosed.ThroughIIConstitution.II37' does not depend on any axioms
+info: ././././Ethica/Closed/CommonUnderstanding.lean:216:0: 'EthicaClosed.ThroughIIConstitution.II38' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/CommonUnderstanding.lean:217:0: 'EthicaClosed.ThroughIIConstitution.II38c' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/CommonUnderstanding.lean:218:0: 'EthicaClosed.ThroughIIConstitution.II39' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/CommonUnderstanding.lean:219:0: 'EthicaClosed.ThroughIIConstitution.II40' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/CommonUnderstanding.lean:220:0: 'EthicaClosed.ThroughIIConstitution.II40FromJointMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/CommonUnderstanding.lean:221:0: 'EthicaClosed.ThroughIIConstitution.II40True' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/CommonUnderstanding.lean:222:0: 'EthicaClosed.ThroughIIConstitution.II39c' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/CommonUnderstanding.lean:223:0: 'EthicaClosed.ThroughIIConstitution.II39WithIncompleteExternalExplanation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/Closed/CommonUnderstanding.lean:224:0: 'EthicaClosed.ThroughIIConstitution.II38ForAnyCommonFeature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/CommonUnderstanding.lean:225:0: 'EthicaClosed.ThroughIIConstitution.sharedMarksMayBeJointlyCompleteWithoutACompletePremise' does not depend on any axioms
+ℹ [151/179] Replayed Ethica.PartV.IntuitiveKnowledge
+info: ././././Ethica/PartV/IntuitiveKnowledge.lean:161:0: 'EthicaPartV.Extended.V24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/IntuitiveKnowledge.lean:162:0: 'EthicaPartV.Extended.V25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/IntuitiveKnowledge.lean:163:0: 'EthicaPartV.V26' does not depend on any axioms
+info: ././././Ethica/PartV/IntuitiveKnowledge.lean:164:0: 'EthicaPartV.V27' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/IntuitiveKnowledge.lean:165:0: 'EthicaPartV.Extended.V28' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/IntuitiveKnowledge.lean:166:0: 'EthicaPartV.V29' does not depend on any axioms
+info: ././././Ethica/PartV/IntuitiveKnowledge.lean:167:0: 'EthicaPartV.Extended.V30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/IntuitiveKnowledge.lean:168:0: 'EthicaPartV.Extended.V29FromMindEssence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [152/179] Replayed Ethica.Closed.EternalKnowledge
+info: ././././Ethica/Closed/EternalKnowledge.lean:110:0: 'EthicaClosed.ThroughVEternalKnowledge.V29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/EternalKnowledge.lean:111:0: 'EthicaClosed.ThroughVEternalKnowledge.V30' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/EternalKnowledge.lean:112:0: 'EthicaClosed.ThroughVEternalKnowledge.V31AdequateDerivation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [153/179] Replayed Ethica.Closed.JoinedEternalModel
+info: ././././Ethica/Closed/JoinedEternalModel.lean:156:0: 'EthicaClosed.Audit.joinedHasVirtueAndEternalBodilyIdea' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/JoinedEternalModel.lean:158:0: 'EthicaClosed.Audit.joinedPracticalPriorityIsIndependentOnMatchedAccess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/Closed/JoinedEternalModel.lean:160:0: 'EthicaClosed.Audit.joinedBodyCoordinateBlocksAttributeSeparation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/Closed/JoinedEternalModel.lean:162:0: 'EthicaClosed.Audit.joinedRecognizesEternalDependenceAndDerivesActualIdea' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [154/179] Replayed Ethica.Closed.RationalCertainty
+info: ././././Ethica/Closed/RationalCertainty.lean:187:0: 'EthicaClosed.ThroughIIConstitution.II41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/RationalCertainty.lean:188:0: 'EthicaClosed.ThroughIIConstitution.II42' does not depend on any axioms
+info: ././././Ethica/Closed/RationalCertainty.lean:189:0: 'EthicaClosed.ThroughIIConstitution.II43' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/RationalCertainty.lean:190:0: 'EthicaClosed.ThroughIIConstitution.II44' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/RationalCertainty.lean:191:0: 'EthicaClosed.ThroughIIConstitution.II44c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/RationalCertainty.lean:192:0: 'EthicaClosed.ThroughIIConstitution.II44c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/RationalCertainty.lean:193:0: 'EthicaClosed.ThroughIIConstitution.II45' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/RationalCertainty.lean:194:0: 'EthicaClosed.ThroughIIConstitution.II44c2CommonRoute' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [155/179] Replayed Ethica.Closed.DivineKnowledgeAndVolition
+info: ././././Ethica/Closed/DivineKnowledgeAndVolition.lean:151:0: 'EthicaClosed.ThroughIIConstitution.II46' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/DivineKnowledgeAndVolition.lean:152:0: 'EthicaClosed.ThroughIIConstitution.II47' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/DivineKnowledgeAndVolition.lean:153:0: 'EthicaClosed.ThroughIIConstitution.II48' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/DivineKnowledgeAndVolition.lean:154:0: 'EthicaClosed.ThroughIIConstitution.II49' does not depend on any axioms
+info: ././././Ethica/Closed/DivineKnowledgeAndVolition.lean:155:0: 'EthicaClosed.ThroughIIConstitution.II49c' does not depend on any axioms
+info: ././././Ethica/Closed/DivineKnowledgeAndVolition.lean:156:0: 'EthicaClosed.ThroughIIConstitution.II49ForActualWilling' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [156/179] Replayed Ethica.PartV.IntellectualLove
+info: ././././Ethica/PartV/IntellectualLove.lean:147:0: 'EthicaPartV.Extended.V31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/IntellectualLove.lean:148:0: 'EthicaPartV.V32' does not depend on any axioms
+info: ././././Ethica/PartV/IntellectualLove.lean:149:0: 'EthicaPartV.V32c' does not depend on any axioms
+info: ././././Ethica/PartV/IntellectualLove.lean:150:0: 'EthicaPartV.V33' does not depend on any axioms
+info: ././././Ethica/PartV/IntellectualLove.lean:151:0: 'EthicaPartV.V34' does not depend on any axioms
+info: ././././Ethica/PartV/IntellectualLove.lean:152:0: 'EthicaPartV.V34c' does not depend on any axioms
+info: ././././Ethica/PartV/IntellectualLove.lean:153:0: 'EthicaPartV.Extended.V35' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/IntellectualLove.lean:154:0: 'EthicaPartV.Extended.V36' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/PartV/IntellectualLove.lean:155:0: 'EthicaPartV.Extended.V36c' does not depend on any axioms
+ℹ [157/179] Replayed Ethica.Closed.IntuitiveDerivation
+info: ././././Ethica/Closed/IntuitiveDerivation.lean:179:0: 'EthicaClosed.ThroughVEternalKnowledge.V31DivineSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/IntuitiveDerivation.lean:180:0: 'EthicaClosed.ThroughVEternalKnowledge.V31ThroughAttributeSeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/Closed/IntuitiveDerivation.lean:181:0: 'EthicaClosed.ThroughVEternalKnowledge.V31' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/IntuitiveDerivation.lean:182:0: 'EthicaClosed.ThroughVEternalKnowledge.V32' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/IntuitiveDerivation.lean:183:0: 'EthicaClosed.ThroughVEternalKnowledge.V32c' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [158/179] Replayed Ethica.Closed.JoinedSeedAudit
+info: ././././Ethica/Closed/JoinedSeedAudit.lean:115:0: 'EthicaClosed.Audit.joinedDivineFeatureSeedMissesPilotDerivation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/Closed/JoinedSeedAudit.lean:116:0: 'EthicaClosed.Audit.joinedMindIsNotAdequateCauseOfAnyIdeaMode' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/Closed/JoinedSeedAudit.lean:118:0: 'EthicaClosed.Audit.joinedEssenceOutputMustBeDivineSeed' does not depend on any axioms
+info: ././././Ethica/Closed/JoinedSeedAudit.lean:119:0: 'EthicaClosed.Audit.joinedNoDistinctEssenceConclusionFromActualFeature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [159/179] Replayed Ethica.Closed.SplitAttributeModel
+info: ././././Ethica/Closed/SplitAttributeModel.lean:241:0: 'EthicaClosed.Audit.splitActUsesThoughtAttribute' does not depend on any axioms
+info: ././././Ethica/Closed/SplitAttributeModel.lean:242:0: 'EthicaClosed.Audit.splitActualBodyAndLoveHaveDistinctCauses' does not depend on any axioms
+info: ././././Ethica/Closed/SplitAttributeModel.lean:244:0: 'EthicaClosed.Audit.splitActualMindDerivesAnotherEssenceAndActs' does not depend on any axioms
+info: ././././Ethica/Closed/SplitAttributeModel.lean:246:0: 'EthicaClosed.Audit.splitOldSuccessorLosesSameAttributeAtBody' depends on axioms: [propext, Quot.sound]
+ℹ [160/179] Replayed Ethica.Closed.SameAttributeChain
+info: ././././Ethica/Closed/SameAttributeChain.lean:156:0: 'EthicaClosed.Audit.chainCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/SameAttributeChain.lean:157:0: 'EthicaClosed.Audit.chainFiniteExplanatoryCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/SameAttributeChain.lean:158:0: 'EthicaClosed.Audit.chainFiniteModifierDeterminesBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/SameAttributeChain.lean:159:0: 'EthicaClosed.Audit.chainI28WithConstantAttribute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/SameAttributeChain.lean:160:0: 'EthicaClosed.Audit.chainBodyWitness' does not depend on any axioms
+info: ././././Ethica/Closed/SameAttributeChain.lean:161:0: 'EthicaClosed.Audit.oldIdeaEncodingHitsBodilyChain' does not depend on any axioms
+ℹ [161/179] Replayed Ethica.Closed.ParallelChainModel
+info: ././././Ethica/Closed/ParallelChainModel.lean:268:0: 'EthicaClosed.Audit.parallelCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ParallelChainModel.lean:269:0: 'EthicaClosed.Audit.parallelIdeaModeInjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ParallelChainModel.lean:270:0: 'EthicaClosed.Audit.parallelI28At' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ParallelChainModel.lean:271:0: 'EthicaClosed.Audit.parallelII05Local' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/Closed/ParallelChainModel.lean:272:0: 'EthicaClosed.Audit.parallelBodyAndIdeaOrder' does not depend on any axioms
+info: ././././Ethica/Closed/ParallelChainModel.lean:273:0: 'EthicaClosed.Audit.parallelFiniteIdeaLaws' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/ParallelChainModel.lean:275:0: 'EthicaClosed.Audit.parallelActualMindDerivesAnotherEssenceAndActs' does not depend on any axioms
+ℹ [162/179] Replayed Ethica.Closed.ParallelOccurrenceAudit
+info: ././././Ethica/Closed/ParallelOccurrenceAudit.lean:24:0: 'EthicaClosed.Audit.parallelOccurrenceHasNoCompatibleCausalTarget' does not depend on any axioms
+ℹ [163/179] Replayed Ethica.Closed.AlignedOccurrenceModel
+info: ././././Ethica/Closed/AlignedOccurrenceModel.lean:380:0: 'EthicaClosed.Audit.occurrenceCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/AlignedOccurrenceModel.lean:381:0: 'EthicaClosed.Audit.occurrenceModeInjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/AlignedOccurrenceModel.lean:382:0: 'EthicaClosed.Audit.occurrenceNextPreservesAttribute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/AlignedOccurrenceModel.lean:383:0: 'EthicaClosed.Audit.occurrenceNextIncreasesRank' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/Closed/AlignedOccurrenceModel.lean:384:0: 'EthicaClosed.Audit.occurrenceBridges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/AlignedOccurrenceModel.lean:385:0: 'EthicaClosed.Audit.occurrenceParallelWitness' does not depend on any axioms
+info: ././././Ethica/Closed/AlignedOccurrenceModel.lean:387:0: 'EthicaClosed.Audit.occurrenceI28' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/AlignedOccurrenceModel.lean:388:0: 'EthicaClosed.Audit.occurrenceFiniteIdeaLaws' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/AlignedOccurrenceModel.lean:390:0: 'EthicaClosed.Audit.occurrenceActualMindDerivesAnotherEssenceAndActs' does not depend on any axioms
+info: ././././Ethica/Closed/AlignedOccurrenceModel.lean:392:0: 'EthicaClosed.Audit.occurrenceIdeaHasThoughtAttribute' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/Closed/AlignedOccurrenceModel.lean:393:0: 'EthicaClosed.Audit.occurrenceFormalCauseIsOnlyThought' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/Closed/AlignedOccurrenceModel.lean:394:0: 'EthicaClosed.Audit.occurrenceFormalPredecessorUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [164/179] Replayed Ethica.Closed.OccurrenceEssenceAudit
+info: ././././Ethica/Closed/OccurrenceEssenceAudit.lean:66:0: 'EthicaClosed.Audit.occurrenceEssenceLaws' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/Closed/OccurrenceEssenceAudit.lean:67:0: 'EthicaClosed.Audit.occurrenceEffectIdeaInvolvesDivineEssence' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/Closed/OccurrenceEssenceAudit.lean:69:0: 'EthicaClosed.Audit.occurrencePrimaryIdeaInvolvesDivineEssence' depends on axioms: [propext, Quot.sound]
+ℹ [165/179] Replayed Ethica.Closed.DivineFeatureOccurrenceModel
+info: ././././Ethica/Closed/DivineFeatureOccurrenceModel.lean:392:0: 'EthicaClosed.Audit.featureCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/DivineFeatureOccurrenceModel.lean:393:0: 'EthicaClosed.Audit.featureInteraction' does not depend on any axioms
+info: ././././Ethica/Closed/DivineFeatureOccurrenceModel.lean:394:0: 'EthicaClosed.Audit.featureCommonToBodies' does not depend on any axioms
+info: ././././Ethica/Closed/DivineFeatureOccurrenceModel.lean:395:0: 'EthicaClosed.Audit.featureProjectionFromThisAffection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/DivineFeatureOccurrenceModel.lean:397:0: 'EthicaClosed.Audit.featureConcreteDivineRoute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/DivineFeatureOccurrenceModel.lean:399:0: 'EthicaClosed.Audit.featureI28WithSameRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/DivineFeatureOccurrenceModel.lean:400:0: 'EthicaClosed.Audit.featureFiniteIdeaLaws' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/DivineFeatureOccurrenceModel.lean:401:0: 'EthicaClosed.Audit.featureOccurrenceBridges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/DivineFeatureOccurrenceModel.lean:403:0: 'EthicaClosed.Audit.featureActualMindDerivesAnotherEssenceAndActs' does not depend on any axioms
+info: ././././Ethica/Closed/DivineFeatureOccurrenceModel.lean:404:0: 'EthicaClosed.Audit.featureSameSeedAdequatelyCausesSingularConclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [166/179] Replayed Ethica.Closed.FeatureAspectAudit
+info: ././././Ethica/Closed/FeatureAspectAudit.lean:80:0: 'EthicaClosed.Audit.featureScopedDivineRecognition' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/Closed/FeatureAspectAudit.lean:81:0: 'EthicaClosed.Audit.featureRecognitionAndAdequateCauseUseSameSeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [167/179] Replayed Ethica.PartV.Freedom
+info: ././././Ethica/PartV/Freedom.lean:189:0: 'EthicaPartV.V37' does not depend on any axioms
+info: ././././Ethica/PartV/Freedom.lean:190:0: 'EthicaPartV.V38' does not depend on any axioms
+info: ././././Ethica/PartV/Freedom.lean:191:0: 'EthicaPartV.V39' does not depend on any axioms
+info: ././././Ethica/PartV/Freedom.lean:192:0: 'EthicaPartV.V40' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartV/Freedom.lean:193:0: 'EthicaPartV.V41' does not depend on any axioms
+info: ././././Ethica/PartV/Freedom.lean:194:0: 'EthicaPartV.V42' does not depend on any axioms
+info: ././././Ethica/PartV/Freedom.lean:195:0: 'EthicaPartV.V40c' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/PartV/Freedom.lean:196:0: 'EthicaPartV.V42Comparative' does not depend on any axioms
+ℹ [168/179] Replayed Ethica.Closed.FeatureFreedomModel
+info: ././././Ethica/Closed/FeatureFreedomModel.lean:181:0: 'EthicaClosed.Audit.featureV42WithOperativeCoupling' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/Closed/FeatureFreedomModel.lean:182:0: 'EthicaClosed.Audit.featureV42WithoutCoupling' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/Closed/FeatureFreedomModel.lean:184:0: 'EthicaClosed.Audit.featureV42ComparativeAtThisResponse' does not depend on any axioms
+ℹ [169/179] Replayed Ethica.EarlyCountermodels
+info: ././././Ethica/EarlyCountermodels.lean:165:0: 'EthicaPartI.Audit.i03NotCoreValidUnderSplitReading' does not depend on any axioms
+info: ././././Ethica/EarlyCountermodels.lean:226:0: 'EthicaPartI.Audit.i09NotCoreValid' does not depend on any axioms
+info: ././././Ethica/EarlyCountermodels.lean:227:0: 'EthicaPartI.Audit.i16NotCoreValid' does not depend on any axioms
+info: ././././Ethica/EarlyCountermodels.lean:228:0: 'EthicaPartI.Audit.allCoreInBlank' does not depend on any axioms
+info: ././././Ethica/EarlyCountermodels.lean:229:0: 'EthicaPartI.Audit.i02NotCoreValid' does not depend on any axioms
+info: ././././Ethica/EarlyCountermodels.lean:230:0: 'EthicaPartI.Audit.i07NotCoreValid' does not depend on any axioms
+ℹ [170/179] Replayed Ethica.I04I05Audit
+info: ././././Ethica/I04I05Audit.lean:59:0: 'EthicaPartI.Audit.i04NotCoreValid' does not depend on any axioms
+info: ././././Ethica/I04I05Audit.lean:60:0: 'EthicaPartI.Audit.i05AttributeBranchGap' does not depend on any axioms
+ℹ [171/179] Replayed Ethica.EarlyModel
+info: ././././Ethica/EarlyModel.lean:125:0: 'EthicaPartI.Audit.earlyBridgesSimultaneouslyNontrivial' depends on axioms: [propext, Quot.sound]
+ℹ [172/179] Replayed Ethica.I08I10Audit
+info: ././././Ethica/I08I10Audit.lean:43:0: 'EthicaPartI.Audit.i08GapEvenWithActualization' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/I08I10Audit.lean:44:0: 'EthicaPartI.Audit.i10NotCoreValid' does not depend on any axioms
+info: ././././Ethica/I08I10Audit.lean:68:0: 'EthicaPartI.Audit.noGodWitnessDespiteAllRegisteredI01ToI10Bridges' depends on axioms: [propext, Quot.sound]
+ℹ [173/179] Replayed Ethica.I14Audit
+info: ././././Ethica/I14Audit.lean:62:0: 'EthicaPartI.Audit.i14AffirmativeAttributeGap' does not depend on any axioms
+ℹ [174/179] Replayed Ethica.I15Audit
+info: ././././Ethica/I15Audit.lean:168:0: 'EthicaPartI.Audit.i15ParticularModeBearerGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [175/179] Replayed Ethica.I11Model
+info: ././././Ethica/I11Model.lean:187:0: 'EthicaPartI.Audit.modalAbsenceWithD6AndI7' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/I11Model.lean:188:0: 'EthicaPartI.Audit.jointI11Fragment' depends on axioms: [propext, Quot.sound]
+ℹ [176/179] Replayed Ethica.I16Audit
+info: ././././Ethica/I16Audit.lean:52:0: 'EthicaPartI.Audit.i16CardinalityGapEvenWithCoverage' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/I16Audit.lean:53:0: 'EthicaPartI.Audit.i16c1GapEvenWhenI16' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [178/221] Replayed Ethica.Closed.AttributeScopedNatureAudit
+info: ././././Ethica/Closed/AttributeScopedNatureAudit.lean:45:0: 'EthicaClosed.Audit.natureScopedCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/AttributeScopedNatureAudit.lean:46:0: 'EthicaClosed.Audit.scopedI36Realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/AttributeScopedNatureAudit.lean:47:0: 'EthicaClosed.Audit.scopedFiniteNatureCannotCross' does not depend on any axioms
+info: ././././Ethica/Closed/AttributeScopedNatureAudit.lean:48:0: 'EthicaClosed.Audit.scopedActualNatureKeepsMentalEffect' does not depend on any axioms
+ℹ [179/221] Replayed Ethica.Closed.FeatureAttributeSeparation
+info: ././././Ethica/Closed/FeatureAttributeSeparation.lean:89:0: 'EthicaClosed.Audit.featureAttributeDetermination' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FeatureAttributeSeparation.lean:90:0: 'EthicaClosed.Audit.featureNoCrossAttributeDetermination' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Closed/FeatureAttributeSeparation.lean:91:0: 'EthicaClosed.Audit.featureParallelEdgesRemainActual' does not depend on any axioms
+ℹ [180/221] Replayed Ethica.I17I18Audit
+info: ././././Ethica/I17I18Audit.lean:73:0: 'EthicaPartI.Audit.i17GapEvenWhenI15I16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/I17I18Audit.lean:74:0: 'EthicaPartI.Audit.i18ScopeGapEvenWhenI14I15I16c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/I17I18Audit.lean:101:0: 'EthicaPartI.Audit.i17sCauseDoesNotForceDifferenceInBothRespectsFromCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [181/221] Replayed Ethica.I19I20Audit
+info: ././././Ethica/I19I20Audit.lean:40:0: 'EthicaPartI.Audit.i19GapEvenWhenI07I11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/I19I20Audit.lean:41:0: 'EthicaPartI.Audit.i20IdentityGapEvenWhenBothEternallyTrue' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [182/221] Replayed Ethica.I21Audit
+info: ././././Ethica/I21Audit.lean:60:0: 'EthicaPartI.Audit.i21FiniteGapEvenWhenAttributeIsEternal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/I21Audit.lean:61:0: 'EthicaPartI.Audit.i21DurationGapEvenWhenAttributeIsEternalAndUnchanging' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/I21Audit.lean:62:0: 'EthicaPartI.Audit.infiniteModelHasBothAttributeTiers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [183/221] Replayed Ethica.I23Audit
+info: ././././Ethica/I23Audit.lean:59:0: 'EthicaPartI.Audit.i23NoRootEvenWithI21I22AndLocalSources' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/I23Audit.lean:60:0: 'EthicaPartI.Audit.noWellFoundedGroundingInChain' depends on axioms: [propext, Quot.sound]
+ℹ [184/221] Replayed Ethica.I24Audit
+info: ././././Ethica/I24Audit.lean:48:0: 'EthicaPartI.Audit.i24GapEvenWhenI06cI15' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [185/221] Replayed Ethica.I25Audit
+info: ././././Ethica/I25Audit.lean:84:0: 'EthicaPartI.Audit.i25EssenceCauseGapEvenWhenI15I16c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/I25Audit.lean:85:0: 'EthicaPartI.Audit.i24cConservationGapEvenWhenI24' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [187/221] Replayed Ethica.I26I27Audit
+info: ././././Ethica/I26I27Audit.lean:121:0: 'EthicaPartI.Audit.i26DeterminerGapEvenWhenI25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/I26I27Audit.lean:122:0: 'EthicaPartI.Audit.i27OperativityGapEvenWhenI26' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [188/221] Replayed Ethica.I29I30Audit
+info: ././././Ethica/I29I30Audit.lean:35:0: 'EthicaPartI.Audit.i29SameOrderDoesNotFixExistenceInCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/I29I30Audit.lean:36:0: 'EthicaPartI.Audit.i30AttributeGapEvenWhenI14AndI15' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [189/221] Replayed Ethica.I32I33Audit
+info: ././././Ethica/I32I33Audit.lean:105:0: 'EthicaPartI.Audit.i32GapEvenWhenI23AndI28' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/I32I33Audit.lean:106:0: 'EthicaPartI.Audit.i33GapEvenWhenI16I29' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [190/221] Replayed Ethica.I34ToI36Audit
+info: ././././Ethica/I34ToI36Audit.lean:44:0: 'EthicaPartI.Audit.i34GapEvenWhenDivineExistenceAndAllIntelligibleCauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/I34ToI36Audit.lean:45:0: 'EthicaPartI.Audit.i35GapEvenWhenPowerIsEssence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/I34ToI36Audit.lean:46:0: 'EthicaPartI.Audit.i36GapEvenWhenI16I25cI34' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [191/221] Replayed Ethica.PartII.II11Audit
+info: ././././Ethica/PartII/II11Audit.lean:42:0: 'EthicaPartII.Audit.ii11ActualPrimaryDoesNotForceFiniteTarget' does not depend on any axioms
+ℹ [192/221] Replayed Ethica.PartII.II13Audit
+info: ././././Ethica/PartII/II13Audit.lean:39:0: 'EthicaPartII.Audit.ii13I36DoesNotGiveDiagnosticPerception' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [193/221] Replayed Ethica.Pure.PriorityAndEssence
+info: ././././Ethica/Pure/PriorityAndEssence.lean:57:0: 'EthicaPure.i01PriorityOfSpecifiedConceptualBearer' does not depend on any axioms
+info: ././././Ethica/Pure/PriorityAndEssence.lean:58:0: 'EthicaPure.substantialAndModalAreDisjoint' does not depend on any axioms
+info: ././././Ethica/Pure/PriorityAndEssence.lean:59:0: 'EthicaPure.modeHasDistinctConceptualBearer' does not depend on any axioms
+info: ././././Ethica/Pure/PriorityAndEssence.lean:60:0: 'EthicaPure.ii10IntrinsicNecessaryCannotSetHumanEssence' does not depend on any axioms
+info: ././././Ethica/Pure/PriorityAndEssence.lean:61:0: 'EthicaPure.ii10DoubleDependenceHasAbsentConstituentCase' does not depend on any axioms
+ℹ [196/221] Replayed Ethica.Pure.SourceIV
+info: ././././Ethica/Pure/SourceIV.lean:45:0: 'EthicaPure.SourceIV.iv03UnboundedExternalRank' depends on axioms: [propext, Quot.sound]
+ℹ [197/221] Replayed Ethica.Pure.ConcreteModelAudit
+info: ././././Ethica/Pure/ConcreteModelAudit.lean:23:0: 'EthicaPure.Audit.pureFoundationsNontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Ethica/Pure/ConcreteModelAudit.lean:69:0: 'EthicaPure.Audit.jointI_II_IVAndRankGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [198/221] Replayed Ethica.Pure.DirectConsequenceAudit
+info: ././././Ethica/Pure/DirectConsequenceAudit.lean:65:0: 'EthicaPure.Audit.directEffectCanEndInOneCaseAfterGrantingI21Citations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/Pure/DirectConsequenceAudit.lean:66:0: 'EthicaPure.Audit.directDurableEffectCanBeFiniteAfterGrantingI21Citations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [200/221] Replayed Ethica.Pure.DivisionAndSubstanceModelAudit
+info: ././././Ethica/Pure/DivisionAndSubstanceModelAudit.lean:52:0: 'EthicaPure.Audit.equalNonretainingPartsDoNotEntailCessation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [202/221] Replayed Ethica.Pure.ExistentialNecessityModelAudit
+info: ././././Ethica/Pure/ExistentialNecessityModelAudit.lean:49:0: 'EthicaPure.Audit.i11CountermodelWithModalCausalAgreementAfterI07' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [203/221] Replayed Ethica.Pure.II10Audit
+info: ././././Ethica/Pure/II10Audit.lean:66:0: 'EthicaPure.Audit.ii10OriginalGapEvenWhenI07' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [212/221] Replayed Ethica.Pure.ParallelModelAudit
+info: ././././Ethica/Pure/ParallelModelAudit.lean:122:0: 'EthicaPure.Audit.concretePairedCausalSequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [213/221] Replayed Ethica.Pure.IdeaCauseAndObjectModelAudit
+info: ././././Ethica/Pure/IdeaCauseAndObjectModelAudit.lean:57:0: 'EthicaPure.Audit.positiveComprehensiveExampleDoesNotExcludeOtherFormalCause' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [215/221] Replayed Ethica.Pure.DeterminateOperationsModelAudit
+info: ././././Ethica/Pure/DeterminateOperationsModelAudit.lean:38:0: 'EthicaPure.Audit.i26NonvacuousYetI27Fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [216/221] Replayed Ethica.Pure.OperativeOrderModelAudit
+info: ././././Ethica/Pure/OperativeOrderModelAudit.lean:88:0: 'EthicaPure.Audit.sameOrderLabelYetDifferentOperativeInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [217/221] Replayed Ethica.Pure.InvariantOrderAudit
+info: ././././Ethica/Pure/InvariantOrderAudit.lean:60:0: 'EthicaPure.Audit.operationVariesAfterGrantingAllI29Citations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [219/221] Replayed Ethica.Pure.JointFiniteCauseAudit
+info: ././././Ethica/Pure/JointFiniteCauseAudit.lean:73:0: 'EthicaPure.Audit.finiteExistenceCauseDoesNotGiveJointPredecessorAfterI28Citations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [220/221] Replayed Ethica.I06cAudit
+info: ././././Ethica/I06cAudit.lean:72:0: 'EthicaPartI.Audit.i06cPrimaryGap' depends on axioms: [propext, Quot.sound]
+info: ././././Ethica/I06cAudit.lean:73:0: 'EthicaPartI.Audit.counterexampleSeparatesKnowledgeAndConcept' depends on axioms: [propext, Quot.sound]
+ℹ [221/221] Replayed Ethica.Pure.SubstanceLocalDerivations
+info: ././././Ethica/Pure/SubstanceLocalDerivations.lean:54:0: 'EthicaPure.Audit.i06LocallyFollowsWhenProductionIsCausation' does not depend on any axioms
+info: ././././Ethica/Pure/SubstanceLocalDerivations.lean:55:0: 'EthicaPure.Audit.i12FailsInNonretainingBranchAfterPrintedCitations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././Ethica/Pure/SubstanceLocalDerivations.lean:56:0: 'EthicaPure.Audit.i06MainCanHoldWhileActualForeignModeProducesSubstance' depends on axioms: [propext, Quot.sound]
+Build completed successfully.

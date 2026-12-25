@@ -1,0 +1,20 @@
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{amsmath,amssymb,fontspec,geometry,xcolor,hyperref,needspace}
+\geometry{margin=23mm}
+\setmainfont{Noto Serif CJK JP}
+\setsansfont{Noto Sans CJK JP}
+\setmonofont{DejaVu Sans Mono}
+\XeTeXlinebreaklocale "ja"
+\XeTeXlinebreakskip=0pt plus .9pt
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.4em}
+\setlength{\emergencystretch}{3em}
+\definecolor{added}{HTML}{A11220}
+\definecolor{diff}{HTML}{602378}
+\newcommand{\deltaaudit}[1]{\textcolor{diff}{\textbf{［原文とのずれ／範囲の差］}\,#1}}
+\newcommand{\addedcode}[1]{\textcolor{added}{#1}}
+\newcommand{\addarr}[1]{\mathrel{\textcolor{added}{\overset{\hyperlink{#1}{#1}}{\Rightarrow}}}}
+
+\newcommand{\inferrule}[3]{\mathord{\frac{\displaystyle #2}{\displaystyle #3}\mkern3mu{\scriptstyle\mathrm{#1}}}}
+\hypersetup{hidelinks}
