@@ -14,3 +14,6 @@
 - [第五部補遺の再現手順](supplement-part-v/verification-v430/REPRODUCE-ja.md)：`supplement-part-v/` に独立したLeanプロジェクトと実行記録
 
 本編と補遺の再現コマンドは、それぞれの案内に指定されたディレクトリで実行してください。
+
+## 関連リンク
+- 解説・公開記事（note）：https://note.com/chemirrr/n/n2773d27931d0
